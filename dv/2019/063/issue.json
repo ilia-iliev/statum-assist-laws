@@ -1,0 +1,149 @@
+{
+  "number": 63,
+  "year": 2019,
+  "publishedAt": "2019-08-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "140264",
+      "title": "Закон за изменение и допълнение на Закона за забрана на химическото оръжие и за контрол на токсичните химически вещества и техните прекурсори",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140264",
+      "textSha256": "219ce7662d2645cdba8dbe57c140ffff1c3f3f7ec4a31a5d4e4d7a6f2361ae61",
+      "path": "materials/140264.md",
+      "targetLawCodes": [
+        "ZZHOKT",
+        "ZEKPSO"
+      ]
+    },
+    {
+      "idMat": "140509",
+      "title": "Указ № 195 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за военното разузнаване, приет от 44-то Народно събрание на 26 юли 2019 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140503",
+      "title": "Указ № 198 за освобождаване на бригаден генерал Пламен Иванов Ангелов от длъжността директор на служба „Военна информация“, считано от 15 август 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140504",
+      "title": "Указ № 199 за освобождаване на бригаден генерал Пламен Николов Богданов от длъжността началник на Националния военен университет „Васил Левски“ и от военна служба, считано от 15 август 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140504",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140505",
+      "title": "Указ № 200 за освобождаване на бригаден генерал Костадин Атанасов Кузмов от длъжността командир на 2-ра механизирана бригада и от военна служба, считано от 15 август 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140505",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140506",
+      "title": "Указ № 201 за назначаване на полковник Станимир Христов Христов на длъжността директор на дирекция „Операции и подготовка“ и удостояването му с висше офицерско звание „бригаден генерал“, считано от 15 август 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140506",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140507",
+      "title": "Указ № 202 за назначаване на полковник Иван Георгиев Маламов на длъжността началник на Националния военен университет „Васил Левски“, считано от 15 август 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140508",
+      "title": "Указ № 203 за назначаване на полковник Стоян Георгиев Шопов на длъжността командир на 2-ра механизирана бригада и удостояването му с висше офицерско звание „бригаден генерал“, считано от 15 август 2019 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140443",
+      "title": "Постановление № 198 от 7 август 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на културата за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140443",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140376",
+      "title": "Решение № 476 от 2 август 2019 г. за непризнаване на Български съюз на частните предприемачи „Възраждане“ за представителна организация на работодателите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140376",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140383",
+      "title": "Решение № 479 от 5 август 2019 г. за приемане на Списък на иновативните училища в Република България",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140383",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140382",
+      "title": "Правилник за дейността на Националния консултативен съвет за младежта",
+      "issuer": "Министерство на младежта и спорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140382",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140249",
+      "title": "Правилник за дейността на Помирителната комисия към Министерството на регионалното развитие и благоустройството",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140249",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140381",
+      "title": "Наредба № 16 от 1 август 2019 г. за придобиване на квалификация по професията „Авиационен техник“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140381",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140280",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2013 г. за присъединяване към газопреносните и газоразпределителните мрежи",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140432",
+      "title": "Поправка в Правилника за дейността на Комисията за защита на личните данни и на нейната администрация (ДВ, бр. 60 от 30.07.2019 г.)",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140432",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "140438",
+      "title": "Поправка в Инструкция № 29-19 от 29 юли 2019 г. (ДВ, бр. 62 от 6.08.2019 г.)",
+      "issuer": "Държавна агенция \"Технически операции\"",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140438",
+      "targetLawCodes": []
+    }
+  ]
+}

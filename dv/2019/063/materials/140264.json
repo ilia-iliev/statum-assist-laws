@@ -1,0 +1,13 @@
+{
+  "idMat": "140264",
+  "title": "Закон за изменение и допълнение на Закона за забрана на химическото оръжие и за контрол на токсичните химически вещества и техните прекурсори",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=140264",
+  "textSha256": "219ce7662d2645cdba8dbe57c140ffff1c3f3f7ec4a31a5d4e4d7a6f2361ae61",
+  "path": "materials/140264.md",
+  "targetLawCodes": [
+    "ZZHOKT",
+    "ZEKPSO"
+  ]
+}

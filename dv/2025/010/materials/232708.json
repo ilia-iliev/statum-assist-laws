@@ -1,0 +1,12 @@
+{
+  "idMat": "232708",
+  "title": "Закон за изменение и допълнение на Закона за вероизповеданията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=232708",
+  "textSha256": "f8e09cb10427cbc01d58f0b5f5dca1096c37ed3c38c8d8ab6484a5a0befac80d",
+  "path": "materials/232708.md",
+  "targetLawCodes": [
+    "ZV2"
+  ]
+}

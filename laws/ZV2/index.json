@@ -53,38 +53,34 @@
       "diff_from_prev": "diffs/2019-04-08_to_2019-04-23.diff"
     },
     {
-      "date": "2020-03-13",
-      "path": "versions/2020-03-13.md",
-      "diff_from_prev": "diffs/2019-04-23_to_2020-03-13.diff"
+      "date": "2020-03-24",
+      "path": "versions/2020-03-24.md",
+      "diff_from_prev": "diffs/2019-04-23_to_2020-03-24.diff"
     },
     {
       "date": "2022-03-04",
       "path": "versions/2022-03-04.md",
-      "diff_from_prev": "diffs/2020-03-13_to_2022-03-04.diff"
+      "diff_from_prev": "diffs/2020-03-24_to_2022-03-04.diff"
     },
     {
-      "date": "2023-01-01",
-      "path": "versions/2023-01-01.md",
-      "diff_from_prev": "diffs/2022-03-04_to_2023-01-01.diff"
+      "date": "2023-08-01",
+      "path": "versions/2023-08-01.md",
+      "diff_from_prev": "diffs/2022-03-04_to_2023-08-01.diff"
     },
     {
       "date": "2024-01-01",
       "path": "versions/2024-01-01.md",
-      "diff_from_prev": "diffs/2023-01-01_to_2024-01-01.diff"
-    },
-    {
-      "date": "2025-01-01",
-      "path": "versions/2025-01-01.md",
-      "diff_from_prev": "diffs/2024-01-01_to_2025-01-01.diff"
+      "diff_from_prev": "diffs/2023-08-01_to_2024-01-01.diff"
     },
     {
       "date": "2025-02-04",
       "path": "versions/2025-02-04.md",
-      "diff_from_prev": "diffs/2025-01-01_to_2025-02-04.diff"
+      "diff_from_prev": "diffs/2024-01-01_to_2025-02-04.diff"
     },
     {
       "date": "2025-03-27",
-      "path": "versions/2025-03-27.md"
+      "path": "versions/2025-03-27.md",
+      "diff_from_prev": "diffs/2025-02-04_to_2025-03-27.diff"
     },
     {
       "date": "2026-10-01",

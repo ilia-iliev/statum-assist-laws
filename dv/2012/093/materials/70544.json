@@ -1,0 +1,12 @@
+{
+  "idMat": "70544",
+  "title": "Закон за изменение и допълнение на Закона за експортния контрол на продукти, свързани с отбраната, и на изделия и технологии с двойна употреба",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70544",
+  "textSha256": "00dd52cbfff8a8d0a095ac4fd98cafa91afe2c229cd809eea5d04c0d279e3c0d",
+  "path": "materials/70544.md",
+  "targetLawCodes": [
+    "ZEKPSO"
+  ]
+}

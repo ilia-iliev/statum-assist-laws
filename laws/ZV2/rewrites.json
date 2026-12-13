@@ -2,5 +2,21 @@
   {
     "date": "2025-03-27",
     "reason": "ДВ 69/2026 § 15 names „20 лева“ where the law prints „20 лв.“; the two are read as the same words (errata.json). Rebuilt from the State Gazette: the history has no change on this day, so the date holds the law as in force on it, built from the acts. The version taken from a consolidated text was a hint, not the source. Earlier: Words typed with letters of both alphabets written in one (\"(EО)\" → \"(ЕО)\", \"Новa\" → \"Нова\", \"ХХХIХ\" → \"XXXIX\", \"СРV\" → \"CPV\"). The text is otherwise unchanged; bills are replayed against it."
+  },
+  {
+    "date": "2020-03-13",
+    "reason": "Rebuilt from the State Gazette with the issue of ДВ бр. 10/2025 archived: parts in force before their act was published (ДВ бр. 28/2020, 66/2023, 26/2025) enter the text on the day of publication, and the change of ДВ бр. 26/2025 is no longer shown in the versions before that issue."
+  },
+  {
+    "date": "2023-01-01",
+    "reason": "Rebuilt from the State Gazette with the issue of ДВ бр. 10/2025 archived: parts in force before their act was published (ДВ бр. 28/2020, 66/2023, 26/2025) enter the text on the day of publication, and the change of ДВ бр. 26/2025 is no longer shown in the versions before that issue."
+  },
+  {
+    "date": "2025-01-01",
+    "reason": "Rebuilt from the State Gazette with the issue of ДВ бр. 10/2025 archived: parts in force before their act was published (ДВ бр. 28/2020, 66/2023, 26/2025) enter the text on the day of publication, and the change of ДВ бр. 26/2025 is no longer shown in the versions before that issue."
+  },
+  {
+    "date": "2025-02-04",
+    "reason": "Rebuilt from the State Gazette with the issue of ДВ бр. 10/2025 archived: parts in force before their act was published (ДВ бр. 28/2020, 66/2023, 26/2025) enter the text on the day of publication, and the change of ДВ бр. 26/2025 is no longer shown in the versions before that issue."
   }
 ]
