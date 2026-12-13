@@ -13,19 +13,19 @@
       "diff_from_prev": "diffs/2005-08-10_to_2006-01-01.diff"
     },
     {
-      "date": "2006-10-01",
-      "path": "versions/2006-10-01.md",
-      "diff_from_prev": "diffs/2006-01-01_to_2006-10-01.diff"
-    },
-    {
       "date": "2007-08-29",
       "path": "versions/2007-08-29.md",
-      "diff_from_prev": "diffs/2006-10-01_to_2007-08-29.diff"
+      "diff_from_prev": "diffs/2006-01-01_to_2007-08-29.diff"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2007-08-29_to_2008-01-01.diff"
     },
     {
       "date": "2009-10-16",
       "path": "versions/2009-10-16.md",
-      "diff_from_prev": "diffs/2007-08-29_to_2009-10-16.diff"
+      "diff_from_prev": "diffs/2008-01-01_to_2009-10-16.diff"
     },
     {
       "date": "2010-01-01",

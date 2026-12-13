@@ -53,14 +53,9 @@
       "diff_from_prev": "diffs/2006-09-01_to_2006-09-12.diff"
     },
     {
-      "date": "2006-10-01",
-      "path": "versions/2006-10-01.md",
-      "diff_from_prev": "diffs/2006-09-12_to_2006-10-01.diff"
-    },
-    {
       "date": "2006-10-06",
       "path": "versions/2006-10-06.md",
-      "diff_from_prev": "diffs/2006-10-01_to_2006-10-06.diff"
+      "diff_from_prev": "diffs/2006-09-12_to_2006-10-06.diff"
     },
     {
       "date": "2006-11-24",
@@ -403,14 +398,9 @@
       "diff_from_prev": "diffs/2019-07-23_to_2019-12-17.diff"
     },
     {
-      "date": "2020-01-01",
-      "path": "versions/2020-01-01.md",
-      "diff_from_prev": "diffs/2019-12-17_to_2020-01-01.diff"
-    },
-    {
       "date": "2020-03-14",
       "path": "versions/2020-03-14.md",
-      "diff_from_prev": "diffs/2020-01-01_to_2020-03-14.diff"
+      "diff_from_prev": "diffs/2019-12-17_to_2020-03-14.diff"
     },
     {
       "date": "2020-03-24",
@@ -428,9 +418,14 @@
       "diff_from_prev": "diffs/2020-04-09_to_2020-05-14.diff"
     },
     {
+      "date": "2020-07-01",
+      "path": "versions/2020-07-01.md",
+      "diff_from_prev": "diffs/2020-05-14_to_2020-07-01.diff"
+    },
+    {
       "date": "2020-07-28",
       "path": "versions/2020-07-28.md",
-      "diff_from_prev": "diffs/2020-05-14_to_2020-07-28.diff"
+      "diff_from_prev": "diffs/2020-07-01_to_2020-07-28.diff"
     },
     {
       "date": "2020-12-04",
@@ -443,14 +438,9 @@
       "diff_from_prev": "diffs/2020-12-04_to_2020-12-11.diff"
     },
     {
-      "date": "2021-01-01",
-      "path": "versions/2021-01-01.md",
-      "diff_from_prev": "diffs/2020-12-11_to_2021-01-01.diff"
-    },
-    {
       "date": "2021-03-12",
       "path": "versions/2021-03-12.md",
-      "diff_from_prev": "diffs/2021-01-01_to_2021-03-12.diff"
+      "diff_from_prev": "diffs/2020-12-11_to_2021-03-12.diff"
     },
     {
       "date": "2021-06-30",
@@ -458,9 +448,14 @@
       "diff_from_prev": "diffs/2021-03-12_to_2021-06-30.diff"
     },
     {
+      "date": "2021-12-31",
+      "path": "versions/2021-12-31.md",
+      "diff_from_prev": "diffs/2021-06-30_to_2021-12-31.diff"
+    },
+    {
       "date": "2022-01-01",
       "path": "versions/2022-01-01.md",
-      "diff_from_prev": "diffs/2021-06-30_to_2022-01-01.diff"
+      "diff_from_prev": "diffs/2021-12-31_to_2022-01-01.diff"
     },
     {
       "date": "2022-03-04",

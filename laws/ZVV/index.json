@@ -48,9 +48,14 @@
       "diff_from_prev": "diffs/2014-07-01_to_2020-01-01.diff"
     },
     {
+      "date": "2020-07-01",
+      "path": "versions/2020-07-01.md",
+      "diff_from_prev": "diffs/2020-01-01_to_2020-07-01.diff"
+    },
+    {
       "date": "2020-12-22",
       "path": "versions/2020-12-22.md",
-      "diff_from_prev": "diffs/2020-01-01_to_2020-12-22.diff"
+      "diff_from_prev": "diffs/2020-07-01_to_2020-12-22.diff"
     },
     {
       "date": "2026-01-01",

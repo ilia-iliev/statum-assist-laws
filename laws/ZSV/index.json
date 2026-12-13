@@ -413,9 +413,14 @@
       "diff_from_prev": "diffs/2024-07-01_to_2025-01-21.diff"
     },
     {
+      "date": "2025-07-01",
+      "path": "versions/2025-07-01.md",
+      "diff_from_prev": "diffs/2025-01-21_to_2025-07-01.diff"
+    },
+    {
       "date": "2025-08-08",
       "path": "versions/2025-08-08.md",
-      "diff_from_prev": "diffs/2025-01-21_to_2025-08-08.diff"
+      "diff_from_prev": "diffs/2025-07-01_to_2025-08-08.diff"
     },
     {
       "date": "2025-10-17",

@@ -33,14 +33,14 @@
       "diff_from_prev": "diffs/2011-01-01_to_2015-07-03.diff"
     },
     {
-      "date": "2020-01-01",
-      "path": "versions/2020-01-01.md",
-      "diff_from_prev": "diffs/2015-07-03_to_2020-01-01.diff"
+      "date": "2020-07-01",
+      "path": "versions/2020-07-01.md",
+      "diff_from_prev": "diffs/2015-07-03_to_2020-07-01.diff"
     },
     {
       "date": "2023-08-01",
       "path": "versions/2023-08-01.md",
-      "diff_from_prev": "diffs/2020-01-01_to_2023-08-01.diff"
+      "diff_from_prev": "diffs/2020-07-01_to_2023-08-01.diff"
     },
     {
       "date": "2023-08-11",

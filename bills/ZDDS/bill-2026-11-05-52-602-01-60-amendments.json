@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-12T22:24:49.108Z",
+    "validatedAt": "2026-12-13T06:43:42.969Z",
     "totalOperations": 301,
     "appliedOperations": 296,
     "skippedOperations": [
@@ -93,8 +93,8 @@
       "quotes": [
         "чл. 96 и чл. 100, ал. 1"
       ],
-      "beforeHash": "aba6c583301d0ca841d0d01d13c21eedbf6873197dd714458736d3e17632a557",
-      "afterHash": "debd4d3b7516fb894ad8d41707729634f78105b94ce6cb1e88fc1c0df1b7f952",
+      "beforeHash": "7bb8fbd6e559886f8f38231a6fe5717c53810a35bc513768ffbc9c2532dd0abc",
+      "afterHash": "9594d15f9612e23ffe430de4d06bb1fb34eab6b8870d76f5cfa130b9d09acc8e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -135,8 +135,8 @@
       "quotes": [
         "чл. 96 и чл. 100, ал. 1"
       ],
-      "beforeHash": "debd4d3b7516fb894ad8d41707729634f78105b94ce6cb1e88fc1c0df1b7f952",
-      "afterHash": "91f5c8099d630447dec70338e9c3bcce98bb0d8a0465539c1679eef7e02ba2fe",
+      "beforeHash": "9594d15f9612e23ffe430de4d06bb1fb34eab6b8870d76f5cfa130b9d09acc8e",
+      "afterHash": "49c051435e6230c0cc0d769580dd95997cc9622d3274dff8c321b5399b7587c8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -177,8 +177,8 @@
       "quotes": [
         "чл. 96 и чл. 100, ал. 1"
       ],
-      "beforeHash": "91f5c8099d630447dec70338e9c3bcce98bb0d8a0465539c1679eef7e02ba2fe",
-      "afterHash": "b96a6c566b6bab08db78e5d0f6dc07266d1602c573de55406b4ffc8ce916c369",
+      "beforeHash": "49c051435e6230c0cc0d769580dd95997cc9622d3274dff8c321b5399b7587c8",
+      "afterHash": "cd413890f5ebbe3263f8af6f77231c5e572f0bb0e4106dfedc7c1f9b96784530",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -219,8 +219,8 @@
       "quotes": [
         "(5) Доставката на газ чрез система за природен газ, разположена на територията на Европейския съюз, или чрез мрежа, свързана с такава система, доставката на електрическа енергия или на топлинна или хладилна енергия чрез топлофикационни или охладителни мрежи, извършена от данъчно задължено лице, неустановено в държавата членка, в която е мястото на изпълнение на доставката, при условията на чл. 19, т. 2 с получател - данъчно задължено или данъчно незадължено юридическо лице, което няма задължение да начислява ДДС при вътреобщностно придобиване на стоки в държавата членка, където транспортът приключва, или друго данъчно незадължено лице, се счита за вътреобщностна дистанционна продажба на стока за целите на прилагане на режим в Съюза."
       ],
-      "beforeHash": "b96a6c566b6bab08db78e5d0f6dc07266d1602c573de55406b4ffc8ce916c369",
-      "afterHash": "99e12546cebe1eb6705c6db5d8071f802df8429220b5df287f3cf8b86fce1a8b",
+      "beforeHash": "cd413890f5ebbe3263f8af6f77231c5e572f0bb0e4106dfedc7c1f9b96784530",
+      "afterHash": "20dfa181be9b3303788d65680a40f697be5660adb148ed63d4ac53691dc239aa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -249,8 +249,8 @@
       "quotes": [
         "с получател - данъчно задължено или данъчно незадължено юридическо лице, което няма задължение да начислява ДДС при вътреобщностно придобиване на стоки в държавата членка, където транспортът приключва, или друго данъчно незадължено лице"
       ],
-      "beforeHash": "99e12546cebe1eb6705c6db5d8071f802df8429220b5df287f3cf8b86fce1a8b",
-      "afterHash": "fb467321ad7c42e5adae630812ec843c7da24e1a4043b44854bdcf3ccefb39a9",
+      "beforeHash": "20dfa181be9b3303788d65680a40f697be5660adb148ed63d4ac53691dc239aa",
+      "afterHash": "063291bf4a2e4b0797b3bb0973684eaa6651de6e7b5175d4c676460c9327a915",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -300,8 +300,8 @@
       "quotes": [
         "3. вътрешни дистанционни продажби на стоки по чл. 14, ал. 1, т. 3, които се изпращат или транспортират в рамките на територията на една и съща държава членка от данъчно задължено лице, което не е установено на територията на Европейския съюз, с получател - данъчно задължено или данъчно незадължено юридическо лице, което няма задължение да начислява ДДС при вътреобщностно придобиване на стоки в тази държава членка, или друго данъчно незадължено лице;"
       ],
-      "beforeHash": "fb467321ad7c42e5adae630812ec843c7da24e1a4043b44854bdcf3ccefb39a9",
-      "afterHash": "e43120b542485842f71e8a875b868128a47100efc9e1ba79e3bf4321df2fc696",
+      "beforeHash": "063291bf4a2e4b0797b3bb0973684eaa6651de6e7b5175d4c676460c9327a915",
+      "afterHash": "2ffa58be090aa814988a40f6bea6be5c981e2eba73d7d90d0b390693314c9a51",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -350,8 +350,8 @@
       "quotes": [
         "с получател - данъчно задължено или данъчно незадължено юридическо лице, което няма задължение да начислява ДДС при вътреобщностно придобиване на стоки в държавата членка, където транспортът приключва, или друго данъчно незадължено лице"
       ],
-      "beforeHash": "e43120b542485842f71e8a875b868128a47100efc9e1ba79e3bf4321df2fc696",
-      "afterHash": "52be00a4c2ded3fe8d80ee724b7fde5706f990dd9adf1898df5c46dfbde21061",
+      "beforeHash": "2ffa58be090aa814988a40f6bea6be5c981e2eba73d7d90d0b390693314c9a51",
+      "afterHash": "26dfe67991e97be516cc05a96cb12615fc6b05c4f807022c95b59660bc87bf0f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -400,8 +400,8 @@
       "quotes": [
         "данъчно задължено или данъчно незадължено юридическо лице, което няма задължение да начислява ДДС при вътреобщностно придобиване на стоки в държавата членка, където транспортът приключва, или друго данъчно незадължено лице"
       ],
-      "beforeHash": "52be00a4c2ded3fe8d80ee724b7fde5706f990dd9adf1898df5c46dfbde21061",
-      "afterHash": "1365256ae4f61a122e55f38be9b84f51061d972dd2f95c12575f7c8139817a53",
+      "beforeHash": "26dfe67991e97be516cc05a96cb12615fc6b05c4f807022c95b59660bc87bf0f",
+      "afterHash": "40c41eb5286d4292efc1bd2759df7060b4c1d75292bcf2d5fa23348b4f40ffa1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -444,8 +444,8 @@
       "quotes": [
         "не по-късно от 30 юни 2028 г."
       ],
-      "beforeHash": "1365256ae4f61a122e55f38be9b84f51061d972dd2f95c12575f7c8139817a53",
-      "afterHash": "ea6e1228b2b77f494c87adc21c07761c4e589ac596a0f90a487bfba8c07868ef",
+      "beforeHash": "40c41eb5286d4292efc1bd2759df7060b4c1d75292bcf2d5fa23348b4f40ffa1",
+      "afterHash": "7be56ed1823cd2795c1a1b92af160a512f00a3f26d272a04789168d860391e1b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -484,8 +484,8 @@
       "newText": "",
       "description": "Отменя чл. 15а",
       "quotes": [],
-      "beforeHash": "ea6e1228b2b77f494c87adc21c07761c4e589ac596a0f90a487bfba8c07868ef",
-      "afterHash": "6f6bdec01673409bd378573df22ee876292a968cb3f1cdf1773c493b4ea2d510",
+      "beforeHash": "7be56ed1823cd2795c1a1b92af160a512f00a3f26d272a04789168d860391e1b",
+      "afterHash": "176e4fdd84724cc0b65c12a052b3ad2ac369112604fcedce3a155edd937fa1eb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -522,8 +522,8 @@
       "newText": "",
       "description": "Отменя чл. 57, ал. 1",
       "quotes": [],
-      "beforeHash": "6f6bdec01673409bd378573df22ee876292a968cb3f1cdf1773c493b4ea2d510",
-      "afterHash": "d10d506e84a8caafd6c7eb809dea3c5e3b342c33afefdbfd165f5d65a362b005",
+      "beforeHash": "176e4fdd84724cc0b65c12a052b3ad2ac369112604fcedce3a155edd937fa1eb",
+      "afterHash": "5919a426d7b7489023365d256ae8206b9734b911fe53e49a3666eaa6a519757f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -559,8 +559,8 @@
       "newText": "",
       "description": "Отменя чл. 57, ал. 2",
       "quotes": [],
-      "beforeHash": "d10d506e84a8caafd6c7eb809dea3c5e3b342c33afefdbfd165f5d65a362b005",
-      "afterHash": "aff02634ad162f6956abe3459bc726f922dd3365002215d97be9fefbd63e49ba",
+      "beforeHash": "5919a426d7b7489023365d256ae8206b9734b911fe53e49a3666eaa6a519757f",
+      "afterHash": "994509d2032dd3685c434c328eb27c7de138d46bb616141a6afbb7896c9bf41f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -598,8 +598,8 @@
       "newText": "",
       "description": "Отменя чл. 57, ал. 3",
       "quotes": [],
-      "beforeHash": "aff02634ad162f6956abe3459bc726f922dd3365002215d97be9fefbd63e49ba",
-      "afterHash": "175fba1d1a28bb9bb3f227776e4df27fef888d16608c1f7fc30866a9159be17b",
+      "beforeHash": "994509d2032dd3685c434c328eb27c7de138d46bb616141a6afbb7896c9bf41f",
+      "afterHash": "0df71ce80e68a8c25c63dc64f3a6840160c1dae7b24290ac037c759e9d7b29c2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -641,8 +641,8 @@
       "quotes": [
         "2. отрази размера на начисления данък от протокола по ал. 5 към съответния митнически документ за внос за целите на определяне на резултата в справка-декларацията по чл. 125, ал. 1."
       ],
-      "beforeHash": "175fba1d1a28bb9bb3f227776e4df27fef888d16608c1f7fc30866a9159be17b",
-      "afterHash": "83634e1e35a8a9eeb669c5a8dc39947f922a122c0fda516acef161285a9fb2b8",
+      "beforeHash": "0df71ce80e68a8c25c63dc64f3a6840160c1dae7b24290ac037c759e9d7b29c2",
+      "afterHash": "5016c08b12b8a7f656b91b5478c9162170b80e2940c6f0a0e63eef410a277409",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -685,8 +685,8 @@
       "quotes": [
         "1. притежава издаден данъчен документ по чл. 120а;"
       ],
-      "beforeHash": "83634e1e35a8a9eeb669c5a8dc39947f922a122c0fda516acef161285a9fb2b8",
-      "afterHash": "6bdb1551ee13900587324e4e3d0fc7cedd946bfda91f898a1327d513f90d7f05",
+      "beforeHash": "5016c08b12b8a7f656b91b5478c9162170b80e2940c6f0a0e63eef410a277409",
+      "afterHash": "235d043aea03c4a311624bf545a5fe9c04949c90ce0131bbfaff0699795f2e03",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -724,8 +724,8 @@
       "quotes": [
         "2. издало е протокол по чл. 117 или чл. 163б, ал. 2 и е спазило изискванията по чл. 86 - в случаите, когато данъкът е изискуем от получателя като платец по чл. 82, с изключение на ал. 6, т. 1; в случаите по чл. 161 или 163а, когато доставчикът е данъчно задължено лице, получателят трябва да притежава и данъчен документ, в съответствие с изискванията по чл. 120а, а когато доставчикът няма задължение да издаде такъв документ – да притежава данъчен документ, издаден в съответствие с изискванията на чл. 114 и 115, в който е посочено съответното основание за неначисляване на данък;"
       ],
-      "beforeHash": "6bdb1551ee13900587324e4e3d0fc7cedd946bfda91f898a1327d513f90d7f05",
-      "afterHash": "15626b3a4ee875a920a269e210b25be4ccb5cbbc8fdb7967877456ec946f97ab",
+      "beforeHash": "235d043aea03c4a311624bf545a5fe9c04949c90ce0131bbfaff0699795f2e03",
+      "afterHash": "b7bd3a535ffb81e955067369ff0c4aabed314eb9318f63c1372e424deddad928",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -763,8 +763,8 @@
       "quotes": [
         "чл. 57, ал. 4"
       ],
-      "beforeHash": "15626b3a4ee875a920a269e210b25be4ccb5cbbc8fdb7967877456ec946f97ab",
-      "afterHash": "427657607d84fa629810a0a5fd4175df9aa9ce1028ee78f8a5fb8793d7ee659c",
+      "beforeHash": "b7bd3a535ffb81e955067369ff0c4aabed314eb9318f63c1372e424deddad928",
+      "afterHash": "3bb0dfdaacac0dd8dbfc2192359ebc9839dcfd7df2aff5c14c0c57b98096d45c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -802,8 +802,8 @@
       "quotes": [
         "Чл. 72. (1) Правото на приспадане на данъчен кредит може да бъде упражнено с подаване на справка-декларацията по чл. 125 за данъчния период, в който е възникнало това право.\n(2) Ако регистрираното лице не е упражнило правото на приспадане на начисления по получените доставки данък в срока по ал. 1, то може да бъде упражнено чрез добавяне в справка-декларацията по чл. 125, ал. 1 в един от следващите 12 данъчни периода, следващи данъчния период, през който е възникнало това право."
       ],
-      "beforeHash": "427657607d84fa629810a0a5fd4175df9aa9ce1028ee78f8a5fb8793d7ee659c",
-      "afterHash": "ee5f8c55e49f1c230c7dc39b37b7acd8051c8768137f7411d926c0d1dc452e8e",
+      "beforeHash": "3bb0dfdaacac0dd8dbfc2192359ebc9839dcfd7df2aff5c14c0c57b98096d45c",
+      "afterHash": "590519928fdafb83710e390d9f86d1b14763fc027bfd07701cf7e9906c98944f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -840,8 +840,8 @@
       "quotes": [
         "(5) Регистрирани на основание чл. 97г лица, за получените услуги преди датата на регистрацията им по този закон имат право на приспадане на данъчен кредит, когато са налице едновременно следните условия:\n1. услугите са пряко свързани с доставките по чл. 97г;\n2. лицето притежава данъчен документ, отговарящ на изискванията на чл. 71;\n3. за съответните услуги не е упражнено право на приспадане на данъчен кредит на друго основание;\n4. доставчикът на услугата е регистрирано по закона лице към датата на издаване на данъчния документ и доставката е била облагаема към тази дата."
       ],
-      "beforeHash": "ee5f8c55e49f1c230c7dc39b37b7acd8051c8768137f7411d926c0d1dc452e8e",
-      "afterHash": "f08e0f6812dd03ef8c80ab32c23aeb1e9fb70bbf972a605de1b99ff01c574e49",
+      "beforeHash": "590519928fdafb83710e390d9f86d1b14763fc027bfd07701cf7e9906c98944f",
+      "afterHash": "828aba0cc2ac3aef80d44cf112131673b0028ce1a217e4abeb95b44db05734e3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -869,8 +869,8 @@
       "quotes": [
         "(2) Правото на приспадане на данъчен кредит по ал. 1 се упражнява по чл. 72."
       ],
-      "beforeHash": "f08e0f6812dd03ef8c80ab32c23aeb1e9fb70bbf972a605de1b99ff01c574e49",
-      "afterHash": "70af276981a23aed13ee009b1a1ac66651e7bfdc6dcfb24c63cc2f895526442b",
+      "beforeHash": "828aba0cc2ac3aef80d44cf112131673b0028ce1a217e4abeb95b44db05734e3",
+      "afterHash": "8ac07e53c8a79ea8106d49d9e82f3296b716bfeb1849d82ff3fa9c44441750a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -907,8 +907,8 @@
       "quotes": [
         "(2) Правото на приспадане на данъчен кредит по ал. 1 се упражнява по чл. 72."
       ],
-      "beforeHash": "70af276981a23aed13ee009b1a1ac66651e7bfdc6dcfb24c63cc2f895526442b",
-      "afterHash": "fb5a06fb12aa098249750d50eb8bc79c04266c04717cfc2e85e05215d26ea02d",
+      "beforeHash": "8ac07e53c8a79ea8106d49d9e82f3296b716bfeb1849d82ff3fa9c44441750a1",
+      "afterHash": "f8958f6dc9978e6872c07acd84e1529c3011193186dee14032b7b1e78f638028",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -948,8 +948,8 @@
       "quotes": [
         "или в случаите по чл. 116, ал. 4"
       ],
-      "beforeHash": "fb5a06fb12aa098249750d50eb8bc79c04266c04717cfc2e85e05215d26ea02d",
-      "afterHash": "79e1ec0c22b9fde20566963ad7b05e59f43159802917e29367b6aa84702ea79b",
+      "beforeHash": "f8958f6dc9978e6872c07acd84e1529c3011193186dee14032b7b1e78f638028",
+      "afterHash": "7b920d64420b6a601f3c25703231e5b6b17f282361f60343b496b323d7035b5e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -989,8 +989,8 @@
       "quotes": [
         "Корекцията по ал. 2, изречение първо, се извършва в данъчния период, през който е получен документът по чл. 115 или 116, за целите на определяне на резултата в справка-декларацията по чл. 125, ал. 1."
       ],
-      "beforeHash": "79e1ec0c22b9fde20566963ad7b05e59f43159802917e29367b6aa84702ea79b",
-      "afterHash": "1c972be4694ebe537a18932ce39054ac11afd1765f80534568e212be744575ac",
+      "beforeHash": "7b920d64420b6a601f3c25703231e5b6b17f282361f60343b496b323d7035b5e",
+      "afterHash": "52ad162f27c2d82da09b2981b8025513b1bbbee659abb270e6abd7ccdf86caab",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1034,8 +1034,8 @@
       "quotes": [
         "справка-декларацията по чл. 125, ал. 1"
       ],
-      "beforeHash": "1c972be4694ebe537a18932ce39054ac11afd1765f80534568e212be744575ac",
-      "afterHash": "cd98a7a1d7583a8326997acb28d0533d5e13ed51aff002cd4a4bd7bd3aa884d3",
+      "beforeHash": "52ad162f27c2d82da09b2981b8025513b1bbbee659abb270e6abd7ccdf86caab",
+      "afterHash": "75940950d52585690ba9090ec60a1437e1bf81387a21c1be79d0ef1f14df04fa",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1072,8 +1072,8 @@
       "quotes": [
         "справка-декларацията по чл. 125, ал. 1"
       ],
-      "beforeHash": "cd98a7a1d7583a8326997acb28d0533d5e13ed51aff002cd4a4bd7bd3aa884d3",
-      "afterHash": "fda5fe86867ef31ffb0527edc2dd80492aa3b2612b5057d99c1040d5c9b524ac",
+      "beforeHash": "75940950d52585690ba9090ec60a1437e1bf81387a21c1be79d0ef1f14df04fa",
+      "afterHash": "d82a68860932b184ab171cfadc8b2eeceaab6999a67eca106048b8f0551d0595",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1110,8 +1110,8 @@
       "quotes": [
         "за приходи на централния бюджет"
       ],
-      "beforeHash": "fda5fe86867ef31ffb0527edc2dd80492aa3b2612b5057d99c1040d5c9b524ac",
-      "afterHash": "d64bca0a05d0f0c0ccc69b056b2e51814fcb635523161cf5dd49727af8759304",
+      "beforeHash": "d82a68860932b184ab171cfadc8b2eeceaab6999a67eca106048b8f0551d0595",
+      "afterHash": "1c31df8ee9428517c184ddcf230f81f5d0e317b0a48f273f1117b718563766f7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1146,8 +1146,8 @@
       "newText": "",
       "description": "Изменя чл. 79, ал. 4",
       "quotes": [],
-      "beforeHash": "d64bca0a05d0f0c0ccc69b056b2e51814fcb635523161cf5dd49727af8759304",
-      "afterHash": "15b3c7268331c5cc762ab5077cc9ad6483b0e805ebf5e3434113d41540a7cbbd",
+      "beforeHash": "1c31df8ee9428517c184ddcf230f81f5d0e317b0a48f273f1117b718563766f7",
+      "afterHash": "0415dc1075b9f5ee19ba8c18b03c91216d58fc38ae8c7a175660d9ac5d6144a3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1194,8 +1194,8 @@
       "newText": "",
       "description": "Изменя чл. 79а, ал. 4",
       "quotes": [],
-      "beforeHash": "15b3c7268331c5cc762ab5077cc9ad6483b0e805ebf5e3434113d41540a7cbbd",
-      "afterHash": "31c4fdc842844cf9c8fedd4d5d4cbbdc3fb2b6cf1ba557780d9d622d9b07b07a",
+      "beforeHash": "0415dc1075b9f5ee19ba8c18b03c91216d58fc38ae8c7a175660d9ac5d6144a3",
+      "afterHash": "b1e3f38d8d97e841b14aa52c31f1089895038677226542b40b461357d25f2ece",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1242,8 +1242,8 @@
       "newText": "",
       "description": "Изменя чл. 79б, ал. 4",
       "quotes": [],
-      "beforeHash": "31c4fdc842844cf9c8fedd4d5d4cbbdc3fb2b6cf1ba557780d9d622d9b07b07a",
-      "afterHash": "c83c59bf4a70b19d2488161a8651632a3c4c906aeeeddeb1234a854540287799",
+      "beforeHash": "b1e3f38d8d97e841b14aa52c31f1089895038677226542b40b461357d25f2ece",
+      "afterHash": "a2babbae822c9e5a6378f81f6575d43409ce9a840e09db0b23126e15d9559d78",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1293,8 +1293,8 @@
       "quotes": [
         "справка-декларацията"
       ],
-      "beforeHash": "c83c59bf4a70b19d2488161a8651632a3c4c906aeeeddeb1234a854540287799",
-      "afterHash": "025759fcb599998a34f840f82c8b12661dea5824dc42f49a0b67b236573b2b55",
+      "beforeHash": "a2babbae822c9e5a6378f81f6575d43409ce9a840e09db0b23126e15d9559d78",
+      "afterHash": "1eda4fab11eeb5022ea4c669c17c0b0ccd693c79f4d85dde9f8b36b89e8a6f0f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1343,8 +1343,8 @@
       "quotes": [
         "4. доставка на стоки и услуги, за които е издаден данъчен документ по чл. 113, ал. 18 - когато получателят е регистрирано по този закон лице."
       ],
-      "beforeHash": "025759fcb599998a34f840f82c8b12661dea5824dc42f49a0b67b236573b2b55",
-      "afterHash": "0763b84a27aa6550c7d20e75a85e60b9238533fe7daa1aae34f74bf5b6c4071f",
+      "beforeHash": "1eda4fab11eeb5022ea4c669c17c0b0ccd693c79f4d85dde9f8b36b89e8a6f0f",
+      "afterHash": "5fa5727413b810e4cdaeaa97dee8d3a2e45da94e20dfe0ebe969e46a0616f86a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1387,8 +1387,8 @@
       "quotes": [
         "по чл. 120а или по чл. 112, ал. 1, т. 3"
       ],
-      "beforeHash": "0763b84a27aa6550c7d20e75a85e60b9238533fe7daa1aae34f74bf5b6c4071f",
-      "afterHash": "11c9a42b572c14b8434b699a12056f3f975e631a4e762e5cbb9c16861348800d",
+      "beforeHash": "5fa5727413b810e4cdaeaa97dee8d3a2e45da94e20dfe0ebe969e46a0616f86a",
+      "afterHash": "c810844d4b9df0f88be82d72f8f3e543c03599b02bbd599af47c3984abe1414d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1426,8 +1426,8 @@
       "newText": "",
       "description": "Отменя чл. 86, ал. 1, т. 3",
       "quotes": [],
-      "beforeHash": "11c9a42b572c14b8434b699a12056f3f975e631a4e762e5cbb9c16861348800d",
-      "afterHash": "8ccbc4cb738509b03b00fdb80c4e66ea462b4e729aebd4614822a6a9ccc75d33",
+      "beforeHash": "c810844d4b9df0f88be82d72f8f3e543c03599b02bbd599af47c3984abe1414d",
+      "afterHash": "8b5acb8e8bd7e246abe77b32cd594668f43721753efda47153cfd9835e577aae",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1465,8 +1465,8 @@
       "quotes": [
         "за приходи на централния бюджет"
       ],
-      "beforeHash": "8ccbc4cb738509b03b00fdb80c4e66ea462b4e729aebd4614822a6a9ccc75d33",
-      "afterHash": "207773cb41a96d9fff8ac5f9f31e69b757f457704213d50853af980c7a42e333",
+      "beforeHash": "8b5acb8e8bd7e246abe77b32cd594668f43721753efda47153cfd9835e577aae",
+      "afterHash": "6610614bd3846987b5fd506c6b89d67a23f4f7b3e678a47fb72e730432da3aba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1503,8 +1503,8 @@
       "quotes": [
         "за приходи на централния бюджет"
       ],
-      "beforeHash": "207773cb41a96d9fff8ac5f9f31e69b757f457704213d50853af980c7a42e333",
-      "afterHash": "abcb3c0e38778f778c44a48d76f272aa37b560914199a9e81c7b04ed929f1fb4",
+      "beforeHash": "6610614bd3846987b5fd506c6b89d67a23f4f7b3e678a47fb72e730432da3aba",
+      "afterHash": "9749f447796436fb3f3bbbf13c4d035ccaca2137889475fde9a91218c509e74c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1541,8 +1541,8 @@
       "quotes": [
         "(4) Данъкът по ал. 1 и 2 се внася в държавния бюджет по сметка за приходи на централния бюджет на Националната агенция за приходите."
       ],
-      "beforeHash": "abcb3c0e38778f778c44a48d76f272aa37b560914199a9e81c7b04ed929f1fb4",
-      "afterHash": "2fcfd34789e5a5c9279d1e2902076d89aa2d33191ef85c9a23e4de453f8de3d3",
+      "beforeHash": "9749f447796436fb3f3bbbf13c4d035ccaca2137889475fde9a91218c509e74c",
+      "afterHash": "667fbc16d50d592a774e396458898ba5c0103e7ba4b4dbc315b215e7b9bd0d2e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1580,8 +1580,8 @@
       "newText": "",
       "description": "Отменя чл. 92, ал. 4",
       "quotes": [],
-      "beforeHash": "2fcfd34789e5a5c9279d1e2902076d89aa2d33191ef85c9a23e4de453f8de3d3",
-      "afterHash": "0d601fd4bd0f0d8c87ca2f9023738ff44b4f8b3890afb9d5540897b1c6ec8b23",
+      "beforeHash": "667fbc16d50d592a774e396458898ba5c0103e7ba4b4dbc315b215e7b9bd0d2e",
+      "afterHash": "520e8487e6484bd83225de6738db782079bc253f07d5bb017cf3f94cc23f7bef",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1624,8 +1624,8 @@
       "quotes": [
         "чл. 92, ал. 3"
       ],
-      "beforeHash": "0d601fd4bd0f0d8c87ca2f9023738ff44b4f8b3890afb9d5540897b1c6ec8b23",
-      "afterHash": "aed3c949f98a63c65f57ebca8fcbc74ba7a52eb5a5eda7240f4d1910cd9df306",
+      "beforeHash": "520e8487e6484bd83225de6738db782079bc253f07d5bb017cf3f94cc23f7bef",
+      "afterHash": "9740e603a6f26ec5468fd80596c3f7e360fdb5024b40c3efa0eb42dec27f5eee",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1668,8 +1668,8 @@
       "quotes": [
         "чл. 97г"
       ],
-      "beforeHash": "aed3c949f98a63c65f57ebca8fcbc74ba7a52eb5a5eda7240f4d1910cd9df306",
-      "afterHash": "d29a449bbd6fae5e631842d827a8e8490a2ae3f7887f3772b3a6d52f5e5d1d38",
+      "beforeHash": "9740e603a6f26ec5468fd80596c3f7e360fdb5024b40c3efa0eb42dec27f5eee",
+      "afterHash": "92ff9bd800b971ff1c2f94073bc2182294b62cc15d660e007bc62cebb33e1271",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1707,8 +1707,8 @@
       "newText": "",
       "description": "Изменя чл. 96, ал. 2, т. 1",
       "quotes": [],
-      "beforeHash": "d29a449bbd6fae5e631842d827a8e8490a2ae3f7887f3772b3a6d52f5e5d1d38",
-      "afterHash": "27d410ff9ae54b031a68f9360653c1993c3b119a3b69a142a1dfcd33d38863c8",
+      "beforeHash": "92ff9bd800b971ff1c2f94073bc2182294b62cc15d660e007bc62cebb33e1271",
+      "afterHash": "22dab368e191b8303efafb3c4fc6c6df8ba494437301397f9d77c815c9d17bc0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1753,8 +1753,8 @@
       "quotes": [
         "(7) Националният праг за годишния оборот в страната е, както следва:\n1. 60 000 евро от 1 януари 2027 г.;\n2. 70 000 евро от 1 януари 2028 г.;\n3. 75 000 евро от 1 януари 2029 г."
       ],
-      "beforeHash": "27d410ff9ae54b031a68f9360653c1993c3b119a3b69a142a1dfcd33d38863c8",
-      "afterHash": "52e0c8503750c2466f7d415544cb74089b818d2f7662c7c62b91a19c311e6d0a",
+      "beforeHash": "22dab368e191b8303efafb3c4fc6c6df8ba494437301397f9d77c815c9d17bc0",
+      "afterHash": "397387d7845fa948b17dfff76157f7f8abba445fb95918fe4391c0cef54bdb0e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1781,8 +1781,8 @@
       "quotes": [
         "Чл. 97г. (1) На регистрация по този закон подлежи всяко данъчно задължено лице, което извършва облагаеми доставки с място на изпълнение на територията на страната в рамките на една календарна година, на:\n1. нови сгради или на части от тях, на прилежащите към тях терени, както и учредяването и прехвърлянето на други вещни права върху тях;\n2. прехвърляне на правото на собственост или учредяването или прехвърлянето на право на строеж върху урегулиран поземлен имот по смисъла на Закона за устройство на територията.\n(2) За лицата по ал. 1 възниква задължение за подаване на заявление за регистрация до Националната агенция за приходите не по-късно от 7 дни преди датата, на която данъкът за доставка по ал. 1 става изискуем, като данъчната основа на извършената доставка подлежи на облагане с данък.\n(3) Лице, регистрирано на основание на този член, има всички права и задължения на регистрирано по чл. 96 лице, с изключение на ограниченията, предвидени в този закон.\n(4) Алинея 1 се прилага от физически лица само когато действат като данъчно задължено лице в рамките на независима икономическа дейност."
       ],
-      "beforeHash": "52e0c8503750c2466f7d415544cb74089b818d2f7662c7c62b91a19c311e6d0a",
-      "afterHash": "6283df0336d74d30985173c954b159930de643f48d807d3020098170e29e2f3e",
+      "beforeHash": "397387d7845fa948b17dfff76157f7f8abba445fb95918fe4391c0cef54bdb0e",
+      "afterHash": "4054bc939484fa9882de594d7c91cb45f24214669d6f2ece798025bb65ee5e33",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1811,8 +1811,8 @@
       "quotes": [
         "по ал. 2"
       ],
-      "beforeHash": "6283df0336d74d30985173c954b159930de643f48d807d3020098170e29e2f3e",
-      "afterHash": "c8d3c53d5b3501548a732169dd3dde91ee4c5a220f97e0af858bc42bf1f44d10",
+      "beforeHash": "4054bc939484fa9882de594d7c91cb45f24214669d6f2ece798025bb65ee5e33",
+      "afterHash": "7ddf1031c395e2ad753f62456003061db266bd7407dd0338f30f2a8b3093418e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1853,8 +1853,8 @@
       "newText": "",
       "description": "Изменя чл. 99, ал. 7",
       "quotes": [],
-      "beforeHash": "c8d3c53d5b3501548a732169dd3dde91ee4c5a220f97e0af858bc42bf1f44d10",
-      "afterHash": "a0687b4b12f3dd4d7219c16c57b12b6079ddfc7475b9cbb68282972c88dd7223",
+      "beforeHash": "7ddf1031c395e2ad753f62456003061db266bd7407dd0338f30f2a8b3093418e",
+      "afterHash": "d11c7bee4fba23e0be4e5283fb818bb259fc9f7ae77dfdaced9c3de54653b370",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1895,8 +1895,8 @@
       "newText": "",
       "description": "Изменя чл. 99, ал. 8",
       "quotes": [],
-      "beforeHash": "a0687b4b12f3dd4d7219c16c57b12b6079ddfc7475b9cbb68282972c88dd7223",
-      "afterHash": "8b4c0cfd19959eac585218713a4dca79ae82740ad8befcd887090bf15b8b6841",
+      "beforeHash": "d11c7bee4fba23e0be4e5283fb818bb259fc9f7ae77dfdaced9c3de54653b370",
+      "afterHash": "d8051a2eb642afc209ab5fa6ee871981e1972388d110851003be8817da98f3e5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1938,8 +1938,8 @@
       "quotes": [
         "са налице основания за задължителна дерегистрация или е налице право за дерегистрация по избор"
       ],
-      "beforeHash": "8b4c0cfd19959eac585218713a4dca79ae82740ad8befcd887090bf15b8b6841",
-      "afterHash": "32a347e956a014d7fb606d29d33d2e1e4d72bf30a8224eeda5527744176a195a",
+      "beforeHash": "d8051a2eb642afc209ab5fa6ee871981e1972388d110851003be8817da98f3e5",
+      "afterHash": "1ee8540879665007bb688601bba5adb05a7feb70c42f21f3be804b5212a80551",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1985,8 +1985,8 @@
       "description": "Изменя чл. 102, ал. 6",
       "sentence": 1,
       "quotes": [],
-      "beforeHash": "32a347e956a014d7fb606d29d33d2e1e4d72bf30a8224eeda5527744176a195a",
-      "afterHash": "39d8ab576c4c530595b7fa51ad102ee4b8b667c80b2669612cd7db3f958a57be",
+      "beforeHash": "1ee8540879665007bb688601bba5adb05a7feb70c42f21f3be804b5212a80551",
+      "afterHash": "c747159b4260272fcf48c050f799b256f0244940a7a4fad8a4fc8553633227e4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2035,8 +2035,8 @@
       "quotes": [
         "чл. 120а"
       ],
-      "beforeHash": "39d8ab576c4c530595b7fa51ad102ee4b8b667c80b2669612cd7db3f958a57be",
-      "afterHash": "8d823992aeab527d57026cd60379f839abe1aabb82af0965b7d906d9720dbbee",
+      "beforeHash": "c747159b4260272fcf48c050f799b256f0244940a7a4fad8a4fc8553633227e4",
+      "afterHash": "fabddb8e02761d4b3c5259813c318e2ce051f027ab87fc6a06089e5f78b0d2e5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2083,8 +2083,8 @@
       "description": "Изменя чл. 102, ал. 6",
       "sentence": 3,
       "quotes": [],
-      "beforeHash": "8d823992aeab527d57026cd60379f839abe1aabb82af0965b7d906d9720dbbee",
-      "afterHash": "718fbb1f483c710daa0fa08093988ef4b460e87eaabb925dfdae089d52bf56e6",
+      "beforeHash": "fabddb8e02761d4b3c5259813c318e2ce051f027ab87fc6a06089e5f78b0d2e5",
+      "afterHash": "f93dcc74cf0ef594227880dcfad094a12b9f924a446a5e955458fca9b375179b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2131,8 +2131,8 @@
       "description": "Изменя чл. 102, ал. 7",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "718fbb1f483c710daa0fa08093988ef4b460e87eaabb925dfdae089d52bf56e6",
-      "afterHash": "e62417df878f985d35933d87c75dfd97e6c5c17c3971da2b3f733df49cf50110",
+      "beforeHash": "f93dcc74cf0ef594227880dcfad094a12b9f924a446a5e955458fca9b375179b",
+      "afterHash": "c182fcd256cbbe31cee343ea5a37e091bef0f228a2748e3a7697afb9a5120f11",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2177,8 +2177,8 @@
       "newText": "",
       "description": "Изменя чл. 102, ал. 8",
       "quotes": [],
-      "beforeHash": "e62417df878f985d35933d87c75dfd97e6c5c17c3971da2b3f733df49cf50110",
-      "afterHash": "b61d4945a7e6a4ca26bcc5de6d65c56215d0fe8ac25951c66a628cc9bffb7a37",
+      "beforeHash": "c182fcd256cbbe31cee343ea5a37e091bef0f228a2748e3a7697afb9a5120f11",
+      "afterHash": "662101ab86e00085a79ac4bd8a4dba1126341475570ae68f5c0813fe1e888a4e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2227,8 +2227,8 @@
       "quotes": [
         "за всяка извършена доставка по чл. 6, ал. 3, т. 3 и"
       ],
-      "beforeHash": "b61d4945a7e6a4ca26bcc5de6d65c56215d0fe8ac25951c66a628cc9bffb7a37",
-      "afterHash": "0ea637fd9ba63846c1b7d50cdfb795dc2b4313438bb5b25a7efe3b796b6d7400",
+      "beforeHash": "662101ab86e00085a79ac4bd8a4dba1126341475570ae68f5c0813fe1e888a4e",
+      "afterHash": "9f326f44f9c96f7c81140b9864d57d680f0d059fedd10e4eea78434050884e2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2271,8 +2271,8 @@
       "description": "Изменя чл. 102, ал. 9",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "0ea637fd9ba63846c1b7d50cdfb795dc2b4313438bb5b25a7efe3b796b6d7400",
-      "afterHash": "c9ac3b25c95978b753a77d53bfeb2324109be305d891a879cbae8b79c9e99cb3",
+      "beforeHash": "9f326f44f9c96f7c81140b9864d57d680f0d059fedd10e4eea78434050884e2a",
+      "afterHash": "3dbd3efaf401ef3d7d99e7d8fa05741d508554491f49ba2ebd294a3a77b50a46",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2316,8 +2316,8 @@
       "newText": "",
       "description": "Изменя чл. 102, ал. 12",
       "quotes": [],
-      "beforeHash": "c9ac3b25c95978b753a77d53bfeb2324109be305d891a879cbae8b79c9e99cb3",
-      "afterHash": "9aa07ad111949d9dc527a43ad5e8d8c0e1591e28ca47a9425d2eb15b4b6dbe9b",
+      "beforeHash": "3dbd3efaf401ef3d7d99e7d8fa05741d508554491f49ba2ebd294a3a77b50a46",
+      "afterHash": "92ada4944ceb6eae8ef91bbaf4f389087bd861ad36f67e095ee9bba839d20705",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2358,8 +2358,8 @@
       "quotes": [
         "и чл. 97г"
       ],
-      "beforeHash": "9aa07ad111949d9dc527a43ad5e8d8c0e1591e28ca47a9425d2eb15b4b6dbe9b",
-      "afterHash": "7ac35e4fa027b7772fc341cef55d38d1cf844ece928ff7fa49ad3a69f3eb9a8a",
+      "beforeHash": "92ada4944ceb6eae8ef91bbaf4f389087bd861ad36f67e095ee9bba839d20705",
+      "afterHash": "b741911a171bee60ea753a2728093b97684340268bd4b954c2af88f96e1c27fe",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2388,8 +2388,8 @@
       "quotes": [
         "а) лицето подлежи на задължителна регистрация по реда на чл. 96 или са налице условията на чл. 108, ал. 5;"
       ],
-      "beforeHash": "7ac35e4fa027b7772fc341cef55d38d1cf844ece928ff7fa49ad3a69f3eb9a8a",
-      "afterHash": "25436742729f5f0cbb119d350a38672de512a57b9ed2264106e02752cdb0cbc4",
+      "beforeHash": "b741911a171bee60ea753a2728093b97684340268bd4b954c2af88f96e1c27fe",
+      "afterHash": "37fd78976b79c9264e45e1fdca761cdab62a234c55c160e62e59596923414bc6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2429,8 +2429,8 @@
       "quotes": [
         "3. данъчно задължено лице, регистрирано на основание чл. 96, ал. 2, не е извършвало доставки с място на изпълнение на територията на страната през текущата и през предходната календарна година, независимо че за текущата или за предходната календарна година годишният му оборот в Съюза, определен по реда на чл. 168в, надвишава прага в Съюза;"
       ],
-      "beforeHash": "25436742729f5f0cbb119d350a38672de512a57b9ed2264106e02752cdb0cbc4",
-      "afterHash": "c56a5efa4c5be05e0a627445109ad6ab58819f7d04ab4fa5254358fd317b0198",
+      "beforeHash": "37fd78976b79c9264e45e1fdca761cdab62a234c55c160e62e59596923414bc6",
+      "afterHash": "4395f9e4af6ee50b5183fee917db51bcbd2f5599944f2c6004a7aed54092cac5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2475,8 +2475,8 @@
       "quotes": [
         "4. данъчно задължено лице, регистрирано на основание чл. 96, ал. 3, не е извършвало доставки с място на изпълнение на територията на страната през текущата и през предходната календарна година."
       ],
-      "beforeHash": "c56a5efa4c5be05e0a627445109ad6ab58819f7d04ab4fa5254358fd317b0198",
-      "afterHash": "bc4d293cbf4d9e79ffff6f2339e8ee14caec8c7e0ad40a9f8f1781ae33736c2a",
+      "beforeHash": "4395f9e4af6ee50b5183fee917db51bcbd2f5599944f2c6004a7aed54092cac5",
+      "afterHash": "7c816d72cd5fad0909de4d98445d5fa5e31682804071e520bee39b14cc708542",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2521,8 +2521,8 @@
       "quotes": [
         "и ал. 4, т. 3 и 4"
       ],
-      "beforeHash": "bc4d293cbf4d9e79ffff6f2339e8ee14caec8c7e0ad40a9f8f1781ae33736c2a",
-      "afterHash": "2031c7bc002efbbaa59badcf984f17ff44a956aed4eb9ffb3ceba27658216a4a",
+      "beforeHash": "7c816d72cd5fad0909de4d98445d5fa5e31682804071e520bee39b14cc708542",
+      "afterHash": "fcbbca71ec10a869615af74c28a8260efd719fcea42d6ef3280b10709b8459a9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2564,8 +2564,8 @@
       "quotes": [
         "(2) Данъчните документи се издават на хартиен носител ръчно или автоматизирано или в електронна форма."
       ],
-      "beforeHash": "2031c7bc002efbbaa59badcf984f17ff44a956aed4eb9ffb3ceba27658216a4a",
-      "afterHash": "8a60cdee63ea4b60872f181ba1518b1bb1cd5c73b98ecc4014786dcd6bac5876",
+      "beforeHash": "fcbbca71ec10a869615af74c28a8260efd719fcea42d6ef3280b10709b8459a9",
+      "afterHash": "ed0b33a339413c931c84fde5ee27270fcc38f01ca5ae1e597994b22465f0583a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2606,8 +2606,8 @@
       "quotes": [
         "(4) Фактура и/или известие към фактура в електронна форма е:\n1. структурирана електронна фактура и/или структурирано електронно известие към фактура по чл. 120а;\n2. електронна фактура и/или електронно известие към фактура, издадени в електронен формат, различен от този на структурираната електронна фактура и/или структурираното електронно известие към фактура по т. 1."
       ],
-      "beforeHash": "8a60cdee63ea4b60872f181ba1518b1bb1cd5c73b98ecc4014786dcd6bac5876",
-      "afterHash": "9f96367c04844d72412ea3b08d9c98b67c47eccd4b802e510a15e8e40c130b30",
+      "beforeHash": "ed0b33a339413c931c84fde5ee27270fcc38f01ca5ae1e597994b22465f0583a",
+      "afterHash": "920ef79243f98aa71d1876007ac7fc41315c77b09fd0314b0aebf375a85ae9e9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2635,8 +2635,8 @@
       "quotes": [
         "(5) Структурираните електронни фактури и структурираните електронни известия към фактури по чл. 120а могат да се издават чрез софтуер за издаване на структурирани електронни фактури през стандартизираната мрежа за сигурен обмен на електронни фактури по чл. 120а, ал. 2 или чрез Националния портал за структурирано електронно фактуриране по чл. 120в."
       ],
-      "beforeHash": "9f96367c04844d72412ea3b08d9c98b67c47eccd4b802e510a15e8e40c130b30",
-      "afterHash": "a6e04087af27aac14fd6f39e3532c63099e1be4bf3cbfe77fbade8553b64a02f",
+      "beforeHash": "920ef79243f98aa71d1876007ac7fc41315c77b09fd0314b0aebf375a85ae9e9",
+      "afterHash": "c33e64a2c4d29eeb411bca38f13a8789a5924b960b1c3343df4900e25f9965c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2665,8 +2665,8 @@
         "10 дни"
       ],
       "everywhere": true,
-      "beforeHash": "a6e04087af27aac14fd6f39e3532c63099e1be4bf3cbfe77fbade8553b64a02f",
-      "afterHash": "3a465ae23b9e9187f80aa5d2e9954c537e0496a2c968f910f1ee2cc556f60a36",
+      "beforeHash": "c33e64a2c4d29eeb411bca38f13a8789a5924b960b1c3343df4900e25f9965c4",
+      "afterHash": "47832c11ee70aa546f36997bbc13a3bcf28be1734e21d6d11c538c75b954e6c9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2714,8 +2714,8 @@
       "quotes": [
         "(16) Доставчик - регистрирано по този закон лице, установено на територията на страната, за извършени доставки с място на изпълнение на територията на страната, включително за получени авансови плащания по такива доставки, издава задължително данъчен документ по чл. 120а, когато получателят е лице, установено на територията на страната, и е данъчно задължено лице, данъчно незадължено юридическо лице или държавата, държавен или местен орган. За вътреобщностни доставки, доставки като посредник в тристранна операция и/или услуги по чл. 21, ал. 2 с място на изпълнение на територията на друга държава членка или авансовите плащания, свързани с тях, данъчният документ може да не се издава като структурирана електронна фактура или структурирано електронно известие към такава фактура."
       ],
-      "beforeHash": "3a465ae23b9e9187f80aa5d2e9954c537e0496a2c968f910f1ee2cc556f60a36",
-      "afterHash": "9e73cc1a65d8c2eb136287650dc8eae5cf1a750b16fde70b5983b83a8c0b9d03",
+      "beforeHash": "47832c11ee70aa546f36997bbc13a3bcf28be1734e21d6d11c538c75b954e6c9",
+      "afterHash": "9fb70ca87644f6ac720b4239b15159c145eeff5ca7010538503301066df215ac",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2743,8 +2743,8 @@
       "quotes": [
         "(17) Алинея 16 се прилага и от доставчик, нерегистрирано по този закон лице, установено на територията на страната, за доставки с получател - държавата, държавен или местен орган."
       ],
-      "beforeHash": "9e73cc1a65d8c2eb136287650dc8eae5cf1a750b16fde70b5983b83a8c0b9d03",
-      "afterHash": "5f3a9316c6573b7c01088a61949574116b0f4c73afbb44ebb7bbe8f952ad1714",
+      "beforeHash": "9fb70ca87644f6ac720b4239b15159c145eeff5ca7010538503301066df215ac",
+      "afterHash": "b1dbbcecd9961127360af1f2f29d56d190e47443a14e547e43f4b48348cebde3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2772,8 +2772,8 @@
       "quotes": [
         "(18) Регистрирано по този закон лице, което не е установено на територията на страната, за извършени доставки с място на изпълнение на територията на страната, включително за получени авансови плащания по такива доставки, издава задължително данъчен документ по чл. 112, като не прилага ал. 16."
       ],
-      "beforeHash": "5f3a9316c6573b7c01088a61949574116b0f4c73afbb44ebb7bbe8f952ad1714",
-      "afterHash": "f9b292381aaaa266e145ddba244713292c0f5db487fe66a8fcd63bc67581ae78",
+      "beforeHash": "b1dbbcecd9961127360af1f2f29d56d190e47443a14e547e43f4b48348cebde3",
+      "afterHash": "b570fa271696115e5dc2ada1cee5d07379f3269ef8e2b652589f63b774c02503",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2801,8 +2801,8 @@
       "quotes": [
         "(19) В случаите по ал. 6 доставчик - регистрирано по този закон лице, установено на територията на страната, издава структурирани електронни фактури за доставките с място на изпълнение на територията на страната, включително за получени авансови плащания по такива доставки, с получател, установен на територията на страната."
       ],
-      "beforeHash": "f9b292381aaaa266e145ddba244713292c0f5db487fe66a8fcd63bc67581ae78",
-      "afterHash": "4697773162bf8a2d8c9c415259af4c5d8680099c3dd25ed3937a9e767c0d90be",
+      "beforeHash": "b570fa271696115e5dc2ada1cee5d07379f3269ef8e2b652589f63b774c02503",
+      "afterHash": "368a7568ed14221404c6d3fee55dcadb1300fe193d195fd67a9dc7e393ea4857",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2830,8 +2830,8 @@
       "quotes": [
         "(20) При техническа недостъпност до софтуера за издаване на структурирани електронни фактури и/или до стандартизираната мрежа за сигурен обмен на електронни фактури, и/или до Националния портал на Националната агенция за приходите, дължаща се на технически срив, непреодолима сила или технически проблем, структурираните електронни фактури се съставят в офлайн режим в структуриран електронен формат, отговарящ на техническите изисквания, определени с наредбата по чл. 120а, ал. 9. В тези случаи не се допуска издаването на фактури на хартиен носител или в неструктуриран електронен формат (PDF)."
       ],
-      "beforeHash": "4697773162bf8a2d8c9c415259af4c5d8680099c3dd25ed3937a9e767c0d90be",
-      "afterHash": "156d537ac54ee5c6f4519a8db1f19e66f4687e19cc0544e447b11682e33cbf10",
+      "beforeHash": "368a7568ed14221404c6d3fee55dcadb1300fe193d195fd67a9dc7e393ea4857",
+      "afterHash": "d0d47507b4aacee3e0f57c5f48515f2f45b932e3eeebdba6a83c109bd8a00729",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2859,8 +2859,8 @@
       "quotes": [
         "(21) След отстраняване на техническата недостъпност или отпадане на причините за непреодолимата сила данъчно задълженото лице е длъжно да издаде съставената по ал. 20 структурирана електронна фактура и/или структурирано електронно известие към фактура чрез предаването им към получателя по реда на чл. 120а – 120г в следните срокове:\n1. до 7 работни дни от официалното съобщение за отстраняване на срива в националната информационна система;\n2. до 1 работен ден от възстановяване на техническата изправност при данъчно задълженото лице."
       ],
-      "beforeHash": "156d537ac54ee5c6f4519a8db1f19e66f4687e19cc0544e447b11682e33cbf10",
-      "afterHash": "fc94ea169add5bdeae9e5a2e48fe341888508a2a9d1a92194de15c4f842439b3",
+      "beforeHash": "d0d47507b4aacee3e0f57c5f48515f2f45b932e3eeebdba6a83c109bd8a00729",
+      "afterHash": "d12c62fc3538fb910ea92427605daecba95d56d9bdb2b3dd9e5fcb0fa787a584",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2888,8 +2888,8 @@
       "quotes": [
         "(22) Обстоятелствата по ал. 20 и 21 и начинът на тяхното удостоверяване се определят с наредбата по чл. 120а, ал. 9."
       ],
-      "beforeHash": "fc94ea169add5bdeae9e5a2e48fe341888508a2a9d1a92194de15c4f842439b3",
-      "afterHash": "c685df224c2e30946285c29a037613319b8c72bbc26d3d8aba6a1a67be525ce2",
+      "beforeHash": "d12c62fc3538fb910ea92427605daecba95d56d9bdb2b3dd9e5fcb0fa787a584",
+      "afterHash": "950555e33cd491576ccf40a02a184f76752c89f19480d3790168dd329a15448c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2918,8 +2918,8 @@
       "quotes": [
         "16. номерата на банковите сметки, платежните сметки или други идентификатори, които недвусмислено идентифицират сметките на доставчика, по които е получено или се очаква плащане."
       ],
-      "beforeHash": "c685df224c2e30946285c29a037613319b8c72bbc26d3d8aba6a1a67be525ce2",
-      "afterHash": "c5d0f1f38a68fe2ee005128c5f86217456de583d4403884281cee5609500fabc",
+      "beforeHash": "950555e33cd491576ccf40a02a184f76752c89f19480d3790168dd329a15448c",
+      "afterHash": "e6c85e3351d9b57cc2d6886adc78e741528794c053122deab46a4aecba9e56fc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2958,8 +2958,8 @@
       "quotes": [
         "тристранна операция"
       ],
-      "beforeHash": "c5d0f1f38a68fe2ee005128c5f86217456de583d4403884281cee5609500fabc",
-      "afterHash": "d18cbab285dbb816663238d3c9ba5acecc352b16b14dba8dbff85a9f2c910b39",
+      "beforeHash": "e6c85e3351d9b57cc2d6886adc78e741528794c053122deab46a4aecba9e56fc",
+      "afterHash": "070ca43c96779939ecae616a1da4b8028a2b8f5791fe6d1bfacf7ca9364c3ade",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3008,8 +3008,8 @@
       "quotes": [
         "с изключение на случаите по чл. 113, ал. 16 и 17"
       ],
-      "beforeHash": "d18cbab285dbb816663238d3c9ba5acecc352b16b14dba8dbff85a9f2c910b39",
-      "afterHash": "5763b04691dee1cb8e9f2ce5a138508637f34ea70fb5082f7c37598a0f617d1b",
+      "beforeHash": "070ca43c96779939ecae616a1da4b8028a2b8f5791fe6d1bfacf7ca9364c3ade",
+      "afterHash": "05894a20e95543f49e6dfd97a293a97d507c18ab278a6a7f72c0d810e4f42404",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3057,8 +3057,8 @@
       "quotes": [
         "при поправка на погрешно издадена фактура или известие към фактура"
       ],
-      "beforeHash": "5763b04691dee1cb8e9f2ce5a138508637f34ea70fb5082f7c37598a0f617d1b",
-      "afterHash": "b0831054699a11ef85e91cd83c8369c423ea8722d48e6a809fe002eecbc309f7",
+      "beforeHash": "05894a20e95543f49e6dfd97a293a97d507c18ab278a6a7f72c0d810e4f42404",
+      "afterHash": "67ef0d8f2e150e79a664670538a537ff976d00572c37c94502d7a44d2aeed4f5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3088,8 +3088,8 @@
       "quotes": [
         "анулиране на документи по чл. 116, ал. 4"
       ],
-      "beforeHash": "b0831054699a11ef85e91cd83c8369c423ea8722d48e6a809fe002eecbc309f7",
-      "afterHash": "a15370096c212772e5379f3cc547ad75625e3dea58e7b7e7807d41b1fb7d5f50",
+      "beforeHash": "67ef0d8f2e150e79a664670538a537ff976d00572c37c94502d7a44d2aeed4f5",
+      "afterHash": "f7569fb611eba03a35448e2d3fd20d89c45f649122d07e2c24ec2f106c93da8f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3130,8 +3130,8 @@
       "quotes": [
         "(4) Когато погрешно издадени документи са включени в подадена справка-декларация по чл. 125, ал. 1 на доставчика или получателя, за анулирането се съставя кредитно известие, което съдържа:\n1. основанието за анулирането;\n2. номера и датата на документа, който се анулира."
       ],
-      "beforeHash": "a15370096c212772e5379f3cc547ad75625e3dea58e7b7e7807d41b1fb7d5f50",
-      "afterHash": "d26a31d205eb88499e8199f94435967e70f6d26bc754c82cdc1bd48c9c2c2d01",
+      "beforeHash": "f7569fb611eba03a35448e2d3fd20d89c45f649122d07e2c24ec2f106c93da8f",
+      "afterHash": "38a3b512fd7c79664a5591024f6a2135a9842253c0bf6fec60943351128e38fd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3177,8 +3177,8 @@
       "quotes": [
         "(5) Всички екземпляри на анулираните документи на хартиен носител се съхраняват при издателя, а отчитането им от доставчика и от получателя се извършва по ред, определен с правилника за прилагане на закона."
       ],
-      "beforeHash": "d26a31d205eb88499e8199f94435967e70f6d26bc754c82cdc1bd48c9c2c2d01",
-      "afterHash": "d426371e9d235732132f7399033b69ac111c447e1e22e0ec37e771ce521b8c55",
+      "beforeHash": "38a3b512fd7c79664a5591024f6a2135a9842253c0bf6fec60943351128e38fd",
+      "afterHash": "f1b13f4d10c3adf634c4b09dc95b1fbf58fca3bc3cc3dacd7652e0f86df3c983",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3224,8 +3224,8 @@
       "quotes": [
         "за приходи на централния бюджет"
       ],
-      "beforeHash": "d426371e9d235732132f7399033b69ac111c447e1e22e0ec37e771ce521b8c55",
-      "afterHash": "b1f62837af69ac115f6628059b2d0293e7deaec618e6861578b711d6895e506b",
+      "beforeHash": "f1b13f4d10c3adf634c4b09dc95b1fbf58fca3bc3cc3dacd7652e0f86df3c983",
+      "afterHash": "93c32dd91ed11f7ed5d7602de2bd2422a09a86aa7e574e8cc747f68cee4d15cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3268,8 +3268,8 @@
       "quotes": [
         "(9) Погрешно издаден документ по чл. 120а се анулира без издаване на кредитно известие най-късно до 5-о число на месеца, следващ данъчния период на издаването на този документ, преди подаване на декларацията по чл. 125, ал. 1. Информацията за анулирането се изпраща по електронен път към информационната система на Националната агенция за приходите в момента на извършването му, по ред, определен в наредбата по чл. 120а, ал. 9."
       ],
-      "beforeHash": "b1f62837af69ac115f6628059b2d0293e7deaec618e6861578b711d6895e506b",
-      "afterHash": "374c27914b57d70478b520a5c93b9a9219cb9d7f7e5d962b932e753dc21b9a60",
+      "beforeHash": "93c32dd91ed11f7ed5d7602de2bd2422a09a86aa7e574e8cc747f68cee4d15cc",
+      "afterHash": "a55ec2568c2734b59dbac7f823ebfa0a50163034b9e19ec5c756a9160b0180c9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3297,8 +3297,8 @@
       "quotes": [
         "(10) В случаите по чл. 113, ал. 16 и 17 за погрешно съставени документи за доставки се смятат фактури и известия към тях, които не отговарят на условията на чл. 120а."
       ],
-      "beforeHash": "374c27914b57d70478b520a5c93b9a9219cb9d7f7e5d962b932e753dc21b9a60",
-      "afterHash": "db4c5060f4763b44c2e4ba21a3a0a752a4d50e29b7f397d0b36cdad9ec17fb2f",
+      "beforeHash": "a55ec2568c2734b59dbac7f823ebfa0a50163034b9e19ec5c756a9160b0180c9",
+      "afterHash": "54a9576ef16613ab9340e2bda1535bbcf445eb7333eb9a41e77fbf0c5e2bdf0a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3324,8 +3324,8 @@
       "newText": "",
       "description": "Отменя чл. 117а, ал. 3",
       "quotes": [],
-      "beforeHash": "db4c5060f4763b44c2e4ba21a3a0a752a4d50e29b7f397d0b36cdad9ec17fb2f",
-      "afterHash": "8f98882446eff313f457c5b2acf5794c6bacd6caf48f212aa3d39d44a21d53a7",
+      "beforeHash": "54a9576ef16613ab9340e2bda1535bbcf445eb7333eb9a41e77fbf0c5e2bdf0a",
+      "afterHash": "63f6c168aa824e4eb6da50edbe70e5bff7eef2c492b4719f643e1278ef671b69",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3367,8 +3367,8 @@
       "quotes": [
         "(4) Всички екземпляри на анулираните протоколи се съхраняват при издателя, а отчитането им от издателя се извършва по ред, определен с правилника за прилагане на закона."
       ],
-      "beforeHash": "8f98882446eff313f457c5b2acf5794c6bacd6caf48f212aa3d39d44a21d53a7",
-      "afterHash": "6a661db0d8e6dbc0bcbd3d9a0fb6b2f92c048d018a1ae8586cd38a6416bb18a0",
+      "beforeHash": "63f6c168aa824e4eb6da50edbe70e5bff7eef2c492b4719f643e1278ef671b69",
+      "afterHash": "c2c12fb850617ef7ebbac3eb8624047b15efa956e8fa3a5d797843ecd8cac271",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3411,8 +3411,8 @@
       "quotes": [
         "(24) Когато се издава фактура за доставка на горива, отчетена чрез ЕСФП, и по която се плаща в брой, с чек, с ваучер, с платежна карта или с други заместващи парите платежни средства, фактурата се издава задължително от ЕСФП под формата на разширен фискален бон в момента на извършване на продажбата. В тези случаи не се прилага разпоредбата на чл. 113, ал. 4 и 13."
       ],
-      "beforeHash": "6a661db0d8e6dbc0bcbd3d9a0fb6b2f92c048d018a1ae8586cd38a6416bb18a0",
-      "afterHash": "f690bfc333320e96a80b1a90f1747492ebba7ec2244270c6e9d0294aedee416e",
+      "beforeHash": "c2c12fb850617ef7ebbac3eb8624047b15efa956e8fa3a5d797843ecd8cac271",
+      "afterHash": "c06613767ed913fed772570b5366348ee0e7ad91d8c19db8b6fe2fef4cbbd9a2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3449,8 +3449,8 @@
       "newText": "",
       "description": "Отменя чл. 120",
       "quotes": [],
-      "beforeHash": "f690bfc333320e96a80b1a90f1747492ebba7ec2244270c6e9d0294aedee416e",
-      "afterHash": "29933309bfbaf8d132e30f82f6717beab885d7940377c7a4661d434808ee177f",
+      "beforeHash": "c06613767ed913fed772570b5366348ee0e7ad91d8c19db8b6fe2fef4cbbd9a2",
+      "afterHash": "5249605350adb1296b5b9346efd483059485d298c4757e5970721fe8c2d9369e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3492,8 +3492,8 @@
       "quotes": [
         "Чл. 120а. (1) Структурирана електронна фактура и/или структурирано електронно известие към фактура е фактура и/или известие, които съдържат информацията, изисквана по този закон, и отговарят на изискванията на европейския стандарт за електронното фактуриране и на списъка на видовете синтаксис съгласно Директива 2014/55/ЕС на Европейския парламент и на Съвета от 16 април 2014 година относно електронното фактуриране при обществените поръчки (ОВ, L 133/1 от 6 май 2014 г.), който позволява тяхната автоматична и електронна обработка.\n(2) Структурираната електронна фактура и/или структурираното електронно известие към фактура се издават, предават и получават в структуриран електронен формат, който позволява автоматичната им електронна обработка в рамките на стандартизирана мрежа за сигурен обмен на електронни фактури.\n(3) Свързването с мрежата за сигурен обмен на електронни фактури се осъществява чрез точка за достъп, предоставена от оторизиран доставчик на услуги и софтуер за фактуриране.\n(4) Структурираната електронна фактура и/или структурираното електронно известие към фактура могат да бъдат издадени от данъчно задължено лице чрез собствен софтуер, софтуер, предоставен от доставчик на услуги на структурирано електронно фактуриране или Националния портал на Националната агенция за приходите.\n(5) Структурираната електронна фактура или структурираното електронно известие към фактура се считат за издадени в момента на предаването им към получателя.\n(6) Издаването на структурирана електронна фактура или структурирано електронно известие към фактура не е обвързано с изискване за приемане от страна на получателя.\n(7) Изменение на данъчната основа по чл. 115, ал. 1 - 4, 6 и 7 на издадена структурирана електронна фактура задължително се извършва с издаване на структурирано електронно известие към такава фактура, което отговаря на изискванията по ал. 1.\n(8) За структурираното електронно известие се прилагат техническите изисквания и редът, определени с наредбата по чл. 120а, ал. 9.\n(9) Министърът на финансите, министърът на иновациите и дигиталната трансформация и министърът на икономиката, инвестициите и индустрията съвместно издават Наредба за техническите стандарти, обмена и дигиталната отчетност на електронни фактури. Наредбата се изготвя съвместно с Националната агенция за приходите и водещите браншови организации на разработчиците на софтуер.\n(10) С наредбата по ал. 9 се определят:\n1. техническите изисквания за издаване, изпращане, пренос, доставка и получаване на структурирани електронни фактури в съответствие със стандарт БДС EN 16931;\n2. задължителните минимални реквизити и техническите елементи на данните (структура на електронните записи), подавани автоматично към информационната система на Националната агенция за приходите;\n3. условията, редът и техническите изисквания за сигурност на програмните интерфейси (API), оперативна съвместимост и сертифициране на собствения софтуер на лицата;\n4. редът за функциониране и обмен на документи през Националния портал;\n5. условията и редът за акредитация на доставчиците на услуги за структурирано електронно фактуриране.\n(11) Одобряваната с наредбата по ал. 9 стандартизирана мрежа за сигурен обмен на електронни фактури задължително отговаря на следните изисквания:\n1. съответствие с Директива 2014/55/ЕС относно електронното фактуриране при обществените поръчки;\n2. технологична архитектура, базирана на CEF eDelivery, с прилагане на профила на транспортния протокол AS4;\n3. децентрализиран модел на управление с участието на акредитираните доставчици (четириъгълен или петъгълен пазарен модел);\n4. поддръжка на европейския стандарт за семантичен модел EN 16931 чрез осигуряване на пълен автоматичен обмен във форматите XML UBL 2.1 и CII."
       ],
-      "beforeHash": "29933309bfbaf8d132e30f82f6717beab885d7940377c7a4661d434808ee177f",
-      "afterHash": "eac1b7d4adfc8bf4a4dba3705e8b32bb618882dded233d32ff0aad9ea9802f67",
+      "beforeHash": "5249605350adb1296b5b9346efd483059485d298c4757e5970721fe8c2d9369e",
+      "afterHash": "8add2e664d4b22ce77bb461d6adae528da5a495f21c185d60ea1221d24d54312",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3520,8 +3520,8 @@
       "quotes": [
         "Чл. 120б. (1) Националната агенция за приходите съвместно с Министерството на иновациите и дигиталната трансформация създава и поддържа публичен Национален регистър, който съдържа електронните адреси за получаване на фактури, акредитираните доставчици на услуги за издаване на електронни структурирани фактури и сертифицираните софтуери на лицата.\n(2) Всяко данъчно задължено, установено на територията на страната, регистрирано по този закон лице, е длъжно в 7-дневен срок от регистрацията си по този закон да декларира в регистъра по ал. 1 адрес на точката за достъп за получаване на структурирани електронни фактури. Данъчно задължените лица по чл. 113, ал. 17 са длъжни в 7-дневен срок преди извършване на първа доставка да декларират в регистъра по ал. 1 електронния си адрес за получаване на структурирани електронни фактури.\n(3) Декларираните адреси могат да бъдат:\n1. адрес на национален портал за електронно фактуриране - за лица, които не използват специализиран софтуер и приемат документи директно през портала;\n2. точка за достъп в стандартизирана мрежа за сигурен обмен на електронни фактури по чл. 120а, ал. 11 - за лица, които използват софтуер, предоставен от доставчик на услуги на структурирано електронно фактуриране, и обменят документи в реално време на основата на общия европейски стандарт чрез автоматизирана връзка между своите счетоводни софтуери;\n3. адрес на система за електронен обмен на данни – за лица със собствен софтуер.\n(4) Подаването на информация по ал. 2 към регистъра се извършва по електронен път с квалифициран електронен подпис или чрез средство за електронна идентификация.\n(5) Доставчикът е длъжен да изпрати структурираната електронна фактура или структурираното електронно известие към фактура точно и единствено към адреса, посочен в регистъра за съответния получател. Изпращането на структурираната електронна фактура или структурираното електронно известие към фактура към несъответстващ или произволно избран адрес се счита за неиздаване на електронна фактура или известие по смисъла на този закон и не възниква право на приспадане на данъчен кредит.\n(6) Доставчикът е длъжен да провери валидността на електронния адрес на получателя в регистъра преди изпращане на фактурата. Липсата на валиден адрес в регистъра не освобождава изпращача от отговорност за издаване на фактура.\n(7) Всеки получател – регистрирано по този закон лице, е длъжен да приема и обработва насочените към него структурирани електронни фактури единствено чрез адреса за получаване по ал. 3, който е избрал и обявил в Националния регистър за електронно адресиране.\n(8) Промяна на избрания адрес за получаване по ал. 2 в регистъра се заявява от получателя по електронен път и влиза в сила от момента на вписването ѝ в регистъра."
       ],
-      "beforeHash": "eac1b7d4adfc8bf4a4dba3705e8b32bb618882dded233d32ff0aad9ea9802f67",
-      "afterHash": "5a522aba7dcca85f371fc3aabb5dd8a1aa6a5349778dcde60a1a6662427c20b1",
+      "beforeHash": "8add2e664d4b22ce77bb461d6adae528da5a495f21c185d60ea1221d24d54312",
+      "afterHash": "72b600d06f7af32553b8e29913c4a5931cd9aab0ee9219235573a7c477728e87",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3548,8 +3548,8 @@
       "quotes": [
         "Чл. 120в. (1) Националната агенция за приходите осигурява Национален портал за структурирано електронно фактуриране.\n(2) Данъчно задължените лица по чл. 113, ал. 16 и 17 могат да генерират, издават и получават структурирани електронни фактури чрез Националния портал.\n(3) Обменът, изпращането и автоматичната доставка на структурирани електронни фактури от портала към получателите се извършват въз основа на декларирания адрес в регистъра по чл. 120б, ал. 2 по ред и начин, определени с наредбата по чл. 120а, ал. 9."
       ],
-      "beforeHash": "5a522aba7dcca85f371fc3aabb5dd8a1aa6a5349778dcde60a1a6662427c20b1",
-      "afterHash": "b68dcf57b26b161cb7f1581b151f8503a69d78e750f26df7e28cc385a1a51661",
+      "beforeHash": "72b600d06f7af32553b8e29913c4a5931cd9aab0ee9219235573a7c477728e87",
+      "afterHash": "7e95bc53069ee255a6e168eaa6dc57556682cf528c2d56a147f24f2db5eddf93",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3576,8 +3576,8 @@
       "quotes": [
         "Чл. 120г. Обменът, изпращането и автоматичната доставка на структурирани електронни фактури от доставчик, който не прилага чл. 120в, се извършват по електронен път, като софтуерът на доставчика насочва документа към декларирания адрес на получателя в регистъра по чл. 120б, ал. 1."
       ],
-      "beforeHash": "b68dcf57b26b161cb7f1581b151f8503a69d78e750f26df7e28cc385a1a51661",
-      "afterHash": "c74167f5fdfb38ea80e7d6334619bda9fa00130b4589573e47d88b216e04a5e5",
+      "beforeHash": "7e95bc53069ee255a6e168eaa6dc57556682cf528c2d56a147f24f2db5eddf93",
+      "afterHash": "0f5996c2e8c3914f9c2e660e2ca6657a0a97db273de1509d9259cbdb817c0cba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3604,8 +3604,8 @@
       "quotes": [
         "Чл. 120д. (1) Данните, определени в наредбата по чл. 120а, ал. 9, се предават към Националната агенция за приходите в момента на издаване на структурираната електронна фактура или структурираното електронно известие към фактура за всяка отделна доставка от задълженото лице.\n(2) В случай на самофактуриране данните по ал. 1 се предават от доставчика по доставката не по-късно от 5 дни след издаване на фактурата.\n(3) При издаване или получаване на фактура чрез Националния портал данните се изпращат автоматично към информационната система на Националната агенция за приходите в същия момент."
       ],
-      "beforeHash": "c74167f5fdfb38ea80e7d6334619bda9fa00130b4589573e47d88b216e04a5e5",
-      "afterHash": "209a4a88a82339d6082ee8c30deb6090a9c48bb90130d6b47879959f24bb76eb",
+      "beforeHash": "0f5996c2e8c3914f9c2e660e2ca6657a0a97db273de1509d9259cbdb817c0cba",
+      "afterHash": "5653342d55bbd9a38b30e3fca9e48e499f4aea2c33167948e8c52d93a04b7d88",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3632,8 +3632,8 @@
       "description": "Изменя чл. 121, ал. 3",
       "commaAfterGoes": true,
       "quotes": [],
-      "beforeHash": "209a4a88a82339d6082ee8c30deb6090a9c48bb90130d6b47879959f24bb76eb",
-      "afterHash": "316b9a570b674f7835e4fe2a21482206281c73b482a39d42203093e2e4af2ee9",
+      "beforeHash": "5653342d55bbd9a38b30e3fca9e48e499f4aea2c33167948e8c52d93a04b7d88",
+      "afterHash": "c00710ea4c1be67d146daef42105b006d25a8c5c96b6674a9884352012d8280f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3668,8 +3668,8 @@
       "newText": "",
       "description": "Отменя чл. 123, ал. 5",
       "quotes": [],
-      "beforeHash": "316b9a570b674f7835e4fe2a21482206281c73b482a39d42203093e2e4af2ee9",
-      "afterHash": "193f71d0658ef6ffaaa08bfa0a97508639095c285420d44f938207cb50e30037",
+      "beforeHash": "c00710ea4c1be67d146daef42105b006d25a8c5c96b6674a9884352012d8280f",
+      "afterHash": "b6054ce5bc6aaee1b1f7290f26150e9dbc0e38ecbbdfa9133d49aa9ad485068c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3711,8 +3711,8 @@
       "newText": "",
       "description": "Отменя чл. 123, ал. 6",
       "quotes": [],
-      "beforeHash": "193f71d0658ef6ffaaa08bfa0a97508639095c285420d44f938207cb50e30037",
-      "afterHash": "f21abf79359b74d0a8a312201b987a9005bb6abae098116dbaa7d888bb688dc9",
+      "beforeHash": "b6054ce5bc6aaee1b1f7290f26150e9dbc0e38ecbbdfa9133d49aa9ad485068c",
+      "afterHash": "c273d7c5c36e695a07a0a322fab551f1c30b92b3090da6701a5a1a46bcfaaac3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3757,8 +3757,8 @@
       "quotes": [
         "25 000 евро"
       ],
-      "beforeHash": "f21abf79359b74d0a8a312201b987a9005bb6abae098116dbaa7d888bb688dc9",
-      "afterHash": "4fafeeb861330c7ad82af93993d22c9f120991b88a9be1e4cc4ff6bcf47ceb27",
+      "beforeHash": "c273d7c5c36e695a07a0a322fab551f1c30b92b3090da6701a5a1a46bcfaaac3",
+      "afterHash": "20061d2610ff161ec45e80f13fff462cfe7b7dcf9d3802d8955ff066cafba36f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3802,8 +3802,8 @@
       "newText": "",
       "description": "Отменя чл. 124, ал. 1",
       "quotes": [],
-      "beforeHash": "4fafeeb861330c7ad82af93993d22c9f120991b88a9be1e4cc4ff6bcf47ceb27",
-      "afterHash": "9c10f28cc56e57dc154c529804f2aab5c4664adfac6a6f17d7b376526728e6fc",
+      "beforeHash": "20061d2610ff161ec45e80f13fff462cfe7b7dcf9d3802d8955ff066cafba36f",
+      "afterHash": "cee1f2840efd077b19907fecf98525c4c64cec7161b642cae4cdb59b3900e3bf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3839,8 +3839,8 @@
       "newText": "",
       "description": "Отменя чл. 124, ал. 2",
       "quotes": [],
-      "beforeHash": "9c10f28cc56e57dc154c529804f2aab5c4664adfac6a6f17d7b376526728e6fc",
-      "afterHash": "18bdc1007bf9256bd7bbe8312b785acc52cab51c3b4ca5d93387b1882f24db8a",
+      "beforeHash": "cee1f2840efd077b19907fecf98525c4c64cec7161b642cae4cdb59b3900e3bf",
+      "afterHash": "a8d6a867fefe0bd37c00f566e6827a1de861b4b09d26cc648470fdcd23917aed",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3881,8 +3881,8 @@
       "newText": "",
       "description": "Отменя чл. 124, ал. 3",
       "quotes": [],
-      "beforeHash": "18bdc1007bf9256bd7bbe8312b785acc52cab51c3b4ca5d93387b1882f24db8a",
-      "afterHash": "78b17956857e4734ed54c27b00f03f7548fc610aec54f8dd0220a4f727bca616",
+      "beforeHash": "a8d6a867fefe0bd37c00f566e6827a1de861b4b09d26cc648470fdcd23917aed",
+      "afterHash": "4ae63881c4d0b8bfe9ea75fae3d6d4aae846671d1a73866b2d4753c79815aab8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3924,8 +3924,8 @@
       "newText": "",
       "description": "Отменя чл. 124, ал. 4",
       "quotes": [],
-      "beforeHash": "78b17956857e4734ed54c27b00f03f7548fc610aec54f8dd0220a4f727bca616",
-      "afterHash": "39f9a0973436efb608844a76687ed779c51a6422a5de299b892703651c0b23c1",
+      "beforeHash": "4ae63881c4d0b8bfe9ea75fae3d6d4aae846671d1a73866b2d4753c79815aab8",
+      "afterHash": "76840246e655736a06f9cb00887277fcb5aa6bf64c48c7b07d033dfba0ef7514",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3967,8 +3967,8 @@
       "newText": "",
       "description": "Отменя чл. 124, ал. 5",
       "quotes": [],
-      "beforeHash": "39f9a0973436efb608844a76687ed779c51a6422a5de299b892703651c0b23c1",
-      "afterHash": "1323fd58aa21fb257a503eead14a0fa705c5e3b5dcf855f24763c29e3efc89c7",
+      "beforeHash": "76840246e655736a06f9cb00887277fcb5aa6bf64c48c7b07d033dfba0ef7514",
+      "afterHash": "d613f2c1a8e65ef0b034304df61c940914b770f6530f8b74a2ff4969c6be7dbb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4010,8 +4010,8 @@
       "newText": "",
       "description": "Отменя чл. 124, ал. 6",
       "quotes": [],
-      "beforeHash": "1323fd58aa21fb257a503eead14a0fa705c5e3b5dcf855f24763c29e3efc89c7",
-      "afterHash": "58430f8bc251078df08da73940c6373a686d926fa7dc19f4362c916d4b797f90",
+      "beforeHash": "d613f2c1a8e65ef0b034304df61c940914b770f6530f8b74a2ff4969c6be7dbb",
+      "afterHash": "5f913ba5f2563e9879f60f3b15c78f79559132ae2749efa16f093e1b0eb82f68",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4052,8 +4052,8 @@
       "newText": "",
       "description": "Изменя чл. 124, ал. 9",
       "quotes": [],
-      "beforeHash": "58430f8bc251078df08da73940c6373a686d926fa7dc19f4362c916d4b797f90",
-      "afterHash": "8991c8d90b229704b19819bfc75a1d31933be4c60943a8197a1597f308a536f2",
+      "beforeHash": "5f913ba5f2563e9879f60f3b15c78f79559132ae2749efa16f093e1b0eb82f68",
+      "afterHash": "d415efd1757bc567becf0ce828d9dcb7ba09583cb7136836df8adbcb5101b7e5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4094,8 +4094,8 @@
       "quotes": [
         "(1) За всеки данъчен период регистрираното по чл. 96, 97а, 99 и чл. 100, ал. 1 и 2 лице подава справка-декларация с определен резултат."
       ],
-      "beforeHash": "8991c8d90b229704b19819bfc75a1d31933be4c60943a8197a1597f308a536f2",
-      "afterHash": "3c1e9424b93d6f9892da62fd89edd1124357e83614ba728b435caab5833dc3c8",
+      "beforeHash": "d415efd1757bc567becf0ce828d9dcb7ba09583cb7136836df8adbcb5101b7e5",
+      "afterHash": "737140a8284ccd10d18dd12ab5ca07e4712dd557d2da39be4f62d00f3b0d6491",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4135,8 +4135,8 @@
       "quotes": [
         "(2) Регистрирано лице по този закон има задължение за попълване на VIES-декларация, когато е извършило за данъчния период:\n1. вътреобщностни доставки на стоки;\n2. доставка на стоки като посредник в тристранна операция;\n3. доставка на услуги по чл. 21, ал. 2 с място на изпълнение на територията на друга държава членка;\n4. прехвърляне на стоки от територията на страната до територията на друга държава членка под режим складиране на стоки до поискване по чл. 15а, ал. 1, настъпила промяна по чл. 15а, ал. 4 и 5 или корекция на грешно посочен идентификационен номер по ДДС на лицето, за което стоките са предназначени."
       ],
-      "beforeHash": "3c1e9424b93d6f9892da62fd89edd1124357e83614ba728b435caab5833dc3c8",
-      "afterHash": "48b029ff9f480783cf6ff9aa6d943894811d2646a3c43ccca59467f4f986936d",
+      "beforeHash": "737140a8284ccd10d18dd12ab5ca07e4712dd557d2da39be4f62d00f3b0d6491",
+      "afterHash": "d5c8a425749028b54ec09eea9e855d42391b1d40b23e7aee872dbb7197737903",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4178,8 +4178,8 @@
       "quotes": [
         "(3) Националната агенция за приходите предоставя на разположение на всяко регистрирано по този закон лице предварително генериран проект на справка-декларация за всеки данъчен период."
       ],
-      "beforeHash": "48b029ff9f480783cf6ff9aa6d943894811d2646a3c43ccca59467f4f986936d",
-      "afterHash": "347b5a1954ce7511fa349dcd54577dacf812d7636bcb940a0e2bebca3effe3bb",
+      "beforeHash": "d5c8a425749028b54ec09eea9e855d42391b1d40b23e7aee872dbb7197737903",
+      "afterHash": "e1da552d4f28e221022130ce2a9eb6f16b9ebd4c8c4999a8604111fda1948445",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4221,8 +4221,8 @@
       "newText": "",
       "description": "Изменя чл. 125, ал. 5",
       "quotes": [],
-      "beforeHash": "347b5a1954ce7511fa349dcd54577dacf812d7636bcb940a0e2bebca3effe3bb",
-      "afterHash": "92aa4fd0fa3e3bc11296ceb82c06794ffad2c1f971b8e902cddf0c0d4cdb45b4",
+      "beforeHash": "e1da552d4f28e221022130ce2a9eb6f16b9ebd4c8c4999a8604111fda1948445",
+      "afterHash": "0d03d92bebd91f4624fb3cfa21a67ac1d5c4b9bed3b08887aa6e4719391ea173",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4265,8 +4265,8 @@
       "newText": "",
       "description": "Изменя чл. 125, ал. 7",
       "quotes": [],
-      "beforeHash": "92aa4fd0fa3e3bc11296ceb82c06794ffad2c1f971b8e902cddf0c0d4cdb45b4",
-      "afterHash": "05d62f2776e15302f1d1049ab4a9295d6c2387906afb789db9ae86bf4ef8c485",
+      "beforeHash": "0d03d92bebd91f4624fb3cfa21a67ac1d5c4b9bed3b08887aa6e4719391ea173",
+      "afterHash": "2760c16d4e456a068098e83c45dbb3c7fb24ca8d6256c76f690ce283d2961d1b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4310,8 +4310,8 @@
       "newText": "",
       "description": "Изменя чл. 125, ал. 7",
       "quotes": [],
-      "beforeHash": "05d62f2776e15302f1d1049ab4a9295d6c2387906afb789db9ae86bf4ef8c485",
-      "afterHash": "142dd2006caf7e24351f1bfe615868cd6177d0396454959a79836b4c7efa0a29",
+      "beforeHash": "2760c16d4e456a068098e83c45dbb3c7fb24ca8d6256c76f690ce283d2961d1b",
+      "afterHash": "9076540e8ea410017e39b5f2b86ece03a00d4cd4bf652dbc72a6bb8080d2ee84",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4356,8 +4356,8 @@
       "description": "Изменя чл. 125, ал. 13",
       "everywhere": true,
       "quotes": [],
-      "beforeHash": "142dd2006caf7e24351f1bfe615868cd6177d0396454959a79836b4c7efa0a29",
-      "afterHash": "66340d2b54c1d4bda38ae7ece2980ad2080c05061b8684b1091227ab23d4ae46",
+      "beforeHash": "9076540e8ea410017e39b5f2b86ece03a00d4cd4bf652dbc72a6bb8080d2ee84",
+      "afterHash": "ce47a6edcb8a3c4b9e8bdaf58aa83f6cd42d783215f40af4b07aad017133de6e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4399,8 +4399,8 @@
       "quotes": [
         "(15) Проектът по ал. 3 се генерира автоматично от Националната информационна система въз основа на събрани от Националната агенция за приходите данни от:\n1.\tвсички издадени и получени структурирани електронни фактури и известия към тях по чл. 120а;\n2.\tмитническите декларации за внос и износ."
       ],
-      "beforeHash": "66340d2b54c1d4bda38ae7ece2980ad2080c05061b8684b1091227ab23d4ae46",
-      "afterHash": "8af4f673994e18678fcd0ae8628bf372212ae02d3500c50025b02367ddcf1277",
+      "beforeHash": "ce47a6edcb8a3c4b9e8bdaf58aa83f6cd42d783215f40af4b07aad017133de6e",
+      "afterHash": "7e7b80c8117a56bae3bca9605560bf1909f5eece33d801feaa2237a41be30b47",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4428,8 +4428,8 @@
       "quotes": [
         "(16) При автоматичното генериране в проекта по ал. 3 на данни за начислен данък върху добавената стойност в съответните клетки, въз основа на структурираните електронни фактури и известия към тях по чл. 120а и митническите декларации за износ, издадени от лицето, националната информационна система включва сумите в клетките с начислен данък."
       ],
-      "beforeHash": "8af4f673994e18678fcd0ae8628bf372212ae02d3500c50025b02367ddcf1277",
-      "afterHash": "94d6437f2c66301dc2266029396b9e35f53b5d6f5e2a02d168d2a757cb978330",
+      "beforeHash": "7e7b80c8117a56bae3bca9605560bf1909f5eece33d801feaa2237a41be30b47",
+      "afterHash": "e225eecda1d1923ca2d1e3521f96ebaf9369bb0f4a43f11c6b31f35d462a8904",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4457,8 +4457,8 @@
       "quotes": [
         "(17) При автоматичното генериране в проекта по ал. 3 на данни за данъчния кредит, в съответните клетки, въз основа на всички издадени към лицата по чл. 113, ал. 16 и 17, структурирани електронни фактури и известия към тях и митническите декларации за внос, Националната информационна система включва сумите в клетките за право на пълен данъчен кредит на проекта по ал. 3."
       ],
-      "beforeHash": "94d6437f2c66301dc2266029396b9e35f53b5d6f5e2a02d168d2a757cb978330",
-      "afterHash": "c393ff42a4b6bebde4884fb3cc39f575bac362fdfc3d444be1d78da97299a7bd",
+      "beforeHash": "e225eecda1d1923ca2d1e3521f96ebaf9369bb0f4a43f11c6b31f35d462a8904",
+      "afterHash": "6d30361e2c173e54045fe105b2003b6cd8d4c19083991510fec6184bf5d313f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4486,8 +4486,8 @@
       "quotes": [
         "(18) Националната агенция за приходите е длъжна да осигури достъп до предварително генерирания проект по ал. 3 по електронен път чрез Националната информационна система не по-късно от 2-ро число на месеца, следващ данъчния период, за който се отнася."
       ],
-      "beforeHash": "c393ff42a4b6bebde4884fb3cc39f575bac362fdfc3d444be1d78da97299a7bd",
-      "afterHash": "f647295348a02504be7fb9ec759ce1501ba55e591f7f0aeaa11ca2a33b551aff",
+      "beforeHash": "6d30361e2c173e54045fe105b2003b6cd8d4c19083991510fec6184bf5d313f4",
+      "afterHash": "3dc6a8ddc01a4dcb19c4f5030b11dbdede7b9bffbeb3ac202fe67cdec9ea626b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4515,8 +4515,8 @@
       "quotes": [
         "(19) Регистрираните лица по този закон имат задължение да попълват в проекта на справка-декларацията по ал. 3 данните за:\n1. доставки, за които лицата не са задължени да издават структурирани електронни фактури по чл. 113;\n2. отчети по чл. 119;\n3. начислен данък с протоколи по чл. 117;\n4. решения по чл. 19б от Закона за митниците, с които се установяват митническо задължение и/или други публични държавни вземания."
       ],
-      "beforeHash": "f647295348a02504be7fb9ec759ce1501ba55e591f7f0aeaa11ca2a33b551aff",
-      "afterHash": "dc5b6d79d96fed6efce36425d004847adb4654f591598e6dfeae3bd035d540c8",
+      "beforeHash": "3dc6a8ddc01a4dcb19c4f5030b11dbdede7b9bffbeb3ac202fe67cdec9ea626b",
+      "afterHash": "65b2a47bfa3a958b573e6eec2e98c313ba9b909f39ff2b6b74f020bbc718b73e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4544,8 +4544,8 @@
       "quotes": [
         "(20) Регистрираните лица по този закон имат право да попълват в проекта на справка-декларацията по ал. 3 данните за:\n1. упражняване на право на данъчен кредит с протоколи по чл. 117;\n2. получени доставки без право на данъчен кредит или без данък."
       ],
-      "beforeHash": "dc5b6d79d96fed6efce36425d004847adb4654f591598e6dfeae3bd035d540c8",
-      "afterHash": "0acf6d3ccc903305a12075fc5bb4dd7806fdeb1830f34d76800ad58137915041",
+      "beforeHash": "65b2a47bfa3a958b573e6eec2e98c313ba9b909f39ff2b6b74f020bbc718b73e",
+      "afterHash": "d6178aab44c4117f87c233dcd2755dcda5601f30c9281f416d2fe43918346a80",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4573,8 +4573,8 @@
       "quotes": [
         "(21) За определяне на резултата по справка-декларацията за съответния период регистрираното лице има право да коригира, добавя или изтрива данни в генерирания от Националната агенция за приходите проект до датата на подаване на справката-декларация по ал. 1."
       ],
-      "beforeHash": "0acf6d3ccc903305a12075fc5bb4dd7806fdeb1830f34d76800ad58137915041",
-      "afterHash": "26ff7645b826133a37909f1b54571cb894f82e2d51fe296532bccc8a111908a9",
+      "beforeHash": "d6178aab44c4117f87c233dcd2755dcda5601f30c9281f416d2fe43918346a80",
+      "afterHash": "355ded9ced02e4817e040dba13a13bfca52d48cfed134b15233445f5bdb3d345",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4602,8 +4602,8 @@
       "quotes": [
         "(22) Съдържанието на информацията/данните и начинът за нейното/тяхното отразяване в справка-декларацията, начинът на коригиране, добавяне или изтриване на данни в проекта на справка-декларация от регистрираното лице се определят с наредбата по чл. 120а, ал. 9."
       ],
-      "beforeHash": "26ff7645b826133a37909f1b54571cb894f82e2d51fe296532bccc8a111908a9",
-      "afterHash": "d3ddfcb884caf2574c742d76d6160890b15ce95d794fc5a1a19fd2737c8f30f4",
+      "beforeHash": "355ded9ced02e4817e040dba13a13bfca52d48cfed134b15233445f5bdb3d345",
+      "afterHash": "4bbd002d5e3f0960de9662800af1e8aeed3ca75e36e546af37f899cc973bd520",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4631,8 +4631,8 @@
       "quotes": [
         "(1) Допуснати грешки в подадени декларации по чл. 125, ал. 1 и 2 вследствие на неотразени, неиздадени, погрешно издадени или погрешно отразени документи се коригират по реда на ал. 2 или 3."
       ],
-      "beforeHash": "d3ddfcb884caf2574c742d76d6160890b15ce95d794fc5a1a19fd2737c8f30f4",
-      "afterHash": "e8b58888c302226ef63578292b74d0211914980e3b39150691a76c60afc6c6c2",
+      "beforeHash": "4bbd002d5e3f0960de9662800af1e8aeed3ca75e36e546af37f899cc973bd520",
+      "afterHash": "743cad4479163ec3ac654e68e8aadbcfe623bb8d0e7992bcec5011fc87009ccf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4673,8 +4673,8 @@
       "quotes": [
         "(2) Грешките, установени до изтичането на срока за подаване на декларациите по чл. 125, ал. 1 и 2, се поправят, като лицето извърши необходимите корекции по чл. 125, ал. 21 и подаде отново декларациите."
       ],
-      "beforeHash": "e8b58888c302226ef63578292b74d0211914980e3b39150691a76c60afc6c6c2",
-      "afterHash": "5f0a8a1631e48d9ec7e0d81b2b116a9f1777c9a2d32c6b153756b46157a68ae5",
+      "beforeHash": "743cad4479163ec3ac654e68e8aadbcfe623bb8d0e7992bcec5011fc87009ccf",
+      "afterHash": "0a8ef8dfbbcf0f1c75deae8eb9916e1a298018293838eba0e18546260e963371",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4717,8 +4717,8 @@
       "quotes": [
         "(3) Извън случаите по ал. 2 грешки се поправят в един от следващите 12 данъчни периода, следващи периода, през който е допусната грешката, като лицето доставчик или получател извърши необходимите корекции и подаде отново декларациите по чл. 125, ал. 1 и 2 за периода, през който грешката е допусната. Редът и условията се определят с наредбата по чл. 120а, ал. 9."
       ],
-      "beforeHash": "5f0a8a1631e48d9ec7e0d81b2b116a9f1777c9a2d32c6b153756b46157a68ae5",
-      "afterHash": "6f8b2e294270fd6b4d510ae6b40d07d4949df020e43124e83a494760c1fdebc2",
+      "beforeHash": "0a8ef8dfbbcf0f1c75deae8eb9916e1a298018293838eba0e18546260e963371",
+      "afterHash": "2c1421fd0beba86392719805a5fab3d02d915ef7cbfcf09fbc115f3d4b027209",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4763,8 +4763,8 @@
       "quotes": [
         "(4) Лице, на което е прекратена регистрацията по този закон, уведомява компетентната териториална дирекция на Националната агенция за приходите за допуснати грешки в подадени декларации по чл. 125, ал. 1 и 2. Корекциите се извършват след издаване на разрешение от компетентната териториална дирекция на Националната агенция за приходите, с подаване на нова декларация за съответния период в 14-дневен срок от получаване на разрешението."
       ],
-      "beforeHash": "6f8b2e294270fd6b4d510ae6b40d07d4949df020e43124e83a494760c1fdebc2",
-      "afterHash": "ae48c968c42fc48cd94aacf60542f0a9d1e3cb292e1ec0254380c3e3f6721d2a",
+      "beforeHash": "2c1421fd0beba86392719805a5fab3d02d915ef7cbfcf09fbc115f3d4b027209",
+      "afterHash": "525ad2cd72cdbccb9088e355daeb85c10871143368405c6d35876885fa403dce",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4810,8 +4810,8 @@
       "newText": "",
       "description": "Изменя чл. 126, ал. 5",
       "quotes": [],
-      "beforeHash": "ae48c968c42fc48cd94aacf60542f0a9d1e3cb292e1ec0254380c3e3f6721d2a",
-      "afterHash": "83605001e38b28dbdf015d69ad9b41db989788119f7bd087481303bac993ffbe",
+      "beforeHash": "525ad2cd72cdbccb9088e355daeb85c10871143368405c6d35876885fa403dce",
+      "afterHash": "8a32cf7cc94eee93332338a53046d476fb41da9c6f9600b44f49cc9164886a31",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4857,8 +4857,8 @@
       "newText": "",
       "description": "Изменя чл. 126, ал. 6",
       "quotes": [],
-      "beforeHash": "83605001e38b28dbdf015d69ad9b41db989788119f7bd087481303bac993ffbe",
-      "afterHash": "79df39352227bf0e8e0d735793e9ebc70d4ad69b1642281024e93021a80bf178",
+      "beforeHash": "8a32cf7cc94eee93332338a53046d476fb41da9c6f9600b44f49cc9164886a31",
+      "afterHash": "6b1060f0f8daefd59ec094f1889e4235146fb28b689a814bb9faf314623c77c3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4903,8 +4903,8 @@
       "newText": "",
       "description": "Изменя чл. 126, ал. 7",
       "quotes": [],
-      "beforeHash": "79df39352227bf0e8e0d735793e9ebc70d4ad69b1642281024e93021a80bf178",
-      "afterHash": "364b202174e7e9d0c1fc52d07e77740bc6bac9a6fa283cace3f6444dfaa0fb21",
+      "beforeHash": "6b1060f0f8daefd59ec094f1889e4235146fb28b689a814bb9faf314623c77c3",
+      "afterHash": "db72d10264325d63dac25cb99bddbeb7d45b3ae7b7cd7be8b17aeefc109ecf78",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4950,8 +4950,8 @@
       "quotes": [
         "(8) Когато преди датата на прекратяване на регистрацията на лицето е издаден данъчен документ с начислен данък за получено авансово плащане, ал. 6 се прилага след връщане на получателя, прихващане или уреждане по друг възмезден начин на дължимата сума във връзка с намалението на данъчната основа или за развалянето на доставката."
       ],
-      "beforeHash": "364b202174e7e9d0c1fc52d07e77740bc6bac9a6fa283cace3f6444dfaa0fb21",
-      "afterHash": "39c8867773cb10d88f25caee7f4825a3b8f4a6d6c42b972a743417454d840c45",
+      "beforeHash": "db72d10264325d63dac25cb99bddbeb7d45b3ae7b7cd7be8b17aeefc109ecf78",
+      "afterHash": "c6a5f098da4e749407e31f36e10183191db2fcb81774d6ade13c8ad4d8fcbc57",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4996,8 +4996,8 @@
       "quotes": [
         "(9) Лице, на което е прекратена регистрацията по този закон, при получаване на кредитно известие по чл. 126б, ал. 1 за намаление на данъчната основа и начисления данък по доставка, за която е упражнило право на приспадане на данъчен кредит по издаден данъчен документ с начислен данък преди датата на прекратяване на регистрацията му, уведомява компетентната териториална дирекция на Националната агенция за приходите в 7-дневен срок след получаване на кредитното известие, която издава разрешение за подаване на справка-декларация."
       ],
-      "beforeHash": "39c8867773cb10d88f25caee7f4825a3b8f4a6d6c42b972a743417454d840c45",
-      "afterHash": "5136bad082f2d095362a1a49aa35c86cfe815bca8fc83ff37c16b34b3b3af034",
+      "beforeHash": "c6a5f098da4e749407e31f36e10183191db2fcb81774d6ade13c8ad4d8fcbc57",
+      "afterHash": "84414d458aec1f3c2aeb9f0b2ec8e3f44a6ed8b3bf640a0bfa604027b84d35cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5039,8 +5039,8 @@
       "description": "Изменя чл. 126, ал. 10",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "5136bad082f2d095362a1a49aa35c86cfe815bca8fc83ff37c16b34b3b3af034",
-      "afterHash": "c0172cf99e68d3ba55c3be33937fd00604c17bae03b2e8b7e097cc52bf4bf88f",
+      "beforeHash": "84414d458aec1f3c2aeb9f0b2ec8e3f44a6ed8b3bf640a0bfa604027b84d35cc",
+      "afterHash": "293e5a65f1e7aa29f1f0a07086c0576dab771f2da6b62f14140c2b4e29774917",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5081,8 +5081,8 @@
       "quotes": [
         "(11) В 14-дневен срок от получаване на разрешението по ал. 8 - 10 лицето съставя съответните документи и/или подава справка-декларацията по чл. 125, ал. 1 за периода, през който е издаден съответният документ, по ред, определен с наредбата по чл. 120а, ал. 9."
       ],
-      "beforeHash": "c0172cf99e68d3ba55c3be33937fd00604c17bae03b2e8b7e097cc52bf4bf88f",
-      "afterHash": "89c01d9313ffd370dded37b1fe70893d372eb521708bcfed09b3ce9bd38eac60",
+      "beforeHash": "293e5a65f1e7aa29f1f0a07086c0576dab771f2da6b62f14140c2b4e29774917",
+      "afterHash": "87c86556f0b06b078e000c9463da1c200d126aa7dd153a9d9955d7adaf169d28",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5111,8 +5111,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "89c01d9313ffd370dded37b1fe70893d372eb521708bcfed09b3ce9bd38eac60",
-      "afterHash": "9be4249bd0e6c645e2305d3b15c3d27a0687b651e5466e53837f026f8c22ebff",
+      "beforeHash": "87c86556f0b06b078e000c9463da1c200d126aa7dd153a9d9955d7adaf169d28",
+      "afterHash": "816ca7af2c492451ee8e4c59bb048e40161c40bc89cfa867eb432e57c36b59f6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5155,8 +5155,8 @@
       "newText": "",
       "description": "Изменя чл. 126б, ал. 5",
       "quotes": [],
-      "beforeHash": "9be4249bd0e6c645e2305d3b15c3d27a0687b651e5466e53837f026f8c22ebff",
-      "afterHash": "a1b18e8f501119d8c6d5405eb26e83e10f8a96351b60bebaaaf708de40a59355",
+      "beforeHash": "816ca7af2c492451ee8e4c59bb048e40161c40bc89cfa867eb432e57c36b59f6",
+      "afterHash": "577ff475dbd93d34fcdee43e875fbb25e1b975e873f6418d70a4a1a831fee5cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5202,8 +5202,8 @@
       "newText": "",
       "description": "Изменя чл. 126б, ал. 7",
       "quotes": [],
-      "beforeHash": "a1b18e8f501119d8c6d5405eb26e83e10f8a96351b60bebaaaf708de40a59355",
-      "afterHash": "47c79ba21d94724bbfbfb45288a879bda49dbf14b78cd2ed90563d1298cfd048",
+      "beforeHash": "577ff475dbd93d34fcdee43e875fbb25e1b975e873f6418d70a4a1a831fee5cd",
+      "afterHash": "9522704ea4147512a5e3d38d265eb53eb08dc18a5cab5095efbf34ae73dea2bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5250,8 +5250,8 @@
       "quotes": [
         "националния праг съгласно чл. 96, ал. 7"
       ],
-      "beforeHash": "47c79ba21d94724bbfbfb45288a879bda49dbf14b78cd2ed90563d1298cfd048",
-      "afterHash": "02374a58a31c8b740ad0e330aec45bbf25b60f103bdd1dbfde54318cf5fc0fb9",
+      "beforeHash": "9522704ea4147512a5e3d38d265eb53eb08dc18a5cab5095efbf34ae73dea2bb",
+      "afterHash": "ef6fcc4ddd6b33049b95cc7afb0a9cee1671e1df4740d2058299bdcd6acc972f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5297,8 +5297,8 @@
       "quotes": [
         "националния праг съгласно чл. 96, ал. 7"
       ],
-      "beforeHash": "02374a58a31c8b740ad0e330aec45bbf25b60f103bdd1dbfde54318cf5fc0fb9",
-      "afterHash": "a40f9d15ef6d1d1e53a92057e2586f362e88d763248c734e5b35770cdf920762",
+      "beforeHash": "ef6fcc4ddd6b33049b95cc7afb0a9cee1671e1df4740d2058299bdcd6acc972f",
+      "afterHash": "059e35e79c72e04c186b9192b4bf9c82c29714495fafd988833bde8eff2e2801",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5344,8 +5344,8 @@
       "quotes": [
         "В случаите на ал. 9 доставчикът, регистрирано по този закон лице с квалифициран електронен подпис чрез електронна услуга, предоставена от Националната агенция за приходите, може да получи информация за упражнено от получателя право на приспадане на данъчен кредит по издадена фактура."
       ],
-      "beforeHash": "a40f9d15ef6d1d1e53a92057e2586f362e88d763248c734e5b35770cdf920762",
-      "afterHash": "8a4cf4b8a56e6d462bdd0536ecc32ce1ec55315841bab87539f32c259724c98a",
+      "beforeHash": "059e35e79c72e04c186b9192b4bf9c82c29714495fafd988833bde8eff2e2801",
+      "afterHash": "8fbb25e6753ae857f363ff8e0636cfa99d99ddc844be8ee256d4ab477cba7c19",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5387,8 +5387,8 @@
       "quotes": [
         "1. да преведе дължимия данък по продажбата в държавния бюджет по сметка за приходи на централния бюджет на Националната агенция за приходите;"
       ],
-      "beforeHash": "8a4cf4b8a56e6d462bdd0536ecc32ce1ec55315841bab87539f32c259724c98a",
-      "afterHash": "d3d10da0db07bf96a809c8a11e96b1e052ebe60b967c2e36007ba160072320dd",
+      "beforeHash": "8fbb25e6753ae857f363ff8e0636cfa99d99ddc844be8ee256d4ab477cba7c19",
+      "afterHash": "346e77ff1afad9c8d9f54cb8694c542d55611bd5785efd92f18fc2560cfe5d55",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5429,8 +5429,8 @@
         "регистрирано по чл. 96, ал. 1 или чл. 100, ал. 1"
       ],
       "everywhere": true,
-      "beforeHash": "d3d10da0db07bf96a809c8a11e96b1e052ebe60b967c2e36007ba160072320dd",
-      "afterHash": "23314bd0ccb5aff4b782f252d4d17d54a2c71e2c280f4cb6b68511b3ebab782b",
+      "beforeHash": "346e77ff1afad9c8d9f54cb8694c542d55611bd5785efd92f18fc2560cfe5d55",
+      "afterHash": "43f14503e35a92325bd23b08d9cf8a6b73b4a3bc8e7dabf06629ff51b105a740",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5471,8 +5471,8 @@
       "quotes": [
         "3. друго данъчно задължено лице, за която доставка лицето прилага режим за малки предприятия по глава двадесет и първа „б“, или друго данъчно задължено лице, за която доставка лицето прилага освобождаването за малките предприятия, предвидено в член 284 от Директива 2006/112/ЕО на Съвета от 28 ноември 2006 година относно общата система на данъка върху добавената стойност, в държавата членка на изпращане или транспортиране на стоките, когато предмет на доставката са стоки, които са дълготрайни активи по смисъла на съответното счетоводно законодателство;"
       ],
-      "beforeHash": "23314bd0ccb5aff4b782f252d4d17d54a2c71e2c280f4cb6b68511b3ebab782b",
-      "afterHash": "13e217b49b05019d55f8ad0e8c47acbb1c5381dbedb6880bea1060914e31914f",
+      "beforeHash": "43f14503e35a92325bd23b08d9cf8a6b73b4a3bc8e7dabf06629ff51b105a740",
+      "afterHash": "90b35080bb92492c415afb452c55f7eb555ad85de524b008f05da7d6626d8edc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5514,8 +5514,8 @@
       "quotes": [
         "3. произведения на изкуството, доставени им от данъчно задължени лица, които не са дилъри."
       ],
-      "beforeHash": "13e217b49b05019d55f8ad0e8c47acbb1c5381dbedb6880bea1060914e31914f",
-      "afterHash": "bcd9d4ad7cb5ba1680fc1b0959f7d8c6e0f1dd048f6fbd4f944b2a239b910e13",
+      "beforeHash": "90b35080bb92492c415afb452c55f7eb555ad85de524b008f05da7d6626d8edc",
+      "afterHash": "66467a1bced9ba20ce6946b61710d7cc557920d0ec77429f9edd091d6996cff0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5561,8 +5561,8 @@
       "newText": "",
       "description": "Изменя чл. 151б, ал. 7, т. 3",
       "quotes": [],
-      "beforeHash": "bcd9d4ad7cb5ba1680fc1b0959f7d8c6e0f1dd048f6fbd4f944b2a239b910e13",
-      "afterHash": "b488f11cfde984a258cff52fe45964865eacf78bde0b1916329b16af7e55c0d5",
+      "beforeHash": "66467a1bced9ba20ce6946b61710d7cc557920d0ec77429f9edd091d6996cff0",
+      "afterHash": "d6d7090223d324c9b3a92f989c2b6bd215fc3ba13a0864ebbdb03d04a98854d8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5607,8 +5607,8 @@
       "newText": "",
       "description": "Изменя чл. 151в, ал. 2, т. 2",
       "quotes": [],
-      "beforeHash": "b488f11cfde984a258cff52fe45964865eacf78bde0b1916329b16af7e55c0d5",
-      "afterHash": "976f63e7aa0259363d245715a4340505e93a820037ea9920819f8d8fc75e1c3b",
+      "beforeHash": "d6d7090223d324c9b3a92f989c2b6bd215fc3ba13a0864ebbdb03d04a98854d8",
+      "afterHash": "5a04040dbf31467b2452044501f0f897ae9e46216f23693288eaaeef0b4b9147",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5653,8 +5653,8 @@
       "newText": "",
       "description": "Изменя чл. 151в, ал. 3",
       "quotes": [],
-      "beforeHash": "976f63e7aa0259363d245715a4340505e93a820037ea9920819f8d8fc75e1c3b",
-      "afterHash": "5586e490e1cb843275df529407dee6e387892a5bba4e22491dfe652a69b16542",
+      "beforeHash": "5a04040dbf31467b2452044501f0f897ae9e46216f23693288eaaeef0b4b9147",
+      "afterHash": "0e2911c40a1f087869bc9d64849c56d53579521a0038b3f103dbe93333e088ad",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5700,8 +5700,8 @@
       "description": "Изменя чл. 152, ал. 2",
       "derived": true,
       "quotes": [],
-      "beforeHash": "5586e490e1cb843275df529407dee6e387892a5bba4e22491dfe652a69b16542",
-      "afterHash": "2a4d89c1d6bf9daa0490387f62bb2b08b9c034a771c0dc48964d3b7e3e34283d",
+      "beforeHash": "0e2911c40a1f087869bc9d64849c56d53579521a0038b3f103dbe93333e088ad",
+      "afterHash": "47d99913d7167ec0e7e231d3d01892a3fd4327fcb76af801312c814c537747d7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5745,8 +5745,8 @@
       "quotes": [
         "2. държава членка по идентификация е държавата членка, в която данъчно задълженото лице, неустановено на територията на Европейския съюз, е избрало да се регистрира за извършвани доставки на услуги с получатели - данъчно незадължени лица;"
       ],
-      "beforeHash": "2a4d89c1d6bf9daa0490387f62bb2b08b9c034a771c0dc48964d3b7e3e34283d",
-      "afterHash": "4368eddbd4dfaaae68e93f4c7aec9b6d8d01e43bf7907ea36db79ef224a1ef84",
+      "beforeHash": "47d99913d7167ec0e7e231d3d01892a3fd4327fcb76af801312c814c537747d7",
+      "afterHash": "5a051b28c1d57f70d396601da4627642536383b27ed890208656efe1d0a173e5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5798,8 +5798,8 @@
       "quotes": [
         "ако има такава"
       ],
-      "beforeHash": "4368eddbd4dfaaae68e93f4c7aec9b6d8d01e43bf7907ea36db79ef224a1ef84",
-      "afterHash": "a9ddfb9704292ab19e31bf079bf7b5869187c8d3c13979b05fa55717184fae2a",
+      "beforeHash": "5a051b28c1d57f70d396601da4627642536383b27ed890208656efe1d0a173e5",
+      "afterHash": "c3fb113970f7715d1d8eb5fdca39cac68b99a074506a1778ababd403b0cc9789",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5848,8 +5848,8 @@
       "quotes": [
         "или друга платежна"
       ],
-      "beforeHash": "a9ddfb9704292ab19e31bf079bf7b5869187c8d3c13979b05fa55717184fae2a",
-      "afterHash": "1d5124e211fef09e56937e9c6f9bafc4d054363457571257122d2c27b56d4eeb",
+      "beforeHash": "c3fb113970f7715d1d8eb5fdca39cac68b99a074506a1778ababd403b0cc9789",
+      "afterHash": "b53d5694c132e3f7089130dddaf09e2056f26bca626d74ef14c736999fd567f5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5897,8 +5897,8 @@
       "quotes": [
         "страница на лицето, ако има такава"
       ],
-      "beforeHash": "1d5124e211fef09e56937e9c6f9bafc4d054363457571257122d2c27b56d4eeb",
-      "afterHash": "3df91767b6380d3d279952f971669981fb5213107b403a3132e18cee533d00f6",
+      "beforeHash": "b53d5694c132e3f7089130dddaf09e2056f26bca626d74ef14c736999fd567f5",
+      "afterHash": "f1c63547becd17dceaa380743eeb88d56f537e3a25cb245635b75052b9f4f741",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5948,8 +5948,8 @@
       "quotes": [
         "2. банкова или платежна сметка с Международен номер на банкова сметка (International Bank Account Number – IBAN) на лицето в евро."
       ],
-      "beforeHash": "3df91767b6380d3d279952f971669981fb5213107b403a3132e18cee533d00f6",
-      "afterHash": "b35dbf83f8e1e9244b5b6f3ab63fbd17ec72a18027660e2a8412a103f3da6c12",
+      "beforeHash": "f1c63547becd17dceaa380743eeb88d56f537e3a25cb245635b75052b9f4f741",
+      "afterHash": "18f4dfc2e455db2b1bde67aaaf99f9e48bf945a721c4fafb527afb053330b560",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5999,8 +5999,8 @@
       "quotes": [
         "с получател - данъчно задължено или данъчно незадължено юридическо лице, което няма задължение да начислява ДДС при вътреобщностно придобиване на стоката в държавата членка, където транспортът приключва, или друго данъчно незадължено лице"
       ],
-      "beforeHash": "b35dbf83f8e1e9244b5b6f3ab63fbd17ec72a18027660e2a8412a103f3da6c12",
-      "afterHash": "8541356d10adec408b8dbe3f2786f842d07f007463a9a507ab0e7d7ec5b79158",
+      "beforeHash": "18f4dfc2e455db2b1bde67aaaf99f9e48bf945a721c4fafb527afb053330b560",
+      "afterHash": "4b171fe7334702e75fc1aef2ee2dcb8c04e02cc25a10db543b173c6754a6d176",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6046,8 +6046,8 @@
       "quotes": [
         "страница на лицето, ако има такава"
       ],
-      "beforeHash": "8541356d10adec408b8dbe3f2786f842d07f007463a9a507ab0e7d7ec5b79158",
-      "afterHash": "61abc921cd71c4b303c2b520d0b911a55fb2c3670a95b60dec769eaf993c14d3",
+      "beforeHash": "4b171fe7334702e75fc1aef2ee2dcb8c04e02cc25a10db543b173c6754a6d176",
+      "afterHash": "8ad8f4b634a9c3a91894f0dd89dcbaa5eb5ba702d7bb66514c222a566c61c6f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6097,8 +6097,8 @@
       "quotes": [
         "3. банкова или платежна сметка с Международен номер на банкова сметка (International Bank Account Number – IBAN) на лицето в евро."
       ],
-      "beforeHash": "61abc921cd71c4b303c2b520d0b911a55fb2c3670a95b60dec769eaf993c14d3",
-      "afterHash": "d13fc43ee3ba721511850dad4ca0d60ed8798db93c116c887e9e6d6cd2886525",
+      "beforeHash": "8ad8f4b634a9c3a91894f0dd89dcbaa5eb5ba702d7bb66514c222a566c61c6f4",
+      "afterHash": "78c8987522a48e810f1b192eabffa64e9102628aa8d2900b58c61c5b6a186708",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6151,8 +6151,8 @@
       "quotes": [
         "ако има такива"
       ],
-      "beforeHash": "d13fc43ee3ba721511850dad4ca0d60ed8798db93c116c887e9e6d6cd2886525",
-      "afterHash": "1f31c544b6f7c9f2c6c6a85a18b85b690f8450a257b61bbfa324d878183c6c58",
+      "beforeHash": "78c8987522a48e810f1b192eabffa64e9102628aa8d2900b58c61c5b6a186708",
+      "afterHash": "6affa215a3c39bbaef01d8b222c15221eed95ef7e001337e564f9c7e99c27e03",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6201,8 +6201,8 @@
       "quotes": [
         "или друга платежна"
       ],
-      "beforeHash": "1f31c544b6f7c9f2c6c6a85a18b85b690f8450a257b61bbfa324d878183c6c58",
-      "afterHash": "11a713b76558f32fc6598b04a7d53f4823944aa66540d0953ef1fa729eccc685",
+      "beforeHash": "6affa215a3c39bbaef01d8b222c15221eed95ef7e001337e564f9c7e99c27e03",
+      "afterHash": "f170b14dad3a4534ff7b6645a2a4d4586edaf53003c242a2473e97cf7d40716f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6248,8 +6248,8 @@
       "newText": "",
       "description": "Изменя чл. 157а, ал. 7, т. 3",
       "quotes": [],
-      "beforeHash": "11a713b76558f32fc6598b04a7d53f4823944aa66540d0953ef1fa729eccc685",
-      "afterHash": "ad9eb76fa441173a3e5fd40d8965d44b94014721115fe7faad0e1a2a64e6f7de",
+      "beforeHash": "f170b14dad3a4534ff7b6645a2a4d4586edaf53003c242a2473e97cf7d40716f",
+      "afterHash": "48400cdfe082998918f784b3363d86807595da16add2c67426130e8bd7e6d317",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6300,8 +6300,8 @@
         "167"
       ],
       "quotes": [],
-      "beforeHash": "ad9eb76fa441173a3e5fd40d8965d44b94014721115fe7faad0e1a2a64e6f7de",
-      "afterHash": "0416a10e82bc9b2f18c9a54b525b4491fe59afba2845b31aeac056644d66225d",
+      "beforeHash": "48400cdfe082998918f784b3363d86807595da16add2c67426130e8bd7e6d317",
+      "afterHash": "a5e5b5b790bb3cd745547331e7b3074c35a5e7d2d40c395d7e46f62deaa07d01",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6329,8 +6329,8 @@
       "quotes": [
         "25 000 евро"
       ],
-      "beforeHash": "0416a10e82bc9b2f18c9a54b525b4491fe59afba2845b31aeac056644d66225d",
-      "afterHash": "79a603b93b6bdcac7b567ba46e9d4d50d88c1b40d3dfc2da119f9940c849137d",
+      "beforeHash": "a5e5b5b790bb3cd745547331e7b3074c35a5e7d2d40c395d7e46f62deaa07d01",
+      "afterHash": "8394c349320182e006737cfd0d23503a177967dd1074c11bda031ec66a4c40da",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6370,8 +6370,8 @@
       "quotes": [
         "2. доставки по глава трета и други доставки, за които се прилага нулева ставка или освобождаване с право на приспадане на данъчен кредит;"
       ],
-      "beforeHash": "79a603b93b6bdcac7b567ba46e9d4d50d88c1b40d3dfc2da119f9940c849137d",
-      "afterHash": "54516f06987c1791ab4e80ee7a8e5cf9ce1c131ae8c08584ea751c158ed7f890",
+      "beforeHash": "8394c349320182e006737cfd0d23503a177967dd1074c11bda031ec66a4c40da",
+      "afterHash": "265c76cff36569cb78d3d1ab13a799ccd1e33b6dceeb64f096bef929b39cedcd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6416,8 +6416,8 @@
       "quotes": [
         "и други свързани с недвижими имоти доставки, освободени по чл. 45"
       ],
-      "beforeHash": "54516f06987c1791ab4e80ee7a8e5cf9ce1c131ae8c08584ea751c158ed7f890",
-      "afterHash": "f49db5891e567b47b3a8e6f930207abe0d64e1f0b39563828c8087197f26c73a",
+      "beforeHash": "265c76cff36569cb78d3d1ab13a799ccd1e33b6dceeb64f096bef929b39cedcd",
+      "afterHash": "ec5eab2f57268a10fe298e8df4693dfc76d084475b9c8c0bb2eb6bf6537fd902",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6456,8 +6456,8 @@
       "newText": "",
       "description": "Отменя чл. 168в, ал. 6",
       "quotes": [],
-      "beforeHash": "f49db5891e567b47b3a8e6f930207abe0d64e1f0b39563828c8087197f26c73a",
-      "afterHash": "a239161403bf0a8477941bd2cd33886a603be76c13ea64b03cfd3e8e5dc6aa8e",
+      "beforeHash": "ec5eab2f57268a10fe298e8df4693dfc76d084475b9c8c0bb2eb6bf6537fd902",
+      "afterHash": "b0324a2346800b99e4bec9e4efd2da9a1a002cb7b2d4ce0ec8b702b9ff947f0e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6501,8 +6501,8 @@
       "newText": "",
       "description": "Отменя чл. 168в, ал. 7",
       "quotes": [],
-      "beforeHash": "a239161403bf0a8477941bd2cd33886a603be76c13ea64b03cfd3e8e5dc6aa8e",
-      "afterHash": "2d7f76a8369f618aeba4058aab758792d2865971ca0082941504615e2a6ad451",
+      "beforeHash": "b0324a2346800b99e4bec9e4efd2da9a1a002cb7b2d4ce0ec8b702b9ff947f0e",
+      "afterHash": "283b48d3897e53a0a09a1c9d40b9b8a7556d9105c223cd6aaa15237cbff6935d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6549,8 +6549,8 @@
       "quotes": [
         "3. доставки по глава трета и други доставки, за които се прилага нулева ставка или освобождаване с право на приспадане на данъчен кредит."
       ],
-      "beforeHash": "2d7f76a8369f618aeba4058aab758792d2865971ca0082941504615e2a6ad451",
-      "afterHash": "a9af454dd4f678ea97aa7ba613adc19d8ce87a1ad00f7827c60e2b4564fa5845",
+      "beforeHash": "283b48d3897e53a0a09a1c9d40b9b8a7556d9105c223cd6aaa15237cbff6935d",
+      "afterHash": "a96ab8c2a69b752f7829df86a1c4f48b0cb8dc57a5373046414b31deefa8018d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6593,8 +6593,8 @@
       "quotes": [
         "съгласно чл. 96, ал. 7"
       ],
-      "beforeHash": "a9af454dd4f678ea97aa7ba613adc19d8ce87a1ad00f7827c60e2b4564fa5845",
-      "afterHash": "769a62a127d1622c14e11fefefaddd051eff0f7c56713e1a24bade598d4ee06e",
+      "beforeHash": "a96ab8c2a69b752f7829df86a1c4f48b0cb8dc57a5373046414b31deefa8018d",
+      "afterHash": "caa7802e2da1b81db37dfb10d9321fa2d7a5c89683092de6313c95a97c69c8a9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6640,8 +6640,8 @@
       "quotes": [
         "Когато в срока по ал. 8 е получен отказ от компетентен орган на държава членка, посочена в предварителното заявление, отказът се връчва на лицето."
       ],
-      "beforeHash": "769a62a127d1622c14e11fefefaddd051eff0f7c56713e1a24bade598d4ee06e",
-      "afterHash": "6dae9ded248a3e08348c809fb1c9e33eb950f29f456f69f09dc7b015b2dc1cea",
+      "beforeHash": "caa7802e2da1b81db37dfb10d9321fa2d7a5c89683092de6313c95a97c69c8a9",
+      "afterHash": "301b437b4b006258300a4f288f551b83f006fb3976a33d787356f62f91b25b6d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6689,8 +6689,8 @@
       "quotes": [
         "последният ден на тримесечието"
       ],
-      "beforeHash": "6dae9ded248a3e08348c809fb1c9e33eb950f29f456f69f09dc7b015b2dc1cea",
-      "afterHash": "57d3d56ecc0958b56ceb515ffa7e3c645b7d65dfcc77d6fffe7957594d0fbe6c",
+      "beforeHash": "301b437b4b006258300a4f288f551b83f006fb3976a33d787356f62f91b25b6d",
+      "afterHash": "bc50bf502bf7372dbfe1fe954acc775ca90d2fa0431328b1c9ee69c36fb7a97c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6740,8 +6740,8 @@
       "quotes": [
         "последният ден на първия"
       ],
-      "beforeHash": "57d3d56ecc0958b56ceb515ffa7e3c645b7d65dfcc77d6fffe7957594d0fbe6c",
-      "afterHash": "2f119cdbaab8017f4076842fbb1d28db4664c77d9f53f9e38c5d96737528f106",
+      "beforeHash": "bc50bf502bf7372dbfe1fe954acc775ca90d2fa0431328b1c9ee69c36fb7a97c",
+      "afterHash": "87a2bfb3d1f013d87ac53b6058e37683c25b4a238d9883f5e9648d996cce9c2b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6790,8 +6790,8 @@
       "quotes": [
         "от следващата"
       ],
-      "beforeHash": "2f119cdbaab8017f4076842fbb1d28db4664c77d9f53f9e38c5d96737528f106",
-      "afterHash": "626c071ae464e91102b4b8b29c60dfdf2f9207e81bb9e99803a3888221d9eb19",
+      "beforeHash": "87a2bfb3d1f013d87ac53b6058e37683c25b4a238d9883f5e9648d996cce9c2b",
+      "afterHash": "599a099a919d8d26fcf9c39e85b581487b8a6f65f95e42f505353eb4b2fcd3f2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6840,8 +6840,8 @@
       "quotes": [
         "При прекратяване на прилагането на режима в страната органът по приходите издава акт, който подлежи на обжалване по реда на дял трети от Данъчно-осигурителния процесуален кодекс;"
       ],
-      "beforeHash": "626c071ae464e91102b4b8b29c60dfdf2f9207e81bb9e99803a3888221d9eb19",
-      "afterHash": "20ab9bf6f4b8273d1c5cfb12b3365acdf574a03d90f0a246a075eefb91adb25a",
+      "beforeHash": "599a099a919d8d26fcf9c39e85b581487b8a6f65f95e42f505353eb4b2fcd3f2",
+      "afterHash": "26ffd00e559ef33ce202568bbb8b2ab22010845daf6574855c4914a993937b3d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6889,8 +6889,8 @@
       "quotes": [
         "При прекратяване на прилагането на режима в друга държава членка полученото уведомление за прекратяване се връчва на лицето."
       ],
-      "beforeHash": "20ab9bf6f4b8273d1c5cfb12b3365acdf574a03d90f0a246a075eefb91adb25a",
-      "afterHash": "7f41001e3e40bfd90145bc5fcf5633b71ed40dcfb31ca27987e37c2b60b02188",
+      "beforeHash": "26ffd00e559ef33ce202568bbb8b2ab22010845daf6574855c4914a993937b3d",
+      "afterHash": "eb5671598f8175c8b6a0c89af5597e746bac7f49691742eadbaf62e2922c881b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6935,8 +6935,8 @@
       "quotes": [
         "последният ден на тримесечието"
       ],
-      "beforeHash": "7f41001e3e40bfd90145bc5fcf5633b71ed40dcfb31ca27987e37c2b60b02188",
-      "afterHash": "d87450b1736d3d71f1e70b397546ec904e3afdabcc62d1a342d60d28938d506b",
+      "beforeHash": "eb5671598f8175c8b6a0c89af5597e746bac7f49691742eadbaf62e2922c881b",
+      "afterHash": "83a0021d15eadf9fb88ed5a66c78fba6bef4d17953f49499daae5951f6d7dde4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6986,8 +6986,8 @@
       "quotes": [
         "последният ден на първия"
       ],
-      "beforeHash": "d87450b1736d3d71f1e70b397546ec904e3afdabcc62d1a342d60d28938d506b",
-      "afterHash": "b24345b644c912ca8316d0a9f0691431c29442bd7615fe9479716b77feb1066c",
+      "beforeHash": "83a0021d15eadf9fb88ed5a66c78fba6bef4d17953f49499daae5951f6d7dde4",
+      "afterHash": "95137805d3061737eac0c16c5842894244f39e35f7c1ba24adcc71817a9c38f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7036,8 +7036,8 @@
       "quotes": [
         "На датата"
       ],
-      "beforeHash": "b24345b644c912ca8316d0a9f0691431c29442bd7615fe9479716b77feb1066c",
-      "afterHash": "d515b978b40e924d8501da3bfd657ed8d488d7df90008357d212c41a8a0c51a9",
+      "beforeHash": "95137805d3061737eac0c16c5842894244f39e35f7c1ba24adcc71817a9c38f4",
+      "afterHash": "46e16fb0e15b28e463b5ae40e8a1d9775787f0e5b26dd011e03818c33db92b3a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7080,8 +7080,8 @@
       "quotes": [
         "от следващата"
       ],
-      "beforeHash": "d515b978b40e924d8501da3bfd657ed8d488d7df90008357d212c41a8a0c51a9",
-      "afterHash": "6ad41cc69b0ab495b173a7602ed0407f8af36b4c71ab78da5fd063c8e65d35b2",
+      "beforeHash": "46e16fb0e15b28e463b5ae40e8a1d9775787f0e5b26dd011e03818c33db92b3a",
+      "afterHash": "be80a0b7e97829944fbf87dd4acad884389409d7c346716c252a0d4d509ab72c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7126,8 +7126,8 @@
       "quotes": [
         "Когато датата на първоначалното предварително заявление и датата, на която лицето е регистрирано в страната по чл. 168ж, са в различни календарни тримесечия, в срока по ал. 2 се подават отделни отчети за реализираните обороти по календарни тримесечия, обхващащи периода от датата, на която е подадено първоначалното предварително заявление за регистрация, до края на календарното тримесечие, през което лицето е регистрирано в страната по чл. 168ж."
       ],
-      "beforeHash": "6ad41cc69b0ab495b173a7602ed0407f8af36b4c71ab78da5fd063c8e65d35b2",
-      "afterHash": "0356da4f84b3897be1b4093e3d7462b2cb6d59592ef1cf541fb68ab39956c342",
+      "beforeHash": "be80a0b7e97829944fbf87dd4acad884389409d7c346716c252a0d4d509ab72c",
+      "afterHash": "31211b9f4a9123103bdb520d85f740327d2fcd7f5133301d1601222fae3a74a9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7173,8 +7173,8 @@
       "quotes": [
         "чл. 96, 97а, 97г, 99"
       ],
-      "beforeHash": "0356da4f84b3897be1b4093e3d7462b2cb6d59592ef1cf541fb68ab39956c342",
-      "afterHash": "e4c3fa4b8bace60fc2304e280ca83be314701edd97c4411785a521aa3ac255fd",
+      "beforeHash": "31211b9f4a9123103bdb520d85f740327d2fcd7f5133301d1601222fae3a74a9",
+      "afterHash": "12719bde65fd16c15fff1507b9dfab954e6629eb87e55e2ea564bf47913cf18d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7218,8 +7218,8 @@
       "quotes": [
         "200 евро"
       ],
-      "beforeHash": "e4c3fa4b8bace60fc2304e280ca83be314701edd97c4411785a521aa3ac255fd",
-      "afterHash": "ea67d6ef3737f4f1bf789f3e033fbd8a1bada87cc822937064fbe36648b28d80",
+      "beforeHash": "12719bde65fd16c15fff1507b9dfab954e6629eb87e55e2ea564bf47913cf18d",
+      "afterHash": "5e1b81c65dd74419336436c888be1ecf85c851439c322dc5bab05a221d3106c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7263,8 +7263,8 @@
       "quotes": [
         "(16) За доставки, които са освободени от данък върху добавената стойност по силата на чл. 20 от Регламент (ЕС) 2025/1106 на Съвета от 27 май 2025 година за създаване на Инструмента „Мерки за сигурността на Европа чрез укрепване на европейската отбранителна промишленост“ (Инструмент SAFE) (ОВ, L 2025/1106 от 28 май 2025 г.), се прилага нулева ставка на данъка по ред, определен в правилника за прилагане на закона."
       ],
-      "beforeHash": "ea67d6ef3737f4f1bf789f3e033fbd8a1bada87cc822937064fbe36648b28d80",
-      "afterHash": "3d70f3fff0093b862f75380040d72c1da1f4e4af1aa32282fed33b2f30804d5f",
+      "beforeHash": "5e1b81c65dd74419336436c888be1ecf85c851439c322dc5bab05a221d3106c4",
+      "afterHash": "3c650e22ee0b543f05dfaa9604507af4222ed61c70096238df8789a32e82c208",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7293,8 +7293,8 @@
       "quotes": [
         "Начисленият данък по доставки се възстановява, когато за доставките не е приложена нулевата ставка на данъка по чл. 173, ал. 6 и получатели са:"
       ],
-      "beforeHash": "3d70f3fff0093b862f75380040d72c1da1f4e4af1aa32282fed33b2f30804d5f",
-      "afterHash": "87f55c8759311c7a509221d3fbe860c33a24114d0125f19868ef571b0a4fe153",
+      "beforeHash": "3c650e22ee0b543f05dfaa9604507af4222ed61c70096238df8789a32e82c208",
+      "afterHash": "e2cd786af7f05ac0173c4baaebfdde43776423e710f1e7c7c2bd62bb090d3955",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7332,8 +7332,8 @@
       "quotes": [
         "международни"
       ],
-      "beforeHash": "87f55c8759311c7a509221d3fbe860c33a24114d0125f19868ef571b0a4fe153",
-      "afterHash": "7686a4ffddd39acd6e8250dae37abc293ad8412a3a5b1fa057420455836d9f56",
+      "beforeHash": "e2cd786af7f05ac0173c4baaebfdde43776423e710f1e7c7c2bd62bb090d3955",
+      "afterHash": "1560087f5c50312f3938fea2b2e97eb5c5fd05e7a787bdc599b0cebb24d1fde2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7371,8 +7371,8 @@
       "quotes": [
         "12 500 евро"
       ],
-      "beforeHash": "7686a4ffddd39acd6e8250dae37abc293ad8412a3a5b1fa057420455836d9f56",
-      "afterHash": "ff44713484afcc67fe0e39035e4cfdb81ed731ff092a379721c1f9eac2f18ade",
+      "beforeHash": "1560087f5c50312f3938fea2b2e97eb5c5fd05e7a787bdc599b0cebb24d1fde2",
+      "afterHash": "64f3e6c72ba99656053df016d3c839965f5c5bbeedc8d8c5ab77ca76e32ee8ec",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7412,8 +7412,8 @@
       "quotes": [
         "в размер от 250 до 2500 евро"
       ],
-      "beforeHash": "ff44713484afcc67fe0e39035e4cfdb81ed731ff092a379721c1f9eac2f18ade",
-      "afterHash": "2ed2ef0e8ff21d4fda07cb67993b295186eeedc6468ce1ec189d9fb75285035d",
+      "beforeHash": "64f3e6c72ba99656053df016d3c839965f5c5bbeedc8d8c5ab77ca76e32ee8ec",
+      "afterHash": "9cb0a880ff552fac3c7d186095bf3b228676c132d80bdb5073727b1bf76207a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7447,8 +7447,8 @@
       "quotes": [
         "в размер от 500 до 5000 евро"
       ],
-      "beforeHash": "2ed2ef0e8ff21d4fda07cb67993b295186eeedc6468ce1ec189d9fb75285035d",
-      "afterHash": "85c627cab71d6c19c43896229c994ae98c7d8ce69744ff7fec4c275a36989e70",
+      "beforeHash": "9cb0a880ff552fac3c7d186095bf3b228676c132d80bdb5073727b1bf76207a1",
+      "afterHash": "2f8cc94e9cc9cd5c89a56ca4681bbcb3435acf561578ff3612eb4ceb7dfeafd6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7480,8 +7480,8 @@
       "description": "Изменя чл. 178, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "85c627cab71d6c19c43896229c994ae98c7d8ce69744ff7fec4c275a36989e70",
-      "afterHash": "8956a42bff1fd986f11536587562f1eb0604e118194cbf5a3e6bdf5598141266",
+      "beforeHash": "2f8cc94e9cc9cd5c89a56ca4681bbcb3435acf561578ff3612eb4ceb7dfeafd6",
+      "afterHash": "31b12bf8adcf5611544ef30ba9a58c1a41cc278c04f577d228306d65319bd5ce",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7517,8 +7517,8 @@
       "quotes": [
         "в размер от 250 до 5000 евро"
       ],
-      "beforeHash": "8956a42bff1fd986f11536587562f1eb0604e118194cbf5a3e6bdf5598141266",
-      "afterHash": "63545f83abbe7db792022de3f0b2f8c58dbc5c99e9281159f7e9c23fcb689935",
+      "beforeHash": "31b12bf8adcf5611544ef30ba9a58c1a41cc278c04f577d228306d65319bd5ce",
+      "afterHash": "56b72db74812ddb31fffa2144ac1a1a93630be667d4ae15bfc36ce618acc3bf3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7554,8 +7554,8 @@
       "quotes": [
         "в размер от 500 до 10 000 евро"
       ],
-      "beforeHash": "63545f83abbe7db792022de3f0b2f8c58dbc5c99e9281159f7e9c23fcb689935",
-      "afterHash": "f20869f8d1f9bd46b84da9f2ef5320ef9f399a5dab31c1f1a51313166b447105",
+      "beforeHash": "56b72db74812ddb31fffa2144ac1a1a93630be667d4ae15bfc36ce618acc3bf3",
+      "afterHash": "2a000580b35456c4d8118051addf931936a0a932231c4ccfd230d8e753a0cb5d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7589,8 +7589,8 @@
       "description": "Изменя чл. 179, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "f20869f8d1f9bd46b84da9f2ef5320ef9f399a5dab31c1f1a51313166b447105",
-      "afterHash": "4bf221b99b5d1287634b0f388810b22c87637f04a5bec47a900d1ff886128126",
+      "beforeHash": "2a000580b35456c4d8118051addf931936a0a932231c4ccfd230d8e753a0cb5d",
+      "afterHash": "8994c4e75b17a20fb655a6783646058e0809a7bcd086d8477779f419cfc1fa16",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7627,8 +7627,8 @@
       "quotes": [
         "(1) Регистрирано лице, което, като е длъжно, не начисли данък в предвидените в този закон срокове, се наказва с глоба в размер на неначисления данък, но не по-малко от 250 евро - за физическите лица, които не са търговци, или имуществена санкция в размер на неначисления данък, но не по-малко от 500 евро - за юридическите лица и едноличните търговци. При повторно нарушение размерът на глобата е в двоен размер на неначисления данък, но не по-малко от 500 евро, или имуществената санкция е в двоен размер на неначисления данък, но не по-малко от 1000 евро."
       ],
-      "beforeHash": "4bf221b99b5d1287634b0f388810b22c87637f04a5bec47a900d1ff886128126",
-      "afterHash": "fc5457130e9b0fbbc925c78162fd5a060da5a685d089c774693323c33a230b1e",
+      "beforeHash": "8994c4e75b17a20fb655a6783646058e0809a7bcd086d8477779f419cfc1fa16",
+      "afterHash": "7e177567c374cba52a7ac22503319e3c063da6ffbe3da1b0e5fcc2c1b2f41d79",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7667,8 +7667,8 @@
       "quotes": [
         "е в размер 5 на сто от данъка, но не по-малко от 100 евро, а при повторно нарушение – не по-малко от 200 евро"
       ],
-      "beforeHash": "fc5457130e9b0fbbc925c78162fd5a060da5a685d089c774693323c33a230b1e",
-      "afterHash": "c99e20d7dd732b80bd4dfbcdb7881a04c51d8eee122c98c12a5fa9a8ea4014d9",
+      "beforeHash": "7e177567c374cba52a7ac22503319e3c063da6ffbe3da1b0e5fcc2c1b2f41d79",
+      "afterHash": "645ba8741cd81de2f67071767225586c4940881f7170de2f42df5885bf7d0240",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7704,8 +7704,8 @@
       "quotes": [
         "200 евро"
       ],
-      "beforeHash": "c99e20d7dd732b80bd4dfbcdb7881a04c51d8eee122c98c12a5fa9a8ea4014d9",
-      "afterHash": "8bd678f900f672c15956364577f4ad1fc9283f99285ee45cc5c7588d22556bd1",
+      "beforeHash": "645ba8741cd81de2f67071767225586c4940881f7170de2f42df5885bf7d0240",
+      "afterHash": "49609ad5bab4d8aabb8c540f8be1869f393fe2a8f6bb16db4314bb87b95be210",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7743,8 +7743,8 @@
       "quotes": [
         "400 евро"
       ],
-      "beforeHash": "8bd678f900f672c15956364577f4ad1fc9283f99285ee45cc5c7588d22556bd1",
-      "afterHash": "a4d5ef535b973bc9925cf6842b2b3284a3accc8cd12e3e60c0ce097cefcec919",
+      "beforeHash": "49609ad5bab4d8aabb8c540f8be1869f393fe2a8f6bb16db4314bb87b95be210",
+      "afterHash": "afaedb403aeb41457ce06f192f1123a39ee1f050c7c752d1b3391c60f286e087",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7783,8 +7783,8 @@
       "quotes": [
         "е в размер 10 на сто от данъка, но не по-малко от 200 евро, а при повторно нарушение – не по-малко от 400 евро"
       ],
-      "beforeHash": "a4d5ef535b973bc9925cf6842b2b3284a3accc8cd12e3e60c0ce097cefcec919",
-      "afterHash": "218b566c640abe7e4e160d3c3e238ee2b2b728d1af981b3aabf0bfc395aabaf2",
+      "beforeHash": "afaedb403aeb41457ce06f192f1123a39ee1f050c7c752d1b3391c60f286e087",
+      "afterHash": "06aa6f4616504088711de9da5834ac39cb14a983526713e05c4c38672948d7ce",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7819,8 +7819,8 @@
       "quotes": [
         "400 евро"
       ],
-      "beforeHash": "218b566c640abe7e4e160d3c3e238ee2b2b728d1af981b3aabf0bfc395aabaf2",
-      "afterHash": "32ea2761d33bc77e215b5183a6510876bec8fd967ad2258a45f92c7d091dc338",
+      "beforeHash": "06aa6f4616504088711de9da5834ac39cb14a983526713e05c4c38672948d7ce",
+      "afterHash": "279965378045d538f44b77242fa0d9842c73ff8b89a18406d3ef9c4ce64cf185",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7857,8 +7857,8 @@
       "quotes": [
         "800 евро"
       ],
-      "beforeHash": "32ea2761d33bc77e215b5183a6510876bec8fd967ad2258a45f92c7d091dc338",
-      "afterHash": "00d52c6574d986fdad5b2e7d1e284f9ee58861c21d7bb3678370fa3aca6fbdfb",
+      "beforeHash": "279965378045d538f44b77242fa0d9842c73ff8b89a18406d3ef9c4ce64cf185",
+      "afterHash": "5d98fe4c3429bd63374c64428656232c6a4ef993c59c1de3e7125b94c00eddd2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7896,8 +7896,8 @@
       "quotes": [
         "в размер 5 на сто от неначисления данък, но не по-малко от 25 евро"
       ],
-      "beforeHash": "00d52c6574d986fdad5b2e7d1e284f9ee58861c21d7bb3678370fa3aca6fbdfb",
-      "afterHash": "642cbf19fc431ddb226f854ea2a3d862dee71667d29d1020670b0c84aee7bb7f",
+      "beforeHash": "5d98fe4c3429bd63374c64428656232c6a4ef993c59c1de3e7125b94c00eddd2",
+      "afterHash": "2ce91ae9413d934839cd3ee429f9a78034664304062f8c5835638e2e78122f75",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7936,8 +7936,8 @@
       "quotes": [
         "50 евро"
       ],
-      "beforeHash": "642cbf19fc431ddb226f854ea2a3d862dee71667d29d1020670b0c84aee7bb7f",
-      "afterHash": "10e6c4cdd981c93395419f2e207556df6e85ed056dcebf7f437d24bc35f390b2",
+      "beforeHash": "2ce91ae9413d934839cd3ee429f9a78034664304062f8c5835638e2e78122f75",
+      "afterHash": "417b31ee63440bdbdc612593670da277cce7dc06e236e911dbad7790cab7c502",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7979,8 +7979,8 @@
       "quotes": [
         "е в размер до 2 на сто от данъка, но не по-малко от 15 евро"
       ],
-      "beforeHash": "10e6c4cdd981c93395419f2e207556df6e85ed056dcebf7f437d24bc35f390b2",
-      "afterHash": "89b32eca7621c14091b470462ea0ea7a2454b69e2a96f571c73a09b12235b396",
+      "beforeHash": "417b31ee63440bdbdc612593670da277cce7dc06e236e911dbad7790cab7c502",
+      "afterHash": "421d4fc500cdd4e14a4d7a92d962bb0a9982725e6af5e4a9a3d90ac92d3166d4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8020,8 +8020,8 @@
       "quotes": [
         "25 евро"
       ],
-      "beforeHash": "89b32eca7621c14091b470462ea0ea7a2454b69e2a96f571c73a09b12235b396",
-      "afterHash": "a98fcb528822fc2ebce10c35f3f5cc0fb4fecd7ce2976d7d659088d00b36f186",
+      "beforeHash": "421d4fc500cdd4e14a4d7a92d962bb0a9982725e6af5e4a9a3d90ac92d3166d4",
+      "afterHash": "0b245fc8758078f1cd0f45ab9e649d3c1d3e68a41413bedc307dc4bfeec85a9b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8061,8 +8061,8 @@
       "newText": "",
       "description": "Отменя чл. 180а, ал. 4",
       "quotes": [],
-      "beforeHash": "a98fcb528822fc2ebce10c35f3f5cc0fb4fecd7ce2976d7d659088d00b36f186",
-      "afterHash": "5c296e9a20adad5c1d0bbe361a23359e2f616909905b740ba9f3e6dd341a0bc7",
+      "beforeHash": "0b245fc8758078f1cd0f45ab9e649d3c1d3e68a41413bedc307dc4bfeec85a9b",
+      "afterHash": "c424fe429355fc5725eec9f48b2e050bcf21a8eb47c2af1d377bd0f0ccc4eb94",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8100,8 +8100,8 @@
       "quotes": [
         "(5) При повторно нарушение по ал. 1 и 2 размерът на глобата е 20 на сто от неначисления данък, но не по-малко от 250 евро, или имуществената санкция е 20 на сто от неначисления данък, но не по-малко от 500 евро, а в случаите по ал. 4 – глобата е в размер от 100 до 300 евро, съответно имуществената санкция е в размер от 200 до 600 евро."
       ],
-      "beforeHash": "5c296e9a20adad5c1d0bbe361a23359e2f616909905b740ba9f3e6dd341a0bc7",
-      "afterHash": "046296e9255e1840e34628815ed27d04f79818a1f7bef52c204f85995cefae0d",
+      "beforeHash": "c424fe429355fc5725eec9f48b2e050bcf21a8eb47c2af1d377bd0f0ccc4eb94",
+      "afterHash": "ccafbc314508e996fc47df7196c8ec26bb7aeb8c3d337ef58400d906c6ce0ffa",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8142,8 +8142,8 @@
       "quotes": [
         "в размер 25 на сто от неначисления данък или данъка в по-малък размер, но не по-малко от 150 евро"
       ],
-      "beforeHash": "046296e9255e1840e34628815ed27d04f79818a1f7bef52c204f85995cefae0d",
-      "afterHash": "e83e82b8c6c7df9ad6423fd8a5069c5e9e61d1613e8befa35bade0e5593522a1",
+      "beforeHash": "ccafbc314508e996fc47df7196c8ec26bb7aeb8c3d337ef58400d906c6ce0ffa",
+      "afterHash": "e7039a22756ce585b248dc59207c901c3168102757c0ab837b9ca6fd9c260cca",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8176,8 +8176,8 @@
       "quotes": [
         "250 евро"
       ],
-      "beforeHash": "e83e82b8c6c7df9ad6423fd8a5069c5e9e61d1613e8befa35bade0e5593522a1",
-      "afterHash": "ceec8f432338544650a6a84b6c5a70c2c1f69fddf20410af4e0caf7cf2df7918",
+      "beforeHash": "e7039a22756ce585b248dc59207c901c3168102757c0ab837b9ca6fd9c260cca",
+      "afterHash": "aeee10ce38ac6847d59df60a05e76b312774a777a42b29489c0983a51b7d4c0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8213,8 +8213,8 @@
       "quotes": [
         "е двукратният размер на неначисления данък, но не по-малко от 2500 евро"
       ],
-      "beforeHash": "ceec8f432338544650a6a84b6c5a70c2c1f69fddf20410af4e0caf7cf2df7918",
-      "afterHash": "5b4e9e840aca4bb84fcb3a8ed0e46ece45258750daa40fdf45138cd1a43e9155",
+      "beforeHash": "aeee10ce38ac6847d59df60a05e76b312774a777a42b29489c0983a51b7d4c0d",
+      "afterHash": "5d4da66fae9b559e1686ca7b33807f34913c0d000027f8ac82f09488fd6fd597",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8247,8 +8247,8 @@
       "quotes": [
         "5000 евро"
       ],
-      "beforeHash": "5b4e9e840aca4bb84fcb3a8ed0e46ece45258750daa40fdf45138cd1a43e9155",
-      "afterHash": "4219cc818cbff7f7b5935c38c089d34201067b5b8b014b2c8b36cf051389aa28",
+      "beforeHash": "5d4da66fae9b559e1686ca7b33807f34913c0d000027f8ac82f09488fd6fd597",
+      "afterHash": "649ef043cd28fe04ea6c9a48cb37dab4dbe5d1a58885513018085a29f308f1a5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8284,8 +8284,8 @@
       "quotes": [
         "в размер от 250 евро до 5000 евро"
       ],
-      "beforeHash": "4219cc818cbff7f7b5935c38c089d34201067b5b8b014b2c8b36cf051389aa28",
-      "afterHash": "7e0d02d1d22c44d8eb278e2554f02eec800db7437cf80759b46a12738ebd3f48",
+      "beforeHash": "649ef043cd28fe04ea6c9a48cb37dab4dbe5d1a58885513018085a29f308f1a5",
+      "afterHash": "0f9954a2e6e21c14516a7040a05a497ea5f5f0a2079570352526f922e43c96e4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8318,8 +8318,8 @@
       "quotes": [
         "500 до 10 000 евро"
       ],
-      "beforeHash": "7e0d02d1d22c44d8eb278e2554f02eec800db7437cf80759b46a12738ebd3f48",
-      "afterHash": "de1719580aa3f837eb85332a13f1bbf84cbd34863fe7c62e2d79dcf94959e360",
+      "beforeHash": "0f9954a2e6e21c14516a7040a05a497ea5f5f0a2079570352526f922e43c96e4",
+      "afterHash": "67aee34d5f881b00e1b28338a092c08e21e2447bfbc1122c5a97a925cbaa5c9f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8354,8 +8354,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е в размер от 500 до 10 000 евро или имуществената санкция е в размер от 1000 до 20 000 евро."
       ],
-      "beforeHash": "de1719580aa3f837eb85332a13f1bbf84cbd34863fe7c62e2d79dcf94959e360",
-      "afterHash": "50ca4f2063309a6163f8655ff9dbd0520cff478708322efe17f0c90d00dd1659",
+      "beforeHash": "67aee34d5f881b00e1b28338a092c08e21e2447bfbc1122c5a97a925cbaa5c9f",
+      "afterHash": "3a6c4d03223ddbe239f1dd123e86d5aadc3554cb5335807850d99e067614651b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8391,8 +8391,8 @@
       "quotes": [
         "в размер от 250 до 5000 евро"
       ],
-      "beforeHash": "50ca4f2063309a6163f8655ff9dbd0520cff478708322efe17f0c90d00dd1659",
-      "afterHash": "8356f2f2e609fc23190264c990563616b39719b960b65cca06d249d540f3cd1f",
+      "beforeHash": "3a6c4d03223ddbe239f1dd123e86d5aadc3554cb5335807850d99e067614651b",
+      "afterHash": "abf69d81b26fa97b6f7abb3e4d03345cbcc3ec037c2e1cf3d7dcebbdfc5c2bc6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8428,8 +8428,8 @@
       "quotes": [
         "в размер от 500 до 10 000 евро"
       ],
-      "beforeHash": "8356f2f2e609fc23190264c990563616b39719b960b65cca06d249d540f3cd1f",
-      "afterHash": "7fdbaf3006ec55e9fe326cdf857023a3a6a6bba5749e0f76ad9182240c5629e0",
+      "beforeHash": "abf69d81b26fa97b6f7abb3e4d03345cbcc3ec037c2e1cf3d7dcebbdfc5c2bc6",
+      "afterHash": "3db41e481c6f512510b0a3478aae47faf1beb5d3b2afbb406a0f9bf24b40a8ae",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8463,8 +8463,8 @@
       "description": "Изменя чл. 181а, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "7fdbaf3006ec55e9fe326cdf857023a3a6a6bba5749e0f76ad9182240c5629e0",
-      "afterHash": "bc2f7cfaaa1b595eba08c94a18264c0511f194e00eddb401082199c0cff5d683",
+      "beforeHash": "3db41e481c6f512510b0a3478aae47faf1beb5d3b2afbb406a0f9bf24b40a8ae",
+      "afterHash": "9a2e0574935f4de9be5d7d387c23c706ff0d83bf10cbc7116076060c3445fe42",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8501,8 +8501,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е в размер от 500 до 10 000 евро или имуществената санкция е в размер от 1000 до 20 000 евро."
       ],
-      "beforeHash": "bc2f7cfaaa1b595eba08c94a18264c0511f194e00eddb401082199c0cff5d683",
-      "afterHash": "07f92b9a7f6a4f3fbde0c0fdd5e992d93f620323e6f4b83022f79fbe39ef7f50",
+      "beforeHash": "9a2e0574935f4de9be5d7d387c23c706ff0d83bf10cbc7116076060c3445fe42",
+      "afterHash": "a650804d306d36847b64c21a957e065c79f8104836beb5c25023baff1da8ade1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8540,8 +8540,8 @@
       "quotes": [
         "в размер от 375 до 2500 евро"
       ],
-      "beforeHash": "07f92b9a7f6a4f3fbde0c0fdd5e992d93f620323e6f4b83022f79fbe39ef7f50",
-      "afterHash": "909edb8f51db76c0e0a5e18bcabbd068eac70e569f7bcbbb6f4b35a09042f833",
+      "beforeHash": "a650804d306d36847b64c21a957e065c79f8104836beb5c25023baff1da8ade1",
+      "afterHash": "ad8f975af2067152f6a6d71dc3fbe338d42b9fad51334235ec9ba861bf9c1239",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8577,8 +8577,8 @@
       "quotes": [
         "в размер от 750 до 3750 евро"
       ],
-      "beforeHash": "909edb8f51db76c0e0a5e18bcabbd068eac70e569f7bcbbb6f4b35a09042f833",
-      "afterHash": "8fbb9d514481402366b027c2818d067ea789d01c73a30d594855f0665fce6b24",
+      "beforeHash": "ad8f975af2067152f6a6d71dc3fbe338d42b9fad51334235ec9ba861bf9c1239",
+      "afterHash": "9c7570e8223b81839150c834e58076a5b0ebb91f8eb2e9482d2673b845d63ca1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8612,8 +8612,8 @@
       "description": "Изменя чл. 181б, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "8fbb9d514481402366b027c2818d067ea789d01c73a30d594855f0665fce6b24",
-      "afterHash": "b42969f06eaefb731f4254eb3b48140e53129c887aed525d7d6853b18cdf1969",
+      "beforeHash": "9c7570e8223b81839150c834e58076a5b0ebb91f8eb2e9482d2673b845d63ca1",
+      "afterHash": "4efb7bee3d435bbc24169840fdefe75e55a604e35416efa4b49636524326c437",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8650,8 +8650,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е в размер от 750 до 5000 евро или имуществената санкция е в размер от 1500 до 7500 евро."
       ],
-      "beforeHash": "b42969f06eaefb731f4254eb3b48140e53129c887aed525d7d6853b18cdf1969",
-      "afterHash": "27a28172f00674729a92bb8ce64737abd608937fef40f43822c946282df3aa76",
+      "beforeHash": "4efb7bee3d435bbc24169840fdefe75e55a604e35416efa4b49636524326c437",
+      "afterHash": "56ba3d97217797ff5862f80b2819c04609846377923bba2dcc8fb0fd6528bab2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8689,8 +8689,8 @@
       "quotes": [
         "в размер от 75 до 500 евро"
       ],
-      "beforeHash": "27a28172f00674729a92bb8ce64737abd608937fef40f43822c946282df3aa76",
-      "afterHash": "420d50a3f2b25bef293a63cea59a226db799f28c91c5cca23f39012ab5aa0d40",
+      "beforeHash": "56ba3d97217797ff5862f80b2819c04609846377923bba2dcc8fb0fd6528bab2",
+      "afterHash": "dfe376ab68040b8a3fbdbe16f163487818dcc3107f15da0aae04fe2217897ecc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8726,8 +8726,8 @@
       "quotes": [
         "в размер от 150 до 750 евро"
       ],
-      "beforeHash": "420d50a3f2b25bef293a63cea59a226db799f28c91c5cca23f39012ab5aa0d40",
-      "afterHash": "0c874ef70b3e93e0d9d13925406a6a7acc7a22d00926a3e631d5350ec9e96bea",
+      "beforeHash": "dfe376ab68040b8a3fbdbe16f163487818dcc3107f15da0aae04fe2217897ecc",
+      "afterHash": "16328143532e2b8f77a7e5ecb8aea9c1c92472fa4e566e997d34d4cdd7df857e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8761,8 +8761,8 @@
       "description": "Изменя чл. 181в, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "0c874ef70b3e93e0d9d13925406a6a7acc7a22d00926a3e631d5350ec9e96bea",
-      "afterHash": "70b5f788c9b21fde955c4955456c33b7ac7c4c609cf4c12582cce806fc1067ef",
+      "beforeHash": "16328143532e2b8f77a7e5ecb8aea9c1c92472fa4e566e997d34d4cdd7df857e",
+      "afterHash": "3db932569c8e2097390893b7071fd9649188bad0b62b0dd4a038037338076fa5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8799,8 +8799,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е в размер от 150 до 1000 евро или имуществената санкция е в размер от 300 до 1500 евро."
       ],
-      "beforeHash": "70b5f788c9b21fde955c4955456c33b7ac7c4c609cf4c12582cce806fc1067ef",
-      "afterHash": "61752362d3678ffdd52fb8f5b4112f973a4716afc93866fd2388036546a37fa0",
+      "beforeHash": "3db932569c8e2097390893b7071fd9649188bad0b62b0dd4a038037338076fa5",
+      "afterHash": "ad634ce3c936d6a3117762e6c278bdcfa57f90946c23b89b0e611258ce4c14be",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8833,8 +8833,8 @@
       "newText": "",
       "description": "Отменя чл. 181в",
       "quotes": [],
-      "beforeHash": "61752362d3678ffdd52fb8f5b4112f973a4716afc93866fd2388036546a37fa0",
-      "afterHash": "97efc2c9761bfa778016caf1b888c81d0eeb9aac07cb89949c6533c92ba204af",
+      "beforeHash": "ad634ce3c936d6a3117762e6c278bdcfa57f90946c23b89b0e611258ce4c14be",
+      "afterHash": "62688abb46200a2aa52aa4b2fa3bfc723af58ff605706c94c291d58da82bab22",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8870,8 +8870,8 @@
       "quotes": [
         "в размер от 375 до 2500 евро"
       ],
-      "beforeHash": "97efc2c9761bfa778016caf1b888c81d0eeb9aac07cb89949c6533c92ba204af",
-      "afterHash": "d75a4ff10ab0dac486ea79ca146b8c0e2376e780171c077ebf3dbf26de9718bd",
+      "beforeHash": "62688abb46200a2aa52aa4b2fa3bfc723af58ff605706c94c291d58da82bab22",
+      "afterHash": "971f2de1d826abe1eecc42f4dd8b9506a0894402a11edc5d3cec13365f7746a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8907,8 +8907,8 @@
       "quotes": [
         "в размер от 750 до 3750 евро"
       ],
-      "beforeHash": "d75a4ff10ab0dac486ea79ca146b8c0e2376e780171c077ebf3dbf26de9718bd",
-      "afterHash": "c9c9c3177aba61a73b28c91de6dbdc940da88133b60dea3b7b55ec825b37813a",
+      "beforeHash": "971f2de1d826abe1eecc42f4dd8b9506a0894402a11edc5d3cec13365f7746a1",
+      "afterHash": "aa5b1f56dee79e25a098c0020a2392e7276610efe1dcfdc901eb6c5a059be7b3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8942,8 +8942,8 @@
       "description": "Изменя чл. 181г, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "c9c9c3177aba61a73b28c91de6dbdc940da88133b60dea3b7b55ec825b37813a",
-      "afterHash": "081da8b28a846bb8faffdff05d6a08658994631d890c4b9f4ed024e54c449fbb",
+      "beforeHash": "aa5b1f56dee79e25a098c0020a2392e7276610efe1dcfdc901eb6c5a059be7b3",
+      "afterHash": "6117d492d6679188b2c35c720c571a0d62d0fe398b8484e50b918e5afbcfcbab",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8980,8 +8980,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е в размер от 750 до 5000 евро или имуществената санкция е в размер от 1500 до 7500 евро."
       ],
-      "beforeHash": "081da8b28a846bb8faffdff05d6a08658994631d890c4b9f4ed024e54c449fbb",
-      "afterHash": "9a782fa257649eec6d78bc618bfd06aa7ee68afd9b96ebc1f657d0fef8bc3d3e",
+      "beforeHash": "6117d492d6679188b2c35c720c571a0d62d0fe398b8484e50b918e5afbcfcbab",
+      "afterHash": "7e53725b8017187fd43d073610efea5726234919c406bff0b30aa9385b7bcae7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9019,8 +9019,8 @@
       "quotes": [
         "в размер от 375 до 2500 евро"
       ],
-      "beforeHash": "9a782fa257649eec6d78bc618bfd06aa7ee68afd9b96ebc1f657d0fef8bc3d3e",
-      "afterHash": "6a69e8c94aba04a049e5a4b2bf8ce62cb56816996447b490bf45391b3e281d0e",
+      "beforeHash": "7e53725b8017187fd43d073610efea5726234919c406bff0b30aa9385b7bcae7",
+      "afterHash": "5d385789178409acb1bd5ccd9e60b8426110290f2ad242ffb81bb5e6f1d76bfe",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9056,8 +9056,8 @@
       "quotes": [
         "в размер от 750 до 3750 евро"
       ],
-      "beforeHash": "6a69e8c94aba04a049e5a4b2bf8ce62cb56816996447b490bf45391b3e281d0e",
-      "afterHash": "f8158a468c85edcba46ad963cf1b684648ec681488dcefc047f63ca46dbe3995",
+      "beforeHash": "5d385789178409acb1bd5ccd9e60b8426110290f2ad242ffb81bb5e6f1d76bfe",
+      "afterHash": "1b2f3ed79827cc9ede8cda57e619431cd8d574ae404ccbb1d9810f1dfc9528bc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9091,8 +9091,8 @@
       "description": "Изменя чл. 181д, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "f8158a468c85edcba46ad963cf1b684648ec681488dcefc047f63ca46dbe3995",
-      "afterHash": "279ac4877e43a66f4e74e22549df17e7143f090ad11660df8b160a4218cce898",
+      "beforeHash": "1b2f3ed79827cc9ede8cda57e619431cd8d574ae404ccbb1d9810f1dfc9528bc",
+      "afterHash": "8b70a43826f89e8a10d9886f9bd43215e51f07424642714a6695cc227962a870",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9129,8 +9129,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е в размер от 750 до 5000 евро или имуществената санкция е в размер от 1500 до 7500 евро."
       ],
-      "beforeHash": "279ac4877e43a66f4e74e22549df17e7143f090ad11660df8b160a4218cce898",
-      "afterHash": "88101dd05194de59000709f97a99321698c50748a17ce3f7716fe92a3f86946f",
+      "beforeHash": "8b70a43826f89e8a10d9886f9bd43215e51f07424642714a6695cc227962a870",
+      "afterHash": "8ed7fa532f2bf0b8130953c86049c4556494c09352731ccbe63ac06bbc1fdace",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9167,8 +9167,8 @@
       "quotes": [
         "от 250 до 5000 евро"
       ],
-      "beforeHash": "88101dd05194de59000709f97a99321698c50748a17ce3f7716fe92a3f86946f",
-      "afterHash": "114a574057fef9de44b537817579f58210d7e19c4b9be98aa4e48c404f241afb",
+      "beforeHash": "8ed7fa532f2bf0b8130953c86049c4556494c09352731ccbe63ac06bbc1fdace",
+      "afterHash": "6763d78ec396c6823259304c62bf1f6250fd2bf73aa9ff8fe080da854190a4f0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9205,8 +9205,8 @@
       "quotes": [
         "от 500 до 10 000 евро"
       ],
-      "beforeHash": "114a574057fef9de44b537817579f58210d7e19c4b9be98aa4e48c404f241afb",
-      "afterHash": "d3a3da716f1e17aaacf4039bd27df6f5fdebec24a224b0926ef0ae875ecd065a",
+      "beforeHash": "6763d78ec396c6823259304c62bf1f6250fd2bf73aa9ff8fe080da854190a4f0",
+      "afterHash": "8569720a4450cbb64572935c85dcf91b889bd36084a068ad08b8af10f7167408",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9243,8 +9243,8 @@
       "quotes": [
         "справка-декларацията"
       ],
-      "beforeHash": "d3a3da716f1e17aaacf4039bd27df6f5fdebec24a224b0926ef0ae875ecd065a",
-      "afterHash": "901f08972227b9c70652f00ef7b6a41339012527685e2b9df8d8901320380975",
+      "beforeHash": "8569720a4450cbb64572935c85dcf91b889bd36084a068ad08b8af10f7167408",
+      "afterHash": "db1ab8df8dc7554143c800c57374e4fb4e0e0d2eb8d146bfad41baab81803abc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9279,8 +9279,8 @@
       "quotes": [
         "справка-декларацията"
       ],
-      "beforeHash": "901f08972227b9c70652f00ef7b6a41339012527685e2b9df8d8901320380975",
-      "afterHash": "deb6e6b0c86a709174a948f674bf008eb82f74ebfc8628e3102a0ea03c06efe3",
+      "beforeHash": "db1ab8df8dc7554143c800c57374e4fb4e0e0d2eb8d146bfad41baab81803abc",
+      "afterHash": "b9ac69d87d54fb1048c285167d2cae51032a77cdbee1cb3042aa947d25910353",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9316,8 +9316,8 @@
       "quotes": [
         "в размер на неначисления данък или на посочения данък в неотразения документ, но не по-малко от 500 евро"
       ],
-      "beforeHash": "deb6e6b0c86a709174a948f674bf008eb82f74ebfc8628e3102a0ea03c06efe3",
-      "afterHash": "1fc1ea967dc6054d7513650202ce364bad288a6c5a11829fa71b20d3b62558c8",
+      "beforeHash": "b9ac69d87d54fb1048c285167d2cae51032a77cdbee1cb3042aa947d25910353",
+      "afterHash": "c292bb5c62b2776ec6470f7c1c539adb6aa516cb2c00b3904a2385b9a13b0c2c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9350,8 +9350,8 @@
       "quotes": [
         "1000 евро"
       ],
-      "beforeHash": "1fc1ea967dc6054d7513650202ce364bad288a6c5a11829fa71b20d3b62558c8",
-      "afterHash": "25f57249b8fc52169ea5d23e2c60d8dee3586b12296194acc555c2edb119fb2d",
+      "beforeHash": "c292bb5c62b2776ec6470f7c1c539adb6aa516cb2c00b3904a2385b9a13b0c2c",
+      "afterHash": "e98c2afb548245fceffa5284b8092c48fbdff093fdfa67ad69918122224321f9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9387,8 +9387,8 @@
       "quotes": [
         "е в размер 25 на сто от неначисления данък или на посочения данък в неотразения документ, но не по-малко от 125 евро"
       ],
-      "beforeHash": "25f57249b8fc52169ea5d23e2c60d8dee3586b12296194acc555c2edb119fb2d",
-      "afterHash": "f69c77bc6b7ec75eebd829b8b9fff919555dc7e204e3636dca6ce8a3ef4eebaa",
+      "beforeHash": "e98c2afb548245fceffa5284b8092c48fbdff093fdfa67ad69918122224321f9",
+      "afterHash": "988edd461f5deccfbc9a52d4c65e3214b6c0aa5b56820d8dcac5875a6b124ae1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9421,8 +9421,8 @@
       "quotes": [
         "250 евро"
       ],
-      "beforeHash": "f69c77bc6b7ec75eebd829b8b9fff919555dc7e204e3636dca6ce8a3ef4eebaa",
-      "afterHash": "8ed985eba6d0d01203296ea34e1b609d3cdf201da4fe00e5e20d5b90028ed9d0",
+      "beforeHash": "988edd461f5deccfbc9a52d4c65e3214b6c0aa5b56820d8dcac5875a6b124ae1",
+      "afterHash": "b228388ffd80a6b0e2c8a3b4a08c594ae345a244a53a361c8b55fda5fdbe2acb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9456,8 +9456,8 @@
       "quotes": [
         "Чл. 182а. Регистрирано лице, което не е издало фактура по чл. 120а, се наказва с глоба в размер на неначисления данък, но не по-малко от 750 евро – за физическите лица, които не са търговци, или с имуществена санкция – за юридическите лица и едноличните търговци, в размер на неначисления данък, но не по-малко от 1500 евро."
       ],
-      "beforeHash": "8ed985eba6d0d01203296ea34e1b609d3cdf201da4fe00e5e20d5b90028ed9d0",
-      "afterHash": "0978dd65726bbea1d95eb1b7cd90ae1f2f38fa906bcad90a86714752594387ed",
+      "beforeHash": "b228388ffd80a6b0e2c8a3b4a08c594ae345a244a53a361c8b55fda5fdbe2acb",
+      "afterHash": "685ccf0b69953ed314d6826790a939fae86329a65921b3b565223046afcb1bb0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9486,8 +9486,8 @@
       "quotes": [
         "в размер на посочения в документа данък, но не по-малко от 500 евро"
       ],
-      "beforeHash": "0978dd65726bbea1d95eb1b7cd90ae1f2f38fa906bcad90a86714752594387ed",
-      "afterHash": "908875a1eb8c4af775923bc1255828b0936eab43be6f70aa9976d46c07651ebd",
+      "beforeHash": "685ccf0b69953ed314d6826790a939fae86329a65921b3b565223046afcb1bb0",
+      "afterHash": "9152ee333eb800253baebf0c0512b1c1ed924675af6e751b75dbf673e69cbf86",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9520,8 +9520,8 @@
       "quotes": [
         "1000 евро"
       ],
-      "beforeHash": "908875a1eb8c4af775923bc1255828b0936eab43be6f70aa9976d46c07651ebd",
-      "afterHash": "7f99d2bfac104d1b35fb3a3974911c7f2754b20475a8e95b9092beb731eeea04",
+      "beforeHash": "9152ee333eb800253baebf0c0512b1c1ed924675af6e751b75dbf673e69cbf86",
+      "afterHash": "1a3d7d7933b0e7c206735bca128127eb6e0d61d09cadeba314a9c08d6eca776e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9556,8 +9556,8 @@
       "quotes": [
         "(2) При повторно нарушение по ал. 1 глобата е двукратният размер на посочения в документа данък, но не по-малко от 1000 евро, или имуществената санкция е двукратният размер на посочения в документа данък, но не по-малко от 5000 евро."
       ],
-      "beforeHash": "7f99d2bfac104d1b35fb3a3974911c7f2754b20475a8e95b9092beb731eeea04",
-      "afterHash": "d4f3dc74f3a5d06717de00bf121aaae50b919346c57e332675b34961d3a5a9b4",
+      "beforeHash": "1a3d7d7933b0e7c206735bca128127eb6e0d61d09cadeba314a9c08d6eca776e",
+      "afterHash": "1698622c4266c2f60f12affa280bb9b47c0d5ea4764d89dc22d906f45333b193",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9593,8 +9593,8 @@
       "quotes": [
         "в размер от 500 до 5000 евро"
       ],
-      "beforeHash": "d4f3dc74f3a5d06717de00bf121aaae50b919346c57e332675b34961d3a5a9b4",
-      "afterHash": "6134cff27d4c22af2e9787d4636d41c3dde9fa20a599693cb8bfb145de4e94a1",
+      "beforeHash": "1698622c4266c2f60f12affa280bb9b47c0d5ea4764d89dc22d906f45333b193",
+      "afterHash": "1b9fea9daea394d84a7e998d09bcb917abb094b178b2de87f70e69c62fb9a513",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9628,8 +9628,8 @@
       "quotes": [
         "в размер от 1000 до 10 000 евро"
       ],
-      "beforeHash": "6134cff27d4c22af2e9787d4636d41c3dde9fa20a599693cb8bfb145de4e94a1",
-      "afterHash": "eb07d37d45a24aebd50822c1acd33ab56c5f1fba2b87548d2a43be1bed20d30e",
+      "beforeHash": "1b9fea9daea394d84a7e998d09bcb917abb094b178b2de87f70e69c62fb9a513",
+      "afterHash": "d6955b5d1c72adea1876669ea403dafcc5321fce9dac105d6b32051f6d30a906",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9661,8 +9661,8 @@
       "description": "Изменя чл. 184, ал. 1",
       "derived": true,
       "quotes": [],
-      "beforeHash": "eb07d37d45a24aebd50822c1acd33ab56c5f1fba2b87548d2a43be1bed20d30e",
-      "afterHash": "6dbefb07c479887192db87bda04b044f3a5b299bdc2f586f48b177f5b6528bdb",
+      "beforeHash": "d6955b5d1c72adea1876669ea403dafcc5321fce9dac105d6b32051f6d30a906",
+      "afterHash": "2bce235a7fecb4d1d594ff4819f40c8326f43845cf6a75b78beba72750160f73",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9698,8 +9698,8 @@
       "quotes": [
         "в размер от 1000 до 10 000 евро"
       ],
-      "beforeHash": "6dbefb07c479887192db87bda04b044f3a5b299bdc2f586f48b177f5b6528bdb",
-      "afterHash": "f9a38d6d16d46fcc50a5c532dafb222eaa47ac0c7ea613dc5fd0d02448d12dc1",
+      "beforeHash": "2bce235a7fecb4d1d594ff4819f40c8326f43845cf6a75b78beba72750160f73",
+      "afterHash": "7cd278dbdd5261851b615d027edcffabdad746f88edf248e7f5619aac2384487",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9732,8 +9732,8 @@
       "quotes": [
         "от 5000 до 20 000 евро"
       ],
-      "beforeHash": "f9a38d6d16d46fcc50a5c532dafb222eaa47ac0c7ea613dc5fd0d02448d12dc1",
-      "afterHash": "f3c49e50650b32462a955d90a28d29948fe3c3f7dd0d3e1485d556aa0e5dfd05",
+      "beforeHash": "7cd278dbdd5261851b615d027edcffabdad746f88edf248e7f5619aac2384487",
+      "afterHash": "71e0980a07ac76f639b9af76d5b8f9deb203edd20219197bb8aa7fd1851f6a4e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9768,8 +9768,8 @@
       "quotes": [
         "100 до 500 евро"
       ],
-      "beforeHash": "f3c49e50650b32462a955d90a28d29948fe3c3f7dd0d3e1485d556aa0e5dfd05",
-      "afterHash": "abbb84f22fe5546b179e55170b11211e1f7b9d90a3138ce395072c48ecc974f9",
+      "beforeHash": "71e0980a07ac76f639b9af76d5b8f9deb203edd20219197bb8aa7fd1851f6a4e",
+      "afterHash": "7f127a6bddc15cdaeb08d630fa300fe4a5f95f494950c580612d79bc40eec555",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9809,8 +9809,8 @@
       "quotes": [
         "500 до 2000 евро"
       ],
-      "beforeHash": "abbb84f22fe5546b179e55170b11211e1f7b9d90a3138ce395072c48ecc974f9",
-      "afterHash": "619e180a398239c9866ff15688e80d9c793ab4714ee4c967bb9d35c724d24140",
+      "beforeHash": "7f127a6bddc15cdaeb08d630fa300fe4a5f95f494950c580612d79bc40eec555",
+      "afterHash": "8c9dd2357f9af199af45ba48a8b71eb20031d1102858a807e639ad04ba352b33",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9850,8 +9850,8 @@
       "quotes": [
         "300 до 1000 евро"
       ],
-      "beforeHash": "619e180a398239c9866ff15688e80d9c793ab4714ee4c967bb9d35c724d24140",
-      "afterHash": "f4a37e833d38c948b18b054714da58990fecd4e7848e02ac55ffe6dad5d70604",
+      "beforeHash": "8c9dd2357f9af199af45ba48a8b71eb20031d1102858a807e639ad04ba352b33",
+      "afterHash": "964b91a515dc2bce096e864757e9f1e7ad2d57b8784d2e87a49c9ec3d712ba38",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9892,8 +9892,8 @@
       "quotes": [
         "3000 до 10 000 евро"
       ],
-      "beforeHash": "f4a37e833d38c948b18b054714da58990fecd4e7848e02ac55ffe6dad5d70604",
-      "afterHash": "35353b4ca1c030b3d28dce1fe10f93cd31086ee8bad97b65f7a46aaa6aa81c6c",
+      "beforeHash": "964b91a515dc2bce096e864757e9f1e7ad2d57b8784d2e87a49c9ec3d712ba38",
+      "afterHash": "b1f11cf29a066414d04136773db3cc9435875ff7ea29a0bedcf2ac5844a9a3d0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9934,8 +9934,8 @@
       "quotes": [
         "100 до 500 евро"
       ],
-      "beforeHash": "35353b4ca1c030b3d28dce1fe10f93cd31086ee8bad97b65f7a46aaa6aa81c6c",
-      "afterHash": "fc3f05605042c192d90f5f827fa82316f60143c6924336a28b5eee4d9791a460",
+      "beforeHash": "b1f11cf29a066414d04136773db3cc9435875ff7ea29a0bedcf2ac5844a9a3d0",
+      "afterHash": "8759378ace68fc34729968076f6200dc6dbcfcac09777baee0ebbe2e36f930d5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9977,8 +9977,8 @@
       "quotes": [
         "200 до 1000 евро"
       ],
-      "beforeHash": "fc3f05605042c192d90f5f827fa82316f60143c6924336a28b5eee4d9791a460",
-      "afterHash": "d2436a2bb1434857681f5e22582d34b01714023a6c280f72564a1d334a08e38b",
+      "beforeHash": "8759378ace68fc34729968076f6200dc6dbcfcac09777baee0ebbe2e36f930d5",
+      "afterHash": "862db2d20dde74c8cbf4c6c2e1e57dffd4c97dff180a0383b186e92f82efc55c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10020,8 +10020,8 @@
       "quotes": [
         "1000 до 4000 евро"
       ],
-      "beforeHash": "d2436a2bb1434857681f5e22582d34b01714023a6c280f72564a1d334a08e38b",
-      "afterHash": "27fe6ff3c0005109c197233f446bb2fe816084f491325f1b98feeb64c8c732e8",
+      "beforeHash": "862db2d20dde74c8cbf4c6c2e1e57dffd4c97dff180a0383b186e92f82efc55c",
+      "afterHash": "c33691a8a05ff5e27141808bcb1881f4824679bd8bce3633af00978050e9af1b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10063,8 +10063,8 @@
       "quotes": [
         "600 до 2000 евро"
       ],
-      "beforeHash": "27fe6ff3c0005109c197233f446bb2fe816084f491325f1b98feeb64c8c732e8",
-      "afterHash": "fd0bd4af04d8d70b383d62f655f973da7f4d3ce9958cd5426875ebb761b2d5ce",
+      "beforeHash": "c33691a8a05ff5e27141808bcb1881f4824679bd8bce3633af00978050e9af1b",
+      "afterHash": "5f73df5872b4e207628dfab5acb87cd51895eb1e78576bfb91046b15ca6792e8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10105,8 +10105,8 @@
       "quotes": [
         "6000 до 20 000 евро"
       ],
-      "beforeHash": "fd0bd4af04d8d70b383d62f655f973da7f4d3ce9958cd5426875ebb761b2d5ce",
-      "afterHash": "24e7097d89b02cf7a66c7fe707e015618247d853824cf4da5c6f108c1418960f",
+      "beforeHash": "5f73df5872b4e207628dfab5acb87cd51895eb1e78576bfb91046b15ca6792e8",
+      "afterHash": "ccb83bb9b0f39824e2ba56679e4dc0429f895f4441b0d8d0648a9e4f2fe3a3ff",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10147,8 +10147,8 @@
       "quotes": [
         "5 евро"
       ],
-      "beforeHash": "24e7097d89b02cf7a66c7fe707e015618247d853824cf4da5c6f108c1418960f",
-      "afterHash": "82310341984017f08d92c24efda9dcdfdf83080dde9c31324c0fe42c937cef35",
+      "beforeHash": "ccb83bb9b0f39824e2ba56679e4dc0429f895f4441b0d8d0648a9e4f2fe3a3ff",
+      "afterHash": "25ac2f1283371af84141b4fd44f532d0369c6f90d49fa54da622334e8a68656b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10188,8 +10188,8 @@
       "quotes": [
         "1000 до 3000 евро"
       ],
-      "beforeHash": "82310341984017f08d92c24efda9dcdfdf83080dde9c31324c0fe42c937cef35",
-      "afterHash": "4dce79ee75d76db6b355e07dcdf7be0e669411933019691cbcf429fdc304c263",
+      "beforeHash": "25ac2f1283371af84141b4fd44f532d0369c6f90d49fa54da622334e8a68656b",
+      "afterHash": "33705fbc3a45bb649e9e91fe48cab78caf1c757dd5317d20a9424477a512d0d1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10226,8 +10226,8 @@
       "quotes": [
         "5000 до 10 000 евро"
       ],
-      "beforeHash": "4dce79ee75d76db6b355e07dcdf7be0e669411933019691cbcf429fdc304c263",
-      "afterHash": "cd5e6ca27a724c70bc6aa7b0fb2f38aa2e3235028adf0cf2b06ca2ae12bdcb31",
+      "beforeHash": "33705fbc3a45bb649e9e91fe48cab78caf1c757dd5317d20a9424477a512d0d1",
+      "afterHash": "690e1c14744bc03dbf2f6fcf2145cceca57834d8f20294f1820c91c929b2859e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10264,8 +10264,8 @@
       "quotes": [
         "2000 до 6000 евро"
       ],
-      "beforeHash": "cd5e6ca27a724c70bc6aa7b0fb2f38aa2e3235028adf0cf2b06ca2ae12bdcb31",
-      "afterHash": "9c5dab112e894cc42dca04435a08a2a27951947037a4d4f2ad68d9ea304c1afc",
+      "beforeHash": "690e1c14744bc03dbf2f6fcf2145cceca57834d8f20294f1820c91c929b2859e",
+      "afterHash": "664681b2efbd8bad3e33918bf46eae193674cee1ee005f932bcd548d833b9ef9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10302,8 +10302,8 @@
       "quotes": [
         "10 000 до 20 000 евро"
       ],
-      "beforeHash": "9c5dab112e894cc42dca04435a08a2a27951947037a4d4f2ad68d9ea304c1afc",
-      "afterHash": "867a00833f9c99b6c3becef7d3afbafb7111af74aef613ee5c629252524406cd",
+      "beforeHash": "664681b2efbd8bad3e33918bf46eae193674cee1ee005f932bcd548d833b9ef9",
+      "afterHash": "75c6ea1224e285d63945f35c0095a696223c5fc6c55d82e768d4cc7184d6551c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10340,8 +10340,8 @@
       "quotes": [
         "1000 до 3000 евро"
       ],
-      "beforeHash": "867a00833f9c99b6c3becef7d3afbafb7111af74aef613ee5c629252524406cd",
-      "afterHash": "3cb6410067235a9faa5d38cfd4b6e66ee779b0155d912332fa87c4ae2f64f85c",
+      "beforeHash": "75c6ea1224e285d63945f35c0095a696223c5fc6c55d82e768d4cc7184d6551c",
+      "afterHash": "15d61cef387b580a2741af9e884d0392c20a1459eb068667929ca5d9703421ed",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10378,8 +10378,8 @@
       "quotes": [
         "5000 до 10 000 евро"
       ],
-      "beforeHash": "3cb6410067235a9faa5d38cfd4b6e66ee779b0155d912332fa87c4ae2f64f85c",
-      "afterHash": "d7702ecd7d7ba237840536cea404118ca7b3f8eea7346db044318fbcf72e028e",
+      "beforeHash": "15d61cef387b580a2741af9e884d0392c20a1459eb068667929ca5d9703421ed",
+      "afterHash": "4550be1d228dc54400703b2880db5b94d2bb5ddb9bd8f8290f51cb9b5c7213bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10416,8 +10416,8 @@
       "quotes": [
         "2000 до 6000 евро"
       ],
-      "beforeHash": "d7702ecd7d7ba237840536cea404118ca7b3f8eea7346db044318fbcf72e028e",
-      "afterHash": "a52c953f50da95e5f8af79ef220863d14cc1cf6456083b0787da2cd82a5c02b7",
+      "beforeHash": "4550be1d228dc54400703b2880db5b94d2bb5ddb9bd8f8290f51cb9b5c7213bb",
+      "afterHash": "f54a50bfaf9fc23c10f599b4565e2679d40d0178b33f5f002af282bde47f71a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10454,8 +10454,8 @@
       "quotes": [
         "10 000 до 20 000 евро"
       ],
-      "beforeHash": "a52c953f50da95e5f8af79ef220863d14cc1cf6456083b0787da2cd82a5c02b7",
-      "afterHash": "e22a8ec4a7cadfd52a943c78642d83f6abecad5c5ab355356d273319e7f33556",
+      "beforeHash": "f54a50bfaf9fc23c10f599b4565e2679d40d0178b33f5f002af282bde47f71a7",
+      "afterHash": "e6d3baaded1e59bdf88fbc721298b62c843b0eea006ab538fb2bb7157eaa84f8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10492,8 +10492,8 @@
       "quotes": [
         "(3) При прилагане на принудителната административна мярка по ал. 1 се забранява и достъпът до обекта или обектите на лицето, а наличните стоки в тези обекти и прилежащите към тях складове се отстраняват от лицето или от упълномощено от него лице. Мярката се прилага за обекта или обектите, където са установени нарушенията, включително когато към момента на запечатване обектът или обектите се стопанисват от трето лице, ако това трето лице знае, че обектът ще бъде запечатан. Националната агенция за приходите оповестява на своята интернет страница списъци на подлежащите на запечатване търговски обекти и тяхното местонахождение. Счита се, че лицето знае, когато на обекта е поставено трайно закрепено съобщение за запечатването и/или информацията за подлежащия на запечатване търговски обект и неговото местонахождение е оповестена на интернет страницата на приходната администрация."
       ],
-      "beforeHash": "e22a8ec4a7cadfd52a943c78642d83f6abecad5c5ab355356d273319e7f33556",
-      "afterHash": "5404aed7c85a7199d2e314f5ec5ff765e7eeb2db7c5405d84e1c8aee9df4cfb1",
+      "beforeHash": "e6d3baaded1e59bdf88fbc721298b62c843b0eea006ab538fb2bb7157eaa84f8",
+      "afterHash": "59179a326331cd49d613038f1644ea12bc2cab6e1d1deffacd9f914f26cbadf3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10536,8 +10536,8 @@
       "quotes": [
         "(4) Когато отстраняването е свързано със значителни затруднения за органите по приходите и/или със значителни разходи за лицето, постановилият запечатването орган може да разпореди стоките в обекта или обектите да бъдат оставени на отговорно пазене от лицето. Разпореждането не се отнася за стоките - предмет на нарушението по ал. 1, т. 2."
       ],
-      "beforeHash": "5404aed7c85a7199d2e314f5ec5ff765e7eeb2db7c5405d84e1c8aee9df4cfb1",
-      "afterHash": "0ad9fc1d650128c1856764a86c5c268849796725a65eedca94d374f5a38d90e1",
+      "beforeHash": "59179a326331cd49d613038f1644ea12bc2cab6e1d1deffacd9f914f26cbadf3",
+      "afterHash": "19f93b985eaed7990b5a247505242a5aec5a0f1fb28523bd011386f6b36923a6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10578,8 +10578,8 @@
       "quotes": [
         "(5) В случаите по ал. 3, когато стоките не са отстранени от лицето в указания срок, органът по приходите ги отстранява, като ги разполага пред обекта без задължение да ги пази и не носи отговорност за тяхното повреждане, похабяване или загуба, което е за сметка на лицето."
       ],
-      "beforeHash": "0ad9fc1d650128c1856764a86c5c268849796725a65eedca94d374f5a38d90e1",
-      "afterHash": "cf233a3c61349acafbf74a4702e82608a7c87ee2c02db03afd4bbd3859202238",
+      "beforeHash": "19f93b985eaed7990b5a247505242a5aec5a0f1fb28523bd011386f6b36923a6",
+      "afterHash": "c7cc1e3ff143454acf01836f491e9b2d417b63cb9d6a8009f6e24db46758226e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10607,8 +10607,8 @@
       "quotes": [
         "(6) Принудителната административна мярка по ал. 1 се налага с наказателното постановление едновременно с административната санкция, мярката подлежи на предварително изпълнение, освен ако съдът не разпореди друго, и се прекратява по молба на административноотговорното лице и след като бъде доказано от него, че глобата или имуществената санкция е заплатена изцяло. Отпечатването се извършва при задължение за съдействие от страна на лицето."
       ],
-      "beforeHash": "cf233a3c61349acafbf74a4702e82608a7c87ee2c02db03afd4bbd3859202238",
-      "afterHash": "51d172d0c3a3dc47c5857170479cd711e239b9a090a66919b6b939abfc265103",
+      "beforeHash": "c7cc1e3ff143454acf01836f491e9b2d417b63cb9d6a8009f6e24db46758226e",
+      "afterHash": "47fcb5f724ac17a8b529136b323babcdae8492b5f44ca015c140b54383ace67a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10636,8 +10636,8 @@
       "quotes": [
         "(7) Заплащането на наложената глоба или имуществената санкция по ал. 6 е независимо от обжалването."
       ],
-      "beforeHash": "51d172d0c3a3dc47c5857170479cd711e239b9a090a66919b6b939abfc265103",
-      "afterHash": "2f32600b950aafc5fb0f2777773fc07e21eb9d2fc3f3c92edd909ecbafc0aeff",
+      "beforeHash": "47fcb5f724ac17a8b529136b323babcdae8492b5f44ca015c140b54383ace67a",
+      "afterHash": "d8d893134c3777bffce93a7f51b606de80a12650e6233ae3d21c742a13fec5d2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10665,8 +10665,8 @@
       "quotes": [
         "(8) Обжалването на принудителната административна мярка се извършва по реда на Закона за административните нарушения и наказания."
       ],
-      "beforeHash": "2f32600b950aafc5fb0f2777773fc07e21eb9d2fc3f3c92edd909ecbafc0aeff",
-      "afterHash": "fa81be3a3bce6db74d3e657a5df83279a903c4dc40f71f736bd86bf7fc343376",
+      "beforeHash": "d8d893134c3777bffce93a7f51b606de80a12650e6233ae3d21c742a13fec5d2",
+      "afterHash": "5d62e74a36917615fadc8f3bc7ddd15288dd56e7ecd2f008ae7f7997cdd8e11e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10690,8 +10690,8 @@
       "newText": "",
       "description": "Отменя чл. 187",
       "quotes": [],
-      "beforeHash": "fa81be3a3bce6db74d3e657a5df83279a903c4dc40f71f736bd86bf7fc343376",
-      "afterHash": "b315b3c210dd7c2739f8de10fca639f1b9f9ada96b2556d7c64f740c1411ae01",
+      "beforeHash": "5d62e74a36917615fadc8f3bc7ddd15288dd56e7ecd2f008ae7f7997cdd8e11e",
+      "afterHash": "f5f07a48d95f9946cbeb777f8f5d56508557ce7a6751b6fa6222cc4f9e3a2dcc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10728,8 +10728,8 @@
       "quotes": [
         "в размер от 250 до 1000 евро"
       ],
-      "beforeHash": "b315b3c210dd7c2739f8de10fca639f1b9f9ada96b2556d7c64f740c1411ae01",
-      "afterHash": "9471f7c4101ef69bc5594365fe564409f977794a5ab6b37e2c2e66d81dd95313",
+      "beforeHash": "f5f07a48d95f9946cbeb777f8f5d56508557ce7a6751b6fa6222cc4f9e3a2dcc",
+      "afterHash": "350f7e73eb963298ddf711a2f74318d2512792d42110e57da90a190c8ca40e0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10762,8 +10762,8 @@
       "quotes": [
         "в размер от 500 до 2000 евро"
       ],
-      "beforeHash": "9471f7c4101ef69bc5594365fe564409f977794a5ab6b37e2c2e66d81dd95313",
-      "afterHash": "b5343f457aa1660896b0195465c858e75e1571da5de8e991cbd995eba09b0710",
+      "beforeHash": "350f7e73eb963298ddf711a2f74318d2512792d42110e57da90a190c8ca40e0d",
+      "afterHash": "3bd90c3a65c85bd88012bbfd61d8553cfd9f92fb99968ed4e6efb40204fb7c11",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10799,8 +10799,8 @@
       "quotes": [
         "е в размер на невнесения данък, но не по-малко от 2000 евро"
       ],
-      "beforeHash": "b5343f457aa1660896b0195465c858e75e1571da5de8e991cbd995eba09b0710",
-      "afterHash": "0f29c58d8893adf5a559c4276be827f14c8a677baea4821d7952f354adcd3540",
+      "beforeHash": "3bd90c3a65c85bd88012bbfd61d8553cfd9f92fb99968ed4e6efb40204fb7c11",
+      "afterHash": "8e8e9ec2352d3428f5884335a768fefb3eb7af0d1c4c324ecbe3b27d186dea3a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10833,8 +10833,8 @@
       "quotes": [
         "4000 евро"
       ],
-      "beforeHash": "0f29c58d8893adf5a559c4276be827f14c8a677baea4821d7952f354adcd3540",
-      "afterHash": "4a472cf8912ce162bd13fdb0b013be2b76c9e222211e1d28b0a19f6964fb937f",
+      "beforeHash": "8e8e9ec2352d3428f5884335a768fefb3eb7af0d1c4c324ecbe3b27d186dea3a",
+      "afterHash": "29f06a86434fc7eafd24a88b8ea5e898a21e756fdb7d0a3f9e96f8b4a33e34fe",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10869,8 +10869,8 @@
       "quotes": [
         "500 до 2000 евро"
       ],
-      "beforeHash": "4a472cf8912ce162bd13fdb0b013be2b76c9e222211e1d28b0a19f6964fb937f",
-      "afterHash": "fa462be214d1fdb8a13471e61791f4afc0fd7c41688327b73516bded10620289",
+      "beforeHash": "29f06a86434fc7eafd24a88b8ea5e898a21e756fdb7d0a3f9e96f8b4a33e34fe",
+      "afterHash": "d47286f5099322a3d9d97e60f070b54220cbe914fa3c95ab25b3f3ab3b179c1f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10905,8 +10905,8 @@
       "quotes": [
         "1000 до 4000 евро"
       ],
-      "beforeHash": "fa462be214d1fdb8a13471e61791f4afc0fd7c41688327b73516bded10620289",
-      "afterHash": "097403535292d3b4c2433f096389d12baa998341a4d152ba103b75d41777fc9b",
+      "beforeHash": "d47286f5099322a3d9d97e60f070b54220cbe914fa3c95ab25b3f3ab3b179c1f",
+      "afterHash": "11c4518a45b883435cd1d279a239b9a57425c00c6563834463b05a9ae930b2bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -10941,8 +10941,8 @@
       "quotes": [
         "500 до 2000 евро"
       ],
-      "beforeHash": "097403535292d3b4c2433f096389d12baa998341a4d152ba103b75d41777fc9b",
-      "afterHash": "1af51ee9c4bd870369b87a4c7a5b31644cfff91de3ded70fec11403cc445dc83",
+      "beforeHash": "11c4518a45b883435cd1d279a239b9a57425c00c6563834463b05a9ae930b2bb",
+      "afterHash": "e63f2553a27baa254980a79f796f2a1da7456effb5b15ad867c4bee6fc4487a5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10977,8 +10977,8 @@
       "quotes": [
         "1000 до 4000 евро"
       ],
-      "beforeHash": "1af51ee9c4bd870369b87a4c7a5b31644cfff91de3ded70fec11403cc445dc83",
-      "afterHash": "0270ab8367c3c6bb01ce5a0f52c57cc580e55ac1e8cb437ccba6d2afe3438e58",
+      "beforeHash": "e63f2553a27baa254980a79f796f2a1da7456effb5b15ad867c4bee6fc4487a5",
+      "afterHash": "2e5c183b9bf00c94e4646c20406275197e65a858b89899d005c9c7bcf86f7c1c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11013,8 +11013,8 @@
       "quotes": [
         "500 до 1000 евро"
       ],
-      "beforeHash": "0270ab8367c3c6bb01ce5a0f52c57cc580e55ac1e8cb437ccba6d2afe3438e58",
-      "afterHash": "08679ebf474e1b33a27adb688da41c2e53b33f9698ccf4b70897d70602b8b558",
+      "beforeHash": "2e5c183b9bf00c94e4646c20406275197e65a858b89899d005c9c7bcf86f7c1c",
+      "afterHash": "4f5c347487fb06c707520240ae011da7b1c077aaf410cfe4633d036d3c907bbe",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11049,8 +11049,8 @@
       "quotes": [
         "1000 до 2500 евро"
       ],
-      "beforeHash": "08679ebf474e1b33a27adb688da41c2e53b33f9698ccf4b70897d70602b8b558",
-      "afterHash": "fad0bf6d04b5312980de07bfbc0705a8678bc14544efab3c693083bee7598bf4",
+      "beforeHash": "4f5c347487fb06c707520240ae011da7b1c077aaf410cfe4633d036d3c907bbe",
+      "afterHash": "d7f25145a12eb554bb80936d9b3c98a7d005711f372f53eee8c48471d4e1e76e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11085,8 +11085,8 @@
       "quotes": [
         "1000 до 2000 евро"
       ],
-      "beforeHash": "fad0bf6d04b5312980de07bfbc0705a8678bc14544efab3c693083bee7598bf4",
-      "afterHash": "e886d039c5ea7b641bf5c9ac793856d2c6743892542dc1e3acb13391224aab22",
+      "beforeHash": "d7f25145a12eb554bb80936d9b3c98a7d005711f372f53eee8c48471d4e1e76e",
+      "afterHash": "2529e6cc11e26a38216d20da0c77942edfde68eb5f0a7f600cbec3e75e588d69",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11121,8 +11121,8 @@
       "quotes": [
         "2500 до 5000 евро"
       ],
-      "beforeHash": "e886d039c5ea7b641bf5c9ac793856d2c6743892542dc1e3acb13391224aab22",
-      "afterHash": "4e0b7c8e565a8ea7c1c7bd76a5c43d84460134f96e4d85e0f2c195d080ac50e6",
+      "beforeHash": "2529e6cc11e26a38216d20da0c77942edfde68eb5f0a7f600cbec3e75e588d69",
+      "afterHash": "df18b261b8f8a04943d6a4dd5cd22b15679379ee1d14a7fd4f98fff2c613f982",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11158,8 +11158,8 @@
       "quotes": [
         "в размер от 250 до 1000 евро"
       ],
-      "beforeHash": "4e0b7c8e565a8ea7c1c7bd76a5c43d84460134f96e4d85e0f2c195d080ac50e6",
-      "afterHash": "3830ebb5a14d20656e99f9af0a0ed078096b1eae0fdb2518e0c2e663d40b9ee0",
+      "beforeHash": "df18b261b8f8a04943d6a4dd5cd22b15679379ee1d14a7fd4f98fff2c613f982",
+      "afterHash": "db1a4547d3800e7768d2380445f9291ccc71654f93e035a126d83db5f0d32247",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11194,8 +11194,8 @@
       "quotes": [
         "500 до 2000 евро"
       ],
-      "beforeHash": "3830ebb5a14d20656e99f9af0a0ed078096b1eae0fdb2518e0c2e663d40b9ee0",
-      "afterHash": "d454692fac440e91bad48f306d998c01dc5eae6dadf15343d34098a51c9c85c3",
+      "beforeHash": "db1a4547d3800e7768d2380445f9291ccc71654f93e035a126d83db5f0d32247",
+      "afterHash": "7eafbcf48f4f67d47a2203dea592eca4faec6f9234bac5dff6c2d636af0736a2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11233,8 +11233,8 @@
       "quotes": [
         "в размер от 500 до 2500 евро"
       ],
-      "beforeHash": "d454692fac440e91bad48f306d998c01dc5eae6dadf15343d34098a51c9c85c3",
-      "afterHash": "8d66d909635ff55977eb4947b2582c5adda43ee9a0ed02ced1df33f3cb095381",
+      "beforeHash": "7eafbcf48f4f67d47a2203dea592eca4faec6f9234bac5dff6c2d636af0736a2",
+      "afterHash": "83f9138a986b08febf9333660a8136f3eac3e3ea47388ddc1a9aff3066784609",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11269,8 +11269,8 @@
       "quotes": [
         "1000 до 5000 евро"
       ],
-      "beforeHash": "8d66d909635ff55977eb4947b2582c5adda43ee9a0ed02ced1df33f3cb095381",
-      "afterHash": "c9fe4194ea3fca54247651a538ce0d62628423b75d36088899127be7c02be608",
+      "beforeHash": "83f9138a986b08febf9333660a8136f3eac3e3ea47388ddc1a9aff3066784609",
+      "afterHash": "deeb5387fbbe8f9eae981a0270672b38fb06230f8a2252811506fadb3b0f073f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -11306,8 +11306,8 @@
       "quotes": [
         "Чл.192б. (1) На производител и/или разпространител на софтуер за структурирано електронно фактуриране, който поради технически пропуски или грешки в софтуерния код блокира автоматичното предаване на данни към Националната информационна система, се наказва с глоба в размер от 5000 до 10 000 евро – за физическите лица, които не са търговци, или с имуществена санкция – за юридическите лица и едноличните търговци, в размер от 25 000 евро до 50 000 евро.\n(2) При повторно нарушение по ал. 1 размерът на глобата е от 10 000 до 20 000 евро, а на имуществената санкция е в размер от 50 000 до 100 000 евро."
       ],
-      "beforeHash": "c9fe4194ea3fca54247651a538ce0d62628423b75d36088899127be7c02be608",
-      "afterHash": "8a2884f67840a4c17c52c4d2875063e8e128bbbe791eab3df7fc3682c1f46400",
+      "beforeHash": "deeb5387fbbe8f9eae981a0270672b38fb06230f8a2252811506fadb3b0f073f",
+      "afterHash": "8b28abcfb44aef89638bf965094ab069c577a71079ae321166327e29895a8722",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11334,8 +11334,8 @@
       "quotes": [
         "30 евро"
       ],
-      "beforeHash": "8a2884f67840a4c17c52c4d2875063e8e128bbbe791eab3df7fc3682c1f46400",
-      "afterHash": "129ca49180bab7ce14672d072729793636165b7836c2e0324938342b16b3f887",
+      "beforeHash": "8b28abcfb44aef89638bf965094ab069c577a71079ae321166327e29895a8722",
+      "afterHash": "442b6047f0d5ec2e4f668ef1a7db70d19cc04d9d9bb2e1b581c15ed8c7d1d0a4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11374,8 +11374,8 @@
       "quotes": [
         "12б. За целите на т. 11, 11а, 12, 12а физически лица от Европейския съюз се считат за установени в държавата членка по постоянен адрес, а физически лица от трети страни – в държавата по обичайно пребиваване;"
       ],
-      "beforeHash": "129ca49180bab7ce14672d072729793636165b7836c2e0324938342b16b3f887",
-      "afterHash": "856a70c22ea7ee90a08d6ec4eddb18f667efa18b0a5a50876630afbf1fc7fc2f",
+      "beforeHash": "442b6047f0d5ec2e4f668ef1a7db70d19cc04d9d9bb2e1b581c15ed8c7d1d0a4",
+      "afterHash": "d6f11fb781416666bb3e65602bb57ab529d4199847fefc584417147df8a27964",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11403,8 +11403,8 @@
       "quotes": [
         "а) плавателни съдове с дължина над 7,5 метра (с изключение на плавателните съдове, предназначени за плаване в открито море и превоз на пътници срещу заплащане, и на плавателни съдове, използвани за целите на търговски, промишлени или риболовни дейности, или за спасителни и помощни операции, или за крайбрежен риболов), за които е налице едно от следните условия:"
       ],
-      "beforeHash": "856a70c22ea7ee90a08d6ec4eddb18f667efa18b0a5a50876630afbf1fc7fc2f",
-      "afterHash": "64acc47e17f791e5a9c3735c04c21cd7c6d757fcf533dba3a2debf35dadf05a5",
+      "beforeHash": "d6f11fb781416666bb3e65602bb57ab529d4199847fefc584417147df8a27964",
+      "afterHash": "afe7d0a28475e11c286ddde32306429f1926360e36e1eb8ce69644cec7738d5a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11443,8 +11443,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "64acc47e17f791e5a9c3735c04c21cd7c6d757fcf533dba3a2debf35dadf05a5",
-      "afterHash": "c055e5507187cd7a891acb605a16b64b0be56bca0865c2d81dbdd080d35df0f1",
+      "beforeHash": "afe7d0a28475e11c286ddde32306429f1926360e36e1eb8ce69644cec7738d5a",
+      "afterHash": "0f34fe42e4247b1fcc0c409813b98c26352f4632518b4da6fd4f8de15ff66436",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11483,8 +11483,8 @@
       "quotes": [
         "27. Директива (ЕС) 2025/516 на Съвета от 11 март 2025 година за изменение на Директива 2006/112/ЕО по отношение на правилата за ДДС в ерата на цифровите технологии (ОВ, L 2025/516 от 25 март 2025 г.)."
       ],
-      "beforeHash": "c055e5507187cd7a891acb605a16b64b0be56bca0865c2d81dbdd080d35df0f1",
-      "afterHash": "6073917a0d80de640c5f89166a5a2c4895a77a6bc88bec3d0271532ca81fac7c",
+      "beforeHash": "0f34fe42e4247b1fcc0c409813b98c26352f4632518b4da6fd4f8de15ff66436",
+      "afterHash": "e27fb53a0e6f2c69ba4715f0cb9848ab1764d170b5d0db41d6b7d7c31e051943",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11510,8 +11510,8 @@
       "quotes": [
         "За доставки, вътреобщностни придобивания и внос на отбранителни продукти или други продукти за целите на отбраната по силата на чл. 20 от Регламент (ЕС) 2025/1106 на Съвета от 27 май 2025 година за създаване на Инструмента „Мерки за сигурността на Европа (SAFE) чрез укрепване на европейската отбранителна промишленост“ (ОВ, L 2025/1106, 28.05.2025 г.), извършени от 29 май 2025 г. до датата на влизане в сила на този закон, се прилага чл. 173, ал. 16."
       ],
-      "beforeHash": "6073917a0d80de640c5f89166a5a2c4895a77a6bc88bec3d0271532ca81fac7c",
-      "afterHash": "1421fd2080e02b13f3a25197065185b8a782162f768d8d130507fbade0965328",
+      "beforeHash": "e27fb53a0e6f2c69ba4715f0cb9848ab1764d170b5d0db41d6b7d7c31e051943",
+      "afterHash": "df375fb8096e2f45b186df28de3ed6b2d144749ea8c0c9d6fe1d94279f05b438",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11537,8 +11537,8 @@
       "quotes": [
         "(1) Справка-декларацията, VIES-декларацията и отчетните регистри за данъчен период юни 2028 г. се подават по реда на чл. 124 и 125 в сила до 30 юни 2028 г.\n(2) За регистрираните лица, за които към 30 юни 2028 г. е започнала и не е завършила тримесечната процедура по приспадане на данък за възстановяване, процедурата продължава по реда на чл. 92, ал. 1."
       ],
-      "beforeHash": "1421fd2080e02b13f3a25197065185b8a782162f768d8d130507fbade0965328",
-      "afterHash": "60fb4fd9c300c29838480d4a2e180020f338948f8b2f5b18a53fdf79262dae50",
+      "beforeHash": "df375fb8096e2f45b186df28de3ed6b2d144749ea8c0c9d6fe1d94279f05b438",
+      "afterHash": "a59a45ba1b7cacdd57f6430872aadec712ed40b7cd48a17303b5365817890582",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11564,8 +11564,8 @@
       "quotes": [
         "(1) Издадените фактури и справка-декларацията за последния данъчен период преди 1 юли 2028 г. се декларират и отчитат по досегашния ред на глава тринадесета.\n(2) Когато данъчното събитие по доставка е възникнало до 30 юни 2028 г. включително и данъчният документ за доставката се издава след 1 юли 2028 г., доставката се документира чрез издаване на структурирана електронна фактура, като се прилага глава единадесета „а“ от този закон.\n(3) Когато е получено цялостно или частично авансово плащане по доставка, данъчното събитие за която настъпва след 1 юли 2028 г., регистрираното лице-доставчик документира доставката чрез издаване на структурирана електронна фактура, като посочва цялата данъчна основа за доставката.\n(4) В случаите по ал. 3 издадената преди 1 юли 2028 г. фактура се анулира по реда на чл. 116 в сила до 30 юни 2028 г."
       ],
-      "beforeHash": "60fb4fd9c300c29838480d4a2e180020f338948f8b2f5b18a53fdf79262dae50",
-      "afterHash": "557352abce5c0f1f3970eae0a1740b3056a53eda3215e61c2c8d44435e358ebf",
+      "beforeHash": "a59a45ba1b7cacdd57f6430872aadec712ed40b7cd48a17303b5365817890582",
+      "afterHash": "5ef4cd5296f131399dd1add94c30bb0f359060ac6a9437e10d0ff58a34079a9a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11591,8 +11591,8 @@
       "quotes": [
         "Регистрираните по Закона за данък върху добавената стойност лица към 1 януари 2028 г. са длъжни в срок до 30 юни 2028 г. да декларират по реда на чл. 120б, ал. 4 пред компетентната териториална дирекция на Националната агенция за приходите електронния си адрес за получаване на структурирани електронни фактури за вписване в Националния регистър на електронните адреси за получаване на фактури."
       ],
-      "beforeHash": "557352abce5c0f1f3970eae0a1740b3056a53eda3215e61c2c8d44435e358ebf",
-      "afterHash": "6e268c2ad2ba6bf4175f64fe601e6cee036a8e4071cb41314e5b9a56aac6f803",
+      "beforeHash": "5ef4cd5296f131399dd1add94c30bb0f359060ac6a9437e10d0ff58a34079a9a",
+      "afterHash": "b2d26f14dfc4e42c745b8c76f4e66e2eac5622dd6c76d79c47079a3b7fea955e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11618,8 +11618,8 @@
       "quotes": [
         "(1) Националната агенция за приходите осигурява на регистрираните по Закона за данък върху добавената стойност лица достъп до тестова среда на Националната информационна система за подаване на данни и Националния портал за структурирано електронно фактуриране за периода от 1 януари до 30 юни 2028 г.\n(2) Националната агенция за приходите осигурява функционирането на Националния регистър на електронните адреси за получаване на фактури по чл. 120б, ал. 1 считано от 1 януари 2028 г.\n(3) Националната информационна система за подаване на данни и националният портал за структурирано електронно фактуриране започват да функционират в реална среда от 1 юли 2028 г."
       ],
-      "beforeHash": "6e268c2ad2ba6bf4175f64fe601e6cee036a8e4071cb41314e5b9a56aac6f803",
-      "afterHash": "8c4cd3da52e6fd939cb6b64bdb0efb13fc56ab03b8af23bcd38f78708ccf3798",
+      "beforeHash": "b2d26f14dfc4e42c745b8c76f4e66e2eac5622dd6c76d79c47079a3b7fea955e",
+      "afterHash": "18d987bf4b1f3f9e4849f354414e49851c9a0fb846067e7732860e8fd636722b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11645,8 +11645,8 @@
       "quotes": [
         "Министърът на финансите, министърът на иновациите и дигиталната трансформация и министърът на икономиката, инвестициите и индустрията съвместно издават наредбата по чл. 120а, ал. 9 в срок до 1 юли 2027 г."
       ],
-      "beforeHash": "8c4cd3da52e6fd939cb6b64bdb0efb13fc56ab03b8af23bcd38f78708ccf3798",
-      "afterHash": "42fc4de41e728809184daeb118d4a70a6ffeb284a9653fc46094c5ec2d02bf91",
+      "beforeHash": "18d987bf4b1f3f9e4849f354414e49851c9a0fb846067e7732860e8fd636722b",
+      "afterHash": "332cdf2e07774cdf15c6dcfbf55c5e65d2a3b7205ef08f1bacf086ba892968a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11672,8 +11672,8 @@
       "quotes": [
         "Параграф 2 относно чл. 14, ал. 5 се прилага до 30 юни 2028 г."
       ],
-      "beforeHash": "42fc4de41e728809184daeb118d4a70a6ffeb284a9653fc46094c5ec2d02bf91",
-      "afterHash": "acc0e35126ad8ede49b9ae9a3d68a0c52926f1266d63832e49ad3918393d97c6",
+      "beforeHash": "332cdf2e07774cdf15c6dcfbf55c5e65d2a3b7205ef08f1bacf086ba892968a7",
+      "afterHash": "f9a8d7e52e6b8502a52e47686381c5e3dd2f37346fd186c07438419a0151bdf0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11699,8 +11699,8 @@
       "quotes": [
         "Параграф 44, т. 2 относно чл. 125, ал. 2, т. 4 се прилага до 30 юни 2029 г."
       ],
-      "beforeHash": "acc0e35126ad8ede49b9ae9a3d68a0c52926f1266d63832e49ad3918393d97c6",
-      "afterHash": "52e9e552880bb57651b278d8b82112b9dd3c843b24d0b2f0ba35803b6d53b9f8",
+      "beforeHash": "f9a8d7e52e6b8502a52e47686381c5e3dd2f37346fd186c07438419a0151bdf0",
+      "afterHash": "defcbaf10ec019cf2137cf024fee709983bb332133129279cdec11df7fc85b8e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -11726,8 +11726,8 @@
       "quotes": [
         "Законът влиза в сила от 1 януари 2027 г. с изключение на:\n1. Параграф 6, т. 2, § 7, т. 1, § 8, § 10 – 19, § 28, т. 2 – 4, т. 5 относно думите „и изречение второ се заличава“ и т. 6, § 32, § 33, § 34, § 35, т. 2, § 36, т. 1 и 3, § 37, т. 1, § 39 - 41, § 43 - 45, § 47, т. 1, т. 2, т. 3 относно думите „думите „и отчетните регистри по чл. 124“ се заличават“ и т. 4, § 51, § 52, § 73, т. 3, § 79, § 83, т. 1 относно думите „думите „отчетните регистри“ и „дневника за продажбите“ се заменят със „справка-декларацията“, § 97, § 102 и § 103, които влизат в сила от 1 юли 2028 г.\n2. Параграф 84 относно чл. 182а, който влиза в сила от 1 януари 2029 г.\n3. Параграф 5, § 27, т. 2 относно чл. 99, ал. 7 и 8 и § 42, т. 1 относно чл. 123, ал. 5 и 6, които влизат в сила от 1 юли 2029 г."
       ],
-      "beforeHash": "52e9e552880bb57651b278d8b82112b9dd3c843b24d0b2f0ba35803b6d53b9f8",
-      "afterHash": "c4cb009eef5fa9ed2f0230b5ebb2994b76623b2873843e96338063c32af8e05a",
+      "beforeHash": "defcbaf10ec019cf2137cf024fee709983bb332133129279cdec11df7fc85b8e",
+      "afterHash": "593326b6b24ab6f8b864e05e1cd516e533e7bf6b6b52172e9bcade58e06471e5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -37786,7 +37786,7 @@
       "",
       "Освободена доставка е:",
       "",
-      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.01.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
+      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.07.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
       "",
       "2. доставката на социални помощи по реда на Закона за социално подпомагане;",
       "",
@@ -46014,7 +46014,7 @@
       "",
       "Освободена доставка е:",
       "",
-      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.01.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
+      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.07.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
       "",
       "2. доставката на социални помощи по реда на Закона за социално подпомагане;",
       "",

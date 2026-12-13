@@ -113,14 +113,9 @@
       "diff_from_prev": "diffs/2013-08-09_to_2013-12-31.diff"
     },
     {
-      "date": "2014-01-01",
-      "path": "versions/2014-01-01.md",
-      "diff_from_prev": "diffs/2013-12-31_to_2014-01-01.diff"
-    },
-    {
       "date": "2014-06-27",
       "path": "versions/2014-06-27.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2014-06-27.diff"
+      "diff_from_prev": "diffs/2013-12-31_to_2014-06-27.diff"
     },
     {
       "date": "2015-01-01",

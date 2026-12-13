@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-12T22:24:36.518Z",
+    "validatedAt": "2026-12-13T06:43:38.321Z",
     "totalOperations": 6,
     "appliedOperations": 6,
     "skippedOperations": []
@@ -52,8 +52,8 @@
       "quotes": [
         "84 875 евро"
       ],
-      "beforeHash": "fb26e93ede5d5a7f68341dff1d293150097e6222007b69db329a02a180253bad",
-      "afterHash": "cfc32ab29b4c55239eb3b8b948ab00bfe077e9c5036646a9ae04a8d40bf7bbee",
+      "beforeHash": "e0ba892e17bd71632a97e6e0cffa86cfd7d4e7d03a32af1f10c4455406638b3a",
+      "afterHash": "199b5ab9fcce2af92612d336089a5481f95448b4570fa230c60a41af65851134",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -97,8 +97,8 @@
       "quotes": [
         "84 875“ евро"
       ],
-      "beforeHash": "cfc32ab29b4c55239eb3b8b948ab00bfe077e9c5036646a9ae04a8d40bf7bbee",
-      "afterHash": "2f061dd5b492b7a5159f78cab34c08aff6631ff47b93d20c9e22019db7a611ee",
+      "beforeHash": "199b5ab9fcce2af92612d336089a5481f95448b4570fa230c60a41af65851134",
+      "afterHash": "97be9b9e8b31cec5fe4153aa9e355589a275d36f5f75aca2b1c7ce3c50b49039",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -145,8 +145,8 @@
       "quotes": [
         "84 875“ евро"
       ],
-      "beforeHash": "2f061dd5b492b7a5159f78cab34c08aff6631ff47b93d20c9e22019db7a611ee",
-      "afterHash": "54b7b3147e067d7ea8c59d02cb4fbca4a9855551d471fb8048f76b2a7275cf3d",
+      "beforeHash": "97be9b9e8b31cec5fe4153aa9e355589a275d36f5f75aca2b1c7ce3c50b49039",
+      "afterHash": "5167ae0dc4a987a543ad65aa53dfa19806b092ad6e40fd4355553c827b8f6472",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -194,8 +194,8 @@
       "quotes": [
         "84 875“ евро"
       ],
-      "beforeHash": "54b7b3147e067d7ea8c59d02cb4fbca4a9855551d471fb8048f76b2a7275cf3d",
-      "afterHash": "9d1c8ab85f4c7d952ff734251b6d1fa392c8cb5fda9fd2e34073019285ab0770",
+      "beforeHash": "5167ae0dc4a987a543ad65aa53dfa19806b092ad6e40fd4355553c827b8f6472",
+      "afterHash": "94d8eb4a194de2a2f5944288ca30d51b6705df5bf9bb0d8405fc7cb85acc436b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -242,8 +242,8 @@
       "quotes": [
         "84 875“ евро"
       ],
-      "beforeHash": "9d1c8ab85f4c7d952ff734251b6d1fa392c8cb5fda9fd2e34073019285ab0770",
-      "afterHash": "acdac98c0f37823e531f0abc877dacff7ba887b03fec2b9a6625362bef488f3e",
+      "beforeHash": "94d8eb4a194de2a2f5944288ca30d51b6705df5bf9bb0d8405fc7cb85acc436b",
+      "afterHash": "463b5be01033b07e50c470fd71313c4706b5be1d4691c7982fa03a9888a2227e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -286,8 +286,8 @@
       "quotes": [
         "6. В ПРЗ на закона за ДДС да се запише:\n7. §3 Този закон влиза в сила заедно със Закон за държавния бюджет 2027г."
       ],
-      "beforeHash": "acdac98c0f37823e531f0abc877dacff7ba887b03fec2b9a6625362bef488f3e",
-      "afterHash": "35a796d3a44b2ce30495bd25107624db11a871670e11d596b3997addabab6035",
+      "beforeHash": "463b5be01033b07e50c470fd71313c4706b5be1d4691c7982fa03a9888a2227e",
+      "afterHash": "ae030667f7ad0e8312cf9ceae50a8a1a01680102e6dd3f626f277a3ba06b7edf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5363,7 +5363,7 @@
       "",
       "Освободена доставка е:",
       "",
-      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.01.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
+      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.07.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
       "",
       "2. доставката на социални помощи по реда на Закона за социално подпомагане;",
       "",
@@ -13626,7 +13626,7 @@
       "",
       "Освободена доставка е:",
       "",
-      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.01.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
+      "1. (изм. - ДВ, бр. 24 от 2019 г., в сила от 01.07.2020 г.) извършването на социални услуги по Закона за социалните услуги;",
       "",
       "2. доставката на социални помощи по реда на Закона за социално подпомагане;",
       "",
