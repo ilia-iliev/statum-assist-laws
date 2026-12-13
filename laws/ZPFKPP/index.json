@@ -8,18 +8,14 @@
       "path": "versions/2007-01-01.md"
     },
     {
-      "date": "2010-04-27",
-      "path": "versions/2010-04-27.md",
-      "diff_from_prev": "diffs/2007-01-01_to_2010-04-27.diff"
-    },
-    {
-      "date": "2016-07-05",
-      "path": "versions/2016-07-05.md"
+      "date": "2010-05-27",
+      "path": "versions/2010-05-27.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2010-05-27.diff"
     },
     {
       "date": "2016-10-05",
       "path": "versions/2016-10-05.md",
-      "diff_from_prev": "diffs/2016-07-05_to_2016-10-05.diff"
+      "diff_from_prev": "diffs/2010-05-27_to_2016-10-05.diff"
     },
     {
       "date": "2017-11-04",

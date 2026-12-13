@@ -108,13 +108,9 @@
       "diff_from_prev": "diffs/2024-01-01_to_2024-09-17.diff"
     },
     {
-      "date": "2024-09-24",
-      "path": "versions/2024-09-24.md"
-    },
-    {
       "date": "2025-07-01",
       "path": "versions/2025-07-01.md",
-      "diff_from_prev": "diffs/2024-09-24_to_2025-07-01.diff"
+      "diff_from_prev": "diffs/2024-09-17_to_2025-07-01.diff"
     },
     {
       "date": "2026-01-01",

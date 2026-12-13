@@ -8,9 +8,14 @@
       "path": "versions/2019-01-29.md"
     },
     {
+      "date": "2019-02-12",
+      "path": "versions/2019-02-12.md",
+      "diff_from_prev": "diffs/2019-01-29_to_2019-02-12.diff"
+    },
+    {
       "date": "2019-02-26",
       "path": "versions/2019-02-26.md",
-      "diff_from_prev": "diffs/2019-01-29_to_2019-02-26.diff"
+      "diff_from_prev": "diffs/2019-02-12_to_2019-02-26.diff"
     },
     {
       "date": "2019-10-25",
@@ -18,19 +23,19 @@
       "diff_from_prev": "diffs/2019-02-26_to_2019-10-25.diff"
     },
     {
-      "date": "2020-01-25",
-      "path": "versions/2020-01-25.md",
-      "diff_from_prev": "diffs/2019-10-25_to_2020-01-25.diff"
+      "date": "2020-01-31",
+      "path": "versions/2020-01-31.md",
+      "diff_from_prev": "diffs/2019-10-25_to_2020-01-31.diff"
     },
     {
-      "date": "2020-03-13",
-      "path": "versions/2020-03-13.md",
-      "diff_from_prev": "diffs/2020-01-25_to_2020-03-13.diff"
+      "date": "2020-03-24",
+      "path": "versions/2020-03-24.md",
+      "diff_from_prev": "diffs/2020-01-31_to_2020-03-24.diff"
     },
     {
       "date": "2020-06-05",
       "path": "versions/2020-06-05.md",
-      "diff_from_prev": "diffs/2020-03-13_to_2020-06-05.diff"
+      "diff_from_prev": "diffs/2020-03-24_to_2020-06-05.diff"
     },
     {
       "date": "2021-02-19",
@@ -75,10 +80,6 @@
     {
       "date": "2026-07-31",
       "path": "versions/2026-07-31.md",
-      "amendment_id": "167459",
-      "state_gazette": "ДВ, бр. 167459",
-      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245041",
-      "bill_url": "https://www.parliament.bg/bg/bills/ID/167459",
       "diff_from_prev": "diffs/2026-06-16_to_2026-07-31.diff"
     }
   ],

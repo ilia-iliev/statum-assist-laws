@@ -4,13 +4,13 @@
   "aliases": [],
   "history": [
     {
-      "date": "2015-06-05",
-      "path": "versions/2015-06-05.md"
+      "date": "2015-07-05",
+      "path": "versions/2015-07-05.md"
     },
     {
-      "date": "2016-04-26",
-      "path": "versions/2016-04-26.md",
-      "diff_from_prev": "diffs/2015-06-05_to_2016-04-26.diff"
+      "date": "2016-05-26",
+      "path": "versions/2016-05-26.md",
+      "diff_from_prev": "diffs/2015-07-05_to_2016-05-26.diff"
     }
   ]
 }

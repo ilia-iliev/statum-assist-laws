@@ -98,19 +98,9 @@
       "diff_from_prev": "diffs/2023-09-29_to_2024-05-10.diff"
     },
     {
-      "date": "2024-08-20",
-      "path": "versions/2024-08-20.md",
-      "diff_from_prev": "diffs/2024-05-10_to_2024-08-20.diff"
-    },
-    {
-      "date": "2025-03-27",
-      "path": "versions/2025-03-27.md",
-      "diff_from_prev": "diffs/2024-08-20_to_2025-03-27.diff"
-    },
-    {
       "date": "2025-03-30",
       "path": "versions/2025-03-30.md",
-      "diff_from_prev": "diffs/2025-03-27_to_2025-03-30.diff"
+      "diff_from_prev": "diffs/2024-05-10_to_2025-03-30.diff"
     },
     {
       "date": "2025-06-17",

@@ -13,14 +13,9 @@
       "diff_from_prev": "diffs/2018-01-30_to_2018-03-31.diff"
     },
     {
-      "date": "2018-09-30",
-      "path": "versions/2018-09-30.md",
-      "diff_from_prev": "diffs/2018-03-31_to_2018-09-30.diff"
-    },
-    {
       "date": "2018-11-06",
       "path": "versions/2018-11-06.md",
-      "diff_from_prev": "diffs/2018-09-30_to_2018-11-06.diff"
+      "diff_from_prev": "diffs/2018-03-31_to_2018-11-06.diff"
     },
     {
       "date": "2019-02-12",

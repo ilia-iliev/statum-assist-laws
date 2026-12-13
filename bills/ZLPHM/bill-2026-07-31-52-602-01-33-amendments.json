@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-12T15:43:10.357Z",
+    "validatedAt": "2026-12-12T22:25:29.266Z",
     "totalOperations": 189,
     "appliedOperations": 185,
     "skippedOperations": [
@@ -7111,8 +7111,8 @@
       "quotes": [
         "и писмени сигнали"
       ],
-      "beforeHash": "b5af6e78c48d6f36d64055d4fdacb2b82fc5b77d1bf086bb52ac7a5f7aa57028",
-      "afterHash": "92626e2b7ac73e669cb001d7c6899afd053d9cd0150a27a9c51b8b169d3a1346",
+      "beforeHash": "e4913e14b8f1991248c8cebe3d76c1b78765752bbec64633c61b193acf5b134e",
+      "afterHash": "adfbf99bbef74799b0749f5ba7a085d44e214b3ebe332710b1eb79a97b884303",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7155,8 +7155,8 @@
       "quotes": [
         "и писмени сигнали"
       ],
-      "beforeHash": "92626e2b7ac73e669cb001d7c6899afd053d9cd0150a27a9c51b8b169d3a1346",
-      "afterHash": "8ee9e81eb5810936d6c0d2d4dd79de0a41a09ad578d7d264b06d275185a06df9",
+      "beforeHash": "adfbf99bbef74799b0749f5ba7a085d44e214b3ebe332710b1eb79a97b884303",
+      "afterHash": "3715d014eda6ffeead135b559ca38094dab1e2424e33dc73c95ebeb99726fe28",
       "matchCount": 1,
       "display": {
         "contextBefore": [

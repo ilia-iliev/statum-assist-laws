@@ -8,14 +8,14 @@
       "path": "versions/2010-05-12.md"
     },
     {
-      "date": "2010-07-30",
-      "path": "versions/2010-07-30.md",
-      "diff_from_prev": "diffs/2010-05-12_to_2010-07-30.diff"
+      "date": "2010-08-30",
+      "path": "versions/2010-08-30.md",
+      "diff_from_prev": "diffs/2010-05-12_to_2010-08-30.diff"
     },
     {
       "date": "2013-01-01",
       "path": "versions/2013-01-01.md",
-      "diff_from_prev": "diffs/2010-07-30_to_2013-01-01.diff"
+      "diff_from_prev": "diffs/2010-08-30_to_2013-01-01.diff"
     },
     {
       "date": "2013-03-26",

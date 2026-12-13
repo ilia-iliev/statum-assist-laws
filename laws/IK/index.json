@@ -155,28 +155,6 @@
     {
       "date": "2026-08-07",
       "path": "versions/2026-08-07.md",
-      "amendment_id": "167202",
-      "state_gazette": "ДВ, бр. 71 от 2026 г.",
-      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245132",
-      "bill_url": "https://www.parliament.bg/bg/bills/ID/167202",
-      "source_bills": [
-        {
-          "url": "https://www.parliament.bg/bg/bills/ID/166943",
-          "hash": "2026-04-30-52-654-01-6"
-        },
-        {
-          "url": "https://www.parliament.bg/bg/bills/ID/167017",
-          "hash": "2026-05-22-52-654-01-45"
-        },
-        {
-          "url": "https://www.parliament.bg/bg/bills/ID/167173",
-          "hash": "2026-07-07-52-654-01-79"
-        },
-        {
-          "url": "https://www.parliament.bg/bg/bills/ID/167174",
-          "hash": "2026-07-07-52-654-01-80"
-        }
-      ],
       "diff_from_prev": "diffs/2026-06-16_to_2026-08-07.diff"
     },
     {

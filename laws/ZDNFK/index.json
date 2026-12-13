@@ -33,14 +33,14 @@
       "diff_from_prev": "diffs/2013-08-09_to_2014-03-25.diff"
     },
     {
-      "date": "2015-12-29",
-      "path": "versions/2015-12-29.md",
-      "diff_from_prev": "diffs/2014-03-25_to_2015-12-29.diff"
+      "date": "2016-01-01",
+      "path": "versions/2016-01-01.md",
+      "diff_from_prev": "diffs/2014-03-25_to_2016-01-01.diff"
     },
     {
       "date": "2016-11-29",
       "path": "versions/2016-11-29.md",
-      "diff_from_prev": "diffs/2015-12-29_to_2016-11-29.diff"
+      "diff_from_prev": "diffs/2016-01-01_to_2016-11-29.diff"
     },
     {
       "date": "2018-01-01",

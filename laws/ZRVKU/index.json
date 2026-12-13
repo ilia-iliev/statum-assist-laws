@@ -33,14 +33,14 @@
       "diff_from_prev": "diffs/2008-11-28_to_2009-06-23.diff"
     },
     {
-      "date": "2009-11-24",
-      "path": "versions/2009-11-24.md",
-      "diff_from_prev": "diffs/2009-06-23_to_2009-11-24.diff"
+      "date": "2009-12-24",
+      "path": "versions/2009-12-24.md",
+      "diff_from_prev": "diffs/2009-06-23_to_2009-12-24.diff"
     },
     {
       "date": "2013-07-26",
       "path": "versions/2013-07-26.md",
-      "diff_from_prev": "diffs/2009-11-24_to_2013-07-26.diff"
+      "diff_from_prev": "diffs/2009-12-24_to_2013-07-26.diff"
     },
     {
       "date": "2013-11-29",
@@ -63,13 +63,9 @@
       "diff_from_prev": "diffs/2015-03-06_to_2015-07-31.diff"
     },
     {
-      "date": "2018-09-18",
-      "path": "versions/2018-09-18.md"
-    },
-    {
       "date": "2019-01-01",
       "path": "versions/2019-01-01.md",
-      "diff_from_prev": "diffs/2018-09-18_to_2019-01-01.diff"
+      "diff_from_prev": "diffs/2015-07-31_to_2019-01-01.diff"
     },
     {
       "date": "2026-06-08",

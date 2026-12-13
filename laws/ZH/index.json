@@ -8,14 +8,14 @@
       "path": "versions/2012-06-30.md"
     },
     {
-      "date": "2012-07-01",
-      "path": "versions/2012-07-01.md",
-      "diff_from_prev": "diffs/2012-06-30_to_2012-07-01.diff"
+      "date": "2012-07-17",
+      "path": "versions/2012-07-17.md",
+      "diff_from_prev": "diffs/2012-06-30_to_2012-07-17.diff"
     },
     {
       "date": "2012-10-26",
       "path": "versions/2012-10-26.md",
-      "diff_from_prev": "diffs/2012-07-01_to_2012-10-26.diff"
+      "diff_from_prev": "diffs/2012-07-17_to_2012-10-26.diff"
     },
     {
       "date": "2012-11-30",
@@ -28,14 +28,14 @@
       "diff_from_prev": "diffs/2012-11-30_to_2013-08-02.diff"
     },
     {
-      "date": "2014-01-01",
-      "path": "versions/2014-01-01.md",
-      "diff_from_prev": "diffs/2013-08-02_to_2014-01-01.diff"
+      "date": "2014-01-03",
+      "path": "versions/2014-01-03.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2014-01-03.diff"
     },
     {
       "date": "2015-01-01",
       "path": "versions/2015-01-01.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2015-01-01.diff"
+      "diff_from_prev": "diffs/2014-01-03_to_2015-01-01.diff"
     },
     {
       "date": "2015-11-01",

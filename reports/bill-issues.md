@@ -1,6 +1,6 @@
 # What the stored bills could not do
 
-86 items in 33 bills.
+84 items in 31 bills.
 
 | Kind | Items |
 |---|---|
@@ -10,7 +10,7 @@
 | Renumbering the bill does not spell out | 3 |
 | Change the bill does not spell out | 17 |
 | Clauses no operation reads | 5 |
-| Laws that are not tracked | 8 |
+| Laws that are not tracked | 6 |
 | §§ of new acts (no law named; expected) | 2 |
 
 ## Words or places the law does not have (slips of the bill)
@@ -125,12 +125,10 @@
 |---|---|---|---|---|
 | IK | [52-654-01-79](https://www.parliament.bg/bg/bills/ID/167173) | § 63 | § 63. В § 56 от Заключителните разпоредби към Закона за изменение и допълнение н | untracked-law |
 | IK | [52-653-02-6](https://www.parliament.bg/bg/bills/ID/167202) | § 76 | § 76. В § 56 от заключителните разпоредби към Закона за изменение и допълнение н | untracked-law |
-| ZDAS | [52-654-01-162](https://www.parliament.bg/bg/bills/ID/167592) | § 3 | ZSRS | untracked-law |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 99 | Закона за изменение и допълнение на Данъчно-осигурителния процесуален кодекс | untracked-law |
 | ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 100 | Закона за изменение и допълнение на Закона за независимия финансов одит | untracked-law |
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 32 | Преходни и заключителни разпоредби § 32. В Закона за изменение и допълнение на З | untracked-law |
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 35 | Закона за изменение и допълнение на Кодекса за социално осигуряване | untracked-law |
-| ZZVVHV | [52-653-15-17](https://www.parliament.bg/bg/bills/ID/167601) | § 51 | ZZ2 | untracked-law |
 
 ## §§ of new acts (no law named; expected)
 

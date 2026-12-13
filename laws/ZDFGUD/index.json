@@ -28,13 +28,9 @@
       "diff_from_prev": "diffs/2015-08-14_to_2017-11-14.diff"
     },
     {
-      "date": "2017-12-28",
-      "path": "versions/2017-12-28.md"
-    },
-    {
       "date": "2018-01-01",
       "path": "versions/2018-01-01.md",
-      "diff_from_prev": "diffs/2017-12-28_to_2018-01-01.diff"
+      "diff_from_prev": "diffs/2017-11-14_to_2018-01-01.diff"
     }
   ]
 }

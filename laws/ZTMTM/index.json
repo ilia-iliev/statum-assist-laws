@@ -28,14 +28,9 @@
       "diff_from_prev": "diffs/2018-05-23_to_2019-04-23.diff"
     },
     {
-      "date": "2021-03-12",
-      "path": "versions/2021-03-12.md",
-      "diff_from_prev": "diffs/2019-04-23_to_2021-03-12.diff"
-    },
-    {
       "date": "2021-06-01",
       "path": "versions/2021-06-01.md",
-      "diff_from_prev": "diffs/2021-03-12_to_2021-06-01.diff"
+      "diff_from_prev": "diffs/2019-04-23_to_2021-06-01.diff"
     },
     {
       "date": "2022-06-03",

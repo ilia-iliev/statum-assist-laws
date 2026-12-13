@@ -13,13 +13,9 @@
       "diff_from_prev": "diffs/2014-01-01_to_2015-03-24.diff"
     },
     {
-      "date": "2015-12-29",
-      "path": "versions/2015-12-29.md"
-    },
-    {
       "date": "2016-01-01",
       "path": "versions/2016-01-01.md",
-      "diff_from_prev": "diffs/2015-12-29_to_2016-01-01.diff"
+      "diff_from_prev": "diffs/2015-03-24_to_2016-01-01.diff"
     },
     {
       "date": "2016-07-01",
@@ -27,13 +23,9 @@
       "diff_from_prev": "diffs/2016-01-01_to_2016-07-01.diff"
     },
     {
-      "date": "2017-12-01",
-      "path": "versions/2017-12-01.md"
-    },
-    {
       "date": "2018-01-03",
       "path": "versions/2018-01-03.md",
-      "diff_from_prev": "diffs/2017-12-01_to_2018-01-03.diff"
+      "diff_from_prev": "diffs/2016-07-01_to_2018-01-03.diff"
     },
     {
       "date": "2018-02-16",

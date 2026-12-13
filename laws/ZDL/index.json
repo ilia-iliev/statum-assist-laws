@@ -8,13 +8,14 @@
       "path": "versions/1999-07-05.md"
     },
     {
-      "date": "2024-08-20",
-      "path": "versions/2024-08-20.md"
+      "date": "1999-07-20",
+      "path": "versions/1999-07-20.md",
+      "diff_from_prev": "diffs/1999-07-05_to_1999-07-20.diff"
     },
     {
       "date": "2026-01-01",
       "path": "versions/2026-01-01.md",
-      "diff_from_prev": "diffs/2024-08-20_to_2026-01-01.diff"
+      "diff_from_prev": "diffs/1999-07-20_to_2026-01-01.diff"
     }
   ]
 }

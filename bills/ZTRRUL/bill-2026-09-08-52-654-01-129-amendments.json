@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-08T14:27:06.439Z",
+    "validatedAt": "2026-12-12T22:28:13.441Z",
     "totalOperations": 6,
     "appliedOperations": 6,
     "skippedOperations": []
@@ -191,8 +191,8 @@
       "quotes": [
         "Задължението по ал. 2 и 3 възниква при подаване на първото следващо заявление за вписване, заличаване или обявяване само в случаите, в които по Търговския закон е необходимо представяне на препис от устав или дружествен договор."
       ],
-      "beforeHash": "87ed84ef5bbd30a1b4e1ec53b87ff6e7aeaf4896ca72637dc8fd56972a34512a",
-      "afterHash": "853157671974c1f2ff7161c62a8909feb344547b65b03749ded173c8476ca339",
+      "beforeHash": "e9532fb555b62011ab373fda86052ba577c5fcf9c5b55014a0d385b9cdf27d5f",
+      "afterHash": "cd3f7955dae5a33773f774496edd0aa737ae6fcf5f17c4b3843d94363df0f610",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -238,8 +238,8 @@
       "quotes": [
         "а се прилага редът на ал. 4"
       ],
-      "beforeHash": "853157671974c1f2ff7161c62a8909feb344547b65b03749ded173c8476ca339",
-      "afterHash": "67892b862c153ee13451ee3eeb10aa03ae5047d53bd41fe1c4a620abe85b086f",
+      "beforeHash": "cd3f7955dae5a33773f774496edd0aa737ae6fcf5f17c4b3843d94363df0f610",
+      "afterHash": "622c2fdd93bb7bef5c991c92c1980ff7bcb3596fef503cc0e8342a96106fbc7f",
       "matchCount": 1,
       "display": {
         "contextBefore": [

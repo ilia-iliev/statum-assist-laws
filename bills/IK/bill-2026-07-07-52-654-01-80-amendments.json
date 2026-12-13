@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-11T17:16:34.774Z",
+    "validatedAt": "2026-12-12T22:23:13.829Z",
     "totalOperations": 66,
     "appliedOperations": 61,
     "skippedOperations": [
@@ -81,8 +81,8 @@
       "quotes": [
         "чл. 14, ал. 2, 3 и 4"
       ],
-      "beforeHash": "d62a660ac53cd48b1f25807a51866bc15b3b394a0dafb08349fb681bae7a58ef",
-      "afterHash": "ba627d48f594ded7c9f09481672897d35bfa3e1178c9a1d8c3fb44a96937e889",
+      "beforeHash": "e4e966e365f54a7df2dbb0c220c89bf3f3ecf8f2fa5c2f91da590da0b22cf862",
+      "afterHash": "fd04ee193aefe80ff39290c79a2fb3cc647ab92983066e1a009be272ca38ed58",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -117,8 +117,8 @@
       "newText": "",
       "description": "Отменя чл. 14, ал. 5",
       "quotes": [],
-      "beforeHash": "ba627d48f594ded7c9f09481672897d35bfa3e1178c9a1d8c3fb44a96937e889",
-      "afterHash": "4078df051e114ee6644b7a34197a20476d3618c61bacea448c6e908139c963a9",
+      "beforeHash": "fd04ee193aefe80ff39290c79a2fb3cc647ab92983066e1a009be272ca38ed58",
+      "afterHash": "d7d129aedbbf6c1cd69259235480dc544a6e988c85de1908c0fbad320b5d3d7a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -155,8 +155,8 @@
       "description": "Изменя чл. 50, ал. 1, т. 1",
       "leadIn": true,
       "quotes": [],
-      "beforeHash": "4078df051e114ee6644b7a34197a20476d3618c61bacea448c6e908139c963a9",
-      "afterHash": "f6a2cd8d5329e464df5b598d2ce99aa168d608434970aa370e8a5f4399551ac9",
+      "beforeHash": "d7d129aedbbf6c1cd69259235480dc544a6e988c85de1908c0fbad320b5d3d7a",
+      "afterHash": "2fb054f4f036f6bd01bd71008e7d8a89e504446f7d0096b92cf5a9365a6f09b2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -195,8 +195,8 @@
       "quotes": [
         "Чл. 56. (1) Централната избирателна комисия създава обучително звено, което:\n1. организира и провежда обучението на членовете на избирателните комисии;\n2. разработва програми и материали за разясняване на избирателите реда и начина на гласуване;\n3. провежда обучителни семинари и конференции;\n4. води публичен електронен регистър на лицата, успешно преминали обучение по т. 3.\n\n(2) В периодите между избори обучителното звено организира курсове за обучение по прилагането на Изборния кодекс на лица, предложени от партии и коалиции, за което се издава сертификат.\n\n(3) Начинът на формиране на звеното, неговата структура и дейност се определят с Правилника по чл. 48, ал. 3. Съставът му се публикува на интернет страницата на комисията.\n\n(4) В работата на обучителното звено могат да участват представители на Обществения съвет.\n\n(5) Обученията на членовете на избирателните комисии извън страната може да\nсе провеждат и в дистанционна форма."
       ],
-      "beforeHash": "f6a2cd8d5329e464df5b598d2ce99aa168d608434970aa370e8a5f4399551ac9",
-      "afterHash": "5fd12f0379ac4082f53fff2447c9e786278b0a98fdc1c1978db7a0b8e8cfd079",
+      "beforeHash": "2fb054f4f036f6bd01bd71008e7d8a89e504446f7d0096b92cf5a9365a6f09b2",
+      "afterHash": "897249bd46c3944172c66a25351f9ac9ca03296c585b12f6dda668e45e8e263d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -231,8 +231,8 @@
       "quotes": [
         "43. предава в Националния архивен фонд екземпляра за Централната\nизбирателна комисия от протоколите на секционните избирателни комисии на\nелектронен носител, на районните и общинските избирателни комисии на хартиен\nносител;"
       ],
-      "beforeHash": "5fd12f0379ac4082f53fff2447c9e786278b0a98fdc1c1978db7a0b8e8cfd079",
-      "afterHash": "d3c2fd8e8e4627e2c645d8c796dfafc7147e4c3fc70ffbe7926eaeaff8ebb2af",
+      "beforeHash": "897249bd46c3944172c66a25351f9ac9ca03296c585b12f6dda668e45e8e263d",
+      "afterHash": "b63a465e6f38cab3d58091584e85d7efd85b1799244ad34a39760190039d2a8f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -271,8 +271,8 @@
       "quotes": [
         "Чл. 57а. Председателят на Централната избирателна комисия:\n1. организира и ръководи дейността на комисията;\n2. насрочва и ръководи заседанията на комисията;\n3. разпределя работата между членовете;\n4. подписва протоколите и решенията на комисията;\n5. упражнява бюджета на комисията;\n6. утвърждава щатното разписание на администрацията на комисията;\n7. сключва, изменя и прекратява трудовите договори със служителите от\nадминистрацията."
       ],
-      "beforeHash": "d3c2fd8e8e4627e2c645d8c796dfafc7147e4c3fc70ffbe7926eaeaff8ebb2af",
-      "afterHash": "2fce4ec62e42a48e2845172cf0e790702803c58f9d3acd80a32e4fb16dab7ec5",
+      "beforeHash": "b63a465e6f38cab3d58091584e85d7efd85b1799244ad34a39760190039d2a8f",
+      "afterHash": "545d2337f2a1306e79116e737c9bbfbe06759d4f3db593447cdf793e118c31d3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -299,8 +299,8 @@
       "quotes": [
         "45"
       ],
-      "beforeHash": "2fce4ec62e42a48e2845172cf0e790702803c58f9d3acd80a32e4fb16dab7ec5",
-      "afterHash": "1c859908100d68275b69ad54a022ba7cccbbb53d0d5ab5f50afb7320ed18f064",
+      "beforeHash": "545d2337f2a1306e79116e737c9bbfbe06759d4f3db593447cdf793e118c31d3",
+      "afterHash": "e50c91e8e46bbac72d0952a511a94e6bf557fdce495613b4178b0f3209d3feba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -334,8 +334,8 @@
       "quotes": [
         "(1) В избирателната секция избирателят гласува с бюлетина за машинно\nгласуване, освен в случаите на чл. 212, ал. 5 и чл. 269."
       ],
-      "beforeHash": "1c859908100d68275b69ad54a022ba7cccbbb53d0d5ab5f50afb7320ed18f064",
-      "afterHash": "9cff8cf5571afa4dd186d404164a7d0deedf379017317f264f6bebf5a8a1304e",
+      "beforeHash": "e50c91e8e46bbac72d0952a511a94e6bf557fdce495613b4178b0f3209d3feba",
+      "afterHash": "b065a8a93b1e71fe2bad4b5b0266e5830b532272e387acb7e1800a167063847e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -371,8 +371,8 @@
       "newText": "",
       "description": "Отменя чл. 206, ал. 3",
       "quotes": [],
-      "beforeHash": "9cff8cf5571afa4dd186d404164a7d0deedf379017317f264f6bebf5a8a1304e",
-      "afterHash": "04ce7817634bc67f2bf67f9f33a2cb551583df193aac0807b6a8d214fca6f44b",
+      "beforeHash": "b065a8a93b1e71fe2bad4b5b0266e5830b532272e387acb7e1800a167063847e",
+      "afterHash": "bf069c3f4816451658c3f620994403e9082b9f11c26328ee2fdfcd27afb53d6f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -408,8 +408,8 @@
       "quotes": [
         "В случаите по чл. 212, ал. 5 и\nчл. 269"
       ],
-      "beforeHash": "04ce7817634bc67f2bf67f9f33a2cb551583df193aac0807b6a8d214fca6f44b",
-      "afterHash": "6ed23ac9238fa2df42b0e1a85019cbb4857123c2df0466ae1188f8b1509932f2",
+      "beforeHash": "bf069c3f4816451658c3f620994403e9082b9f11c26328ee2fdfcd27afb53d6f",
+      "afterHash": "2f188b4291508acb54738c9d405e12841375591fbefadd60960c17e9c032356f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -440,8 +440,8 @@
       "newText": "",
       "description": "Изменя чл. 212, ал. 1",
       "quotes": [],
-      "beforeHash": "6ed23ac9238fa2df42b0e1a85019cbb4857123c2df0466ae1188f8b1509932f2",
-      "afterHash": "6e9e9505e905fa280b47233c24c75997372ea64924ec8fe0b6f6bf02c285d6be",
+      "beforeHash": "2f188b4291508acb54738c9d405e12841375591fbefadd60960c17e9c032356f",
+      "afterHash": "201ee7ee7ccd95056568e263f1825335f25a7f34df8d3975bfa48679f11eec61",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -480,8 +480,8 @@
       "quotes": [
         "контролна\nразписка"
       ],
-      "beforeHash": "6e9e9505e905fa280b47233c24c75997372ea64924ec8fe0b6f6bf02c285d6be",
-      "afterHash": "c7e6db2457616fa6e3e880489aa0378f23d7f0b3b8770e57a61a32335edbe17b",
+      "beforeHash": "201ee7ee7ccd95056568e263f1825335f25a7f34df8d3975bfa48679f11eec61",
+      "afterHash": "85d029396ae295f6b924936e13be3994f282d7901a950a91a5d32177db28d784",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -521,8 +521,8 @@
       "quotes": [
         "(2) Министерството на иновациите и дигиталната трансформация съвместно с\nМинистерството на вътрешните работи, Българския институт за стандартизация и\nБългарския институт по метрология удостоверяват съответствието на доставения тип\n\nтехническо устройство за машинно гласуване с изискванията по чл. 213, ал. 3 и изискванията на техническата спецификация по методика, утвърдена от министъра на иновациите и дигиталната трансформация, министъра на вътрешните работи, председателя на Българския институт по метрология и председателя на управителния съвет на Българския институт за стандартизация. Министерството на иновациите и дигиталната трансформация и Министерството на вътрешните работи проверяват модулите от софтуера, свързани с преброяването на гласовете по методика, утвърдена от министъра на иновациите и дигиталната трансформация и министъра на вътрешните работи."
       ],
-      "beforeHash": "c7e6db2457616fa6e3e880489aa0378f23d7f0b3b8770e57a61a32335edbe17b",
-      "afterHash": "7770228b60cb89c70d66293d0758e0951720d1153fc7c630da66af8304e02653",
+      "beforeHash": "85d029396ae295f6b924936e13be3994f282d7901a950a91a5d32177db28d784",
+      "afterHash": "ff4dd2d037de49a33d4c1163b96a914d6b72236f6d5cf63a73c8eb6962afd8cf",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -562,8 +562,8 @@
       "quotes": [
         "съответно"
       ],
-      "beforeHash": "7770228b60cb89c70d66293d0758e0951720d1153fc7c630da66af8304e02653",
-      "afterHash": "a0a9b28b008d65db506bc8f2322a506ba7b552a938ae36054031769c4841d0e1",
+      "beforeHash": "ff4dd2d037de49a33d4c1163b96a914d6b72236f6d5cf63a73c8eb6962afd8cf",
+      "afterHash": "24c63515f3d13cc343fd75e420cb32084a07d0dc8a01b1c4a7d060368750f19f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -597,8 +597,8 @@
       "quotes": [
         "За произвеждане на изборите територията на страната се разделя на 31 многомандатни изборни района, в това число три в област София-град и два в област Пловдив."
       ],
-      "beforeHash": "a0a9b28b008d65db506bc8f2322a506ba7b552a938ae36054031769c4841d0e1",
-      "afterHash": "7181bad93664a97116ef7e76811b7cb85b8f0bf6e5e7655fe56fcc61168290d4",
+      "beforeHash": "24c63515f3d13cc343fd75e420cb32084a07d0dc8a01b1c4a7d060368750f19f",
+      "afterHash": "c3dfc1a3c40246d69c7560903e2f62cd8a0dff7f00374cec9e9b83d678469a4c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -634,8 +634,8 @@
       "quotes": [
         "Избирателят получава съобщение за приключване на гласуването, отпечатва се контролна разписка с отразения вот, която се пуска в специална кутия за машинното гласуване."
       ],
-      "beforeHash": "7181bad93664a97116ef7e76811b7cb85b8f0bf6e5e7655fe56fcc61168290d4",
-      "afterHash": "d083118b857e6f22fd6f71c6066322da059235de54fe9c240ec93d3f40565313",
+      "beforeHash": "c3dfc1a3c40246d69c7560903e2f62cd8a0dff7f00374cec9e9b83d678469a4c",
+      "afterHash": "fcd6863b207b2f97ff5a8577828cb7f503725a268fe086717c4106e2e1e119d7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -677,8 +677,8 @@
       "quotes": [
         "разписката"
       ],
-      "beforeHash": "d083118b857e6f22fd6f71c6066322da059235de54fe9c240ec93d3f40565313",
-      "afterHash": "95a90a53033e5c0a81161f9e68a4a321f000da52a220cc4afe98b51a0a3394b2",
+      "beforeHash": "fcd6863b207b2f97ff5a8577828cb7f503725a268fe086717c4106e2e1e119d7",
+      "afterHash": "3c078ca8f68adec6718bdcfe2fa7cf6859583f8f4bb2d02e878629e62841f5d1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -721,8 +721,8 @@
       "quotes": [
         "и контролните разписки от машинното гласуване"
       ],
-      "beforeHash": "95a90a53033e5c0a81161f9e68a4a321f000da52a220cc4afe98b51a0a3394b2",
-      "afterHash": "30c569c6fdabbeb45e4028afbf892799ede7f6c45cc14d24e8b28ad5281c48b7",
+      "beforeHash": "3c078ca8f68adec6718bdcfe2fa7cf6859583f8f4bb2d02e878629e62841f5d1",
+      "afterHash": "88be889d6bc426d514bee27b873ce0ea6e65e9812be881a404d5d15d642fb2cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -757,8 +757,8 @@
       "quotes": [
         "поотделно"
       ],
-      "beforeHash": "30c569c6fdabbeb45e4028afbf892799ede7f6c45cc14d24e8b28ad5281c48b7",
-      "afterHash": "d33c59f9f55b77a81d0c8bfa2b9ce0c3b1a6c7e432b3579b2821d123f43d6a47",
+      "beforeHash": "88be889d6bc426d514bee27b873ce0ea6e65e9812be881a404d5d15d642fb2cd",
+      "afterHash": "e4e4f02087870fe67becaacba1dd1a4f0fbb6021f4fe41a54844880450ffdb6b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -789,8 +789,8 @@
       "quotes": [
         "Чл. 271 (1) След приключване на гласуването секционната избирателна комисия отчита резултатите от машинното гласуване в избирателната секция чрез отпечатване на протокол от системата при спазване на разпоредбите на този раздел по ред, определен от Централната избирателна комисия по чл. 57, ал. 1, т. 29.\n\n(2) При установяване на резултатите от гласуването броят на машинно гласувалите избиратели е равен на броя на потвърдените гласове от машинното гласуване, които гласове са равни на броя на отпечатаните от системата контролни разписки."
       ],
-      "beforeHash": "d33c59f9f55b77a81d0c8bfa2b9ce0c3b1a6c7e432b3579b2821d123f43d6a47",
-      "afterHash": "faca4676087fd6895b99844ac6406bda1505117c4ec33df7a22e2dcc1954b8d3",
+      "beforeHash": "e4e4f02087870fe67becaacba1dd1a4f0fbb6021f4fe41a54844880450ffdb6b",
+      "afterHash": "2201585df003cde5d8afa267116aae158248be3aa3ce445c60c142f1007233e2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -821,8 +821,8 @@
       "newText": "",
       "description": "Изменя чл. 277, ал. 1",
       "quotes": [],
-      "beforeHash": "faca4676087fd6895b99844ac6406bda1505117c4ec33df7a22e2dcc1954b8d3",
-      "afterHash": "802fd2bf296158d2ab13fd0eb4e9250af43c5da1c48344d3a2a089d9e5924a7a",
+      "beforeHash": "2201585df003cde5d8afa267116aae158248be3aa3ce445c60c142f1007233e2",
+      "afterHash": "155d87f86db50e429cfe70978f9bd12cf3b1501fee8fa01bb634fbd667613bac",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -857,8 +857,8 @@
       "newText": "",
       "description": "Изменя чл. 278, ал. 6",
       "quotes": [],
-      "beforeHash": "802fd2bf296158d2ab13fd0eb4e9250af43c5da1c48344d3a2a089d9e5924a7a",
-      "afterHash": "198bdc2e85c86706e91a5ae6e129ffce5c9e40079c56646475ddeac79f7890c8",
+      "beforeHash": "155d87f86db50e429cfe70978f9bd12cf3b1501fee8fa01bb634fbd667613bac",
+      "afterHash": "993ad3866d2c7094048a92cb966ffae4add2b17140057cbd66e118ec21a6003f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -896,8 +896,8 @@
       "description": "Изменя чл. 279",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "198bdc2e85c86706e91a5ae6e129ffce5c9e40079c56646475ddeac79f7890c8",
-      "afterHash": "48add3e2995a061a5bf289834f71d71dab7b1414cd58ee5fcdd4465c276d623f",
+      "beforeHash": "993ad3866d2c7094048a92cb966ffae4add2b17140057cbd66e118ec21a6003f",
+      "afterHash": "e655e1112bbd2618eda3e2773694652a0738547be4c2db8a8b3623527a1e080c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -934,8 +934,8 @@
       "newText": "",
       "description": "Изменя чл. 280, ал. 1",
       "quotes": [],
-      "beforeHash": "48add3e2995a061a5bf289834f71d71dab7b1414cd58ee5fcdd4465c276d623f",
-      "afterHash": "da9da8b34ad5c2898d096ec8f8a5240b4332ad1f320e444962489b121048229e",
+      "beforeHash": "e655e1112bbd2618eda3e2773694652a0738547be4c2db8a8b3623527a1e080c",
+      "afterHash": "7a9f3cf8c965a4ed949a11b6b0e7c106e0e64d6cb97774ea6fa4f16e21edafd3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -975,8 +975,8 @@
       "quotes": [
         "и броят на потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "da9da8b34ad5c2898d096ec8f8a5240b4332ad1f320e444962489b121048229e",
-      "afterHash": "1f83ede6fecc567b7e5e53d5170bfb7b81f1a55d2780c87106bbd830252c9e68",
+      "beforeHash": "7a9f3cf8c965a4ed949a11b6b0e7c106e0e64d6cb97774ea6fa4f16e21edafd3",
+      "afterHash": "87804f814c515b6bcdc6f2d5458a40b769f6e3c17195191343adc8e42256017e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1015,8 +1015,8 @@
       "quotes": [
         "(3) Протоколът от машинното гласуване се прилага към протокола по ал. 1 и е неразделна част от него."
       ],
-      "beforeHash": "1f83ede6fecc567b7e5e53d5170bfb7b81f1a55d2780c87106bbd830252c9e68",
-      "afterHash": "8e982a810651bdd88e0d581985f079c9d70691b7b396904756c71c9812706590",
+      "beforeHash": "87804f814c515b6bcdc6f2d5458a40b769f6e3c17195191343adc8e42256017e",
+      "afterHash": "5785e763cbb3bdecdbdb8f84583ab53319c078768241b4adadc319c3ecadec02",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1056,8 +1056,8 @@
       "quotes": [
         "(4) Данните от протокола от машинното гласуване се прибавят към данните от\nпротокола на секционната избирателна комисия по ал. 1 и 2 при въвеждането им в\nизчислителния пункт на районната избирателна комисия чрез прехвърляне от\nзаписващото техническо устройство."
       ],
-      "beforeHash": "8e982a810651bdd88e0d581985f079c9d70691b7b396904756c71c9812706590",
-      "afterHash": "afae3f29dc9d6806f14dd3326ece43589cf13b1e13dc3a42abe26daaed6faa4c",
+      "beforeHash": "5785e763cbb3bdecdbdb8f84583ab53319c078768241b4adadc319c3ecadec02",
+      "afterHash": "6bdd567d4f849d357d102a146ff7debb0f157b72eeadcd5cdf79983eeec64dd4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1095,8 +1095,8 @@
       "quotes": [
         "включително\nпротокола с данните от машинното гласуване"
       ],
-      "beforeHash": "afae3f29dc9d6806f14dd3326ece43589cf13b1e13dc3a42abe26daaed6faa4c",
-      "afterHash": "349d2cd0e3100fb0be868223304e7313eebd32389f5db43e49ec53a87fbae5a1",
+      "beforeHash": "6bdd567d4f849d357d102a146ff7debb0f157b72eeadcd5cdf79983eeec64dd4",
+      "afterHash": "fe917e70804e831a28c4621ace3d039374cda59e4e32c4cc797a691d0fc2389e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1123,8 +1123,8 @@
       "quotes": [
         "(1) Членовете на секционната избирателна комисия по чл. 285, ал. 1 проследяват прехвърлянето на данните от записващото техническо устройство от\nмашинното гласуване в изчислителния пункт на районната избирателна комисия.\n\n(2) Данните от записващото техническо устройство се сверяват с данните от протокола от машинното гласуване, неразделна част от протокола на секционната избирателна комисия."
       ],
-      "beforeHash": "349d2cd0e3100fb0be868223304e7313eebd32389f5db43e49ec53a87fbae5a1",
-      "afterHash": "4171b13b419938f4aa3508963c63b602ec824c708bb093af60583a8adcb04499",
+      "beforeHash": "fe917e70804e831a28c4621ace3d039374cda59e4e32c4cc797a691d0fc2389e",
+      "afterHash": "fc2b1b07cf0019aa540e5c6b9020fcc3f8811e6825ca3dd8d858bd09a6755de1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1151,8 +1151,8 @@
       "quotes": [
         "и прехвърляне на данните от записващото технически устройство"
       ],
-      "beforeHash": "4171b13b419938f4aa3508963c63b602ec824c708bb093af60583a8adcb04499",
-      "afterHash": "e99cb5bdfd320401ff25c19e579f22bba0543eefdf803aae57f1bbbbdae984ef",
+      "beforeHash": "fc2b1b07cf0019aa540e5c6b9020fcc3f8811e6825ca3dd8d858bd09a6755de1",
+      "afterHash": "50b60c6982fc5f82e8deb8f3877442f60e2a91c75920bec3018d76695610599f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1182,8 +1182,8 @@
       "quotes": [
         "от гласуването с хартиени бюлетини и от машинното гласуване"
       ],
-      "beforeHash": "e99cb5bdfd320401ff25c19e579f22bba0543eefdf803aae57f1bbbbdae984ef",
-      "afterHash": "b27e29362a8b5266f3abc55472856d59713ad885f49dc89b51156423f53e4686",
+      "beforeHash": "50b60c6982fc5f82e8deb8f3877442f60e2a91c75920bec3018d76695610599f",
+      "afterHash": "f7d4bb62a2c6f8ed3e0201c281688ace258855ff56a90afe51a303bb92f5929a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1219,8 +1219,8 @@
         "данните от машинното гласуване"
       ],
       "occurrence": 1,
-      "beforeHash": "b27e29362a8b5266f3abc55472856d59713ad885f49dc89b51156423f53e4686",
-      "afterHash": "80e38791fa742338de4daa650a4fef3bf6dff1e6a4b430a4e519525b1735dbab",
+      "beforeHash": "f7d4bb62a2c6f8ed3e0201c281688ace258855ff56a90afe51a303bb92f5929a",
+      "afterHash": "593d998f7812af48c85d06bae7a8cd468d65d30bbe199feeac989077694d15c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1262,8 +1262,8 @@
         "и данните от машинното гласуване"
       ],
       "occurrence": 1,
-      "beforeHash": "80e38791fa742338de4daa650a4fef3bf6dff1e6a4b430a4e519525b1735dbab",
-      "afterHash": "d6d6db88b519d0b7db7914c70016e1c0f77c7471633e77549bfa7a383825e264",
+      "beforeHash": "593d998f7812af48c85d06bae7a8cd468d65d30bbe199feeac989077694d15c6",
+      "afterHash": "7d9c192a14d5429d39c9a0ccb16f1c4eb1c3dcb65bba65a5704a2256d7c3e02f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1301,8 +1301,8 @@
       "description": "Изменя чл. 333",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "d6d6db88b519d0b7db7914c70016e1c0f77c7471633e77549bfa7a383825e264",
-      "afterHash": "0c21822e0d655e0cd83bcd25fdf4fd968bff70808a0587ef7d939e1d77e97c1d",
+      "beforeHash": "7d9c192a14d5429d39c9a0ccb16f1c4eb1c3dcb65bba65a5704a2256d7c3e02f",
+      "afterHash": "a33da2e2ac70270adf22eca6ecb8806a168dfe00af3179d9bc6e8dbdf844f123",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1339,8 +1339,8 @@
       "newText": "",
       "description": "Изменя чл. 334, ал. 1",
       "quotes": [],
-      "beforeHash": "0c21822e0d655e0cd83bcd25fdf4fd968bff70808a0587ef7d939e1d77e97c1d",
-      "afterHash": "e85007d02db698ddd281bc60c8b85e65a520f0dec72950878812c31785d283ff",
+      "beforeHash": "a33da2e2ac70270adf22eca6ecb8806a168dfe00af3179d9bc6e8dbdf844f123",
+      "afterHash": "71bdd2c066fc90cf813c8c4903818918fb8333a22f9f1fc7edf79e25ed3854ce",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1379,8 +1379,8 @@
       "quotes": [
         "и броят на потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "e85007d02db698ddd281bc60c8b85e65a520f0dec72950878812c31785d283ff",
-      "afterHash": "fe61827c778fc4f937ec84528065ee3f43296d2421aa261725f04ccfbc7c9c5b",
+      "beforeHash": "71bdd2c066fc90cf813c8c4903818918fb8333a22f9f1fc7edf79e25ed3854ce",
+      "afterHash": "58ea1f7d745214decf88bc351723c13cefa05244090080695cd479cacad02686",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1419,8 +1419,8 @@
       "quotes": [
         "(2) Протоколът от машинното гласуване се прилага към протокола по ал. 1 и е неразделна част от него."
       ],
-      "beforeHash": "fe61827c778fc4f937ec84528065ee3f43296d2421aa261725f04ccfbc7c9c5b",
-      "afterHash": "6c876d8e7110be8bc9bf484f5004fa8a029b93f5cfeba0752412a4a89d607ad6",
+      "beforeHash": "58ea1f7d745214decf88bc351723c13cefa05244090080695cd479cacad02686",
+      "afterHash": "f1d831ae5b4c63395a3d590c1de31f1beb0f134936068bfaa97750928140051f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1460,8 +1460,8 @@
       "quotes": [
         "(3) Данните от протокола от машинното гласуване се прибавят към данните от\nпротокола на секционната избирателна комисия по ал. 1 при въвеждането им в\nизчислителния пункт на районната избирателна комисия чрез прехвърляне от\nзаписващото техническо устройство."
       ],
-      "beforeHash": "6c876d8e7110be8bc9bf484f5004fa8a029b93f5cfeba0752412a4a89d607ad6",
-      "afterHash": "48d63b361d6e1cf97f6c2c47a134bc69bfa2734628d09715155be9f83b01c524",
+      "beforeHash": "f1d831ae5b4c63395a3d590c1de31f1beb0f134936068bfaa97750928140051f",
+      "afterHash": "4ffe3e3110032404c627f79b3cbcc50a5314f35f6b8b5f593555113461d106a2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1500,8 +1500,8 @@
       "quotes": [
         "комисии се добавя „от гласуването с хартиени\nбюлетини от машинното гласуване"
       ],
-      "beforeHash": "48d63b361d6e1cf97f6c2c47a134bc69bfa2734628d09715155be9f83b01c524",
-      "afterHash": "6634eb1bf096f3e9de06045e835d8dbe8163fe698a5ce6eb6de5ec8b14073fed",
+      "beforeHash": "4ffe3e3110032404c627f79b3cbcc50a5314f35f6b8b5f593555113461d106a2",
+      "afterHash": "24d7247fc109c6110219f68a62deb95c7f12543ab3a756407c6e7d97fbfc37be",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1537,8 +1537,8 @@
         "данните от машинното гласуване"
       ],
       "occurrence": 1,
-      "beforeHash": "6634eb1bf096f3e9de06045e835d8dbe8163fe698a5ce6eb6de5ec8b14073fed",
-      "afterHash": "94c85587fe9edadd9d93d69184dec4fb8d534e661782289f324275942572456c",
+      "beforeHash": "24d7247fc109c6110219f68a62deb95c7f12543ab3a756407c6e7d97fbfc37be",
+      "afterHash": "7c60b8fe059689a3d47f38f4a333aabc07dedeb04d22e608f1342fde6cc75244",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1580,8 +1580,8 @@
         "и данните от\nмашинното гласуване"
       ],
       "occurrence": 1,
-      "beforeHash": "94c85587fe9edadd9d93d69184dec4fb8d534e661782289f324275942572456c",
-      "afterHash": "4450e89a5d17a06e2784bae6f9d8cb48f0449b32bed6d97b04377270d8f53b6e",
+      "beforeHash": "7c60b8fe059689a3d47f38f4a333aabc07dedeb04d22e608f1342fde6cc75244",
+      "afterHash": "f1913611123e8ec136f0aec43783a588902e7308c91923e51158cc35777fd4a0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1623,8 +1623,8 @@
       "quotes": [
         "от гласуването с хартиени\nбюлетини от машинното гласуване"
       ],
-      "beforeHash": "4450e89a5d17a06e2784bae6f9d8cb48f0449b32bed6d97b04377270d8f53b6e",
-      "afterHash": "a27e0203919bede3aa417bf88251f1433c2544732203f75bc07dc5b4d7ae102b",
+      "beforeHash": "f1913611123e8ec136f0aec43783a588902e7308c91923e51158cc35777fd4a0",
+      "afterHash": "2ab6533dd6ec202330285a7c7484c6c6798b9f6a8f0acc9fba55aaa04799bef8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1659,8 +1659,8 @@
       "quotes": [
         "и\nконтролните разписки от машинното гласуване"
       ],
-      "beforeHash": "a27e0203919bede3aa417bf88251f1433c2544732203f75bc07dc5b4d7ae102b",
-      "afterHash": "e1e742764005b49801709708753815f58371d6a82cc90d66c52304ac6ed58aa3",
+      "beforeHash": "2ab6533dd6ec202330285a7c7484c6c6798b9f6a8f0acc9fba55aaa04799bef8",
+      "afterHash": "4eb7250b0be767269fd9cac08dfbe9c2bf727e6036520f512591041e0d529b4a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1695,8 +1695,8 @@
         "поотделно"
       ],
       "occurrence": 1,
-      "beforeHash": "e1e742764005b49801709708753815f58371d6a82cc90d66c52304ac6ed58aa3",
-      "afterHash": "448856727a03663eab6b37891678cff99871b831009f50b66e9a9f9d0ab2287f",
+      "beforeHash": "4eb7250b0be767269fd9cac08dfbe9c2bf727e6036520f512591041e0d529b4a",
+      "afterHash": "39479d160a8ad0eedf96ada451ad38985fa0e2a026ec83b5ac5ea749d3badcac",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1727,8 +1727,8 @@
       "quotes": [
         "Чл. 430 (1) След приключване на гласуването секционната избирателна комисия\nотчита резултатите от машинното гласуване в избирателната секция чрез отпечатване на\nпротокол от системата при спазване на разпоредбите на този раздел по ред, определен от\nЦентралната избирателна комисия по чл. 57, ал. 1, т. 29.\n(2) При установяване на резултатите от гласуването броят на машинно\nгласувалите избиратели е равен на броя на потвърдените гласове от машинното\nгласуване."
       ],
-      "beforeHash": "448856727a03663eab6b37891678cff99871b831009f50b66e9a9f9d0ab2287f",
-      "afterHash": "8514e6646100f3cf958d222cf9a84d74f0972894ca5533d504504880178af7ee",
+      "beforeHash": "39479d160a8ad0eedf96ada451ad38985fa0e2a026ec83b5ac5ea749d3badcac",
+      "afterHash": "312108693f8006f3c3ef68501a115c350e976c16cf6b9a311a7a15d11eb7881f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1760,8 +1760,8 @@
       "description": "Изменя чл. 437, ал. 6",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "8514e6646100f3cf958d222cf9a84d74f0972894ca5533d504504880178af7ee",
-      "afterHash": "345ffa2089fdea9457c3d31fa58127d497c1e1169bad0f5e8d38c61c8aa60f28",
+      "beforeHash": "312108693f8006f3c3ef68501a115c350e976c16cf6b9a311a7a15d11eb7881f",
+      "afterHash": "1a33378bd805ea11faaf8c678982fe362b1bd2962c75f308f1035f35031a1314",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1799,8 +1799,8 @@
       "description": "Изменя чл. 438",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "345ffa2089fdea9457c3d31fa58127d497c1e1169bad0f5e8d38c61c8aa60f28",
-      "afterHash": "b12e9cf3a12e21542547f3eb6574fd567c4924073f8c5c97c9e86c4155595edd",
+      "beforeHash": "1a33378bd805ea11faaf8c678982fe362b1bd2962c75f308f1035f35031a1314",
+      "afterHash": "18d57b80f40265f68216fe5bd09265b9320ac292ccaf74f4258637bc0b1a2bcc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1841,8 +1841,8 @@
       "quotes": [
         "и броят на потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "b12e9cf3a12e21542547f3eb6574fd567c4924073f8c5c97c9e86c4155595edd",
-      "afterHash": "4b45512ddbb8894bce0b6cc3ffaee2a803e7ba5b36a3a98ca6b5c40f802f4b8b",
+      "beforeHash": "18d57b80f40265f68216fe5bd09265b9320ac292ccaf74f4258637bc0b1a2bcc",
+      "afterHash": "0b94edae5d0ed7cd48e7f29bd6659dc58a2d76f109ed5289adb818d5872d4dc2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1881,8 +1881,8 @@
       "quotes": [
         "(3) Протоколът от машинното гласуване се прилага към протокола по ал. 1 и е\nнеразделна част от него."
       ],
-      "beforeHash": "4b45512ddbb8894bce0b6cc3ffaee2a803e7ba5b36a3a98ca6b5c40f802f4b8b",
-      "afterHash": "492ee1811c2f38b8b36847558e37897c84b431f331b9e6ebee0ceea0c9118a10",
+      "beforeHash": "0b94edae5d0ed7cd48e7f29bd6659dc58a2d76f109ed5289adb818d5872d4dc2",
+      "afterHash": "5d161d3d06cf22c8bf13b15c15cd6343fd256ff13f6c890e06dab4b306ab7c6a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1922,8 +1922,8 @@
       "quotes": [
         "(4) Данните от протокола от машинното гласуване се прибавят към данните от\nпротокола на секционната избирателна комисия по ал. 1 при въвеждането им в\nизчислителния пункт на общинската избирателна комисия чрез прехвърляне от\nзаписващото техническо устройство."
       ],
-      "beforeHash": "492ee1811c2f38b8b36847558e37897c84b431f331b9e6ebee0ceea0c9118a10",
-      "afterHash": "38cae89fb3d912623811c4adb0d244f4ad6ada2a702304afccdbb8859df0ab64",
+      "beforeHash": "5d161d3d06cf22c8bf13b15c15cd6343fd256ff13f6c890e06dab4b306ab7c6a",
+      "afterHash": "82083bd5843dbd4977be066e3ad4358a1781fae2c8ca5c8451c71efede394c21",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1959,8 +1959,8 @@
       "quotes": [
         "(1) Членовете на секционната избирателна комисия по чл. 444, ал. 1\nпроследяват прехвърлянето на данните от записващото техническо устройство от\nмашинното гласуване в изчислителния пункт на общинската избирателна комисия.\n\n(2) Данните от записващото техническо устройство се сверяват с данните от протокола от машинното гласуване, неразделна част от протоколите на секционната избирателна комисия."
       ],
-      "beforeHash": "38cae89fb3d912623811c4adb0d244f4ad6ada2a702304afccdbb8859df0ab64",
-      "afterHash": "14d3f42a3444943481ca53d6bb3dd1eda2def65290bc1d87ad32a4231c904799",
+      "beforeHash": "82083bd5843dbd4977be066e3ad4358a1781fae2c8ca5c8451c71efede394c21",
+      "afterHash": "bc8a5872dfffdb5739b3d3f812423ac735bc41baf6d0ce59658cd5aa83aeda07",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1987,8 +1987,8 @@
       "quotes": [
         "и прехвърляне на данните от записващото технически устройство"
       ],
-      "beforeHash": "14d3f42a3444943481ca53d6bb3dd1eda2def65290bc1d87ad32a4231c904799",
-      "afterHash": "280553d7e1164b5b9c0ce2adb75ff31e8cb4fea61e88a500b56c8a8b2d31162a",
+      "beforeHash": "bc8a5872dfffdb5739b3d3f812423ac735bc41baf6d0ce59658cd5aa83aeda07",
+      "afterHash": "eac2a56d47710c7e86b58d03adc4f7c1bea64d36761895e7fa80023ee31ed551",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2016,8 +2016,8 @@
       "quotes": [
         "от гласуването с хартиени бюлетини и от машинното гласуване"
       ],
-      "beforeHash": "280553d7e1164b5b9c0ce2adb75ff31e8cb4fea61e88a500b56c8a8b2d31162a",
-      "afterHash": "85ad073f638e0b107958bcefcf84b88f218c1bb1f7d141364e072ad31a6e744e",
+      "beforeHash": "eac2a56d47710c7e86b58d03adc4f7c1bea64d36761895e7fa80023ee31ed551",
+      "afterHash": "8f3ffa9b92464ceaf0f26ffc34e48adbaa3fdf91697ebead1289c57927b62f28",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2048,8 +2048,8 @@
       "quotes": [
         "и потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "85ad073f638e0b107958bcefcf84b88f218c1bb1f7d141364e072ad31a6e744e",
-      "afterHash": "5c9835fefef4591c8cbf2571003444fd908a49044009a461713f43d94177771b",
+      "beforeHash": "8f3ffa9b92464ceaf0f26ffc34e48adbaa3fdf91697ebead1289c57927b62f28",
+      "afterHash": "72d17efe461bbce52f25e9e3fc1aa19c9f3fcbd9f61f6dfaa3f1975fec1d598a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2089,8 +2089,8 @@
       "quotes": [
         "18. данните от машинното гласуване."
       ],
-      "beforeHash": "5c9835fefef4591c8cbf2571003444fd908a49044009a461713f43d94177771b",
-      "afterHash": "060496b561304246a1a5825ce6773bffd5d09454275f30aab7243ea81821aa6c",
+      "beforeHash": "72d17efe461bbce52f25e9e3fc1aa19c9f3fcbd9f61f6dfaa3f1975fec1d598a",
+      "afterHash": "e3133ad6c36f105ec32d94a78fd52eeeba3f64adec389a839134b4159faba16f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2129,8 +2129,8 @@
       "quotes": [
         "(3) Данните от гласуването с хартиени бюлетини и от машинното гласуване се сумират, като общият брой на гласувалите избиратели с хартиени бюлетини и на\n\nмашинно гласувалите избиратели е равен на общия брой на намерените в избирателните\nкутии бюлетини и на броя на потвърдените гласове от машинното гласуване."
       ],
-      "beforeHash": "060496b561304246a1a5825ce6773bffd5d09454275f30aab7243ea81821aa6c",
-      "afterHash": "57635f7b8659ea27e8dd1a082020674a030ee348c19b4520beb8eef69ff88cf9",
+      "beforeHash": "e3133ad6c36f105ec32d94a78fd52eeeba3f64adec389a839134b4159faba16f",
+      "afterHash": "62230ac0ea2dba183d30b6d6408cd94ddb497abbbe7e34ec5965bb6a54ecaa29",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2171,8 +2171,8 @@
       "quotes": [
         "от 5000 до 10 000 евро"
       ],
-      "beforeHash": "57635f7b8659ea27e8dd1a082020674a030ee348c19b4520beb8eef69ff88cf9",
-      "afterHash": "b6d667c3c5125ff5637d9f28d6dfaf3ea42743ede6d8a937316a772426a0788d",
+      "beforeHash": "62230ac0ea2dba183d30b6d6408cd94ddb497abbbe7e34ec5965bb6a54ecaa29",
+      "afterHash": "bac693be52e95fdefc999b32ccff9b2fe360e2a6e1b4fe0679d674e0b3dae68d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2207,8 +2207,8 @@
       "quotes": [
         "от 10 000 до 15 000 евро"
       ],
-      "beforeHash": "b6d667c3c5125ff5637d9f28d6dfaf3ea42743ede6d8a937316a772426a0788d",
-      "afterHash": "5d7c15082a8f331dbe3dd4c0b2ba0e58520a5d5313a2d92c0eafb88293b31f57",
+      "beforeHash": "bac693be52e95fdefc999b32ccff9b2fe360e2a6e1b4fe0679d674e0b3dae68d",
+      "afterHash": "3e2839036c959c18a107603106151402f0ba46816a8afff345baeff7966e0ea4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2243,8 +2243,8 @@
       "quotes": [
         "в) профилите в социалните мрежи на медиите по букви „а“ и „б“."
       ],
-      "beforeHash": "5d7c15082a8f331dbe3dd4c0b2ba0e58520a5d5313a2d92c0eafb88293b31f57",
-      "afterHash": "05bfc2ef0a4e2714e30f4d5c3030e7e9bd8547b6182fc57aa3baea205a55f3b5",
+      "beforeHash": "3e2839036c959c18a107603106151402f0ba46816a8afff345baeff7966e0ea4",
+      "afterHash": "f67f81963ec9f708f65dcbe71e2b6255e8b0c42b7e8b928268129807f99568f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2272,8 +2272,8 @@
       "quotes": [
         "За целите на този кодекс социалните мрежи –\nфейсбук, туитър и други подобни, се приравняват на медийни услуги за нуждите на този\nкодекс."
       ],
-      "beforeHash": "05bfc2ef0a4e2714e30f4d5c3030e7e9bd8547b6182fc57aa3baea205a55f3b5",
-      "afterHash": "820c98352b83b974924d90214ecd211c1e42b914c4c2f260328eec08de42125e",
+      "beforeHash": "f67f81963ec9f708f65dcbe71e2b6255e8b0c42b7e8b928268129807f99568f4",
+      "afterHash": "81302f9bea98710b6e03c177ad0a0517a002bca301849164ec32f6c9bf422a42",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2289,7 +2289,7 @@
           "най-малко 60 дни от последните три месеца към датата на произвеждане на изборите.",
           "За живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава."
         ],
-        "beforeText": "По смисъла на кодекса:\n1. \"Живял последните 5 години в страната\" е български гражданин, който фактически и трайно е пребивавал на територията на страната през повече от половината за всяка от петте години, предхождащи датата на избора. За живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава.\n2. \"Живял най-малко през последните три месеца в Република България или в друга държава - членка на Европейския съюз\" е:\nа) български гражданин, който има адресна регистрация по постоянен адрес и по настоящ адрес на територията на Република България или в друга държава - членка на Европейския съюз;\nб) гражданин на държава - членка на Европейския съюз, който има адрес на пребиваване на територията на Република България или на друга държава - членка на Европейския съюз,\nнай-малко 60 дни от последните три месеца към датата на произвеждане на изборите.\nЗа живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава.\n3. \"Живял най-малко през последните 6 месеца в Република България или в друга държава - членка на Европейския съюз\" е:\nа) български гражданин, който има адресна регистрация по постоянен адрес и по настоящ адрес на територията на Република България или в друга държава - членка на Европейския съюз;\nб) гражданин на държава - членка на Европейския съюз, който има адрес на пребиваване на територията на Република България или на друга държава - членка на Европейския съюз,\nнай-малко 6 месеца към датата на произвеждане на изборите.\nЗа живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава.\n4. \"Живял най-малко през последните 6 месеца в съответното населено място\" по смисъла на чл. 396 е:\nа) български гражданин, който има адресна регистрация по постоянен и настоящ адрес на територията на съответната община или кметство;\nб) български гражданин, който има постоянен и настоящ адрес в различни общини или кметства на територията на Република България;\nв) гражданин на друга държава - членка на Европейския съюз, който има адрес на пребиваване на територията на съответната община или кметство,\nкъм дата 6 месеца преди датата на произвеждане на изборите, като променилите адресната си регистрация след тази дата имат право да гласуват по предишната си адресна регистрация, където са включени в избирателните списъци.\n5. \"Живял най-малко през последните 6 месеца в съответното населено място\" по смисъла на чл. 397 е:\nа) български гражданин, който има адресна регистрация по постоянен и настоящ адрес на територията на съответната община или кметство;\nб) български гражданин, който има постоянен и настоящ адрес в различни общини или кметства на територията на Република България;\nв) гражданин на друга държава - членка на Европейския съюз, който има адрес на пребиваване на територията на съответната община или кметство,\nкъм дата 6 месеца преди датата на произвеждане на изборите.\n6. \"Адрес на пребиваване\" е адресът, на който лицето е регистрирано при престоя си в Република България или в друга държава - членка на Европейския съюз.\n7. \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.\n8. \"Документ за самоличност\" е:\nа) лична карта;\nб) личен (зелен) паспорт - само за граждани, които не са подменили личните си документи при условията на § 9а от преходните и заключителните разпоредби на Закона за българските лични документи;\nв) паспорт (задграничен) на гражданин, намиращ се в деня на изборите извън Република България;\nг) моряшки паспорт на гражданин, намиращ се в деня на изборите на плавателен съд под българско знаме;\nд) военна карта на кадрови военнослужещ, намиращ се в деня на изборите извън Република България.\n9. \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.\n10. \"Парламентарно представени\" са партиите и коалициите, които са участвали на последните избори за народни представители и имат парламентарна група в Народното събрание към датата на насрочване на съответния вид избор.\n11. \"Видно място\" е място на територията на избирателната секция, извън помещенията на общинската администрация, което е общодостъпно и е защитено от атмосферни влияния и посегателства с цел физическото им запазване.\n12. \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.\n13. \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.\n14. \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.\n15. \"Медийна услуга\" е създаването и разпространението на информация и съдържание, предназначени за значителна част от аудиторията и с ясно въздействие върху нея, независимо от средствата и технологията, използвани за предаването им. Медийни услуги са:\nа) печатните медии - вестници, списания и други периодични издания;\nб) медиите, разпространявани чрез електронни съобщителни мрежи, като:\nаа) обществените и търговските електронни медии - лицензираните или регистрираните обществени или търговски доставчици на аудио-визуални медийни услуги или радиоуслуги;\nбб) онлайн новинарските услуги - електронните издания на вестници, списания, информационни агенции и други електронни издания.\nНе са медийни услуги социалните мрежи - фейсбук, туитър и други подобни, и личните блогове с изключение на профилите в социалните мрежи на медиите по букви \"а\" и \"б\".\n16. \"Доставчик на медийна услуга\" е физическо лице - едноличен търговец, или юридическо лице, което носи редакционна отговорност за избора на съдържанието на медийната услуга и определя начина, по който тя е организирана. Редакционна отговорност е упражняването на ефективен контрол върху съдържанието, програмните схеми и каталога на предоставяните услуги.\n17. \"Предизборна агитация\" е призив за подкрепа или за неподкрепа на кандидат, партия, коалиция или инициативен комитет при участие в избори. Наименованието и символите на партия и коалиция, поставени върху предмети, в които не се съдържа призив за подкрепа, не се смятат за агитация по смисъла на кодекса.\n18. \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.\n19. \"Повторно\" е нарушението, извършено в тримесечен срок от влизане в сила на наказателното постановление, с което е наложено наказание за същото по вид нарушение.",
+        "beforeText": "По смисъла на кодекса:\n1. \"Живял последните 5 години в страната\" е български гражданин, който фактически и трайно е пребивавал на територията на страната през повече от половината за всяка от петте години, предхождащи датата на избора. За живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава.\n2. \"Живял най-малко през последните три месеца в Република България или в друга държава - членка на Европейския съюз\" е:\nа) български гражданин, който има адресна регистрация по постоянен адрес и по настоящ адрес на територията на Република България или в друга държава - членка на Европейския съюз;\nб) гражданин на държава - членка на Европейския съюз, който има адрес на пребиваване на територията на Република България или на друга държава - членка на Европейския съюз,\nнай-малко 60 дни от последните три месеца към датата на произвеждане на изборите.\nЗа живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава.\n3. \"Живял най-малко през последните 6 месеца в Република България или в друга държава - членка на Европейския съюз\" е:\nа) български гражданин, който има адресна регистрация по постоянен адрес и по настоящ адрес на територията на Република България или в друга държава - членка на Европейския съюз;\nб) гражданин на държава - членка на Европейския съюз, който има адрес на пребиваване на територията на Република България или на друга държава - членка на Европейския съюз,\nнай-малко 6 месеца към датата на произвеждане на изборите.\nЗа живеене в страната се приема и престоят извън Република България за времето, в което български гражданин е изпратен там от българската държава.\n4. \"Живял най-малко през последните 6 месеца в съответното населено място\" по смисъла на чл. 396 е:\nа) български гражданин, който има адресна регистрация по постоянен и настоящ адрес на територията на съответната община или кметство;\nб) български гражданин, който има постоянен и настоящ адрес в различни общини или кметства на територията на Република България;\nв) гражданин на друга държава - членка на Европейския съюз, който има адрес на пребиваване на територията на съответната община или кметство,\nкъм дата 6 месеца преди датата на произвеждане на изборите, като променилите адресната си регистрация след тази дата имат право да гласуват по предишната си адресна регистрация, където са включени в избирателните списъци.\n5. \"Живял най-малко през последните 6 месеца в съответното населено място\" по смисъла на чл. 397 е:\nа) български гражданин, който има адресна регистрация по постоянен и настоящ адрес на територията на съответната община или кметство;\nб) български гражданин, който има постоянен и настоящ адрес в различни общини или кметства на територията на Република България;\nв) гражданин на друга държава - членка на Европейския съюз, който има адрес на пребиваване на територията на съответната община или кметство,\nкъм дата 6 месеца преди датата на произвеждане на изборите.\n6. \"Адрес на пребиваване\" е адресът, на който лицето е регистрирано при престоя си в Република България или в друга държава - членка на Европейския съюз.\n7. (доп. - ДВ, бр. 97 от 2016 г., изм. - ДВ, бр. 34 от 2019 г.) \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.\n8. \"Документ за самоличност\" е:\nа) лична карта;\nб) личен (зелен) паспорт - само за граждани, които не са подменили личните си документи при условията на § 9а от преходните и заключителните разпоредби на Закона за българските лични документи;\nв) паспорт (задграничен) на гражданин, намиращ се в деня на изборите извън Република България;\nг) моряшки паспорт на гражданин, намиращ се в деня на изборите на плавателен съд под българско знаме;\nд) военна карта на кадрови военнослужещ, намиращ се в деня на изборите извън Република България.\n9. (изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.\n10. \"Парламентарно представени\" са партиите и коалициите, които са участвали на последните избори за народни представители и имат парламентарна група в Народното събрание към датата на насрочване на съответния вид избор.\n11. \"Видно място\" е място на територията на избирателната секция, извън помещенията на общинската администрация, което е общодостъпно и е защитено от атмосферни влияния и посегателства с цел физическото им запазване.\n12. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.\n13. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.\n14. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.\n15. \"Медийна услуга\" е създаването и разпространението на информация и съдържание, предназначени за значителна част от аудиторията и с ясно въздействие върху нея, независимо от средствата и технологията, използвани за предаването им. Медийни услуги са:\nа) печатните медии - вестници, списания и други периодични издания;\nб) (доп. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.) медиите, разпространявани чрез електронни съобщителни мрежи, като:\nаа) обществените и търговските електронни медии - лицензираните или регистрираните обществени или търговски доставчици на аудио-визуални медийни услуги или радиоуслуги;\nбб) онлайн новинарските услуги - електронните издания на вестници, списания, информационни агенции и други електронни издания.\nНе са медийни услуги социалните мрежи - фейсбук, туитър и други подобни, и личните блогове с изключение на профилите в социалните мрежи на медиите по букви \"а\" и \"б\".\n16. \"Доставчик на медийна услуга\" е физическо лице - едноличен търговец, или юридическо лице, което носи редакционна отговорност за избора на съдържанието на медийната услуга и определя начина, по който тя е организирана. Редакционна отговорност е упражняването на ефективен контрол върху съдържанието, програмните схеми и каталога на предоставяните услуги.\n17. \"Предизборна агитация\" е призив за подкрепа или за неподкрепа на кандидат, партия, коалиция или инициативен комитет при участие в избори. Наименованието и символите на партия и коалиция, поставени върху предмети, в които не се съдържа призив за подкрепа, не се смятат за агитация по смисъла на кодекса.\n18. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.\n19. \"Повторно\" е нарушението, извършено в тримесечен срок от влизане в сила на наказателното постановление, с което е наложено наказание за същото по вид нарушение.",
         "afterText": "За целите на този кодекс социалните мрежи – фейсбук, туитър и други подобни, се приравняват на медийни услуги за нуждите на този кодекс."
       }
     },
@@ -2311,8 +2311,8 @@
       "quotes": [
         "Законът влиза в сила от деня на обнародването му в „Държавен вестник“."
       ],
-      "beforeHash": "820c98352b83b974924d90214ecd211c1e42b914c4c2f260328eec08de42125e",
-      "afterHash": "300d73a010350b4c0b08101a3cdc2e0fc1d3a32230a659d2d1e2113226aba821",
+      "beforeHash": "81302f9bea98710b6e03c177ad0a0517a002bca301849164ec32f6c9bf422a42",
+      "afterHash": "a089872703c107218f974a05e58b0e3dd86749cdd0586b492287114f368f0dac",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5748,7 +5748,7 @@
         "",
         "6. \"Адрес на пребиваване\" е адресът, на който лицето е регистрирано при престоя си в Република България или в друга държава - членка на Европейския съюз.",
         "",
-        "7. \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
+        "7. (доп. - ДВ, бр. 97 от 2016 г., изм. - ДВ, бр. 34 от 2019 г.) \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
         "",
         "8. \"Документ за самоличност\" е:",
         "",
@@ -5762,23 +5762,23 @@
         "",
         "д) военна карта на кадрови военнослужещ, намиращ се в деня на изборите извън Република България.",
         "",
-        "9. \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
+        "9. (изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
         "",
         "10. \"Парламентарно представени\" са партиите и коалициите, които са участвали на последните избори за народни представители и имат парламентарна група в Народното събрание към датата на насрочване на съответния вид избор.",
         "",
         "11. \"Видно място\" е място на територията на избирателната секция, извън помещенията на общинската администрация, което е общодостъпно и е защитено от атмосферни влияния и посегателства с цел физическото им запазване.",
         "",
-        "12. \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+        "12. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
         "",
-        "13. \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+        "13. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
         "",
-        "14. \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
+        "14. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
         "",
         "15. \"Медийна услуга\" е създаването и разпространението на информация и съдържание, предназначени за значителна част от аудиторията и с ясно въздействие върху нея, независимо от средствата и технологията, използвани за предаването им. Медийни услуги са:",
         "",
         "а) печатните медии - вестници, списания и други периодични издания;",
         "",
-        "б) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
+        "б) (доп. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
         "",
         "аа) обществените и търговските електронни медии - лицензираните или регистрираните обществени или търговски доставчици на аудио-визуални медийни услуги или радиоуслуги;",
         "",
@@ -5790,7 +5790,7 @@
         "",
         "17. \"Предизборна агитация\" е призив за подкрепа или за неподкрепа на кандидат, партия, коалиция или инициативен комитет при участие в избори. Наименованието и символите на партия и коалиция, поставени върху предмети, в които не се съдържа призив за подкрепа, не се смятат за агитация по смисъла на кодекса.",
         "",
-        "18. \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
+        "18. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
         "",
         "19. \"Повторно\" е нарушението, извършено в тримесечен срок от влизане в сила на наказателното постановление, с което е наложено наказание за същото по вид нарушение.",
         ""
@@ -5843,7 +5843,7 @@
         "",
         "6. \"Адрес на пребиваване\" е адресът, на който лицето е регистрирано при престоя си в Република България или в друга държава - членка на Европейския съюз.",
         "",
-        "7. \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
+        "7. (доп. - ДВ, бр. 97 от 2016 г., изм. - ДВ, бр. 34 от 2019 г.) \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
         "",
         "8. \"Документ за самоличност\" е:",
         "",
@@ -5857,23 +5857,23 @@
         "",
         "д) военна карта на кадрови военнослужещ, намиращ се в деня на изборите извън Република България.",
         "",
-        "9. \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
+        "9. (изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
         "",
         "10. \"Парламентарно представени\" са партиите и коалициите, които са участвали на последните избори за народни представители и имат парламентарна група в Народното събрание към датата на насрочване на съответния вид избор.",
         "",
         "11. \"Видно място\" е място на територията на избирателната секция, извън помещенията на общинската администрация, което е общодостъпно и е защитено от атмосферни влияния и посегателства с цел физическото им запазване.",
         "",
-        "12. \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+        "12. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
         "",
-        "13. \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+        "13. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
         "",
-        "14. \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
+        "14. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
         "",
         "15. \"Медийна услуга\" е създаването и разпространението на информация и съдържание, предназначени за значителна част от аудиторията и с ясно въздействие върху нея, независимо от средствата и технологията, използвани за предаването им. Медийни услуги са:",
         "",
         "а) печатните медии - вестници, списания и други периодични издания;",
         "",
-        "б) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
+        "б) (доп. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
         "",
         "аа) обществените и търговските електронни медии - лицензираните или регистрираните обществени или търговски доставчици на аудио-визуални медийни услуги или радиоуслуги;",
         "",
@@ -5887,7 +5887,7 @@
         "",
         "17. \"Предизборна агитация\" е призив за подкрепа или за неподкрепа на кандидат, партия, коалиция или инициативен комитет при участие в избори. Наименованието и символите на партия и коалиция, поставени върху предмети, в които не се съдържа призив за подкрепа, не се смятат за агитация по смисъла на кодекса.",
         "",
-        "18. \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
+        "18. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
         "",
         "19. \"Повторно\" е нарушението, извършено в тримесечен срок от влизане в сила на наказателното постановление, с което е наложено наказание за същото по вид нарушение.",
         ""
@@ -6228,10 +6228,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 42-ото Народно събрание на 11 април 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Михаил Миков",
-        "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за устройство на територията",
         "",
         "(обн. - ДВ, бр. 98 от 2014 г., в сила от 28.11.2014 г.)",
@@ -6243,10 +6239,6 @@
         "## § 117.",
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-        "",
-        "Законът е приет от 43-то Народно събрание на 19 ноември 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цецка Цачева",
         "",
         "Допълнителна разпоредба към Закона за изменение и допълнение на Изборния кодекс",
         "",
@@ -6278,10 +6270,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 43-то Народно събрание на 28 април 2016 г. и на 18 май 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цецка Цачева",
-        "",
         "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.)",
@@ -6289,10 +6277,6 @@
         "## § 8.",
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-        "",
-        "Законът е приет от 43-то Народно събрание на 13 юли 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цецка Цачева",
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
@@ -6310,10 +6294,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 43-то Народно събрание на 26 октомври 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "За председател на Народното събрание: Димитър Главчев",
-        "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.)",
@@ -6323,10 +6303,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 44-то Народно събрание на 14 февруари 2019 г. и на 6 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цвета Караянчева",
-        "",
         "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 29 от 2019 г., в сила от 08.04.2019 г.)",
@@ -6335,10 +6311,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 44-то Народно съб­рание на 27 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цвета Караянчева",
-        "",
         "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 61 от 2019 г., в сила от 02.08.2019 г.)",
@@ -6346,10 +6318,6 @@
         "## § 2.",
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-        "",
-        "Законът е приет от 44-то Народно събрание на 24 юли 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цвета Караянчева",
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
@@ -6381,10 +6349,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 45-ото Народно събрание на 29 април 2021 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Ива Митева",
-        "",
         "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 104 от 2022 г., в сила от 30.12.2022 г.)",
@@ -6397,10 +6361,6 @@
         "",
         "Член 57, ал. 1, т. 10, буква \"б\" относно думите \"както и на инициативните комитети за участие в изборите за народни представители извън страната\", т. 11 относно думите \"както и на инициативен комитет за участие в изборите за народни представители извън страната, когато независимият кандидат не е подкрепен от необходимия брой избиратели съгласно чл. 257, ал. 1\", т. 12а, т. 13, букви \"г\" и \"д\", т. 21 относно думите \"както и на независимите кандидати извън страната\", чл. 247, ал. 1, т. 1а и т. 3а, чл. 249, ал. 1, изречение първо относно думите \"и един многомандатен изборен район извън страната\" се прилагат от 1 януари 2028 г.",
         "",
-        "Законът е приет от 48-ото Народно събрание на 2 декември 2022 г. и на 23 декември 2022 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Вежди Рашидов",
-        "",
         "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 23 от 2026 г., в сила от 27.02.2026 г.)",
@@ -6408,10 +6368,6 @@
         "## § 5.",
         "",
         "Този закон влиза в сила от деня на обнародването му в \"Държавен вестник\", с изключение на § 4, който влиза в сила от 1 януари 2025 г.",
-        "",
-        "Законът е приет от 51-вото Народно събрание на 5 февруари 2026 г. и на 25 февруари 2026 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Рая Назарян",
         "",
         "Приложение № 1 към чл. 248",
         "",
@@ -7051,10 +7007,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 42-ото Народно събрание на 11 април 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Михаил Миков",
-        "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за устройство на територията",
         "",
         "(обн. - ДВ, бр. 98 от 2014 г., в сила от 28.11.2014 г.)",
@@ -7066,10 +7018,6 @@
         "## § 117.",
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-        "",
-        "Законът е приет от 43-то Народно събрание на 19 ноември 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цецка Цачева",
         "",
         "Допълнителна разпоредба към Закона за изменение и допълнение на Изборния кодекс",
         "",
@@ -7101,10 +7049,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 43-то Народно събрание на 28 април 2016 г. и на 18 май 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цецка Цачева",
-        "",
         "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.)",
@@ -7112,10 +7056,6 @@
         "## § 8.",
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-        "",
-        "Законът е приет от 43-то Народно събрание на 13 юли 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цецка Цачева",
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
@@ -7133,10 +7073,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 43-то Народно събрание на 26 октомври 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "За председател на Народното събрание: Димитър Главчев",
-        "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.)",
@@ -7146,10 +7082,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 44-то Народно събрание на 14 февруари 2019 г. и на 6 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цвета Караянчева",
-        "",
         "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 29 от 2019 г., в сила от 08.04.2019 г.)",
@@ -7158,10 +7090,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 44-то Народно съб­рание на 27 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цвета Караянчева",
-        "",
         "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 61 от 2019 г., в сила от 02.08.2019 г.)",
@@ -7169,10 +7097,6 @@
         "## § 2.",
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-        "",
-        "Законът е приет от 44-то Народно събрание на 24 юли 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Цвета Караянчева",
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
@@ -7204,10 +7128,6 @@
         "",
         "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
         "",
-        "Законът е приет от 45-ото Народно събрание на 29 април 2021 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Ива Митева",
-        "",
         "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 104 от 2022 г., в сила от 30.12.2022 г.)",
@@ -7220,10 +7140,6 @@
         "",
         "Член 57, ал. 1, т. 10, буква \"б\" относно думите \"както и на инициативните комитети за участие в изборите за народни представители извън страната\", т. 11 относно думите \"както и на инициативен комитет за участие в изборите за народни представители извън страната, когато независимият кандидат не е подкрепен от необходимия брой избиратели съгласно чл. 257, ал. 1\", т. 12а, т. 13, букви \"г\" и \"д\", т. 21 относно думите \"както и на независимите кандидати извън страната\", чл. 247, ал. 1, т. 1а и т. 3а, чл. 249, ал. 1, изречение първо относно думите \"и един многомандатен изборен район извън страната\" се прилагат от 1 януари 2028 г.",
         "",
-        "Законът е приет от 48-ото Народно събрание на 2 декември 2022 г. и на 23 декември 2022 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Вежди Рашидов",
-        "",
         "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
         "",
         "(обн. - ДВ, бр. 23 от 2026 г., в сила от 27.02.2026 г.)",
@@ -7231,10 +7147,6 @@
         "## § 5.",
         "",
         "Този закон влиза в сила от деня на обнародването му в \"Държавен вестник\", с изключение на § 4, който влиза в сила от 1 януари 2025 г.",
-        "",
-        "Законът е приет от 51-вото Народно събрание на 5 февруари 2026 г. и на 25 февруари 2026 г. и е подпечатан с официалния печат на Народното събрание.",
-        "",
-        "Председател на Народното събрание: Рая Назарян",
         "",
         "Приложение № 1 към чл. 248",
         "",
@@ -15902,7 +15814,7 @@
       "",
       "6. \"Адрес на пребиваване\" е адресът, на който лицето е регистрирано при престоя си в Република България или в друга държава - членка на Европейския съюз.",
       "",
-      "7. \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
+      "7. (доп. - ДВ, бр. 97 от 2016 г., изм. - ДВ, бр. 34 от 2019 г.) \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
       "",
       "8. \"Документ за самоличност\" е:",
       "",
@@ -15916,23 +15828,23 @@
       "",
       "д) военна карта на кадрови военнослужещ, намиращ се в деня на изборите извън Република България.",
       "",
-      "9. \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
+      "9. (изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
       "",
       "10. \"Парламентарно представени\" са партиите и коалициите, които са участвали на последните избори за народни представители и имат парламентарна група в Народното събрание към датата на насрочване на съответния вид избор.",
       "",
       "11. \"Видно място\" е място на територията на избирателната секция, извън помещенията на общинската администрация, което е общодостъпно и е защитено от атмосферни влияния и посегателства с цел физическото им запазване.",
       "",
-      "12. \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+      "12. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
       "",
-      "13. \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+      "13. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
       "",
-      "14. \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
+      "14. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
       "",
       "15. \"Медийна услуга\" е създаването и разпространението на информация и съдържание, предназначени за значителна част от аудиторията и с ясно въздействие върху нея, независимо от средствата и технологията, използвани за предаването им. Медийни услуги са:",
       "",
       "а) печатните медии - вестници, списания и други периодични издания;",
       "",
-      "б) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
+      "б) (доп. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
       "",
       "аа) обществените и търговските електронни медии - лицензираните или регистрираните обществени или търговски доставчици на аудио-визуални медийни услуги или радиоуслуги;",
       "",
@@ -15944,7 +15856,7 @@
       "",
       "17. \"Предизборна агитация\" е призив за подкрепа или за неподкрепа на кандидат, партия, коалиция или инициативен комитет при участие в избори. Наименованието и символите на партия и коалиция, поставени върху предмети, в които не се съдържа призив за подкрепа, не се смятат за агитация по смисъла на кодекса.",
       "",
-      "18. \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
+      "18. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
       "",
       "19. \"Повторно\" е нарушението, извършено в тримесечен срок от влизане в сила на наказателното постановление, с което е наложено наказание за същото по вид нарушение.",
       "",
@@ -15954,19 +15866,19 @@
       "",
       "## § 3.",
       "",
-      "**(1)** Разпоредбите на Закона за обществените поръчки за сроковете за провеждане на процедурите не се прилагат относно техниката, консумативите, машините за машинното гласуване, компютърната обработка на данните от гласуването и издаването на бюлетин с резултатите от изборите, както и за изработването, доставката и съхранението на изборните книжа и материали и разяснителната кампания.",
+      "**(1)** (Доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Разпоредбите на Закона за обществените поръчки за сроковете за провеждане на процедурите не се прилагат относно техниката, консумативите, машините за машинното гласуване, компютърната обработка на данните от гласуването и издаването на бюлетин с резултатите от изборите, както и за изработването, доставката и съхранението на изборните книжа и материали и разяснителната кампания.",
       "",
       "**(2)** При провеждане на обществени поръчки в случаите по ал. 1 решенията за откриване на процедурите и за определяне на изпълнител може да се обжалват пред Върховния административен съд в тридневен срок от публикуването, съответно от получаването на решението. Обжалването не спира изпълнението. Върховният административен съд се произнася в срок до три дни от постъпването на жалбата с решение, което не подлежи на обжалване.",
       "",
       "## § 4.",
       "",
-      "При произвеждане на всички видове избори разпоредбата на чл. 92, ал. 3 от Закона за Министерството на вътрешните работи не се прилага.",
+      "(Изм. - ДВ, бр. 53 от 2014 г.) При произвеждане на всички видове избори разпоредбата на чл. 92, ал. 3 от Закона за Министерството на вътрешните работи не се прилага.",
       "",
       "## § 5.",
       "",
       "При произвеждане едновременно на два или повече вида избори, извън случаите, когато се произвеждат само избори за общински съветници и кметове, се прилагат разпоредбите на кодекса със следните изключения:",
       "",
-      "1. при произвеждане на избори за общински съветници и кметове едновременно с избори за народни представители, за президент и вицепрезидент на републиката или за членове на Европейския парламент от Република България избирател, който е включен в избирателните списъци за отделните видове избори в различни населени места и не може с искане за гласуване по настоящ адрес да гласува на всички видове избори в едно и също населено място, подава заявление по образец до органа по чл. 23, ал. 1 по постоянен адрес (адрес на пребиваване), че при произвеждане на всички видове избори желае да гласува в населеното място, където е включен в избирателните списъци за изборите за общински съветници и кметове; заявлението се подава не по-късно от 14 дни преди изборния ден; органът по чл. 23, ал. 1 издава удостоверение за гласуване в определено населено място в един екземпляр; в удостоверението се посочва населеното място, за което се издава; органът по чл. 23, ал. 1 предава информация за издадените удостоверения на Главна дирекция \"Гражданска регистрация и административно обслужване\" в Министерството на регионалното развитие и благоустройството не по-късно от 12 дни преди изборния ден за автоматизираното заличаване на избирателя от избирателния списък по постоянен адрес (адрес на пребиваване); за неуредените въпроси се прилагат чл. 34, 35 и 240;",
+      "1. (доп. - ДВ, бр. 98 от 2014 г., в сила от 28.11.2014 г.) при произвеждане на избори за общински съветници и кметове едновременно с избори за народни представители, за президент и вицепрезидент на републиката или за членове на Европейския парламент от Република България избирател, който е включен в избирателните списъци за отделните видове избори в различни населени места и не може с искане за гласуване по настоящ адрес да гласува на всички видове избори в едно и също населено място, подава заявление по образец до органа по чл. 23, ал. 1 по постоянен адрес (адрес на пребиваване), че при произвеждане на всички видове избори желае да гласува в населеното място, където е включен в избирателните списъци за изборите за общински съветници и кметове; заявлението се подава не по-късно от 14 дни преди изборния ден; органът по чл. 23, ал. 1 издава удостоверение за гласуване в определено населено място в един екземпляр; в удостоверението се посочва населеното място, за което се издава; органът по чл. 23, ал. 1 предава информация за издадените удостоверения на Главна дирекция \"Гражданска регистрация и административно обслужване\" в Министерството на регионалното развитие и благоустройството не по-късно от 12 дни преди изборния ден за автоматизираното заличаване на избирателя от избирателния списък по постоянен адрес (адрес на пребиваване); за неуредените въпроси се прилагат чл. 34, 35 и 240;",
       "",
       "2. при произвеждане едновременно на избори за народни представители или за президент и вицепрезидент на републиката или за членове на Европейския парламент от Република България се назначава една обща районна избирателна комисия за всеки изборен район (район);",
       "",
@@ -16030,7 +15942,7 @@
       "",
       "2. Директива 94/80/ЕО на Съвета от 19 декември 1994 г. за определяне на условията и реда за упражняване на правото да избират и да бъдат избирани в общински избори от гражданите на Съюза, пребиваващи в държава членка, на която не са граждани.",
       "",
-      "3. Директива 2013/1/ЕС на Съвета от 20 декември 2012 г. за изменение на Директива 93/109/ЕО по отношение на някои от условията и реда за упражняване на правото на граждани на Съюза, пребиваващи в държава членка, на която не са граждани, да бъдат избирани в избори за Европейски парламент (ОВ, L 26/27 от 26 януари 2013 г.). и осигурява прилагането на Решение (ЕС, Евратом) 2018/994 на Съвета от 13 юли 2018 г. за изменение на Акта за избирането на членове на Европейския парламент чрез всеобщи преки избори, приложен към Решение 76/787/ЕОВС, ЕИО, Евратом на Съвета от 20 септември 1976 г. (ОВ, L 178/1 от 16 юли 2018 г.).",
+      "3. (доп. - ДВ, бр. 102 от 2018 г., в сила от 11.12.2018 г.) Директива 2013/1/ЕС на Съвета от 20 декември 2012 г. за изменение на Директива 93/109/ЕО по отношение на някои от условията и реда за упражняване на правото на граждани на Съюза, пребиваващи в държава членка, на която не са граждани, да бъдат избирани в избори за Европейски парламент (ОВ, L 26/27 от 26 януари 2013 г.). и осигурява прилагането на Решение (ЕС, Евратом) 2018/994 на Съвета от 13 юли 2018 г. за изменение на Акта за избирането на членове на Европейския парламент чрез всеобщи преки избори, приложен към Решение 76/787/ЕОВС, ЕИО, Евратом на Съвета от 20 септември 1976 г. (ОВ, L 178/1 от 16 юли 2018 г.).",
       "",
       "## **ПРЕХОДНИ И ЗАКЛЮЧИТЕЛНИ РАЗПОРЕДБИ**",
       "",
@@ -16338,10 +16250,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 42-ото Народно събрание на 11 април 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Михаил Миков",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за устройство на територията",
       "",
       "(обн. - ДВ, бр. 98 от 2014 г., в сила от 28.11.2014 г.)",
@@ -16353,10 +16261,6 @@
       "## § 117.",
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-      "",
-      "Законът е приет от 43-то Народно събрание на 19 ноември 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цецка Цачева",
       "",
       "Допълнителна разпоредба към Закона за изменение и допълнение на Изборния кодекс",
       "",
@@ -16388,10 +16292,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 43-то Народно събрание на 28 април 2016 г. и на 18 май 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цецка Цачева",
-      "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.)",
@@ -16399,10 +16299,6 @@
       "## § 8.",
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-      "",
-      "Законът е приет от 43-то Народно събрание на 13 юли 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цецка Цачева",
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
@@ -16420,10 +16316,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 43-то Народно събрание на 26 октомври 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "За председател на Народното събрание: Димитър Главчев",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.)",
@@ -16433,10 +16325,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 44-то Народно събрание на 14 февруари 2019 г. и на 6 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цвета Караянчева",
-      "",
       "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 29 от 2019 г., в сила от 08.04.2019 г.)",
@@ -16445,10 +16333,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 44-то Народно съб­рание на 27 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цвета Караянчева",
-      "",
       "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 61 от 2019 г., в сила от 02.08.2019 г.)",
@@ -16456,10 +16340,6 @@
       "## § 2.",
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-      "",
-      "Законът е приет от 44-то Народно събрание на 24 юли 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цвета Караянчева",
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
@@ -16491,10 +16371,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 45-ото Народно събрание на 29 април 2021 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Ива Митева",
-      "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 104 от 2022 г., в сила от 30.12.2022 г.)",
@@ -16507,10 +16383,6 @@
       "",
       "Член 57, ал. 1, т. 10, буква \"б\" относно думите \"както и на инициативните комитети за участие в изборите за народни представители извън страната\", т. 11 относно думите \"както и на инициативен комитет за участие в изборите за народни представители извън страната, когато независимият кандидат не е подкрепен от необходимия брой избиратели съгласно чл. 257, ал. 1\", т. 12а, т. 13, букви \"г\" и \"д\", т. 21 относно думите \"както и на независимите кандидати извън страната\", чл. 247, ал. 1, т. 1а и т. 3а, чл. 249, ал. 1, изречение първо относно думите \"и един многомандатен изборен район извън страната\" се прилагат от 1 януари 2028 г.",
       "",
-      "Законът е приет от 48-ото Народно събрание на 2 декември 2022 г. и на 23 декември 2022 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Вежди Рашидов",
-      "",
       "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 23 от 2026 г., в сила от 27.02.2026 г.)",
@@ -16518,10 +16390,6 @@
       "## § 5.",
       "",
       "Този закон влиза в сила от деня на обнародването му в \"Държавен вестник\", с изключение на § 4, който влиза в сила от 1 януари 2025 г.",
-      "",
-      "Законът е приет от 51-вото Народно събрание на 5 февруари 2026 г. и на 25 февруари 2026 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Рая Назарян",
       "",
       "Приложение № 1 към чл. 248",
       "",
@@ -23059,7 +22927,7 @@
       "",
       "6. \"Адрес на пребиваване\" е адресът, на който лицето е регистрирано при престоя си в Република България или в друга държава - членка на Европейския съюз.",
       "",
-      "7. \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
+      "7. (доп. - ДВ, бр. 97 от 2016 г., изм. - ДВ, бр. 34 от 2019 г.) \"Статут на продължително и постоянно пребиваване\" е статут, придобит при условията и по реда на Закона за влизането, пребиваването и напускането на Република България на гражданите на Европейския съюз и членовете на техните семейства.",
       "",
       "8. \"Документ за самоличност\" е:",
       "",
@@ -23073,23 +22941,23 @@
       "",
       "д) военна карта на кадрови военнослужещ, намиращ се в деня на изборите извън Република България.",
       "",
-      "9. \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
+      "9. (изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Коалиция\" е предизборно сдружаване на политически партии, регистрирана в Централната избирателна комисия, за участие в определен вид избори.",
       "",
       "10. \"Парламентарно представени\" са партиите и коалициите, които са участвали на последните избори за народни представители и имат парламентарна група в Народното събрание към датата на насрочване на съответния вид избор.",
       "",
       "11. \"Видно място\" е място на територията на избирателната секция, извън помещенията на общинската администрация, което е общодостъпно и е защитено от атмосферни влияния и посегателства с цел физическото им запазване.",
       "",
-      "12. \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+      "12. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Национална избирателна квота\" е частното от делението на общия брой на действителните гласове на национално ниво с изключение на тези по чл. 279, ал. 1, т. 6 на броя на членовете на Европейския парламент от Република България. Когато частното не е цяло число, националната избирателна квота е най-близкото до това частно по-голямо цяло число.",
       "",
-      "13. \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
+      "13. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Районна избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 279, ал. 1, т. 6, подадени в многомандатния изборен район, на броя на определените за този район мандати. Когато частното не е цяло число, районната избирателна квота е най-близкото до това частно по-голямо цяло число.",
       "",
-      "14. \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
+      "14. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Общинска избирателна квота\" е частното от делението на общия брой на действителните гласове с изключение на тези по чл. 438, ал. 1, т. 7, подадени за общински съветници в общината, на броя на членовете на общинския съвет. Когато частното не е цяло число, общинската избирателна квота е най-близкото по-голямо цяло число.",
       "",
       "15. \"Медийна услуга\" е създаването и разпространението на информация и съдържание, предназначени за значителна част от аудиторията и с ясно въздействие върху нея, независимо от средствата и технологията, използвани за предаването им. Медийни услуги са:",
       "",
       "а) печатните медии - вестници, списания и други периодични издания;",
       "",
-      "б) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
+      "б) (доп. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.) медиите, разпространявани чрез електронни съобщителни мрежи, като:",
       "",
       "аа) обществените и търговските електронни медии - лицензираните или регистрираните обществени или търговски доставчици на аудио-визуални медийни услуги или радиоуслуги;",
       "",
@@ -23103,7 +22971,7 @@
       "",
       "17. \"Предизборна агитация\" е призив за подкрепа или за неподкрепа на кандидат, партия, коалиция или инициативен комитет при участие в избори. Наименованието и символите на партия и коалиция, поставени върху предмети, в които не се съдържа призив за подкрепа, не се смятат за агитация по смисъла на кодекса.",
       "",
-      "18. \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
+      "18. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) \"Публичен административен ресурс\" са бюджетни средства, помещения, автомобили, самолети и други транспортни средства, оборудване и други движими и недвижими вещи - държавна или общинска собственост, предоставени на администрацията, държавните и местните органи, и държавните и общинските предприятия както и трудът на служителите в администрацията.",
       "",
       "19. \"Повторно\" е нарушението, извършено в тримесечен срок от влизане в сила на наказателното постановление, с което е наложено наказание за същото по вид нарушение.",
       "",
@@ -23113,19 +22981,19 @@
       "",
       "## § 3.",
       "",
-      "**(1)** Разпоредбите на Закона за обществените поръчки за сроковете за провеждане на процедурите не се прилагат относно техниката, консумативите, машините за машинното гласуване, компютърната обработка на данните от гласуването и издаването на бюлетин с резултатите от изборите, както и за изработването, доставката и съхранението на изборните книжа и материали и разяснителната кампания.",
+      "**(1)** (Доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Разпоредбите на Закона за обществените поръчки за сроковете за провеждане на процедурите не се прилагат относно техниката, консумативите, машините за машинното гласуване, компютърната обработка на данните от гласуването и издаването на бюлетин с резултатите от изборите, както и за изработването, доставката и съхранението на изборните книжа и материали и разяснителната кампания.",
       "",
       "**(2)** При провеждане на обществени поръчки в случаите по ал. 1 решенията за откриване на процедурите и за определяне на изпълнител може да се обжалват пред Върховния административен съд в тридневен срок от публикуването, съответно от получаването на решението. Обжалването не спира изпълнението. Върховният административен съд се произнася в срок до три дни от постъпването на жалбата с решение, което не подлежи на обжалване.",
       "",
       "## § 4.",
       "",
-      "При произвеждане на всички видове избори разпоредбата на чл. 92, ал. 3 от Закона за Министерството на вътрешните работи не се прилага.",
+      "(Изм. - ДВ, бр. 53 от 2014 г.) При произвеждане на всички видове избори разпоредбата на чл. 92, ал. 3 от Закона за Министерството на вътрешните работи не се прилага.",
       "",
       "## § 5.",
       "",
       "При произвеждане едновременно на два или повече вида избори, извън случаите, когато се произвеждат само избори за общински съветници и кметове, се прилагат разпоредбите на кодекса със следните изключения:",
       "",
-      "1. при произвеждане на избори за общински съветници и кметове едновременно с избори за народни представители, за президент и вицепрезидент на републиката или за членове на Европейския парламент от Република България избирател, който е включен в избирателните списъци за отделните видове избори в различни населени места и не може с искане за гласуване по настоящ адрес да гласува на всички видове избори в едно и също населено място, подава заявление по образец до органа по чл. 23, ал. 1 по постоянен адрес (адрес на пребиваване), че при произвеждане на всички видове избори желае да гласува в населеното място, където е включен в избирателните списъци за изборите за общински съветници и кметове; заявлението се подава не по-късно от 14 дни преди изборния ден; органът по чл. 23, ал. 1 издава удостоверение за гласуване в определено населено място в един екземпляр; в удостоверението се посочва населеното място, за което се издава; органът по чл. 23, ал. 1 предава информация за издадените удостоверения на Главна дирекция \"Гражданска регистрация и административно обслужване\" в Министерството на регионалното развитие и благоустройството не по-късно от 12 дни преди изборния ден за автоматизираното заличаване на избирателя от избирателния списък по постоянен адрес (адрес на пребиваване); за неуредените въпроси се прилагат чл. 34, 35 и 240;",
+      "1. (доп. - ДВ, бр. 98 от 2014 г., в сила от 28.11.2014 г.) при произвеждане на избори за общински съветници и кметове едновременно с избори за народни представители, за президент и вицепрезидент на републиката или за членове на Европейския парламент от Република България избирател, който е включен в избирателните списъци за отделните видове избори в различни населени места и не може с искане за гласуване по настоящ адрес да гласува на всички видове избори в едно и също населено място, подава заявление по образец до органа по чл. 23, ал. 1 по постоянен адрес (адрес на пребиваване), че при произвеждане на всички видове избори желае да гласува в населеното място, където е включен в избирателните списъци за изборите за общински съветници и кметове; заявлението се подава не по-късно от 14 дни преди изборния ден; органът по чл. 23, ал. 1 издава удостоверение за гласуване в определено населено място в един екземпляр; в удостоверението се посочва населеното място, за което се издава; органът по чл. 23, ал. 1 предава информация за издадените удостоверения на Главна дирекция \"Гражданска регистрация и административно обслужване\" в Министерството на регионалното развитие и благоустройството не по-късно от 12 дни преди изборния ден за автоматизираното заличаване на избирателя от избирателния списък по постоянен адрес (адрес на пребиваване); за неуредените въпроси се прилагат чл. 34, 35 и 240;",
       "",
       "2. при произвеждане едновременно на избори за народни представители или за президент и вицепрезидент на републиката или за членове на Европейския парламент от Република България се назначава една обща районна избирателна комисия за всеки изборен район (район);",
       "",
@@ -23189,7 +23057,7 @@
       "",
       "2. Директива 94/80/ЕО на Съвета от 19 декември 1994 г. за определяне на условията и реда за упражняване на правото да избират и да бъдат избирани в общински избори от гражданите на Съюза, пребиваващи в държава членка, на която не са граждани.",
       "",
-      "3. Директива 2013/1/ЕС на Съвета от 20 декември 2012 г. за изменение на Директива 93/109/ЕО по отношение на някои от условията и реда за упражняване на правото на граждани на Съюза, пребиваващи в държава членка, на която не са граждани, да бъдат избирани в избори за Европейски парламент (ОВ, L 26/27 от 26 януари 2013 г.). и осигурява прилагането на Решение (ЕС, Евратом) 2018/994 на Съвета от 13 юли 2018 г. за изменение на Акта за избирането на членове на Европейския парламент чрез всеобщи преки избори, приложен към Решение 76/787/ЕОВС, ЕИО, Евратом на Съвета от 20 септември 1976 г. (ОВ, L 178/1 от 16 юли 2018 г.).",
+      "3. (доп. - ДВ, бр. 102 от 2018 г., в сила от 11.12.2018 г.) Директива 2013/1/ЕС на Съвета от 20 декември 2012 г. за изменение на Директива 93/109/ЕО по отношение на някои от условията и реда за упражняване на правото на граждани на Съюза, пребиваващи в държава членка, на която не са граждани, да бъдат избирани в избори за Европейски парламент (ОВ, L 26/27 от 26 януари 2013 г.). и осигурява прилагането на Решение (ЕС, Евратом) 2018/994 на Съвета от 13 юли 2018 г. за изменение на Акта за избирането на членове на Европейския парламент чрез всеобщи преки избори, приложен към Решение 76/787/ЕОВС, ЕИО, Евратом на Съвета от 20 септември 1976 г. (ОВ, L 178/1 от 16 юли 2018 г.).",
       "",
       "## **ПРЕХОДНИ И ЗАКЛЮЧИТЕЛНИ РАЗПОРЕДБИ**",
       "",
@@ -23497,10 +23365,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 42-ото Народно събрание на 11 април 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Михаил Миков",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за устройство на територията",
       "",
       "(обн. - ДВ, бр. 98 от 2014 г., в сила от 28.11.2014 г.)",
@@ -23512,10 +23376,6 @@
       "## § 117.",
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-      "",
-      "Законът е приет от 43-то Народно събрание на 19 ноември 2014 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цецка Цачева",
       "",
       "Допълнителна разпоредба към Закона за изменение и допълнение на Изборния кодекс",
       "",
@@ -23547,10 +23407,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 43-то Народно събрание на 28 април 2016 г. и на 18 май 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цецка Цачева",
-      "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.)",
@@ -23558,10 +23414,6 @@
       "## § 8.",
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-      "",
-      "Законът е приет от 43-то Народно събрание на 13 юли 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цецка Цачева",
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
@@ -23579,10 +23431,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 43-то Народно събрание на 26 октомври 2016 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "За председател на Народното събрание: Димитър Главчев",
-      "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 21 от 2019 г., в сила от 12.03.2019 г.)",
@@ -23592,10 +23440,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 44-то Народно събрание на 14 февруари 2019 г. и на 6 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цвета Караянчева",
-      "",
       "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 29 от 2019 г., в сила от 08.04.2019 г.)",
@@ -23604,10 +23448,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 44-то Народно съб­рание на 27 март 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цвета Караянчева",
-      "",
       "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 61 от 2019 г., в сила от 02.08.2019 г.)",
@@ -23615,10 +23455,6 @@
       "## § 2.",
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
-      "",
-      "Законът е приет от 44-то Народно събрание на 24 юли 2019 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Цвета Караянчева",
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
@@ -23650,10 +23486,6 @@
       "",
       "Законът влиза в сила от деня на обнародването му в \"Държавен вестник\".",
       "",
-      "Законът е приет от 45-ото Народно събрание на 29 април 2021 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Ива Митева",
-      "",
       "Заключителни разпоредби към Закона за изменение и допълнение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 104 от 2022 г., в сила от 30.12.2022 г.)",
@@ -23666,10 +23498,6 @@
       "",
       "Член 57, ал. 1, т. 10, буква \"б\" относно думите \"както и на инициативните комитети за участие в изборите за народни представители извън страната\", т. 11 относно думите \"както и на инициативен комитет за участие в изборите за народни представители извън страната, когато независимият кандидат не е подкрепен от необходимия брой избиратели съгласно чл. 257, ал. 1\", т. 12а, т. 13, букви \"г\" и \"д\", т. 21 относно думите \"както и на независимите кандидати извън страната\", чл. 247, ал. 1, т. 1а и т. 3а, чл. 249, ал. 1, изречение първо относно думите \"и един многомандатен изборен район извън страната\" се прилагат от 1 януари 2028 г.",
       "",
-      "Законът е приет от 48-ото Народно събрание на 2 декември 2022 г. и на 23 декември 2022 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Вежди Рашидов",
-      "",
       "Заключителна разпоредба към Закона за изменение на Изборния кодекс",
       "",
       "(обн. - ДВ, бр. 23 от 2026 г., в сила от 27.02.2026 г.)",
@@ -23677,10 +23505,6 @@
       "## § 5.",
       "",
       "Този закон влиза в сила от деня на обнародването му в \"Държавен вестник\", с изключение на § 4, който влиза в сила от 1 януари 2025 г.",
-      "",
-      "Законът е приет от 51-вото Народно събрание на 5 февруари 2026 г. и на 25 февруари 2026 г. и е подпечатан с официалния печат на Народното събрание.",
-      "",
-      "Председател на Народното събрание: Рая Назарян",
       "",
       "Приложение № 1 към чл. 248",
       "",

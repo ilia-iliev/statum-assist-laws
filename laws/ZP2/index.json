@@ -43,13 +43,9 @@
       "diff_from_prev": "diffs/2010-04-06_to_2011-01-25.diff"
     },
     {
-      "date": "2011-03-08",
-      "path": "versions/2011-03-08.md"
-    },
-    {
       "date": "2011-04-10",
       "path": "versions/2011-04-10.md",
-      "diff_from_prev": "diffs/2011-03-08_to_2011-04-10.diff"
+      "diff_from_prev": "diffs/2011-01-25_to_2011-04-10.diff"
     },
     {
       "date": "2014-07-25",

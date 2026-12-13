@@ -13,13 +13,9 @@
       "diff_from_prev": "diffs/2019-01-01_to_2021-01-01.diff"
     },
     {
-      "date": "2022-01-01",
-      "path": "versions/2022-01-01.md",
-      "diff_from_prev": "diffs/2021-01-01_to_2022-01-01.diff"
-    },
-    {
       "date": "2022-01-28",
-      "path": "versions/2022-01-28.md"
+      "path": "versions/2022-01-28.md",
+      "diff_from_prev": "diffs/2021-01-01_to_2022-01-28.diff"
     }
   ]
 }

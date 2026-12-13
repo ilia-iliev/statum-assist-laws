@@ -13,14 +13,9 @@
       "diff_from_prev": "diffs/2016-11-20_to_2016-12-20.diff"
     },
     {
-      "date": "2019-11-29",
-      "path": "versions/2019-11-29.md",
-      "diff_from_prev": "diffs/2016-12-20_to_2019-11-29.diff"
-    },
-    {
       "date": "2021-08-02",
       "path": "versions/2021-08-02.md",
-      "diff_from_prev": "diffs/2019-11-29_to_2021-08-02.diff"
+      "diff_from_prev": "diffs/2016-12-20_to_2021-08-02.diff"
     },
     {
       "date": "2022-02-22",

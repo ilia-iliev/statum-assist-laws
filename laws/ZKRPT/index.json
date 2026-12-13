@@ -13,13 +13,9 @@
       "diff_from_prev": "diffs/2023-01-24_to_2023-11-17.diff"
     },
     {
-      "date": "2025-05-30",
-      "path": "versions/2025-05-30.md"
-    },
-    {
       "date": "2026-06-16",
       "path": "versions/2026-06-16.md",
-      "diff_from_prev": "diffs/2025-05-30_to_2026-06-16.diff"
+      "diff_from_prev": "diffs/2023-11-17_to_2026-06-16.diff"
     }
   ]
 }

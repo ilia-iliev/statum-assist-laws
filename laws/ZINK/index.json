@@ -13,13 +13,9 @@
       "diff_from_prev": "diffs/1997-10-21_to_1999-07-05.diff"
     },
     {
-      "date": "2005-12-29",
-      "path": "versions/2005-12-29.md"
-    },
-    {
       "date": "2006-01-01",
       "path": "versions/2006-01-01.md",
-      "diff_from_prev": "diffs/2005-12-29_to_2006-01-01.diff"
+      "diff_from_prev": "diffs/1999-07-05_to_2006-01-01.diff"
     }
   ]
 }

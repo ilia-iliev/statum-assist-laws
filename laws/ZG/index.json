@@ -4,13 +4,13 @@
   "aliases": [],
   "history": [
     {
-      "date": "2011-03-08",
-      "path": "versions/2011-03-08.md"
+      "date": "2011-04-10",
+      "path": "versions/2011-04-10.md"
     },
     {
       "date": "2011-06-07",
       "path": "versions/2011-06-07.md",
-      "diff_from_prev": "diffs/2011-03-08_to_2011-06-07.diff"
+      "diff_from_prev": "diffs/2011-04-10_to_2011-06-07.diff"
     },
     {
       "date": "2012-07-01",
@@ -153,9 +153,14 @@
       "diff_from_prev": "diffs/2018-10-09_to_2019-01-01.diff"
     },
     {
+      "date": "2019-01-03",
+      "path": "versions/2019-01-03.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-01-03.diff"
+    },
+    {
       "date": "2019-02-26",
       "path": "versions/2019-02-26.md",
-      "diff_from_prev": "diffs/2019-01-01_to_2019-02-26.diff"
+      "diff_from_prev": "diffs/2019-01-03_to_2019-02-26.diff"
     },
     {
       "date": "2020-03-13",
@@ -218,13 +223,9 @@
       "diff_from_prev": "diffs/2025-04-25_to_2025-08-15.diff"
     },
     {
-      "date": "2025-11-07",
-      "path": "versions/2025-11-07.md"
-    },
-    {
       "date": "2026-02-07",
       "path": "versions/2026-02-07.md",
-      "diff_from_prev": "diffs/2025-11-07_to_2026-02-07.diff"
+      "diff_from_prev": "diffs/2025-08-15_to_2026-02-07.diff"
     }
   ]
 }

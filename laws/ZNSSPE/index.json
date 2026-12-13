@@ -8,14 +8,14 @@
       "path": "versions/2008-11-28.md"
     },
     {
-      "date": "2009-11-24",
-      "path": "versions/2009-11-24.md",
-      "diff_from_prev": "diffs/2008-11-28_to_2009-11-24.diff"
+      "date": "2009-12-24",
+      "path": "versions/2009-12-24.md",
+      "diff_from_prev": "diffs/2008-11-28_to_2009-12-24.diff"
     },
     {
       "date": "2011-01-01",
       "path": "versions/2011-01-01.md",
-      "diff_from_prev": "diffs/2009-11-24_to_2011-01-01.diff"
+      "diff_from_prev": "diffs/2009-12-24_to_2011-01-01.diff"
     },
     {
       "date": "2016-08-01",

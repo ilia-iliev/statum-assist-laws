@@ -6,7 +6,7 @@
     "unclear-renumbering": 3,
     "unclear-change": 17,
     "unread": 5,
-    "untracked-law": 8,
+    "untracked-law": 6,
     "new-act": 2
   },
   "items": [
@@ -273,18 +273,6 @@
       "kind": "not-in-law",
       "description": "Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2",
       "reason": "Заменя „чл. 101, ал. 1, т. 9, буква „в“, т. 11, 14 и 15“ с „чл. 101, ал. 1, т. 9, 11, 14 и 15“ в чл. 103, ал. 2: word-level target not found; refusing to replace the whole provision"
-    },
-    {
-      "law": "ZDAS",
-      "bill": "2026-10-14-52-654-01-162",
-      "signature": "52-654-01-162",
-      "submitted": "2026-10-14",
-      "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция „Национална сигурност“",
-      "url": "https://www.parliament.bg/bg/bills/ID/167592",
-      "section": "§ 3",
-      "kind": "untracked-law",
-      "description": "ZSRS",
-      "reason": "untracked-law"
     },
     {
       "law": "ZDDS",
@@ -993,18 +981,6 @@
       "kind": "not-in-law",
       "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а",
       "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а: expected exactly one normalized target match for \"двамата подуправители\", found 0"
-    },
-    {
-      "law": "ZZVVHV",
-      "bill": "2026-10-15-52-653-15-17",
-      "signature": "52-653-15-17",
-      "submitted": "2026-10-15",
-      "title": "Общ законопроект за изменение и допълнение на Закона за защита от вредното въздействие на химическите вещества и смеси",
-      "url": "https://www.parliament.bg/bg/bills/ID/167601",
-      "section": "§ 51",
-      "kind": "untracked-law",
-      "description": "ZZ2",
-      "reason": "untracked-law"
     },
     {
       "law": "ZTRRUL",

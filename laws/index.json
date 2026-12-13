@@ -21,7 +21,7 @@
       "Civil Procedure Code"
     ],
     "latestDate": "2026-10-06",
-    "versionCount": 65
+    "versionCount": 64
   },
   {
     "code": "IK",
@@ -63,7 +63,7 @@
       "Nakazatelno-protsesualen Kodeks"
     ],
     "latestDate": "2026-08-01",
-    "versionCount": 78
+    "versionCount": 80
   },
   {
     "code": "VZ",
@@ -74,7 +74,7 @@
       "Валутен закон"
     ],
     "latestDate": "2026-06-16",
-    "versionCount": 25
+    "versionCount": 23
   },
   {
     "code": "ZAG11",
@@ -94,7 +94,7 @@
       "Zakon Za Administrativnoto Regulirane Na Ikonomicheskite Deynosti, Svarzani S Neft I Produkti Ot Neften Proizhod"
     ],
     "latestDate": "2026-07-31",
-    "versionCount": 15
+    "versionCount": 16
   },
   {
     "code": "ZBABH",
@@ -114,7 +114,7 @@
       "Zakon Za Balgarskata Banka Za Razvitie"
     ],
     "latestDate": "2026-07-24",
-    "versionCount": 14
+    "versionCount": 13
   },
   {
     "code": "ZBDOO",
@@ -278,7 +278,7 @@
       "Personal Income Tax Act"
     ],
     "latestDate": "2026-09-15",
-    "versionCount": 58
+    "versionCount": 64
   },
   {
     "code": "ZDDS",
@@ -291,7 +291,7 @@
       "Value Added Tax Act"
     ],
     "latestDate": "2026-08-01",
-    "versionCount": 79
+    "versionCount": 80
   },
   {
     "code": "ZDFGUD",
@@ -301,7 +301,7 @@
       "Zakon Za Darzhavniya Fond Za Garantirane Ustoychivost Na Darzhavnata Pensionna Sistema"
     ],
     "latestDate": "2018-01-01",
-    "versionCount": 7
+    "versionCount": 6
   },
   {
     "code": "ZDFI",
@@ -444,7 +444,7 @@
       "Zakon Za Danak Varhu Zastrahovatelnite Premii"
     ],
     "latestDate": "2026-01-01",
-    "versionCount": 6
+    "versionCount": 5
   },
   {
     "code": "ZEE",
@@ -474,7 +474,7 @@
       "Zakon Za Elektronnata Identifikatsiya"
     ],
     "latestDate": "2026-10-16",
-    "versionCount": 7
+    "versionCount": 6
   },
   {
     "code": "ZEKPSO",
@@ -536,7 +536,7 @@
     "aliases": [
       "Zakon Za Evropeyskata Zapoved Za Zashtita"
     ],
-    "latestDate": "2016-04-26",
+    "latestDate": "2016-05-26",
     "versionCount": 2
   },
   {
@@ -567,7 +567,7 @@
       "Zakon Za Fizicheskoto Vazpitanie I Sporta"
     ],
     "latestDate": "2024-09-24",
-    "versionCount": 10
+    "versionCount": 11
   },
   {
     "code": "ZG",
@@ -587,7 +587,7 @@
       "Zakon Za Geodeziyata I Kartografiyata"
     ],
     "latestDate": "2026-06-16",
-    "versionCount": 22
+    "versionCount": 21
   },
   {
     "code": "ZGMO",
@@ -647,7 +647,7 @@
       "Zakon Za Horata S Uvrezhdaniya"
     ],
     "latestDate": "2024-05-01",
-    "versionCount": 8
+    "versionCount": 11
   },
   {
     "code": "ZIDPU",
@@ -667,7 +667,7 @@
       "Zakon Za Ikonomicheskite I Finansovite Otnosheniya S Druzhestvata, Registrirani V Yurisdiktsii S Preferentsialen Danachen Rezhim, Kontroliranite Ot Tyah Litsa I Tehnite Deystvitelni Sobstvenitsi (zagl. Izm. - Dv, Br. 48 Ot 2016 G., V Sila Ot 01.07.2016 G.)"
     ],
     "latestDate": "2026-08-07",
-    "versionCount": 14
+    "versionCount": 12
   },
   {
     "code": "ZIKKBK",
@@ -677,7 +677,7 @@
       "Zakon Za Izpalnenie Na Konventsiyata Po Kasetachnite Boepripasi I Konventsiyata Za Zabranata Na Izpolzvaneto, Skladiraneto, Proizvodstvoto I Transfera Na Protivopehotni Mini I Za Tyahnoto Unishtozhavane"
     ],
     "latestDate": "2026-06-16",
-    "versionCount": 9
+    "versionCount": 8
   },
   {
     "code": "ZIKRSM",
@@ -697,7 +697,7 @@
       "Zakon Za Informatsiya Otnosno Neobsluzhvani Krediti"
     ],
     "latestDate": "2006-01-01",
-    "versionCount": 4
+    "versionCount": 3
   },
   {
     "code": "ZINZPS",
@@ -707,7 +707,7 @@
       "Zakon Za Izpalnenie Na Nakazaniyata I Zadarzhaneto Pod Strazha"
     ],
     "latestDate": "2026-06-05",
-    "versionCount": 28
+    "versionCount": 29
   },
   {
     "code": "ZIP",
@@ -757,7 +757,7 @@
       "Zakon Za Kontsesiite"
     ],
     "latestDate": "2026-06-16",
-    "versionCount": 18
+    "versionCount": 14
   },
   {
     "code": "ZKAIIP",
@@ -822,7 +822,7 @@
       "Zakon Za Kompensirane Na Razhodite Na Potrebitelite Za Transport"
     ],
     "latestDate": "2026-06-16",
-    "versionCount": 4
+    "versionCount": 3
   },
   {
     "code": "ZKS",
@@ -832,7 +832,7 @@
       "Zakon Za Kamarata Na Stroitelite"
     ],
     "latestDate": "2019-03-26",
-    "versionCount": 11
+    "versionCount": 10
   },
   {
     "code": "ZKSD",
@@ -852,7 +852,7 @@
       "Zakon Za Konsultativen Savet Za Natsionalna Sigurnost"
     ],
     "latestDate": "2015-11-01",
-    "versionCount": 5
+    "versionCount": 4
   },
   {
     "code": "ZLOKKK",
@@ -872,7 +872,7 @@
       "Zakon Za Lichnata Pomosht"
     ],
     "latestDate": "2022-01-28",
-    "versionCount": 4
+    "versionCount": 3
   },
   {
     "code": "ZLPHM",
@@ -892,7 +892,7 @@
       "Zakon Za Metsenatstvoto"
     ],
     "latestDate": "2020-08-04",
-    "versionCount": 13
+    "versionCount": 12
   },
   {
     "code": "ZM4",
@@ -962,7 +962,7 @@
       "Zakon Za Natsionalniya Arhiven Fond"
     ],
     "latestDate": "2026-06-16",
-    "versionCount": 19
+    "versionCount": 18
   },
   {
     "code": "ZNAOOS",
@@ -1022,7 +1022,7 @@
       "Zakon Za Nezavisimite Otseniteli"
     ],
     "latestDate": "2011-04-10",
-    "versionCount": 5
+    "versionCount": 4
   },
   {
     "code": "ZNPLKS",
@@ -1092,7 +1092,7 @@
       "Zakon Za Obshtestvenite Biblioteki"
     ],
     "latestDate": "2026-03-27",
-    "versionCount": 9
+    "versionCount": 10
   },
   {
     "code": "ZOBVVP",
@@ -1112,7 +1112,7 @@
       "Zakon Za Obshtinskiya Dalg"
     ],
     "latestDate": "2026-01-01",
-    "versionCount": 22
+    "versionCount": 21
   },
   {
     "code": "ZODMKN",
@@ -1184,7 +1184,7 @@
       "Public Procurement Act"
     ],
     "latestDate": "2026-08-07",
-    "versionCount": 40
+    "versionCount": 41
   },
   {
     "code": "ZOPB",
@@ -1194,7 +1194,7 @@
       "Zakon Za Ogranichavane Na Plashtaniyata V Broy"
     ],
     "latestDate": "2026-01-01",
-    "versionCount": 12
+    "versionCount": 11
   },
   {
     "code": "ZOPOEX",
@@ -1234,7 +1234,7 @@
       "Zakon Za Pchelarstvoto"
     ],
     "latestDate": "2023-12-08",
-    "versionCount": 18
+    "versionCount": 17
   },
   {
     "code": "ZPCSCU",
@@ -1274,7 +1274,7 @@
       "Zakon Za Pazarite Na Finansovi Instrumenti"
     ],
     "latestDate": "2026-08-07",
-    "versionCount": 33
+    "versionCount": 34
   },
   {
     "code": "ZPFKPP",
@@ -1284,7 +1284,7 @@
       "Zakon Za Podpomagane I Finansova Kompensatsiya Na Postradali Ot Prestapleniya"
     ],
     "latestDate": "2023-10-06",
-    "versionCount": 7
+    "versionCount": 6
   },
   {
     "code": "ZPFPBK",
@@ -1343,7 +1343,7 @@
     "aliases": [
       "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Sadebni Resheniya I Resheniya Za Probatsiya S Ogled Uprazhnyavane Na Nadzor Varhu Probatsionnite Merki I Alternativnite Sanktsii"
     ],
-    "latestDate": "2012-03-27",
+    "latestDate": "2012-04-27",
     "versionCount": 1
   },
   {
@@ -1507,7 +1507,7 @@
       "Zakon Za Protivodeystvie Na Terorizma"
     ],
     "latestDate": "2026-07-21",
-    "versionCount": 11
+    "versionCount": 9
   },
   {
     "code": "ZPUGDV",
@@ -1547,7 +1547,7 @@
       "Zakon Za Chastnata Ohranitelna Deynost"
     ],
     "latestDate": "2027-04-20",
-    "versionCount": 9
+    "versionCount": 8
   },
   {
     "code": "ZRASRB",
@@ -1567,7 +1567,7 @@
       "Zakon Za Registar Bulstat"
     ],
     "latestDate": "2027-01-01",
-    "versionCount": 25
+    "versionCount": 24
   },
   {
     "code": "ZRJM",
@@ -1597,7 +1597,7 @@
       "Zakon Za Regulirane Na Vodosnabditelnite I Kanalizatsionnite Uslugi"
     ],
     "latestDate": "2026-06-08",
-    "versionCount": 15
+    "versionCount": 14
   },
   {
     "code": "ZRVSRB",
@@ -1607,7 +1607,7 @@
       "Zakon Za Rezerva Na Vaorazhenite Sili Na Republika Balgariya"
     ],
     "latestDate": "2026-01-01",
-    "versionCount": 13
+    "versionCount": 14
   },
   {
     "code": "ZS3",
@@ -1617,7 +1617,7 @@
       "Zakon Za Schetovodstvoto"
     ],
     "latestDate": "2027-01-01",
-    "versionCount": 23
+    "versionCount": 25
   },
   {
     "code": "ZSOM",
@@ -1626,7 +1626,7 @@
     "aliases": [
       "Zakon Za Saslovnata Organizatsiya Na Magistar-farmatsevtite"
     ],
-    "latestDate": "2020-09-30",
+    "latestDate": "2020-10-02",
     "versionCount": 12
   },
   {
@@ -1647,7 +1647,7 @@
       "Zakon Za Smetnata Palata"
     ],
     "latestDate": "2026-06-05",
-    "versionCount": 10
+    "versionCount": 9
   },
   {
     "code": "ZSPIRP",
@@ -1688,7 +1688,7 @@
       "Zakon Za Sotsialnite Uslugi"
     ],
     "latestDate": "2026-01-01",
-    "versionCount": 12
+    "versionCount": 13
   },
   {
     "code": "ZSV",
@@ -1698,7 +1698,7 @@
       "Zakon Za Sadebnata Vlast"
     ],
     "latestDate": "2026-11-02",
-    "versionCount": 97
+    "versionCount": 95
   },
   {
     "code": "ZSVDZN",
@@ -1758,7 +1758,7 @@
       "Zakon Za Trudovata Migratsiya I Trudovata Mobilnost"
     ],
     "latestDate": "2025-06-27",
-    "versionCount": 10
+    "versionCount": 9
   },
   {
     "code": "ZTRRUL",
@@ -1818,7 +1818,7 @@
       "Zakon Za Upravlenie Na Otpadatsite"
     ],
     "latestDate": "2026-10-30",
-    "versionCount": 25
+    "versionCount": 24
   },
   {
     "code": "ZUTOSS",
@@ -1828,7 +1828,7 @@
       "Zakon Za Ustanovyavane Na Trudov I Osiguritelen Stazh Po Sadeben Red"
     ],
     "latestDate": "2025-06-01",
-    "versionCount": 4
+    "versionCount": 3
   },
   {
     "code": "ZUZE",
@@ -1868,7 +1868,7 @@
       "Zakon Za Vavezhdane Na Evroto V Republika Balgariya"
     ],
     "latestDate": "2026-10-06",
-    "versionCount": 11
+    "versionCount": 10
   },
   {
     "code": "ZVNAUA",
@@ -2049,7 +2049,7 @@
       "Zakon Za Zashtita Na Potrebitelite"
     ],
     "latestDate": "2026-09-27",
-    "versionCount": 56
+    "versionCount": 57
   },
   {
     "code": "ZZR",

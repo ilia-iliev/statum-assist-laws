@@ -185,12 +185,7 @@
     {
       "date": "2026-08-04",
       "path": "versions/2026-08-04.md",
-      "diff_from_prev": "diffs/2026-06-16_to_2026-08-04.diff",
-      "amendment_id": "167196",
-      "state_gazette": "ДВ, бр. 167196",
-      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245095",
-      "bill_url": "https://www.parliament.bg/bg/bills/ID/167196",
-      "bill_hash": "2026-07-16-52-654-01-94"
+      "diff_from_prev": "diffs/2026-06-16_to_2026-08-04.diff"
     }
   ],
   "amendments": [

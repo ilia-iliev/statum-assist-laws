@@ -38,9 +38,14 @@
       "diff_from_prev": "diffs/2007-05-22_to_2007-08-07.diff"
     },
     {
+      "date": "2007-09-07",
+      "path": "versions/2007-09-07.md",
+      "diff_from_prev": "diffs/2007-08-07_to_2007-09-07.diff"
+    },
+    {
       "date": "2008-03-01",
       "path": "versions/2008-03-01.md",
-      "diff_from_prev": "diffs/2007-08-07_to_2008-03-01.diff"
+      "diff_from_prev": "diffs/2007-09-07_to_2008-03-01.diff"
     },
     {
       "date": "2008-04-04",

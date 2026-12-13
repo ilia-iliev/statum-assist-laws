@@ -28,13 +28,9 @@
       "diff_from_prev": "diffs/2008-01-01_to_2009-07-07.diff"
     },
     {
-      "date": "2010-01-01",
-      "path": "versions/2010-01-01.md"
-    },
-    {
       "date": "2012-03-09",
       "path": "versions/2012-03-09.md",
-      "diff_from_prev": "diffs/2010-01-01_to_2012-03-09.diff"
+      "diff_from_prev": "diffs/2009-07-07_to_2012-03-09.diff"
     },
     {
       "date": "2016-01-01",

@@ -46,5 +46,13 @@
   {
     "date": "2026-08-07",
     "reason": "Notes of acts whose entry into force depends on a month term or an exception now carry the date the act prints (from to): ДВ 96/2017 (none) to 03.01.2018; ДВ 48/2016 (no date) to 01.07.2016; ДВ 102/2015 (none) to 01.01.2016. Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it. Earlier: The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change."
+  },
+  {
+    "date": "2015-12-29",
+    "reason": "Rebuilt from the State Gazette with the current reader of acts: parts in force before their act was published enter the text on the day of publication; acts that cite the law without \"обн.\" are applied; points the acts split into sub-points (аа), бб) …) stand on their own lines; repeated letters and numbers of points follow the acts; the names of the law and the headings of articles are no longer copied into the text; signature lines and provisions of other acts are taken out; amendment notes are corrected. Bills are replayed against the rebuilt text."
+  },
+  {
+    "date": "2017-12-01",
+    "reason": "Rebuilt from the State Gazette with the current reader of acts: parts in force before their act was published enter the text on the day of publication; acts that cite the law without \"обн.\" are applied; points the acts split into sub-points (аа), бб) …) stand on their own lines; repeated letters and numbers of points follow the acts; the names of the law and the headings of articles are no longer copied into the text; signature lines and provisions of other acts are taken out; amendment notes are corrected. Bills are replayed against the rebuilt text."
   }
 ]
