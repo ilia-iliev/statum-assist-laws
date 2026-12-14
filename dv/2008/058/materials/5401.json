@@ -1,0 +1,12 @@
+{
+  "idMat": "5401",
+  "title": "Закон за изменение на Закона за социално подпомагане",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5401",
+  "textSha256": "0a3d7a141519b4403daee4fe8fd92b48052021058883e0015f158c917bd3420a",
+  "path": "materials/5401.md",
+  "targetLawCodes": [
+    "ZSP2"
+  ]
+}

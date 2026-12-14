@@ -1,0 +1,12 @@
+{
+  "idMat": "134369",
+  "title": "Закон за изменение на Закона за българските лични документи",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=134369",
+  "textSha256": "719467101031ad2118c373c56bbadb1e00db5a24632a4ae0715d3cc20831bdb1",
+  "path": "materials/134369.md",
+  "targetLawCodes": [
+    "ZBLDI"
+  ]
+}

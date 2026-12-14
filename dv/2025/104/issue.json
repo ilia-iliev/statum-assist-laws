@@ -1,0 +1,116 @@
+{
+  "number": 104,
+  "year": 2025,
+  "publishedAt": "2025-12-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "239293",
+      "title": "Закон за изменение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239293",
+      "textSha256": "bd9239eb73a940c9904f268c64626cbc937d862138ac7d1a1389bfe6060c03e4",
+      "path": "materials/239293.md",
+      "targetLawCodes": [
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "239630",
+      "title": "Решение по предложението за произвеждане на национален референдум, внесено от президента на Република България на 12 май 2025 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239630",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239631",
+      "title": "Решение за даване на съгласие за оттегляне на законопроекти",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239631",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239611",
+      "title": "Решение № 12 от 27 ноември 2025 г. по конституционно дело № 7 от 2025 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239633",
+      "title": "Постановление № 271 от 3 декември 2025 г. за изменение и допълнение на Постановление № 136 на Министерския съвет от 2015 г. за създаване на Национален съвет по антикорупционни политики",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239633",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239634",
+      "title": "Постановление № 272 от 3 декември 2025 г. за приемане на Тарифа за таксите, събирани по Закона за рибарството и аквакултурите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239634",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239635",
+      "title": "Постановление № 273 от 3 декември 2025 г. за изменение на Тарифа за таксите, които се събират от Изпълнителна агенция „Национален филмов център“ по Закона за филмовата индустрия, приета с Постановление № 104 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239635",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239550",
+      "title": "Наредба № 81 от 28 ноември 2025 г. за придобиване на квалификация по професията „Разработка на софтуер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239550",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239299",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-3 от 6 април 2023 г. за воденето, съхраняването и достъпа до информационната система за единна входна точка за запорите на движими вещи, подлежащи на регистрация по силата на закон, и за организацията, правилата и дейността на онлайн платформата за електронни публични търгове",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239299",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239297",
+      "title": "Наредба за изменение и допълнение на Наредба № 141 от 27.03.2002 г. за удостоверяване експлоатационната годност на навигационни съоръжения за въздушна навигация и кацане",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239297",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239224",
+      "title": "Наредба № 1 от 13 ноември 2025 г. за формата и съдържанието на баланса на Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239224",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239226",
+      "title": "Наредба № 50 от 13 ноември 2025 г. за назначаване на регистрирани одитори и външни независими експерти по чл. 46, ал. 1, т. 3 от Закона за лицата, обслужващи кредити, и купувачите на кредити, както и изискванията към тях",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239226",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239610",
+      "title": "Поправка на допусната техническа грешка в обнародвания Правилник за изменение и допълнение на Правилника за дейността на Комисията за публичен надзор над регистрираните одитори (ДВ, бр. 103 от 2025 г., стр. 138)",
+      "issuer": "Комисия за публичен надзор над регистрираните одитори",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239610",
+      "targetLawCodes": []
+    }
+  ]
+}

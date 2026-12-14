@@ -1,0 +1,12 @@
+{
+  "idMat": "126798",
+  "title": "Закон за изменение и допълнение на Кодекса за социално осигуряване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126798",
+  "textSha256": "366c94e299f5536e6d77ccf6d26dbe6de52ffaef591dd53cea320199c8176ff8",
+  "path": "materials/126798.md",
+  "targetLawCodes": [
+    "KSOI"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "102593",
+  "title": "Закон за изменение на Закона за пътищата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=102593",
+  "textSha256": "d6ec96f8dc5241a823af7e3a2a240d9a8cdcd6354c126f48eacd5e3db653592d",
+  "path": "materials/102593.md",
+  "targetLawCodes": [
+    "ZP3"
+  ]
+}

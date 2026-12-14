@@ -1,0 +1,50 @@
+{
+  "number": 56,
+  "year": 2002,
+  "publishedAt": "2002-06-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200205601",
+      "title": "Закон за туризма",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "9c79714c9bd76d1724b2cb279496e67bbd2bea6c0036e2d1d114d8deb09f96fc",
+      "path": "materials/99200205601.md"
+    },
+    {
+      "idMat": "99200205602",
+      "title": "Закон за изменение и допълнение на Закона за виното и спиртните напитки (ДВ, бр. 86 от 1999 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZVSN"
+      ],
+      "textSha256": "de678e2a58ed19f8824be2a212a66a336d3d56d808fd5f0ae6206b907205e481",
+      "path": "materials/99200205602.md"
+    },
+    {
+      "idMat": "99200205603",
+      "title": "Закон за изменение на Закона за занаятите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZ"
+      ],
+      "textSha256": "bd755067a4d8e71631ba8ac4540e33e6eaf20182037edaa747e673e50027a51f",
+      "path": "materials/99200205603.md"
+    },
+    {
+      "idMat": "99200205604",
+      "title": "Закон за ратифициране на Конвенция № 108 на Съвета на Европа от 28 януари 1981 г. за защита на лицата при автоматизираната обработка на лични данни Член единствен. Ратифицира Конвенция № 108 на Съвета на Европа от 28 януари 1981 г. за защита на лицата при автоматизираната обработка на лични данни, подписана на 2 юни 1998 г. в Страсбург. Законът е приет от XXXIX Народно събрание на 29 май 2002 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Огнян Герджиков 32432 ПРЕЗИДЕНТ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
+}

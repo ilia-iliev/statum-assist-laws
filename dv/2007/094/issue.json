@@ -1,0 +1,125 @@
+{
+  "number": 94,
+  "year": 2007,
+  "publishedAt": "2007-11-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4404",
+      "title": "Закон за изменение и допълнение на Закона за биологичното разнообразие",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4404",
+      "textSha256": "ac0fed998a6e6c0a3a6f121247813bcf8ab8aa1781a97b608532a9cb107da57b",
+      "path": "materials/4404.md",
+      "targetLawCodes": [
+        "ZBR",
+        "ZLR"
+      ]
+    },
+    {
+      "idMat": "4405",
+      "title": "Решение за приемане на доклада за прилагането на закона и дейността на прокуратурата и разследващите органи през 2006 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4405",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4406",
+      "title": "Указ № 343 за наименуване на новосъздаденото населено място на територията на община Дългопол, област Варна, Дебелец",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4406",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4407",
+      "title": "Указ № 344 за награждаване на акад. Иван Николов Юхновски с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4407",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4408",
+      "title": "Указ № 345 за награждаване на проф. Николина Ангелова Георгиева с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4408",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4409",
+      "title": "Указ № 346 за награждаване на проф. Георги Петров Петканов с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4409",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4410",
+      "title": "Указ № 347 за награждаване на Христо Христов Друмев с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4410",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4411",
+      "title": "Указ № 348 за награждаване на Мария Любенова Динолова с орден “Св. св. Кирил и Методий” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4411",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4412",
+      "title": "Указ № 350 за награждаване на д-р Карл Дийм - извънреден и пълномощен посланик на Република Австрия в Република България, с орден “Стара планина” втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4412",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4413",
+      "title": "Указ № 353 за назначаване на Лазар Георгиев Груев за председател на Върховния касационен съд на Република България",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4413",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4415",
+      "title": "Решение № 10 от 14 ноември 2007 г. за прекратяване мандата на Лазар Георгиев Груев като съдия в Конституционния съд на Република България",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4415",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4414",
+      "title": "Спогодба за прекратяване на Спогодбата между Държавната агенция по стандартизация и метрология на Република България и Министерството на икономиката на Словашката република за сътрудничество в областта на взаимното признаване на резултатите от изпитванията и сертификатите, подписана на 10 април 2000 г. в гр. Щръбске Плесо",
+      "issuer": "Държавна агенция за метрология и технически надзор",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4414",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4416",
+      "title": "Правилник за организация на дейността на Висшия съдебен съвет и неговата администрация",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4416",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4417",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2006 г. за условията и реда за отпечатване и разпространяване на билети за любителски риболов",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4417",
+      "targetLawCodes": []
+    }
+  ]
+}

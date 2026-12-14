@@ -1,0 +1,12 @@
+{
+  "idMat": "99200010202",
+  "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZMDT"
+  ],
+  "textSha256": "11a0d0a702d2ec3afdb8a02d2477a68c5caa3147cf2f21d72443d506fb03d0af",
+  "path": "materials/99200010202.md"
+}

@@ -1,0 +1,13 @@
+{
+  "idMat": "18406",
+  "title": "Закон за изменение и допълнение на Закона за общинската собственост",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18406",
+  "textSha256": "9e2da9e81ffd7fef3b2a309550332d0af6bb77c34f412c7de318c4c02921a3c0",
+  "path": "materials/18406.md",
+  "targetLawCodes": [
+    "ZOS",
+    "ZPP"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "50756",
+  "title": "Закон за изменение и допълнение на Закона за нотариусите и нотариалната дейност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50756",
+  "textSha256": "9336e155032167e3207d7dafb2e87fef6c654e4ed8e9c2bae885e4d1ab668351",
+  "path": "materials/50756.md",
+  "targetLawCodes": [
+    "ZNNDI"
+  ]
+}

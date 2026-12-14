@@ -1,0 +1,12 @@
+{
+  "idMat": "99200205603",
+  "title": "Закон за изменение на Закона за занаятите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZ"
+  ],
+  "textSha256": "bd755067a4d8e71631ba8ac4540e33e6eaf20182037edaa747e673e50027a51f",
+  "path": "materials/99200205603.md"
+}

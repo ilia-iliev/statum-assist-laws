@@ -1,0 +1,72 @@
+{
+  "number": 47,
+  "year": 2018,
+  "publishedAt": "2018-06-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "126806",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126806",
+      "textSha256": "d2211c750b1010d0a0cb60546f899b3a1fe90024590de38f6113970f56debe83",
+      "path": "materials/126806.md",
+      "targetLawCodes": [
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "126807",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126807",
+      "textSha256": "4b6e6ae0f97e7f65655b893ed1223761f2471117328ece65ac2ffa5a535571bd",
+      "path": "materials/126807.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "127012",
+      "title": "Постановление № 90 от 29 май 2018 г. за българските неделни училища в чужбина",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127012",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "127013",
+      "title": "Постановление № 91 от 29 май 2018 г. за изменение и допълнение на нормативни актове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127013",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "127014",
+      "title": "Постановление № 92 от 29 май 2018 г. за изменение и допълнение на Наредбата за държавните изисквания за приемане на студенти във висшите училища на Република България, приета с Постановление № 79 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127014",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "126982",
+      "title": "Решение № 352 от 25 май 2018 г. за признаване на Кооперативен съюз „Национален съюз на трудовопроизводителните кооперации“ (НС на ТПК) за представителна организация на национално равнище в Националния съвет за интеграция на хората с увреждания",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126982",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "127015",
+      "title": "Решение № 362 от 29 май 2018 г. за изменение и допълнение на Националния план за разпределение на радиочестотния спектър, приет с Решение № 545 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=127015",
+      "targetLawCodes": []
+    }
+  ]
+}

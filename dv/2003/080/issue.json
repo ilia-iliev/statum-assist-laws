@@ -1,0 +1,44 @@
+{
+  "number": 80,
+  "year": 2003,
+  "publishedAt": "2003-09-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "116359",
+      "title": "Закон за изменение на Закона за административно-териториалното устройство на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116359",
+      "textSha256": "1251ca26028315bc797471a949c481733ed4ac3acd97ca14c5a5d80e8415fa7a",
+      "path": "materials/116359.md",
+      "targetLawCodes": [
+        "ZAURB"
+      ]
+    },
+    {
+      "idMat": "116360",
+      "title": "Указ № 317 за назначаване на Александър Стоянов Савов за извънреден и пълномощен посланик на Република България в Република Корея",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116361",
+      "title": "Указ № 414 за утвърждаване на изменения в обнародваните в „Държавен вестник\", бр. 76 от 2003 г. изборни книжа за изборите на общински съветници и на кметове, насрочени на 26 октомври 2003 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116362",
+      "title": "Наредба № 13 от 30 юли 2003 г. за критериите, показателите и методиката за акредитация на лечебните заведения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116362",
+      "targetLawCodes": []
+    }
+  ]
+}

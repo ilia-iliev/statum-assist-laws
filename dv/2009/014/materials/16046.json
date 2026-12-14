@@ -1,0 +1,13 @@
+{
+  "idMat": "16046",
+  "title": "Закон за изменение и допълнение на Закона за закрила на детето",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16046",
+  "textSha256": "22515ba395ce8f2c7ed576dab4014cff657d25fa6c32c6ecf4f0913fb3b89095",
+  "path": "materials/16046.md",
+  "targetLawCodes": [
+    "ZZD3",
+    "ZSP2"
+  ]
+}

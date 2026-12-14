@@ -1,0 +1,129 @@
+{
+  "number": 52,
+  "year": 2015,
+  "publishedAt": "2015-07-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "95630",
+      "title": "Закон за изменение и допълнение на Кодекса на търговското корабоплаване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95630",
+      "textSha256": "24a6b6d9d7a5a788a3b3072acad9844a9644354f52cf9f008f73316cce899246",
+      "path": "materials/95630.md",
+      "targetLawCodes": [
+        "KTKI",
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "95629",
+      "title": "Закон за допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95629",
+      "textSha256": "c4b903c7ea5d25edca631aedb31ed369be172aded5e08a4b087936fd39df0141",
+      "path": "materials/95629.md",
+      "targetLawCodes": [
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "95676",
+      "title": "Указ № 111 за награждаване на Иван Димитров Христов с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95676",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95720",
+      "title": "Постановление № 166 от 3 юли 2015 г. за одобряване на допълнителни трансфери по бюджетите на общините за 2015 г. за стипендии за образователни резултати на общинските училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95721",
+      "title": "Постановление № 167 от 3 юли 2015 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95721",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95722",
+      "title": "Постановление № 168 от 3 юли 2015 г. за създаване на Координационен съвет за подготовка на Република България за членство в еврозоната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95723",
+      "title": "Постановление № 169 от 3 юли 2015 г. за изменение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95723",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95724",
+      "title": "Постановление № 170 от 3 юли 2015 г. за създаване на Съвет по енергийна сигурност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95724",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95725",
+      "title": "Постановление № 171 от 3 юли 2015 г. за одобряване на вътрешнокомпенсирани промени на утвърдените разходи по области на политики/бюджетни програми по бюджета на Министерството на правосъдието за 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95725",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95747",
+      "title": "Постановление № 172 от 6 юли 2015 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95747",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95734",
+      "title": "Решение № 489 от 3 юли 2015 г. за административно-териториална промяна в община Угърчин, област Ловеч – присъединяване на населени места към други населени места",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95734",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95670",
+      "title": "Споразумение между правителството на Република България и правителството на Република Беларус за взаимна защита на класифицираната информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95684",
+      "title": "Наредба № 8121з-773 от 1 юли 2015 г. за условията и реда за осигуряване на храна или левовата й равностойност на служителите на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95652",
+      "title": "Наредба № 50 от 19 юни 2015 г. за капиталовата адекватност, ликвидността на инвестиционните посредници и осъществяването на надзор за спазването им",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95652",
+      "targetLawCodes": []
+    }
+  ]
+}

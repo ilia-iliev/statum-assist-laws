@@ -1,0 +1,112 @@
+{
+  "number": 10,
+  "year": 2006,
+  "publishedAt": "2006-01-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1357",
+      "title": "Закон за изменение и допълнение на Закона за адвокатурата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1357",
+      "textSha256": "04cb9014679d46c65c238cef02a53aa12173584f4babd9e792d98600ca3bf375",
+      "path": "materials/1357.md",
+      "targetLawCodes": [
+        "ZA"
+      ]
+    },
+    {
+      "idMat": "1356",
+      "title": "Закон за изменение и допълнение на Закона за занаятите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1356",
+      "textSha256": "9b112e0d1f3f98d3828bb9676bb7eb34c9d1d4e2d1767504f36b40314e699d3f",
+      "path": "materials/1356.md",
+      "targetLawCodes": [
+        "ZZ"
+      ]
+    },
+    {
+      "idMat": "1358",
+      "title": "Указ № 15 за насрочване на частичен избор за кмет на кметство Стражец, община Разград, област Разград, на 18 март 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1358",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1359",
+      "title": "Указ № 16 за насрочване на частичен избор за кмет на кметство Зорница, община Средец, област Бургас, на 18 март 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1359",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1360",
+      "title": "Указ № 17 за насрочване на частичен избор за кмет на кметство Стамболово, община Ихтиман, Софийска област, на 18 март 2006 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1361",
+      "title": "Постановление № 8 от 20 януари 2006 г. за определяне нов размер на минималната работна заплата за страната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1362",
+      "title": "Постановление № 9 от 20 януари 2006 г. за определяне размера на стипендията на децата на кадровите военнослужещи, участващи в международни операции и мисии",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1363",
+      "title": "Наредба № 29 от 16 декември 2005 г. за условията и реда за производство на фиданки за залесяване в горските разсадници държавна собственост",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1363",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1364",
+      "title": "Наредба за изменение и допълнение на Наредба № 61 от 2003 г. за производство и търговия на посевен материал от картофи",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1365",
+      "title": "Наредба № 25 от 15 декември 2005 г. за придобиване на квалификация по професия “Техник-технолог в дървообработването”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1365",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1366",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 5 от 2001 г. за работата и отчетността с болничните листове за временна неработоспособност",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "64774",
+      "title": "Поправка в Споразумението между правителството на Република България и правителството на Япония за приемане на безвъзмездна помощ за културата (ДВ, бр. 7 от 2006 г.)",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=64774",
+      "targetLawCodes": []
+    }
+  ]
+}

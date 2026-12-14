@@ -1,0 +1,13 @@
+{
+  "idMat": "4404",
+  "title": "Закон за изменение и допълнение на Закона за биологичното разнообразие",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4404",
+  "textSha256": "ac0fed998a6e6c0a3a6f121247813bcf8ab8aa1781a97b608532a9cb107da57b",
+  "path": "materials/4404.md",
+  "targetLawCodes": [
+    "ZBR",
+    "ZLR"
+  ]
+}

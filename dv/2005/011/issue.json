@@ -1,0 +1,72 @@
+{
+  "number": 11,
+  "year": 2005,
+  "publishedAt": "2005-02-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "14803",
+      "title": "Решение № 44 от 25 януари 2005 г. за определяне на обекти с национално значение",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14803",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14804",
+      "title": "Решение № 45 от 25 януари 2005 г. за определяне на селищни образувания с национално значение",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14804",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14781",
+      "title": "Решение № 46 от 25 януари 2005 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - варовици, представляващи изключителна държавна собственост, от находище “Гложене” (“Нановица”), разположено в землището на Ябланица, община Ябланица, област Ловеч",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14781",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14805",
+      "title": "Правилник за устройството, задачите и дейността на Държавен културен институт “Къща-музей “Панчо Владигеров”",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14805",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14806",
+      "title": "Наредба № I-11 от 19 януари 2005 г. за охраната на морския участък от държавната граница на Република България",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14779",
+      "title": "Наредба № I-13 от 19 януари 2005 г. за охраната на речния участък от държавната граница и вътрешните водни пътища на Република България",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14779",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14807",
+      "title": "Наредба № 1 от 17 януари 2005 г. за условията и реда за освобождаване на лица с трайни увреждания от винетни такси при ползване на републиканските пътища",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14807",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "14780",
+      "title": "Решение № 653 от 21 януари 2005 г. по административно дело № 8467 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14780",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "number": 31,
+  "year": 2003,
+  "publishedAt": "2003-04-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "103943",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103943",
+      "textSha256": "26f81f9cd78aed002c089b4355a5485ea1d6163934566812932b71978f2f8bfa",
+      "path": "materials/103943.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "103944",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103944",
+      "textSha256": "abff07ad34c8b87ab14453e9866d98dbe96f84425c2d8803090ea6b05a9620d8",
+      "path": "materials/103944.md",
+      "targetLawCodes": [
+        "ZMSIP",
+        "ZZKI",
+        "ZSP",
+        "ZH",
+        "ZKFN"
+      ]
+    },
+    {
+      "idMat": "103945",
+      "title": "Закон за ратифициране на Заемното споразумение (Програмен заем за преструктуриране) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103946",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Република Гърция за въздушни съобщения между и отвъд техните съответни територии",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103946",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103947",
+      "title": "Указ № 104 за освобождаване на генерал-майор Димо Георгиев Гяуров от кадрова военна служба.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103947",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103948",
+      "title": "Постановление № 70 от 26 март 2003 г. за изменение и допълнение на Правилника за прилагане на Закона за собствеността и ползването на земеделските земи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103948",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103949",
+      "title": "Инструкция № 2 от 21 март 2003 г. за образуване на средствата за работна заплата в търговските дружества - лечебни заведения с над 50 на сто държавно или общинско участие, през 2003 г.",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103949",
+      "targetLawCodes": []
+    }
+  ]
+}

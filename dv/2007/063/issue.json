@@ -1,0 +1,130 @@
+{
+  "number": 63,
+  "year": 2007,
+  "publishedAt": "2007-08-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4016",
+      "title": "Закон за допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4016",
+      "textSha256": "8fcf74ba75ae4ad0122104d69292ae4746ad163fd156c1728220ad9753a6522d",
+      "path": "materials/4016.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "4017",
+      "title": "Закон за изменение и допълнение на Закона за местните избори",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4017",
+      "textSha256": "262463ee0eabff71e2e91aeb31f854d261f07b215278f8c69fe945ec434280af",
+      "path": "materials/4017.md",
+      "targetLawCodes": [
+        "ZAURB",
+        "ZMSMA",
+        "ZOS"
+      ]
+    },
+    {
+      "idMat": "4018",
+      "title": "Решение за избиране на председател на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4018",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4019",
+      "title": "Указ № 221 за освобождаване на Димитър Илиев Лазаров от длъжността извънреден и пълномощен посланик на Република България в Република Коста Рика и за назначаване на Сергей Пенчев Мичев -­ извънреден и пълномощен посланик на Република България в Мексиканските съединени щати и в Република Хондурас, и за извънреден и пълномощен посланик на Република България в Република Коста Рика със седалище в Мексико",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4019",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4020",
+      "title": "Указ № 232 за насрочване на избори за общински съветници и за кметове на общини, райони и кметства на 28 октомври 2007 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4020",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4021",
+      "title": "Указ № 233 за назначаване на Централна избирателна комисия за местни избори на 28 октомври 2007 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4021",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4022",
+      "title": "Указ № 234 за определяне на месечно възнаграждение на членовете на Централната избирателна комисия за местни избори",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4022",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4023",
+      "title": "Постановление № 176 от 25 юли 2007 г. за изменение и допълнение на Устройствения правилник на Агенцията за ядрено регулиране, приет с Постановление № 199 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4023",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4024",
+      "title": "Постановление № 177 от 25 юли 2007 г. за предоставяне на средства от централния бюджет за 2007 г. за финансиране на обучението от “Хюлет-Пакард Глоубъл Деливъри България Сентър” ­- ЕООД, на служители на “Хюлет-Пакард Глоубъл Деливъри България Сентър” -­ ЕООД, “Ажилон Консултинг България” ­- ЕООД, и “Сайтел България”­ - ЕООД, за изграждането на Глоубъл Деливъри България Сентър в София",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4024",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4025",
+      "title": "Конвенция на Съвета на Европа за борба с трафика на хора",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4025",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4026",
+      "title": "Споразумение между правителството на Република България и правителството на Френската република за взаимната защита и обмен на класифицирана информация",
+      "issuer": "Държавна комисия по сигурността на информацията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4026",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4027",
+      "title": "Правилник за устройството, дейността, организацията на работа на Комисията за регулиране на съобщенията и структурата на нейната администрация",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4027",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4028",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2007 г. за условията и реда за подаване на заявления за подпомагане и за плащане при преструктуриране и конверсия на винени лозя",
+      "issuer": "Министерство на земеделието и продоволствието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4028",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4029",
+      "title": "Наредба за изменение и допълнение на Наредба № 46 от 2001 г. за железопътен превоз на опасни товари",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4029",
+      "targetLawCodes": []
+    }
+  ]
+}

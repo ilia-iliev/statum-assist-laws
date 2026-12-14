@@ -1,0 +1,301 @@
+{
+  "number": 69,
+  "year": 2004,
+  "publishedAt": "2004-08-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "19431",
+      "title": "Закон за изменение и допълнение на Закона за семейни помощи за деца",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19431",
+      "textSha256": "55e91d424be2a339320ea19ccda5d9a07d0ee5208cec8abffb4589cddfe09bf7",
+      "path": "materials/19431.md",
+      "targetLawCodes": [
+        "ZSPD",
+        "KSOI"
+      ]
+    },
+    {
+      "idMat": "19432",
+      "title": "Решение за създаване на Временна анкетна комисия за проверка на Споразумението за експортна кредитна линия за инвестиционен проект между Република България и Банка Австрия Кредитанщалт и Договора за проектиране, построяване и оборудване на нова педиатрична университетска болница между Република България и фирма “Вамед Инженеринг” - Виена, Австрия",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19432",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19433",
+      "title": "Решение за промени в числеността и състава на Временната комисия за промени на Конституцията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19433",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19434",
+      "title": "Решение за попълване състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19434",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19435",
+      "title": "Решение за промени в състава на Комисията по въпросите на гражданското общество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19435",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19436",
+      "title": "Решение за попълване състава на Комисията по културата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19436",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19437",
+      "title": "Решение за попълване състава на Комисията по европейска интеграция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19437",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19438",
+      "title": "Решение за промяна в състава на Комисията по правата на човека и вероизповеданията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19438",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19439",
+      "title": "Решение за промяна в състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19439",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19440",
+      "title": "Решение за промяна в състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19440",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19441",
+      "title": "Решение за промяна в състава на Комисията по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19441",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19442",
+      "title": "Решение за промяна в състава на Комисията по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19442",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19443",
+      "title": "Решение за промяна в състава на Комисията по транспорт и телекомуникации",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19443",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19444",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19444",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19445",
+      "title": "Указ № 265 за насрочване на нов избор за кмет на кметство с. Синделци, община Момчилград, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19445",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19446",
+      "title": "Указ № 269 за насрочване на нов избор за кмет на кметство Три могили, включващо селата Три могили и Стремово, община Кърджали, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19446",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19447",
+      "title": "Указ № 270 за насрочване на нов избор за кмет на кметство с. Царевец, община Кърджали, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19447",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19448",
+      "title": "Указ № 271 за насрочване на нов избор за кмет на кметство с. Ястреб, община Кърджали, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19448",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19449",
+      "title": "Указ № 272 за насрочване на нов избор за кмет на кметство с. Соколяне, община Кърджали, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19449",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19450",
+      "title": "Указ № 273 за насрочване на нов избор за кмет на кметство с. Люляково, община Кърджали, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19450",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19451",
+      "title": "Указ № 274 за насрочване на нов избор за кмет на кметство с. Ауста, община Момчилград, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19451",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19452",
+      "title": "Указ № 275 за насрочване на нов избор за кмет на кметство с. Пазарци, община Момчилград, област Кърджали, на 16 октомври 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19452",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19453",
+      "title": "Постановление № 179 от 26 юли 2004 г. за предоставяне на допълнителни средства по бюджета на Министерството на културата за организиране честването на 100-годишния юбилей на Народния театър “Иван Вазов”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19453",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19454",
+      "title": "Постановление № 180 от 26 юли 2004 г. за предоставяне на средства на Държавен фонд “Земеделие” и Изпълнителна агенция “Борба с градушките”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19454",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19455",
+      "title": "Постановление № 181 от 26 юли 2004 г. за приемане на Наредба за условията и реда за вписване в регистъра и за изискванията към дейността на лицата, които осъществяват дейност по добиване, преработване и сделки с благородни метали и скъпоценни камъни и изделия със и от тях по занятие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19455",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19456",
+      "title": "Постановление № 182 от 27 юли 2004 г. за освобождаване на държавни резерви и за предоставяне на безвъзмездна хуманитарна помощ на здравеопазването на Република Ирак",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19456",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19457",
+      "title": "Постановление № 183 от 27 юли 2004 г. за изменение и допълнение на нормативни актове",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19457",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19458",
+      "title": "Постановление № 184 от 27 юли 2004 г. за приемане на Наредба за изискванията към етикетирането, маркировката и външното оформление на тютюневите изделия и за определяне на стандарти за извършване на оценка на съответствието на съдържанието на вредни съставки в цигарите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19458",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19459",
+      "title": "Постановление № 185 от 28 юли 2004 г. за предоставяне на допълнителни средства от републиканския бюджет за 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19459",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19460",
+      "title": "Постановление № 186 от 28 юли 2004 г. за изменение и допълнение на Устройствения правилник на Държавната комисия по сигурността на информацията и на нейната администрация, приет с Постановление № 50 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19460",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19461",
+      "title": "Постановление № 187 от 28 юли 2004 г. за приемане на Наредба за условията и реда за определяне на зони с особен статут около ядрени съоръжения и обекти с източници на йонизиращи лъчения",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19461",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19462",
+      "title": "Решение № 622 от 27 юли 2004 г. за продължаване срока на разрешение за търсене и проучване на нефт и газ - подземни богатства по чл. 2, т. 3 от Закона за подземните богатства, в блок “Калиакра - 99”",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19462",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19463",
+      "title": "Решение № 629 от 28 юли 2004 г. за допълнение на Решение № 545 на Министерския съвет от 2004 г. за приемане на Национален план за разпределение на радиочестотния спектър на радиочестоти и радиочестотни ленти за граждански нужди, за нуждите на националната сигурност и отбраната, както и за съвместно ползване между тях",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19463",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19464",
+      "title": "Споразумение между правителството на Република България и Временното правителство на Ирак относно безвъзмездно предоставяне на лекарствени средства",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19464",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19465",
+      "title": "Правилник за устройството, организацията и дейността на Национален център за отдих, възстановяване и спорт",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19465",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19466",
+      "title": "Наредба № 7 от 13 юли 2004 г. за условията и реда за предоставяне на субсидии за вътрешноградските пътнически превози и за междуселищните пътнически превози в слабонаселените планински и гранични райони в страната през 2004 г.",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19466",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "99199705802",
+  "title": "Закон за изменение на Закона за съдебната власт",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZSV"
+  ],
+  "textSha256": "c4bab776f1a2ec58ca5ee47a307dff0c9fc7c8e1e79344df8749a2c6b560a091",
+  "path": "materials/99199705802.md"
+}

@@ -1,0 +1,48 @@
+{
+  "number": 37,
+  "year": 2003,
+  "publishedAt": "2003-04-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "104509",
+      "title": "Закон за изменение и допълнение на Закона за митниците",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104509",
+      "textSha256": "37cb104889461c8531a0b7b6ffbdee830085bcd8ba905f5e20899bf175563af3",
+      "path": "materials/104509.md",
+      "targetLawCodes": [
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "104510",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104510",
+      "textSha256": "f5f25880abfa7ff027ea9b72601d256c94f5ebf38b40f8983b9dbff661dd13ca",
+      "path": "materials/104510.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "104511",
+      "title": "Наредба № 1 от 11 април 2003 г. за учебно-изпитните програми за държавните зрелостни изпити",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104511",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104512",
+      "title": "Наредба № 3 от 15 април 2003 г. за системата на оценяване",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104512",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "number": 55,
+  "year": 2015,
+  "publishedAt": "2015-07-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "95820",
+      "title": "Закон за ратифициране на Спогодбата меж­ду Република България и Кралство Норвегия за избягване на двойното данъчно облагане на доходите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95820",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95887",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95887",
+      "textSha256": "24bcecaa2918ee689844bc247fc0fcf5c38fb5dbdda7d750694adeecd0eb5cad",
+      "path": "materials/95887.md",
+      "targetLawCodes": [
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "95942",
+      "title": "Решение за избиране на управител на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95942",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95941",
+      "title": "Решение за освобождаване на управителя на Българската народна банка",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95941",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95968",
+      "title": "Решение № 3 от 7 юли 2015 г. по конституционно дело № 13 от 2014 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95968",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95969",
+      "title": "Решение № 4 от 14 юли 2015 г. по конституционно дело № 3 от 2015 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95969",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95970",
+      "title": "Постановление № 179 от 15 юли 2015 г. за изменение и допълнение на Постановление № 434 на Министерския съвет от 2014 г. за определяне на органите и реда за управление и контрол на средствата от Фонд „Солидарност“ на Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95970",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95884",
+      "title": "Програма за сътрудничество в областта на науката, образованието и културата между правителството на Република България и правителството на Република Кипър за периода 2015 – 2017 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95884",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95943",
+      "title": "Протокол за сътрудничество и обмен между Министерството на образованието и науката на Република България и Министерството на образованието и науката на Украйна за учебните 2015/2016, 2016/2017, 2017/2018 и 2018/2019 години",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95924",
+      "title": "Наредба № РД-02-21-1 от 9 юли 2015 г. за Държавната нивелачна мрежа",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95924",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95913",
+      "title": "Инструкция № 8121з-782 от 2 юли 2015 г. за определяне вида, условията и реда за издаване и ползване на служебните карти в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95913",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "95907",
+      "title": "Инструкция № 8121з-813 от 9 юли 2015 г. за реда и организацията за осъществяване на граничните проверки на граничните контролно-пропускателни пунктове",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95907",
+      "targetLawCodes": []
+    }
+  ]
+}

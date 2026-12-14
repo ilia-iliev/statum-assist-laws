@@ -1,0 +1,12 @@
+{
+  "idMat": "4016",
+  "title": "Закон за допълнение на Закона за чужденците в Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4016",
+  "textSha256": "8fcf74ba75ae4ad0122104d69292ae4746ad163fd156c1728220ad9753a6522d",
+  "path": "materials/4016.md",
+  "targetLawCodes": [
+    "ZQRB"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "62376",
+  "title": "Закон за изменение на Закона за опазване на земеделските земи",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=62376",
+  "textSha256": "a1ad4495a7951ec3db3c444039688329baaf6f21e09c0fc46f2e87907eea44c7",
+  "path": "materials/62376.md",
+  "targetLawCodes": [
+    "ZOZZ"
+  ]
+}

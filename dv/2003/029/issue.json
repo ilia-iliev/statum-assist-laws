@@ -1,0 +1,104 @@
+{
+  "number": 29,
+  "year": 2003,
+  "publishedAt": "2003-03-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "103928",
+      "title": "Закон за ратифициране на Споразумението за безвъзмездна помощ (Проект за подобряване на преминаването при ГКПП - Видин - Калафат - фериботи) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103928",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103929",
+      "title": "Закон за ратифициране на Заемното споразумение (Проект за социални инвестиции и насърчаване на заетостта) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103930",
+      "title": "Закон за изменение и допълнение на Закона за българските документи за самоличност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103930",
+      "textSha256": "83cb09ec12eab8437790acec5bf1ff5653cc310f9cf24503aa63082f8cb4d0aa",
+      "path": "materials/103930.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103931",
+      "title": "Закон за изменение и допълнение на Закона за народната просвета",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103931",
+      "textSha256": "fa2299ca027907e0ba73540fb87399703162e40b8f7493ce9195a9958026d410",
+      "path": "materials/103931.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103932",
+      "title": "Закон за допълнение на Закона за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103932",
+      "textSha256": "3f320e8155903d63e00f8e76c87bfb40beadbde4d298b01040ea2e9541666726",
+      "path": "materials/103932.md",
+      "targetLawCodes": [
+        "ZPOO"
+      ]
+    },
+    {
+      "idMat": "103933",
+      "title": "Постановление № 69 от 20 март 2003 г. за определяне възнаграждението на военнослужещите и гражданските лица по Закона за отбраната и въоръжените сили на Република България и на държавните служители - офицери, сержанти и граждански лица, и на лицата, работещи по трудово правоотношение по Закона за Министерството на вътрешните работи през 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103933",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103934",
+      "title": "Устройствен правилник на Звеното за изпълнение на проекти по програма фАР",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103934",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103935",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за данък върху добавената стойност",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103935",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103936",
+      "title": "Наредба за изменение на Наредба № I-79 от 2000 г. за условията и реда за извършване на частна охранителна дейност",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103936",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103937",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2002 г. за приемане на ученици в Националната гимназия за древни езици и култури „Константин-Кирил философ\"",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103938",
+      "title": "Национален рамков договор между Националната здравноосигурителна каса и Българския лекарски съюз и Съюза на стоматолозите в България 2003 г.",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103938",
+      "targetLawCodes": []
+    }
+  ]
+}

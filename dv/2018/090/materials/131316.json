@@ -1,0 +1,13 @@
+{
+  "idMat": "131316",
+  "title": "Закон за изменение на Закона за държавната собственост",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=131316",
+  "textSha256": "87706bb51c4619361d54f58141be31a04c1850c64c4ccbf89a7ff234e343fa70",
+  "path": "materials/131316.md",
+  "targetLawCodes": [
+    "ZDS2",
+    "ZPSK"
+  ]
+}

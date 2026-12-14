@@ -1,0 +1,82 @@
+{
+  "number": 48,
+  "year": 2021,
+  "publishedAt": "2021-06-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "158751",
+      "title": "Указ № 149 за насрочване на частичен избор за кмет на кметство Охлювец, община Кърджали, област Кърджали, на 3 октомври 2021 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158751",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158752",
+      "title": "Указ № 150 за насрочване на частичен избор за кмет на кметство Буковлък, община Плевен, област Плевен, на 3 октомври 2021 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158752",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158611",
+      "title": "Решение № 8 от 27 май 2021 г. по конституционно дело № 9 от 2020 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158611",
+      "textSha256": "42d8887d8ada2380e8537c599e656efa6914024ccbbc79a997f263b5df72487b",
+      "path": "materials/158611.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158716",
+      "title": "Постановление № 194 от 2 юни 2021 г. за допълнение на Устройствения правилник на Министерството на отбраната, приет с Постановление № 5 на Министерския съвет от 2014 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158662",
+      "title": "Наредба за отменяне на Наредба № I-121 от 24.06.2004 г. за реда за организиране охраната при транспортиране на ценни пратки и товари",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158662",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158664",
+      "title": "Наредба за отменяне на Наредба № 8121з-902 от 22.08.2016 г. за условията и реда за извършване на лична охрана на физически лица",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158664",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158663",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-610 от 2018 г. за реда, по който лицата удостоверяват, че отговарят на изискванията на Закона за частната охранителна дейност",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158663",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158584",
+      "title": "Наредба № 13 от 26 май 2021 г. за придобиване на квалификация по професията „Заварчик“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158584",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "158640",
+      "title": "Наредба № 7 от 27 май 2021 г. за реда за придобиване, признаване и отнемане на правоспособност на брокерите на финансови инструменти и инвестиционните консултанти",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=158640",
+      "targetLawCodes": []
+    }
+  ]
+}

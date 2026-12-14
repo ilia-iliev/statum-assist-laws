@@ -1,0 +1,12 @@
+{
+  "idMat": "1902",
+  "title": "Закон за изменение и допълнение на Закона за народната просвета",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1902",
+  "textSha256": "871d8c46e5677e1500c95e8e40c44b1c796870871445a3137b72dbff9ff15a3e",
+  "path": "materials/1902.md",
+  "targetLawCodes": [
+    "ZZRK"
+  ]
+}

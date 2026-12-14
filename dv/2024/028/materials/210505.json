@@ -1,0 +1,12 @@
+{
+  "idMat": "210505",
+  "title": "Закон за изменение и допълнение на Закона за ограничаване изменението на климата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210505",
+  "textSha256": "c02bf7f5ffebcb3da3126939ea78a267da04c3efd0612c0098ab31f7984c7043",
+  "path": "materials/210505.md",
+  "targetLawCodes": [
+    "ZOIK"
+  ]
+}

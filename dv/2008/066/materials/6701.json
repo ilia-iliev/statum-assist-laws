@@ -1,0 +1,13 @@
+{
+  "idMat": "6701",
+  "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6701",
+  "textSha256": "eef690a69263b8c55e9294166712ccf09b13150c82439b0c0bba1ff15f3fb90f",
+  "path": "materials/6701.md",
+  "targetLawCodes": [
+    "ZGV",
+    "ZT2"
+  ]
+}

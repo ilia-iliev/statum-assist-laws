@@ -1,0 +1,72 @@
+{
+  "number": 70,
+  "year": 2005,
+  "publishedAt": "2005-08-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "776",
+      "title": "Споразумение между правителството на Република България и правителството на Република Турция за полицейско сътрудничество",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=776",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "777",
+      "title": "Наредба № 27 от 16 август 2005 г. за здравните изисквания към дрехите втора употреба",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=777",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "778",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2002 г. за материалите и предметите от пластмаси, предназначени за контакт с храни",
+      "issuer": "Министерство на здравеопазването, Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=778",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "779",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2000 г. за предучилищно възпитание и подготовка",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=779",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "780",
+      "title": "Наредба № 6 от 15 август 2005 г. за минималните изисквания за осигуряване на здравето и безопасността на работещите при рискове, свързани с експозиция на шум",
+      "issuer": "Министерство на труда и социалната политика, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=780",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "781",
+      "title": "Наредба № 7 от 15 август 2005 г. за минималните изисквания за осигуряване на здравословни и безопасни условия на труд при работа с видеодисплеи",
+      "issuer": "Министерство на труда и социалната политика, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=781",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "782",
+      "title": "Наредба за изменение на Наредба № 16 за физиологични норми и правила за ръчна работа с тежести",
+      "issuer": "Министерство на труда и социалната политика, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=782",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "783",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2003 г. за условията и реда за отпускане на целеви помощи за отопление",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=783",
+      "targetLawCodes": []
+    }
+  ]
+}

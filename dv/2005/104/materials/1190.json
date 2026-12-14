@@ -1,0 +1,14 @@
+{
+  "idMat": "1190",
+  "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1190",
+  "textSha256": "e7be3be67a03e2bea21e89e3ccbd135fead0ceeffdf529248eb06a996c8c1e8f",
+  "path": "materials/1190.md",
+  "targetLawCodes": [
+    "ZMPVVP",
+    "ZK2",
+    "KTKI"
+  ]
+}

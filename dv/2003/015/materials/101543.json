@@ -1,0 +1,12 @@
+{
+  "idMat": "101543",
+  "title": "Закон за изменение и допълнение на Закона за Националния център за аграрни науки",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101543",
+  "textSha256": "305759871de3a4cc251bbfce6a3ee054b4a79964bbc7ea9f736900de422663c5",
+  "path": "materials/101543.md",
+  "targetLawCodes": [
+    "ZSAI"
+  ]
+}

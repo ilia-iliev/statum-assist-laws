@@ -1,0 +1,30 @@
+{
+  "number": 41,
+  "year": 1998,
+  "publishedAt": "1998-04-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199804101",
+      "title": "Закон за изменение и допълнение на Закона за стоковите борси и тържищата (ДВ, бр. 93 от 1996 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZSBT"
+      ],
+      "textSha256": "02b101f9f97d7e14374ec5d3505b82ca1fa01fb803de927412e51777f43029bb",
+      "path": "materials/99199804101.md"
+    },
+    {
+      "idMat": "99199804102",
+      "title": "Закон за изменение и допълнение на Закона за одобрение и приложение на общия градоустройствен план на София",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "ad276710ddc7733672c466daf8abac5feb3807a0fedc5b8729e629b0d9d1680f",
+      "path": "materials/99199804102.md"
+    }
+  ]
+}

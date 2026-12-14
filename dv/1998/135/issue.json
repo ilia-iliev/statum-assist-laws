@@ -1,0 +1,20 @@
+{
+  "number": 135,
+  "year": 1998,
+  "publishedAt": "1998-11-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199813501",
+      "title": "Закон за изменение на Закона за обезщетяване на собственици на одържавени имоти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOSOI"
+      ],
+      "textSha256": "853fe8f406a96975cea577919e03f0b9718ce5d7fd5f0a2df0cb6f894224aea5",
+      "path": "materials/99199813501.md"
+    }
+  ]
+}

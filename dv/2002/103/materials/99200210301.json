@@ -1,0 +1,12 @@
+{
+  "idMat": "99200210301",
+  "title": "Закон за изменение и допълнение на Закона за професионалното образование и обучение",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZPOO"
+  ],
+  "textSha256": "a395ee88d1fd71250a01cae6376f701d89ee83ba0bf61aeda50d143c31123e47",
+  "path": "materials/99200210301.md"
+}

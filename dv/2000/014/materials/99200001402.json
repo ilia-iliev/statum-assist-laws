@@ -1,0 +1,12 @@
+{
+  "idMat": "99200001402",
+  "title": "Закон за изменение и допълнение на Закона за опазване на земеделските земи(ДВ, бр. 35 от 1996 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZOZZ"
+  ],
+  "textSha256": "131a8a2b7491faec3a8aa108d5419f1c523c335880fb4221e3979ae7c8c41ef8",
+  "path": "materials/99200001402.md"
+}

@@ -1,0 +1,78 @@
+{
+  "number": 97,
+  "year": 2006,
+  "publishedAt": "2006-12-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2894",
+      "title": "Закон за изменение и допълнение на Закона за посевния и посадъчния материал",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2894",
+      "textSha256": "c278cbc61f89581f762fc86ddee379cc9af18f80db42ac721d1eec5f3bcb8e4d",
+      "path": "materials/2894.md",
+      "targetLawCodes": [
+        "ZPPM"
+      ]
+    },
+    {
+      "idMat": "2895",
+      "title": "Закон за ратифициране на измененията на Конвенцията по оценка на въздействието върху околната среда в трансграничен контекст",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2896",
+      "title": "Закон за ратифициране на Протокола за стратегическа екологична оценка към Конвенцията по оценка на въздействието върху околната среда в трансграничен контекст",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2897",
+      "title": "Закон за изменение и допълнение на Закона за интеграция на хората с увреждания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2897",
+      "textSha256": "ee6eac1de5387c59d26c21e51df96e0858a3023c1949230583cd39ccb9e9e761",
+      "path": "materials/2897.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2898",
+      "title": "Закон за ратифициране на Конвенцията на ЮНЕСКО за опазване и насърчаване на многообразието от форми на културно изразяване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2898",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2899",
+      "title": "Закон за ратифициране на Изменение № 1 към Договора за заем и финансиране между Република България и Кредитанщалт фюр Видерауфбау - Франкфурт на Майн, от 26 август 2004 г. и на Допълнителното споразумение към Договора за заем и финансиране между Република България и Кредитанщалт фюр Видерауфбау - Франкфурт на Майн, от 26 август 2004 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2899",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2900",
+      "title": "Постановление № 311 от 22 ноември 2006 г. за предоставяне на средства от централния бюджет за 2006 г. за финансиране изграждането на елементи на транспортната техническа инфраструктура на София -­ улици, необходими за реализация на инвестиционния план на “Токушукай София” ­- ЕООД",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2900",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2901",
+      "title": "Наредба № 35 от 17 октомври 2006 г. за капиталовата адекватност и ликвидността на инвестиционните посредници",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2901",
+      "targetLawCodes": []
+    }
+  ]
+}

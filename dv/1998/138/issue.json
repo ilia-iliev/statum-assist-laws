@@ -1,0 +1,18 @@
+{
+  "number": 138,
+  "year": 1998,
+  "publishedAt": "1998-11-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199813801",
+      "title": "Закон за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "3f908076cf531eee3615df8032be79a415647b65c38f007daaada3c9b214f5b7",
+      "path": "materials/99199813801.md"
+    }
+  ]
+}

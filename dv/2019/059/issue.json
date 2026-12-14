@@ -1,0 +1,68 @@
+{
+  "number": 59,
+  "year": 2019,
+  "publishedAt": "2019-07-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "139649",
+      "title": "Закон за изменение и допълнение на Закона за посевния и посадъчния материал",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139649",
+      "textSha256": "93f4be7d7b61e733d8ac48b2b095048612f0db751c8ef6245344670fc8ac55ae",
+      "path": "materials/139649.md",
+      "targetLawCodes": [
+        "ZPPM"
+      ]
+    },
+    {
+      "idMat": "139842",
+      "title": "Указ № 169 за освобождаване на Петко Колев Дойков от длъжността извънреден и пълномощен посланик на Република България в Народна република Бангладеш",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139842",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139843",
+      "title": "Указ № 170 за назначаване на Елеонора Димитрова Димитрова – извънреден и пълномощен посланик на Република България в Република Индия, и за извънреден и пълномощен посланик на Република България в Народна република Бангладеш със седалище в Делхи, Република Индия",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139843",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139929",
+      "title": "Указ № 173 за връщане за ново обсъждане в Народното събрание на Закона за ратифициране на международен договор (LOA) BU-D-SAB „Самолети F-16 Block 70 и свързана с тях поддръжка“ (F-16 Block 70 aircraft and associated support), международен договор (LOA) BU-D-AAA „Боеприпаси в подкрепа на F-16“ (Munitions in support of the F-16), международен договор (LOA) BU-P-AAD „Sidewinder AIM 9X Блок II ракети, свързани материали и услуги“ (Sidewinder AIM 9Х Block II Missiles, associated material and services) и международен договор (LOA) BU-P-LAR „Многофункционална система за разпределение на информация – Съвместна тактическа радиосистема (MIDS JTRS) (5) и свързана с нея поддръжка и оборудване“ (Multifunctional Information Distribution System Joint Tactical Radio System (MIDS JTRS) (5) and related support and equipment), приет от 44-то Народно събрание на 19 юли 2019 г., и мотивите към указа",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139874",
+      "title": "Решение № 6 от 18 юли 2019 г. по конституционно дело № 6 от 2019 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139874",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139834",
+      "title": "Постановление № 186 от 19 юли 2019 г. за приемане на Наредба за минималните изисквания за мрежова и информационна сигурност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139834",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "139928",
+      "title": "Меморандум за разбирателство между Министерството на отбраната на Република България и Департамента по отбраната на Съединените американски щати относно реципрочни каталожни услуги",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=139928",
+      "targetLawCodes": []
+    }
+  ]
+}

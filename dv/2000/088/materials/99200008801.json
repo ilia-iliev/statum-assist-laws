@@ -1,0 +1,12 @@
+{
+  "idMat": "99200008801",
+  "title": "Закон за изменение и допълнение на Закона за пътищата (ДВ, бр. 26 от 2000 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZP3"
+  ],
+  "textSha256": "bd80e9730a9938384c47a75b03977233cdec1f2f0795e85bdb73c5db83741159",
+  "path": "materials/99200008801.md"
+}

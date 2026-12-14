@@ -1,0 +1,12 @@
+{
+  "idMat": "99200004803",
+  "title": "Закон за изменение на Закона за защитените територии",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZT"
+  ],
+  "textSha256": "42e2b7a7b08ffba4fb9c7aabb340745af1f8b5e84466b5a78baa3437c4c4005f",
+  "path": "materials/99200004803.md"
+}

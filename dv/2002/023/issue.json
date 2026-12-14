@@ -1,0 +1,32 @@
+{
+  "number": 23,
+  "year": 2002,
+  "publishedAt": "2002-03-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200202301",
+      "title": "Закон за изменение и допълнение на Закона за лечебните растения (ДВ, бр. 29 от 2000 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZLR"
+      ],
+      "textSha256": "fec04d47f033d30ecbfec69f04a63e422efc9130372303892cde30f62d9af6d8",
+      "path": "materials/99200202301.md"
+    },
+    {
+      "idMat": "99200202302",
+      "title": "Закон за изменение и допълнение на Закона за защитените територии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZT"
+      ],
+      "textSha256": "d78b91605a61d837918261797fd148dba5656529c86deac96bdfb6b17a9390d8",
+      "path": "materials/99200202302.md"
+    }
+  ]
+}

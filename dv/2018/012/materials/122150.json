@@ -1,0 +1,12 @@
+{
+  "idMat": "122150",
+  "title": "Закон за изменение и допълнение на Закона за техническите изисквания към продуктите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=122150",
+  "textSha256": "5389051591752472f3e3017e6ffcd61db6c212aba5e42bf81ceb2da0d70d1b23",
+  "path": "materials/122150.md",
+  "targetLawCodes": [
+    "ZTIP"
+  ]
+}

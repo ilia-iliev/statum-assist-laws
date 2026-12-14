@@ -1,0 +1,113 @@
+{
+  "number": 54,
+  "year": 2011,
+  "publishedAt": "2011-07-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "53859",
+      "title": "Закон за изменение и допълнение на Закона за устройството на държавния бюджет",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53859",
+      "textSha256": "8d2e7d1b7b9fce74b78c08ee32d83e64185c0ad76f49517db9b64c29ab376ac4",
+      "path": "materials/53859.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "53997",
+      "title": "Закон за изменение и допълнение на Закона за културното наследство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53997",
+      "textSha256": "cd4bc5c971f1cdffba6bd86b3b886a91cf8f594a6969249a60b58607962a24df",
+      "path": "materials/53997.md",
+      "targetLawCodes": [
+        "ZKN",
+        "ZZRK",
+        "ZUT",
+        "ZMGO"
+      ]
+    },
+    {
+      "idMat": "54375",
+      "title": "Решение за преобразуване на самостоятелния частен колеж с наименование „Земеделски колеж“ и седалище Пловдив във Висше училище по агробизнес и развитие на регионите със седалище Пловдив",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54375",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54335",
+      "title": "Постановление № 192 от 7 юли 2011 г. за изменение и допълнение на Правилника за структурата, организацията и дейността на Националния съвет за закрила на детето, приет с Постановление № 349 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54336",
+      "title": "Постановление № 193 от 7 юли 2011 г. за изменение на Устройствения правилник на областните администрации, приет с Постановление № 121 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54337",
+      "title": "Постановление № 194 от 7 юли 2011 г. за изменение и допълнение на Наредбата за регистриране на наименованията на артистичните групи, приета с Постановление № 158 на Министерския съвет от 1997 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54337",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54338",
+      "title": "Постановление № 195 от 7 юли 2011 г. за предоставяне на допълнителни средства по бюджета на Министерството на здравеопазването за нуждите на Център „Фонд за лечение на деца“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54338",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54510",
+      "title": "Постановление № 196 от 8 юли 2011 г. за създаване на Единна електронна съобщителна мрежа на държавната администрация и за нуждите на националната сигурност",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54511",
+      "title": "Постановление № 197 от 8 юли 2011 г. за изменение и допълнение на Постановление № 70 на Министерския съвет от 2010 г. за координация при управлението на средствата от Европейския съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54511",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54241",
+      "title": "Правилник за организацията и дейността на Комисията за предотвратяване и установяване на конфликт на интереси",
+      "issuer": "Комисия за предотвратяване и установяване на конфликт на интереси",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54241",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54260",
+      "title": "Наредба № 5 от 6 юли 2011 г. за условията и реда за получаване на разрешениe за съхранение и продажба на лекарствени продукти от лекари и лекари по дентална медицина и снабдяването им с лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54235",
+      "title": "Наредба за допълнение на Наредба № 4 от 2009 г. за проектиране, изпълнение и поддържане на строежите в съответствие с изискванията за достъпна среда за населението, включително за хората с увреждания",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54235",
+      "targetLawCodes": []
+    }
+  ]
+}

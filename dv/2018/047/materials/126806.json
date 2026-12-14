@@ -1,0 +1,12 @@
+{
+  "idMat": "126806",
+  "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126806",
+  "textSha256": "d2211c750b1010d0a0cb60546f899b3a1fe90024590de38f6113970f56debe83",
+  "path": "materials/126806.md",
+  "targetLawCodes": [
+    "ZGR"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "number": 45,
+  "year": 2009,
+  "publishedAt": "2009-06-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "22352",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22352",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22442",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22442",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22320",
+      "title": "Указ № 168 за утвърждаване на длъжностите във Въоръжените сили на Република България, Националната разузнавателна служба и Националната служба за охрана, изискващи висши офицерски звания",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22320",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22321",
+      "title": "Указ № 170 за награждаване на Анелия Любомирова Шуманова с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22321",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22322",
+      "title": "Указ № 171 за награждаване на архитект Иван Антонов Попов с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22322",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22343",
+      "title": "Указ № 172 за награждаване на архитект Георги Владимиров Стоилов с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22343",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22344",
+      "title": "Указ № 173 за награждаване на Йордан Алексиев Йорданов с орден “Св. св. Кирил и Методий” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22344",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22345",
+      "title": "Указ № 174 за награждаване на Иво Стайков Русев с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22345",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22346",
+      "title": "Указ № 175 за награждаване на Маргарита Тодорова Деянова-Ваклинова с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22346",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22347",
+      "title": "Указ № 176 за награждаване на Иван Асенов Андонов с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22347",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22348",
+      "title": "Указ № 177 за награждаване на Слава Димитрова Рачева с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22348",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22349",
+      "title": "Указ № 178 за награждаване на Енчо Иванов Халачев с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22349",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22350",
+      "title": "Указ № 179 за награждаване на Саша Георгиева Филипова с орден “Св. св. Кирил и Методий” огърлие",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22350",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22183",
+      "title": "Решение № 3 от 4 юни 2009 г. по конституционно дело № 3 от 2009 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22183",
+      "textSha256": "f072f374fce65698e0099c881ad20b1db462cede028219f426f962cc43129820",
+      "path": "materials/22183.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22090",
+      "title": "Постановление № 142 от 5 юни 2009 г. за утвърждаване на разходите по подготовката и произвеждането на изборите за народни представители на 5 юли 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22090",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22091",
+      "title": "Постановление № 143 от 5 юни 2009 г. за одобряване на допълнителни бюджетни кредити по бюджета на Министерството на труда и социалната политика за 2009 г. за финансово подпомагане на законните наследници на починалите и на пострадалите при катастрофата край Ямбол на 28 май 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22091",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22326",
+      "title": "Постановление № 144 от 9 юни 2009 г. за предоставяне на средства от централния бюджет за 2009 г. за финансиране на последния етап от изградените елементи на публичната пътна и ВиК техническа инфраструктура в Столичната община, район “Младост” и район “Витоша”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22326",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22327",
+      "title": "Постановление № 145 от 9 юни 2009 г. за откриване на факултет “Обществено здраве” в структурата на Русенския университет “Ангел Кънчев”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22327",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22353",
+      "title": "Постановление № 147 от 9 юни 2009 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22353",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22298",
+      "title": "Конвенция № 122 на Международната организация на труда за политиката по заетостта, 1964 г.",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22130",
+      "title": "Договор между правителството на Република България и правителството на Република Сан Марино за сътрудничество в областта на туризма",
+      "issuer": "Държавна агенция по туризъм",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22262",
+      "title": "Споразумение между правителството на Република България и правителството на Руската федерация за икономическо и научно-техническо сътрудничество",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22103",
+      "title": "Споразумение за икономическо сътрудничество между Република България и Република Йемен",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22050",
+      "title": "Наредба за изменение и допълнение на Наредба № 16-334 от 2007 г. за топлоснабдяването",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22050",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22131",
+      "title": "Споразумение за сътрудничество в областта на отбраната между Министерството на отбраната на Република България и Министерството на отбраната на Черна гора",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22131",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22093",
+      "title": "Наредба за изменение и допълнение на Наредба № 49 от 2003 г. за условията и реда за одобрение на типа на защитна конструкция при преобръщане чрез статично изпитване и за одобрение на типа на нови трактори по отношение на защитната конструкция при преобръщане чрез статично изпитване",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22093",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22092",
+      "title": "Наредба за изменение и допълнение на Наредба № 50 от 2003 г. за условията и реда за одобрение на типа на нови колесни трактори по отношение на спирачните системи",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22043",
+      "title": "Наредба № Н-4 от 3 юни 2009 г. за условията и реда за създаване и функциониране на Национална система за регистрация и идентификация (EORI-BG регистър) за митнически цели",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21997",
+      "title": "Наредба за отменяне на Наредба № 247 от 1995 г. за звената за обработка на архивни фондове и документи на физически и юридически лица, издадена от Главно управление на архивите при Министерския съвет",
+      "issuer": "Държавна агенция \"Архиви\"",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21997",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22129",
+      "title": "Решение № 595 от 1 юни 2009 г. за изменение и допълнение на Правила за условията и реда за достъп до обществена информация в Комисията за регулиране на съобщенията",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22424",
+      "title": "Решение № 413 от 10 юни 2009 г. за обявяване за избран за народен представител в 19. многомандатен избирателен район - Русе, Йордан Петров Борисов от листата на коалиция Съюз на свободните демократи, БЗНС - Народен съюз, ВМРО - Българско национално движение - Коалиция “Български народен съюз”, на мястото на Борислав Иванов Българинов",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22424",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "22463",
+      "title": "Решение № 414 от 11 юни 2009 г. за обявяване за избрана за народен представител в 5. многомандатен избирателен район - Видин, Мирослава Малинова Митова-Мирославова, от листата на “Коалиция за България - БСП, ПБС, ПД - Социалдемократи, ДСХ, П. “Рома”, КПБ, БЗНС - Ал. Стамболийски, ЗПБ” на мястото на Кръсто Петров Спасов",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=22463",
+      "targetLawCodes": []
+    }
+  ]
+}

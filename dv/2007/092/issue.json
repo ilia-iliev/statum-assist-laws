@@ -1,0 +1,90 @@
+{
+  "number": 92,
+  "year": 2007,
+  "publishedAt": "2007-11-13",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4394",
+      "title": "Закон за допълнение на Закона за задълженията и договорите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4394",
+      "textSha256": "3f5b41dc66db084f72e7030528a295c05ce52851a37b2bb78647bda5179da74d",
+      "path": "materials/4394.md",
+      "targetLawCodes": [
+        "ZZD",
+        "ZDS2",
+        "ZOS"
+      ]
+    },
+    {
+      "idMat": "4395",
+      "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4395",
+      "textSha256": "82610e51e3cdf4a0dd6883b3aa99bb907aec98893c9800bed6a690828ee41dac",
+      "path": "materials/4395.md",
+      "targetLawCodes": [
+        "ZMSIP"
+      ]
+    },
+    {
+      "idMat": "4396",
+      "title": "Указ № 349 за награждаване на Негово Височество шейх Хамад Бин Халифа Ал Тани - Емир на Държавата Катар, с орден “Стара планина” с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4396",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4397",
+      "title": "Постановление № 263 от 5 ноември 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4397",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4398",
+      "title": "Постановление № 264 от 5 ноември 2007 г. за предоставяне на допълнителни средства по бюджета на Министерството на културата за целево финансиране на Българската национална филмотека",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4398",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4399",
+      "title": "Постановление № 265 от 9 ноември 2007 г. за изменение и допълнение на Наредбата за условията и реда за договаряне на лекарствата, медицинските изделия и диетичните храни за специални медицински цели, стойността на които се заплаща напълно или частично от Националната здравноосигурителна каса, приета с ПМС № 211 от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4399",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4400",
+      "title": "Наредба № 134 от 2 ноември 2007 г. за одобряване типа на нови моторни превозни средства по отношение на емисиите от климатични системи и за одобряване на типа на пропускащ компонент или типа на климатична система",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4400",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4401",
+      "title": "Решение № 1308 от 25 октомври 2007 г. за Технически изисквания за работа с елетронни съобщителни мрежи от неподвижна радиослужба и съоръженията, свързани с тях",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4401",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4402",
+      "title": "Решение № 1310 от 25 октомври 2007 г. за Технически изисквания за работа на мобилни наземни мрежи и съоръженията, свързани с тях",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4402",
+      "targetLawCodes": []
+    }
+  ]
+}

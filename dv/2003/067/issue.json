@@ -1,0 +1,83 @@
+{
+  "number": 67,
+  "year": 2003,
+  "publishedAt": "2003-07-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "114126",
+      "title": "Закон за ратифициране на Конвенцията за уеднаквяване на някои правила за международния въздушен превоз",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114127",
+      "title": "Закон за изменение на Закона за административно-териториалното устройство на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114127",
+      "textSha256": "6744763b1797fdf7b56a7d6a5b6f2e35b8ad236a85e6c919fb2a8c2b8ddf7a1e",
+      "path": "materials/114127.md",
+      "targetLawCodes": [
+        "ZAURB"
+      ]
+    },
+    {
+      "idMat": "114128",
+      "title": "Закон за изменение и допълнение на Кодекса за задължително обществено осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114128",
+      "textSha256": "ab4c88600899c0f24ad0c463d414a9f88e2a4df3107e072cbb6abe11a40806cf",
+      "path": "materials/114128.md",
+      "targetLawCodes": [
+        "ZKFN",
+        "KSOI",
+        "ZPPCK",
+        "ZBN"
+      ]
+    },
+    {
+      "idMat": "114129",
+      "title": "Решение за освобождаване и избиране на председател на Комисията по външна политика, отбрана и сигурност",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114130",
+      "title": "Решение за прекратяване участието на Република България с контингент за санитарна обработка на личен състав в операцията на Международните сили за поддържане на сигурността (ИСАф) в Афганистан и разрешаване участието с механизиран взвод в операцията на Международните сили за поддържане на сигурността (ИСАф) в Афганистан и с инструктори",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114131",
+      "title": "Спогодба между Република България и Португалската република за взаимно наемане на работа на техните граждани",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114131",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114132",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2002 г. за условията и реда за придобиване, изплащане и търговия с държавни ценни книжа",
+      "issuer": "Министерство на финансите, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114132",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114133",
+      "title": "Решение № 7622 от 18 юли 2003 г. по административно дело № 5063 от 2003 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114133",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "number": 14,
+  "year": 2009,
+  "publishedAt": "2009-02-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "16046",
+      "title": "Закон за изменение и допълнение на Закона за закрила на детето",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16046",
+      "textSha256": "22515ba395ce8f2c7ed576dab4014cff657d25fa6c32c6ecf4f0913fb3b89095",
+      "path": "materials/16046.md",
+      "targetLawCodes": [
+        "ZZD3",
+        "ZSP2"
+      ]
+    },
+    {
+      "idMat": "16047",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16047",
+      "textSha256": "805420d9d88041be9d0336a1227620719a82b9cd663cda360481de1d871e65d6",
+      "path": "materials/16047.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "16045",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16045",
+      "textSha256": "7ba22665137c46023a7117f9f72e8f85ab48be9f3f87f803e2851f418e4ef5e4",
+      "path": "materials/16045.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "16273",
+      "title": "Постановление № 29 от 13 февруари 2009 г. за изменение на Постановление № 204 на Министерския съвет от 1999 г. за определяне на второстепенни разпоредители с бюджетни кредити към министъра на културата и за преобразуване и закриване на държавни културни институти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16274",
+      "title": "Постановление № 30 от 13 февруари 2009 г. за създаване на Българо-германски център за професионално обучение -­ Царево",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16275",
+      "title": "Постановление № 31 от 13 февруари 2009 г. за предоставяне на средства от републиканския бюджет за придобиване на акции от държавата във връзка с увеличението на капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16347",
+      "title": "Постановление № 33 от 16 февруари 2009 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16347",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16348",
+      "title": "Постановление № 34 от 16 февруари 2009 г. за изменение и допълнение на Наредбата за граничните контролно-пропускателни пунктове, приета с Постановление № 104 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16348",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16349",
+      "title": "Постановление № 35 от 16 февруари 2009 г. за издигане на българска кандидатура за поста Генерален секретар на Организацията на Северноатлантическия договор (НАТО) и за предоставяне на допълнителни финансови средства от централния бюджет за 2009 г. по бюджета на Министерството на външните работи за координиране на кампанията за подкрепа сред държавите - членки на НАТО, в полза на българската кандидатура",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16349",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16096",
+      "title": "Наредба № 2 от 11 февруари 2009 г. за условията за отглеждане на космат и пернат дивеч в животновъдни обекти, съобразени с неговите физиологически и поведенчески особености",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16096",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16097",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2003 г. за фуражите със специално предназначение",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16097",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "15758",
+      "title": "Наредба № 39 от 26 януари 2009 г. за условията и реда за издаване на свидетелства за правоспособност на пилоти, свидетелства за авиационни учебни центрове, обучаващи пилоти, и свидетелства за медицинска годност на авиационен персонал ­- пилоти, в съответствие с изискванията на JAR-FCL 1 и JAR-FCL 3 и контрола върху тях",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=15758",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16103",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2004 г. за водене и съхраняване на регистрите от адвокатските съвети",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16103",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "16048",
+      "title": "Национален номерационен план на Република България",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16048",
+      "targetLawCodes": []
+    }
+  ]
+}

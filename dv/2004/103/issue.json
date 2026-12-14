@@ -1,0 +1,168 @@
+{
+  "number": 103,
+  "year": 2004,
+  "publishedAt": "2004-11-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "18355",
+      "title": "Закон за изменение и допълнение на Закона за изпълнение на наказанията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18355",
+      "textSha256": "aebe32197f11a541996ac065097a18ceb13b13d11c818331c0d0100a111fb048",
+      "path": "materials/18355.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18356",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18356",
+      "textSha256": "0a1060305e3a6e6ac112efed23e69870714df9d7dbba42758f88cf901214e291",
+      "path": "materials/18356.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18357",
+      "title": "Закон за защита на лица, застрашени във връзка с наказателно производство",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18357",
+      "textSha256": "5b8bd496af957ed00394e1c71d446a2b915d53fad3d194964515fb490e50111c",
+      "path": "materials/18357.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18358",
+      "title": "Закон за изменение и допълнение на Закона за българските документи за самоличност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18358",
+      "textSha256": "e38a23f298e4b2775d45215934b94b6171077a48aa90a8fbef2bbd70edac4672",
+      "path": "materials/18358.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18359",
+      "title": "Решение за попълване състава на Комисията по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18359",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18360",
+      "title": "Решение за попълване състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18360",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18361",
+      "title": "Постановление № 297 от 8 ноември 2004 г. за изменение и допълнение на Постановление № 279 на Министерския съвет от 2004 г. за предоставяне на допълнителни средства от републиканския бюджет за 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18362",
+      "title": "Постановление № 301 от 10 ноември 2004 г. за приемане на План за организационно изграждане и модернизация на въоръжените сили до 2015 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18363",
+      "title": "Постановление № 302 от 10 ноември 2004 г. за приемане на Устройствен правилник на Агенцията по кадастъра",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18363",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18364",
+      "title": "Постановление № 303 от 10 ноември 2004 г. за изменение на Устройствения правилник на Агенцията за следприватизационен контрол, приет с Постановление № 245 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18364",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18365",
+      "title": "Постановление № 304 от 11 ноември 2004 г. за приемане на Методика за реда и начина на определяне размера на осигурителната вноска за трудова злополука и професионална болест",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18365",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18366",
+      "title": "Постановление № 305 от 12 ноември 2004 г. за изменение и допълнение на Постановление № 260 на Министерския съвет от 2003 г. за определяне възнагражденията на кадровите военнослужещи при участие на Република България в операции по поддържане на мира и в мисии, провеждани под егидата на международни организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18366",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18367",
+      "title": "Постановление № 306 от 12 ноември 2004 г. за изменение на Постановление № 30 на Министерския съвет от 2004 г. за изпълнението на държавния бюджет на Република България за 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18367",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18368",
+      "title": "Постановление № 308 от 12 ноември 2004 г. за предоставяне на допълнителни средства за еднократно изплащане на допълнителна сума към пенсиите за декември 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18368",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18369",
+      "title": "Постановление № 309 от 12 ноември 2004 г. за изменение и допълнение на Наредбата за търговете и конкурсите, приета с Постановление № 213 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18369",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18370",
+      "title": "Споразумение между страните по Северноатлантическия договор относно сигурността на информацията",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18370",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18371",
+      "title": "Наредба № 16 от 24 септември 2004 г. за придобиване на квалификация по професия “Мебелист”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18371",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18372",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 1998 г. за задължителните минимални резерви, които банките поддържат при Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18372",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18373",
+      "title": "Решение № 9293 от 11 ноември 2004 г. по адм. д. № 3836 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18373",
+      "targetLawCodes": []
+    }
+  ]
+}

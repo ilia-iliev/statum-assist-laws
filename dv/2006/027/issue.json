@@ -1,0 +1,62 @@
+{
+  "number": 27,
+  "year": 2006,
+  "publishedAt": "2006-03-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1614",
+      "title": "Закон за изменение и допълнение на Конституцията на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1614",
+      "textSha256": "4f5e9c3a9c45608b294da0d2b5f494d065189849bf13a769225d00fc995df30b",
+      "path": "materials/1614.md",
+      "targetLawCodes": [
+        "KRB"
+      ]
+    },
+    {
+      "idMat": "1615",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Румъния за социална сигурност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1615",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1616",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Унгария за социална сигурност",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1617",
+      "title": "Закон за вътрешния одит в публичния сектор",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1617",
+      "textSha256": "fe040e455022cf32849371882e2231265937ec11e865db439a0fa20d449e0bd2",
+      "path": "materials/1617.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1618",
+      "title": "Постановление № 62 от 23 март 2006 г. за обявяване на 26 март за Ден на Тракия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1618",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "54491",
+      "title": "Поправка на Министерство на културата в Устройствения правилник на Държавен музикално-драматичен театър “Назъм Хикмет” - Разград (ДВ, бр. 65 от 2003 г.)",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=54491",
+      "targetLawCodes": []
+    }
+  ]
+}

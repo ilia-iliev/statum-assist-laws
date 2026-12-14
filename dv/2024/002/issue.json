@@ -1,0 +1,53 @@
+{
+  "number": 2,
+  "year": 2024,
+  "publishedAt": "2024-01-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "202163",
+      "title": "Закон за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202163",
+      "textSha256": "8db6d9e2946d4b7a2fe13c2227c902414fc532d16c71c3d88b2988a8c5d09a8a",
+      "path": "materials/202163.md",
+      "targetLawCodes": [
+        "ZOVSRB",
+        "KSOI"
+      ]
+    },
+    {
+      "idMat": "202314",
+      "title": "Указ № 2 за насрочване на нов избор за кмет на кметство Стоките, община Севлиево, област Габрово, на 10 март 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202314",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "202220",
+      "title": "Постановление № 352 от 28 декември 2023 г. за изменение и допълнение на Правилника за прилагане на Закона за филмовата индустрия, приет с Постановление № 274 на Министерския съвет от 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202220",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "202290",
+      "title": "Постановление № 1 от 2 януари 2024 г. за изменение и допълнение на Устройствения правилник на Агенцията по заетостта, приет с Постановление № 73 на Министерския съвет от 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202290",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "202238",
+      "title": "Наредба № Н-21 от 19 декември 2023 г. за изискванията към чистите превозни средства",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=202238",
+      "targetLawCodes": []
+    }
+  ]
+}

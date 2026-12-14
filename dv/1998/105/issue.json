@@ -1,0 +1,20 @@
+{
+  "number": 105,
+  "year": 1998,
+  "publishedAt": "1998-09-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199810501",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZMDT"
+      ],
+      "textSha256": "bd1314d19ead16bdda98192a205f6c7a1e5917bbb1b7fb2fa02a5d25b0796caf",
+      "path": "materials/99199810501.md"
+    }
+  ]
+}

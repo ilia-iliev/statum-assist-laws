@@ -1,0 +1,25 @@
+{
+  "idMat": "6961",
+  "title": "Закон за изменение и допълнение на Закона за независимия финансов одит",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=6961",
+  "textSha256": "2eda0b6483d37208055387b77c2198b05f5b472cfeeefce8340b68bddefd9c6a",
+  "path": "materials/6961.md",
+  "targetLawCodes": [
+    "ZNFOIS",
+    "ZKFN",
+    "KSOI",
+    "ZPPCK",
+    "ZBN",
+    "ZGVB",
+    "KZ",
+    "ZGV",
+    "ZMSIP",
+    "ZPF",
+    "ZSP",
+    "ZLOD",
+    "ZMPVVP",
+    "ZBIYE"
+  ]
+}

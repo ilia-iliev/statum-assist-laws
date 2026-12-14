@@ -1,0 +1,12 @@
+{
+  "idMat": "99200202301",
+  "title": "Закон за изменение и допълнение на Закона за лечебните растения (ДВ, бр. 29 от 2000 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZLR"
+  ],
+  "textSha256": "fec04d47f033d30ecbfec69f04a63e422efc9130372303892cde30f62d9af6d8",
+  "path": "materials/99200202301.md"
+}

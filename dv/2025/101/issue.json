@@ -1,0 +1,72 @@
+{
+  "number": 101,
+  "year": 2025,
+  "publishedAt": "2025-11-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "239248",
+      "title": "Поправка на допусната при обнародването техническа грешка в Закона за изменение и допълнение на Закона за отбраната и въоръжените сили на Република България (ДВ, бр. 100 от 2025 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239248",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239171",
+      "title": "Наредба № 69 от 21 ноември 2025 г. за придобиване на квалификация по професията „Информационна инфраструктура“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239171",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239172",
+      "title": "Наредба № 70 от 21 ноември 2025 г. за придобиване на квалификация по професията „Информационни системи“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239172",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239173",
+      "title": "Наредба № 71 от 21 ноември 2025 г. за придобиване на квалификация по професията „Интегриране на дигитални технологии“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239173",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239174",
+      "title": "Наредба № 72 от 21 ноември 2025 г. за придобиване на квалификация по професията „Потребителски интерфейс и ползваемост на софтуер“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239174",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239175",
+      "title": "Наредба № 73 от 21 ноември 2025 г. за придобиване на квалификация по професията „Дизайн на дигитални и печатни медии“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239175",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239193",
+      "title": "Наредба № 74 от 21 ноември 2025 г. за придобиване на квалификация по професията „Анализ на данни“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239193",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "239194",
+      "title": "Наредба № 75 от 21 ноември 2025 г. за придобиване на квалификация по професията „Интелигентни системи“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239194",
+      "targetLawCodes": []
+    }
+  ]
+}

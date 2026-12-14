@@ -1,0 +1,89 @@
+{
+  "number": 97,
+  "year": 2012,
+  "publishedAt": "2012-12-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "70826",
+      "title": "Закон за изменение и допълнение на Закона за адвокатурата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70826",
+      "textSha256": "c5088e8a5df55b88725f56931d194549784b370d975d07a5766690b32ae66d9e",
+      "path": "materials/70826.md",
+      "targetLawCodes": [
+        "ZA"
+      ]
+    },
+    {
+      "idMat": "70784",
+      "title": "Закон за изменение и допълнение на Закона за фуражите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70784",
+      "textSha256": "b512f211aa2c3c0e33969220fa735a1380e66c262e6395fa32c3f8618ca9585c",
+      "path": "materials/70784.md",
+      "targetLawCodes": [
+        "ZF",
+        "ZVD"
+      ]
+    },
+    {
+      "idMat": "71059",
+      "title": "Решение за приемане на Национална стратегия за управление и развитие на водния сектор в Република България (Продължение от бр. 96)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71059",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70843",
+      "title": "Указ № 405 за насрочване на части­чен избор за кмет на кметство Подрумче, община Крумовград, област Кърджали, на 7 април 2013 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70843",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70844",
+      "title": "Указ № 406 за насрочване на частичен избор за кмет на кметство Краводер, община Криводол, област Враца, на 7 април 2013 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70844",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70886",
+      "title": "Постановление № 304 от 28 ноември 2012 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция „Национален филмов център“, приет с Постановление № 97 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70886",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70887",
+      "title": "Постановление № 305 от 28 ноември 2012 г. за изменение на Устройствения правилник на Агенцията по заетостта, приет с Постановление № 125 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70887",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70854",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-22 от 2010 г. за ползване под наем на имоти от жилищния фонд на Министерството на отбраната и за изплащане на компенсационни суми на военнослужещите и цивилните служители, които живеят при условията на свободно договаряне",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70854",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "71006",
+      "title": "Решение № 2088-ЕП от 4 декември 2012 г. относно предсрочно прекратяване пълномощията на член на Европейския парламент от Република България и обявяване на следващия в листата кандидат",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71006",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "82201",
+  "title": "Закон за допълнение на Закона за електронните съобщения",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=82201",
+  "textSha256": "264b8ca0e97ed11ad6dc98845d4db857ade8f7452c94cfd232d769db6d74931a",
+  "path": "materials/82201.md",
+  "targetLawCodes": [
+    "ZES"
+  ]
+}

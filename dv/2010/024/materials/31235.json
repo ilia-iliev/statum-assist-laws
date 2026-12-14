@@ -1,0 +1,12 @@
+{
+  "idMat": "31235",
+  "title": "Закон за изменение на Закона за събранията, митингите и манифестациите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=31235",
+  "textSha256": "2cca524e6c08b64ad7607cbc27084d692e315260ebfeebfd5aae849852f1270d",
+  "path": "materials/31235.md",
+  "targetLawCodes": [
+    "ZSMM"
+  ]
+}

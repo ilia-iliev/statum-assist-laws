@@ -1,0 +1,104 @@
+{
+  "number": 93,
+  "year": 2005,
+  "publishedAt": "2005-11-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1057",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1057",
+      "textSha256": "287e86938cd4ab7fa162bb2740624278a10fa0185f733fe6fc65cd5755094756",
+      "path": "materials/1057.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "1058",
+      "title": "Закон за изменение и допълнение на Закона за закрила и развитие на културата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1058",
+      "textSha256": "5aa877b243b622c3540bebea858c93de0cb4ee756c7cbfa8faa48c645462b2e1",
+      "path": "materials/1058.md",
+      "targetLawCodes": [
+        "ZZRK"
+      ]
+    },
+    {
+      "idMat": "1059",
+      "title": "Указ № 358 за освобождаване на Радостин Георгиев Беленски от длъжността член на Комисията за установяване на имущество, придобито от престъпна дейност",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1059",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1060",
+      "title": "Постановление № 238 от 11 ноември 2005 г. за разрешаване на допълнителни бюджетни кредити за 2005 г. за профилактика и контрол на заболяването “птичи грип”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1060",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1061",
+      "title": "Конвенция относно гражданската отговорност при превоз на ядрени материали по море (Конвенция NUCLEAR)",
+      "issuer": "Министерство на транспорта",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1061",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1062",
+      "title": "Спогодба между правителството на Република България и Съвета на министрите на Босна и Херцеговина за безвизово пътуване на притежателите на дипломатически и служебни или официални паспорти",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1062",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1063",
+      "title": "Протокол към Конвенцията от 1979 г. за трансграничното замърсяване на въздуха на далечни разстояния относно по-нататъшно намаляване на серните емисии",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1063",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1064",
+      "title": "Протокол към Конвенцията от 1979 г. за трансграничното замърсяване на въздуха на далечни разстояния за намаляване на подкиселяването, еутрофикацията и тропосферния озон",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1064",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1065",
+      "title": "Наредба № 15 от 10 ноември 2005 г. за реда и условията за регистрация на земеделската и горската техника",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1065",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1066",
+      "title": "Наредба за изменение и допълнение на Наредба № 9 от 2003 г. за оценка и класификация на рисковите експозиции на банките и за формиране на провизии за загуби от обезценка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1066",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1067",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 1998 г. за задължителните минимални резерви, които банките поддържат при Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1067",
+      "targetLawCodes": []
+    }
+  ]
+}

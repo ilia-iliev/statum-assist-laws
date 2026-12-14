@@ -1,0 +1,12 @@
+{
+  "idMat": "50895",
+  "title": "Закон за изменение и допълнение на Закона за стоковите борси и тържищата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50895",
+  "textSha256": "d5872fcac3a33ddb526180a9f85598cf301b4c412ec67313185ab3b4f9c43c54",
+  "path": "materials/50895.md",
+  "targetLawCodes": [
+    "ZSBT"
+  ]
+}

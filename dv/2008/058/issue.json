@@ -1,0 +1,182 @@
+{
+  "number": 58,
+  "year": 2008,
+  "publishedAt": "2008-06-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "5401",
+      "title": "Закон за изменение на Закона за социално подпомагане",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5401",
+      "textSha256": "0a3d7a141519b4403daee4fe8fd92b48052021058883e0015f158c917bd3420a",
+      "path": "materials/5401.md",
+      "targetLawCodes": [
+        "ZSP2"
+      ]
+    },
+    {
+      "idMat": "5402",
+      "title": "Закон за изменение на Закона за бюджета на държавното обществено осигуряване за 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5402",
+      "textSha256": "3787a93c8538a67c10d4b8efff56d4ebc6719dfac05227043de7cb33a353661a",
+      "path": "materials/5402.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5431",
+      "title": "Закон за ратифициране на Конвенцията за определяне на Устава на Европейските училища",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5431",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5403",
+      "title": "Решение за избиране на заместник-омбудсман",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5403",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5507",
+      "title": "Постановление № 141 от 20 юни 2008 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5507",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5508",
+      "title": "Постановление № 142 от 20 юни 2008 г. за изменение и допълнение на Тарифата за таксите за социалните услуги, финансирани от републиканския бюджет, приета с Постановление № 91 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5508",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5509",
+      "title": "Постановление № 143 от 20 юни 2008 г. за приемане на Наредба за условията, реда за получаване и размерите на възнагражденията на доброволците за обучение и за изпълнение на задачи за защита при бедствия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5509",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5510",
+      "title": "Постановление № 144 от 20 юни 2008 г. за изменение на Устройствения правилник на Държавната агенция за бежанците при Министерския съвет, приет с Постановление № 59 на Министерския съвет от 2008 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5511",
+      "title": "Постановление № 145 от 24 юни 2008 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5511",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5512",
+      "title": "Решение № 381 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж \"Св. св. Константин и Елена - голям плаж”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5512",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5513",
+      "title": "Решение № 382 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж “Св. св. Константин и Елена - малък плаж”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5513",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5514",
+      "title": "Решение № 383 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж “Св. св. Константин и Елена - юг”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5514",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5515",
+      "title": "Решение № 384 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж “Св. св. Константин и Елена - север”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5515",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5516",
+      "title": "Решение № 385 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж “Златни пясъци”, община Варна, област Варна",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5516",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5517",
+      "title": "Решение № 386 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж “Албена”, община Балчик, област Добрич",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5517",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5518",
+      "title": "Решение № 387 от 19 юни 2008 г. за откриване на процедура за предоставяне на концесия за услуга за морски плаж “Елените”, община Несебър, област Бургас",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5518",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5519",
+      "title": "Решение № 405 от 24 юни 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - баластра (пясък и чакъл), от находище “Крива бара” в землищата на кв. Орландовци и Враждебна, Столична община, област София, на “Камъни и пясък” - ООД, София",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5520",
+      "title": "Решение № 406 от 24 юни 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - глинести шисти, от находище “Садинките”, община Своге, Софийска област",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5520",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5525",
+      "title": "Правилник за изменение на Правилника за устройството и дейността на регионалните инспекции за опазване и контрол на общественото здраве",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5525",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5526",
+      "title": "Устройствен правилник на Центъра за развитие на човешките ресурси и регионални инициативи",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5526",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "5527",
+      "title": "Наредба № 6 от 19 юни 2008 г. за реда за заплащане на сумите по чл. 37, ал. 5 от Закона за здравното осигуряване",
+      "issuer": "Министерство на финансите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5527",
+      "targetLawCodes": []
+    }
+  ]
+}

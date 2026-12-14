@@ -1,0 +1,12 @@
+{
+  "idMat": "99200111205",
+  "title": "Закон за изменение и допълнение на Закона за експортното застраховане (ДВ, бр. 61 от 1998 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZEZ"
+  ],
+  "textSha256": "2213c1c2cc03138f5b77e4d0a1d55962b2c21ff8f06505256ebeae628cfa06f5",
+  "path": "materials/99200111205.md"
+}

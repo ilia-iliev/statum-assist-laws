@@ -1,0 +1,14 @@
+{
+  "idMat": "4017",
+  "title": "Закон за изменение и допълнение на Закона за местните избори",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4017",
+  "textSha256": "262463ee0eabff71e2e91aeb31f854d261f07b215278f8c69fe945ec434280af",
+  "path": "materials/4017.md",
+  "targetLawCodes": [
+    "ZAURB",
+    "ZMSMA",
+    "ZOS"
+  ]
+}

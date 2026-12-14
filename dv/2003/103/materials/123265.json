@@ -1,0 +1,12 @@
+{
+  "idMat": "123265",
+  "title": "Закон за изменение и допълнение на Закона за политическите партии",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123265",
+  "textSha256": "ebf8daa058d1be77e19b39e3b3927f56021fd716e9192a9c862a4441b8763cc3",
+  "path": "materials/123265.md",
+  "targetLawCodes": [
+    "ZPP"
+  ]
+}

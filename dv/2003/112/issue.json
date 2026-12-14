@@ -1,0 +1,161 @@
+{
+  "number": 112,
+  "year": 2003,
+  "publishedAt": "2003-12-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "124263",
+      "title": "Закон за бюджета на държавното обществено осигуряване за 2004 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124263",
+      "textSha256": "04db90ae5f3aba9cbf34cc4537f8699339f2c9b0720e7fc1ddc43439c21a675b",
+      "path": "materials/124263.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124264",
+      "title": "Закон за изменение и допълнение на Закона за облагане доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124264",
+      "textSha256": "706255bb85e509b24836bef11f9aa25c1d7b7dae8ab5f6d8a3736c235f762931",
+      "path": "materials/124264.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124265",
+      "title": "Закон за изменение и допълнение на Закона за лекарствата и аптеките в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124265",
+      "textSha256": "0b2cd01e017dfd00d9c5480f48102070da5dff2503ff237b98729df0bbead6db",
+      "path": "materials/124265.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124266",
+      "title": "Закон за изменение и допълнение на Закона за местните данъци и такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124266",
+      "textSha256": "ef5a9b1502e798013c281e04a2ff3a32864973dc2165353301c88067303cfbec",
+      "path": "materials/124266.md",
+      "targetLawCodes": [
+        "ZMDT",
+        "ZOSOI",
+        "ZOZZ"
+      ]
+    },
+    {
+      "idMat": "124267",
+      "title": "Закон за изменение и допълнение на Закона за акцизите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124267",
+      "textSha256": "2978a5f123eeb63b7df3a30a18874a0fae4d7590ba7f1fa39f9f5ffb57272fac",
+      "path": "materials/124267.md",
+      "targetLawCodes": [
+        "ZQAV",
+        "ZP3"
+      ]
+    },
+    {
+      "idMat": "124268",
+      "title": "Декларация на Тридесет и деветото Народно събрание на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124268",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124269",
+      "title": "Указ № 540 за определяне размера на възнаграждението на членовете на Централната избирателна комисия за местни избори",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124269",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124270",
+      "title": "Постановление № 300 от 17 декември 2003 г. за приемане на Наредба за реда за установяване, събиране, разходване и контрол на средствата и за размера на дължимите вноски във фонд „Извеждане от експлоатация на ядрени съоръжения\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124270",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124271",
+      "title": "Постановление № 301 от 17 декември 2003 г. за приемане на Наредба за реда за установяване, събиране, разходване и контрол на средствата и за размера на дължимите вноски във фонд „Радиоактивни отпадъци\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124271",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124272",
+      "title": "Постановление № 303 от 17 декември 2003 г. за изменение на Постановление № 307 на Министерския съвет от 2001 г. за определяне на цени на тютюневите изделия от местно производство и от внос за вътрешния пазар",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124273",
+      "title": "Постановление № 305 от 19 декември 2003 г. за изменение и допълнение на Постановление № 99 на Министерския съвет от 1997 г. за създаване на механизъм за координация на дейностите за подготовка и присъединяване на Република България към Северноатлантическия съюз",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124274",
+      "title": "Постановление № 306 от 19 декември 2003 г. за предоставяне на допълнителни средства от централния бюджет за 2003 г. по бюджета на Министерството на отбраната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124275",
+      "title": "Постановление № 307 от 19 декември 2003 г. за предоставяне на допълнителни средства от централния бюджет за 2003 г. по бюджета на Министерството на вътрешните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124276",
+      "title": "Постановление № 308 от 19 декември 2003 г. за предоставяне на еднократна субсидия от централния бюджет за 2003 г. за подпомагане на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124276",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124277",
+      "title": "Постановление № 309 от 19 декември 2003 г. за изменение и допълнение на Постановление № 16 на Министерския съвет от 2003 г. за изпълнението на държавния бюджет на Република България за 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124278",
+      "title": "Постановление № 310 от 19 декември 2003 г. за предоставяне на допълнителни средства от републиканския бюджет за 2003 г. за финансово подпомагане на общините",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "124279",
+      "title": "Наредба № 29 от 12 декември 2003 г. за определяне на основния пакет от здравни дейности, гарантиран от бюджета на НЗОК",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124279",
+      "targetLawCodes": []
+    }
+  ]
+}

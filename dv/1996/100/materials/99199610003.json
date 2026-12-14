@@ -1,0 +1,12 @@
+{
+  "idMat": "99199610003",
+  "title": "Закон за изменение и допълнение на Закона за държавните такси",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZDT"
+  ],
+  "textSha256": "7f5f99c1810b3f9b322c82b8ff226f365b833ef190ca991acc577e7d9b1e548d",
+  "path": "materials/99199610003.md"
+}

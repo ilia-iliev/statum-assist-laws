@@ -1,0 +1,36 @@
+{
+  "number": 54,
+  "year": 2007,
+  "publishedAt": "2007-07-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3891",
+      "title": "Закон за изменение и допълнение на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3891",
+      "textSha256": "a3dcc8a12adb6306fc6523c5596dd8651037bbfba8a35b449d441d8b3dd60add",
+      "path": "materials/3891.md",
+      "targetLawCodes": [
+        "ZMPVVP"
+      ]
+    },
+    {
+      "idMat": "3892",
+      "title": "Конвенция на Съвета на Европа за предотвратяване на тероризма",
+      "issuer": "Министерство на правосъдието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3892",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3893",
+      "title": "Наредба № 27 oт 15 юни 2007 г. за изискванията към данните и документацията за разрешаване за употреба и регистрация на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3893",
+      "targetLawCodes": []
+    }
+  ]
+}

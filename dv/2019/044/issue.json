@@ -1,0 +1,183 @@
+{
+  "number": 44,
+  "year": 2019,
+  "publishedAt": "2019-06-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "138114",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138114",
+      "textSha256": "0192aff5cb97072357a64409b8c8d3eb4ffa97ddcc9e0d9f56372dd0fed251e4",
+      "path": "materials/138114.md",
+      "targetLawCodes": [
+        "ZDS2",
+        "ZUT",
+        "ZKIR",
+        "ZNII"
+      ]
+    },
+    {
+      "idMat": "138251",
+      "title": "Решение по Доклад за дейността на Комисията за енергийно и водно регулиране за 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138251",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138252",
+      "title": "Решение по Годишния доклад за дейността на Българската академия на науките за 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138252",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138253",
+      "title": "Указ № 127 за награждаване на акад. проф. дмн Владимир Атанасов Овчаров с орден „Св. св. Кирил и Методий“ огърлие",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138253",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138254",
+      "title": "Указ № 128 за награждаване на Васил Александров Михайлов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138254",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138255",
+      "title": "Указ № 129 за награждаване на Ириней Борисов Константинов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138255",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138256",
+      "title": "Указ № 130 за награждаване на Христо Георгиев Панев с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138256",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138257",
+      "title": "Указ № 131 за награждаване на Андрей Димитров Аврамов с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138258",
+      "title": "Указ № 132 за награждаване на Трифон Златков Павлов с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138258",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138259",
+      "title": "Указ № 133 за награждаване на Христо Меранзов Меранзов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138259",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138260",
+      "title": "Указ № 134 за награждаване на Дончо Ботев Папазов с орден „Стара планина“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138123",
+      "title": "Постановление № 131 от 30 май 2019 г. за одобряване на допълнителни разходи/трансфери за 2019 г. за изплащане на стипендии и еднократно финансово подпомагане по Програмата на мерките за закрила на деца с изявени дарби от държавни, общински и частни училища през 2019 г., приета с Постановление № 97 на Министерския съвет от 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138123",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138124",
+      "title": "Постановление № 132 от 30 май 2019 г. за одобряване на допълнителни трансфери за закупуване на познавателни книжки, учебници, достъп до електронно четими учебници, учебни комплекти и учебни помагала за децата и учениците в общинските детски градини и училища за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138124",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138261",
+      "title": "Постановление № 133 от 31 май 2019 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция „Железопътна администрация“, приет с Постановление № 167 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138261",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138262",
+      "title": "Постановление № 134 от 31 май 2019 г. за одобряване на допълнителни разходи/трансфери за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137943",
+      "title": "Изменения към Международния кодекс за конструкцията и оборудването на кораби, превозващи опасни химикали в наливно състояние (IBC Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137943",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138101",
+      "title": "Правилник за устройството и дейността на Военна академия „Георги Стойков Раковски“",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138101",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137897",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-6 от 2018 г. за военномедицинска експертиза",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "137945",
+      "title": "Наредба за изменение и допълнение на Наредба № 8121з-344 от 2014 г. за назначаване на държавна служба в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=137945",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138241",
+      "title": "Решение № 447-ЕП от 29 май 2019 г. за обявяване на окончателните резултати от произведените на 26 май 2019 г. избори за членове на Европейския парламент от Република България",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138241",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138242",
+      "title": "Решение № 456-ЕП от 31 май 2019 г. относно обявяване на избраните членове на Европейския парламент от Република България",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138242",
+      "targetLawCodes": []
+    }
+  ]
+}

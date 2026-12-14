@@ -1,0 +1,180 @@
+{
+  "number": 64,
+  "year": 2004,
+  "publishedAt": "2004-07-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "19544",
+      "title": "Закон за изменение и допълнение на Закона за малките и средните предприятия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19544",
+      "textSha256": "b0e0110218ba690ed69648f749239df1d9d386f00682c89ea70537b28ecc44ce",
+      "path": "materials/19544.md",
+      "targetLawCodes": [
+        "ZMSP"
+      ]
+    },
+    {
+      "idMat": "19545",
+      "title": "Решение по доклада за дейността на Комисията за борба с корупцията за периода м. ноември 2002 - 2003 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19545",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19546",
+      "title": "Решение за разрешаване изпращането на военен кораб с щатното му въоръжение и военнослужещи с личното си оръжие от Българската армия във връзка с четвъртото активиране на Черноморското оперативно съединение “Черноморски сили”",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19546",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19547",
+      "title": "Решение за разрешаване изпращането на механизиран взвод от Българската армия на подготовка в Кралство Холандия и транспортирането му до зоната на операцията на Стабилизиращите сили на НАТО (СФОР) в Босна и Херцеговина",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19547",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19548",
+      "title": "Решение за разрешаване участието на контингент от Българската армия в учението на НАТО по “Партньорство за мир” “Кооператив бест ефорт 2004” на територията на Република Азербайджан",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19548",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19549",
+      "title": "Решение за изменение на Решение за ново определяне числеността на съставите на постоянните комисии на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19549",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19550",
+      "title": "Решение за определяне на Комисия за одитиране на годишния финансов отчет на Сметната палата за 2003 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19550",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19551",
+      "title": "Указ № 243 за наименуване на географски обекти на остров Ливингстън от архипелага Южни Шетлъндски острови, Антарктика",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19551",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19552",
+      "title": "Указ № 248 за насрочване на нов избор за кмет на кметство с. Брягово, община Хасково, област Хасково, на 25 септември 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19552",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19553",
+      "title": "Указ № 249 за насрочване на нов избор за кмет на кметство с. Големанци, община Хасково, област Хасково, на 25 септември 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19553",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19554",
+      "title": "Указ № 250 за насрочване на частичен избор за кмет на кметство с. Гривка, община Крумовград, област Кърджали, на 25 септември 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19554",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19556",
+      "title": "Постановление № 164 от 14 юли 2004 г. за приемане на Наредба за условията и реда за предаване на радиоактивни отпадъци на Държавно предприятие “Радиоактивни отпадъци”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19556",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19557",
+      "title": "Постановление № 165 от 14 юли 2004 г. за организацията и координацията на обмена на информация за технически регламенти и правила за услуги на информационното общество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19557",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19558",
+      "title": "Постановление № 166 от 14 юли 2004 г. за приемане на Наредба за определяне на показателите за обособяване на видовете райони за целенасочено въздействие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19558",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19559",
+      "title": "Постановление № 167 от 15 юли 2004 г. за изменение и допълнение на Устройствения правилник на Агенция “Митници”, приет с Постановление № 1 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19559",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19560",
+      "title": "Постановление № 168 от 15 юли 2004 г. за приемане на Наредба за съществените изисквания към въжените линии за превоз на хора и оценяване на съответствието на техните предпазни устройства и подсистеми",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19560",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "68972",
+      "title": "Поправка в решения на Министерския съвет: № 566 от 7 юли 2004 г. за предоставяне на концесия за добив на подземни богатства, № 567 от 7 юли 2004 г. за предоставяне на концесия за добив на подземни богатства, и № 569 от 7 юли 2004 г. за предоставяне на концесия за добив на подземни богатства (ДВ, бр. 62 от 2004 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=68972",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19561",
+      "title": "Наредба за изменение и допълнение на Наредбата за лечение на чужденците в Република България",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19561",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19562",
+      "title": "Наредба № 4 от 5 юли 2004 г. за норми за озон и алармени прагове за нивата на озон в атмосферния въздух",
+      "issuer": "Министерство на околната среда и водите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19562",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19563",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 1999 г. за регистриране и отчитане на продажби в търговските обекти",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "19564",
+      "title": "Наредба № 1 от 9 юли 2004 г. за минималните размери на адвокатските възнаграждения",
+      "issuer": "Висш адвокатски съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19564",
+      "targetLawCodes": []
+    }
+  ]
+}

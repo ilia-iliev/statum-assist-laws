@@ -1,0 +1,140 @@
+{
+  "number": 29,
+  "year": 2004,
+  "publishedAt": "2004-04-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "21291",
+      "title": "Закон за изменение и допълнение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21291",
+      "textSha256": "e286082963f229eded49774c7c2139186025a374f65080e55232dcc56435cbcd",
+      "path": "materials/21291.md",
+      "targetLawCodes": [
+        "ZSV"
+      ]
+    },
+    {
+      "idMat": "21292",
+      "title": "Решение във връзка с Великденската ваканция на Народното събрание за 2004 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21292",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21293",
+      "title": "Решение за разрешаване изпращането на кораби от Българската армия в Средиземно море за участие в учението на НАТО “ПАСЕКС”",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21293",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21294",
+      "title": "Постановление № 67 от 30 март 2004 г. за преминаване на Института по хидро- и аеродинамика - Варна, към Българската академия на науките",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21294",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21295",
+      "title": "Постановление № 68 от 30 март 2004 г. за изменение и допълнение на Постановление № 90 на Министерския съвет от 2000 г. за условията и реда за предоставяне на стипендии на студентите, докторантите и специализантите от държавните висши училища и научни организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21295",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21296",
+      "title": "Решение № 221 от 26 март 2004 г. за признаване на Българската търговско-промишлена палата за представителна организация на работодателите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21296",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21297",
+      "title": "Решение № 222 от 26 март 2004 г. за признаване на Българския съюз на частните предприемачи “Възраждане” за представителна организация на работодателите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21297",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21271",
+      "title": "Решение № 223 от 26 март 2004 г. за признаване на Съюза за стопанска инициатива за представителна организация на работодателите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21271",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21298",
+      "title": "Решение № 224 от 26 март 2004 г. за признаване на Съюза на работодателите в България за представителна организация на работодателите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21298",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21299",
+      "title": "Решение № 225 от 26 март 2004 г. за признаване на Българската стопанска камара за представителна организация на работодателите на национално равнище",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21299",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21300",
+      "title": "Решение № 242 от 29 март 2004 г. за упълномощаване министъра на икономиката да прекрати по взаимно съгласие договора за предоставяне на концесия за подземни богатства - неметални полезни изкопаеми - индустриални минерали - огнеупорни и каменинови глини, във връзка с техния добив от находище “Качица - запад”, сключен на 18 юли 2001 г. с “Огнеупорни глини” - АД, Плевен, област Плевен",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21300",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21301",
+      "title": "Правилник за устройството, дейността, организацията на работа и структурата на Комисията за регулиране на съобщенията и на нейната администрация",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21301",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21272",
+      "title": "Наредба № 11 от 2 март 2004 г. за производство и търговия на лозов посадъчен материал",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21273",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 1999 г. за таксиметров превоз на пътници",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21274",
+      "title": "Наредба за изменение на Наредба № 6 от 2002 г. за реда за наблюдение и осигуряване на прозрачност на държавните помощи",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21275",
+      "title": "Наредба за изменение и допълнение на Наредба № 22 от 1998 г. за централен кредитен регистър на банките",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21275",
+      "targetLawCodes": []
+    }
+  ]
+}

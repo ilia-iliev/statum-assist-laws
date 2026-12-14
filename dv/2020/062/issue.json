@@ -1,0 +1,69 @@
+{
+  "number": 62,
+  "year": 2020,
+  "publishedAt": "2020-07-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "149571",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149571",
+      "textSha256": "bead6726ce7f4e82ffb05ff94e8c0871e9f63175540dc650a8d91e1bae5b9028",
+      "path": "materials/149571.md",
+      "targetLawCodes": [
+        "ZUT",
+        "ZES"
+      ]
+    },
+    {
+      "idMat": "149768",
+      "title": "Решение за приемане на Процедурни правила за условията и реда за предлагане на кандидати за председател на Комисията за енергийно и водно регулиране, представяне и публично оповестяване на документите и изслушване на кандидатите в Комисията по енергетика, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149718",
+      "title": "Указ № 131 за награждаване на Христо Генадиев Григоров с орден „За гражданска заслуга“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149698",
+      "title": "Решение № 7 от 30 юни 2020 г. по конституционно дело № 11 от 2019 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149698",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149744",
+      "title": "Постановление № 152 от 9 юли 2020 г. за отменяне на Правилника за устройството и дейността на Националния военен университет „Васил Левски“, приет с Постановление № 200 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149744",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149714",
+      "title": "Наредба за изменение и допълнение на Наредба № 6 от 2015 г. за прилагане на мярка 13 „Плащания за райони с природни или други специфични ограничения“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149714",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "149716",
+      "title": "Решение № 1833-МИ от 7 юли 2020 г. относно утвърждаване образци на изборни книжа за произвеждане на нови и частични избори за общински съветници и за кметове",
+      "issuer": "Централна избирателна комисия",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=149716",
+      "targetLawCodes": []
+    }
+  ]
+}

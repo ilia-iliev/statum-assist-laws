@@ -1,0 +1,18 @@
+{
+  "number": 78,
+  "year": 2000,
+  "publishedAt": "2000-09-26",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200007801",
+      "title": "Закон за лова и опазване на дивеча",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "487b613d7701ac8b1e059397fa03b6ca5967b5e5d8806a86c46b1961c6b4bc1f",
+      "path": "materials/99200007801.md"
+    }
+  ]
+}

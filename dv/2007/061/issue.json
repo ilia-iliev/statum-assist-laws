@@ -1,0 +1,96 @@
+{
+  "number": 61,
+  "year": 2007,
+  "publishedAt": "2007-07-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3987",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3987",
+      "textSha256": "8dc327a17083e15b86bce83a6275b3ea4eaaad44338467a1abf4f2a2e2106b8d",
+      "path": "materials/3987.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "3988",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3988",
+      "textSha256": "5871435ac81610243fd16ef2211b72a5385252e79dbe92f4ce20d1427dc163d1",
+      "path": "materials/3988.md",
+      "targetLawCodes": [
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "3989",
+      "title": "Решение за попълване състава на Комисията по икономическата политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3989",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3990",
+      "title": "Решение за попълване състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3990",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3991",
+      "title": "Постановление № 162 от 16 юли 2007 г. за допълнение на Списъка на държавите и организациите, спрямо които Република България прилага забрана или ограничения върху продажбата и доставките на въоръжение и свързаното с него оборудване, в съответствие с резолюции на Съвета за сигурност на ООН и решения на Европейския съюз и на Организацията за сигурност и сътрудничество в Европа, утвърден с Постановление № 91 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3991",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3992",
+      "title": "Постановление № 163 от 16 юли 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет в изпълнение на Резолюция 1747 на Съвета за сигурност на ООН от 24 март 2007 г. и Обща позиция 246 на Съвета на ЕС от 23 април 2007 г. относно Ислямска република Иран",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3992",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3993",
+      "title": "Постановление № 164 от 16 юли 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет в изпълнение на резолюции на Съвета за сигурност на ООН и общи позиции на Съвета на ЕС",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3993",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3994",
+      "title": "Постановление № 165 от 16 юли 2007 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция “Българска служба за акредитация”, приет с Постановление № 375 на Министерския съвет от 2006 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3994",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3995",
+      "title": "Постановление № 166 от 17 юли 2007 г. за изменение и допълнение на Наредбата за регулиране на цените на топлинната енергия, приета с Постановление № 131 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3995",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3996",
+      "title": "Постановление № 175 от 24 юли 2007 г. за заплатите в бюджетните организации и дейности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3996",
+      "targetLawCodes": []
+    }
+  ]
+}

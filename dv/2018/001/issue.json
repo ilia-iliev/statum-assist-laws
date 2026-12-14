@@ -1,0 +1,36 @@
+{
+  "number": 1,
+  "year": 2018,
+  "publishedAt": "2018-01-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "121173",
+      "title": "Закон за допълнение на Закона за контрол върху наркотичните вещества и прекурсорите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121173",
+      "textSha256": "e112be7a36e706d0d3c55f2041ff2280464f69d39d6870b630f11c5368cb9b15",
+      "path": "materials/121173.md",
+      "targetLawCodes": [
+        "ZKNVP"
+      ]
+    },
+    {
+      "idMat": "121222",
+      "title": "Постановление № 329 от 22 декември 2017 г. за изменение и допълнение на Постановление № 25 на Министерския съвет от 2009 г. за създаване на Център за асистирана репродукция",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121222",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "121223",
+      "title": "Постановление № 330 от 22 декември 2017 г. за изменение и допълнение на Наредбата за условията и реда за регистриране на цените на тютюневите изделия, приета с Постановление № 192 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=121223",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "number": 19,
+  "year": 2003,
+  "publishedAt": "2003-02-28",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "101659",
+      "title": "Закон за допълнение на Закона за задълженията и договорите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101659",
+      "textSha256": "4dade3f7f18d9f090408f1cde28ff45f8bfe01ec47458e5109d1cff77a007886",
+      "path": "materials/101659.md",
+      "targetLawCodes": [
+        "ZZD",
+        "ZZP"
+      ]
+    },
+    {
+      "idMat": "101660",
+      "title": "Закон за изменение и допълнение на Закона за особените залози",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101660",
+      "textSha256": "cf33207b06058de7f896bc9178c5d91d003a73722ac4398a3f84478adad629af",
+      "path": "materials/101660.md",
+      "targetLawCodes": [
+        "ZOZ"
+      ]
+    },
+    {
+      "idMat": "101661",
+      "title": "Указ № 52 за награждаване на Анжел Раймонд Вагенщайн с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101661",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101662",
+      "title": "Указ № 53 за награждаване на Леон Аврам Даниел с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101662",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101663",
+      "title": "Указ № 56 за награждаване на лорд Джордж Робъртсън — генерален секретар на НАТО, с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101663",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101664",
+      "title": "Указ № 58 за награждаване на Емилия Евтимова Радева с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101664",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101665",
+      "title": "Постановление № 41 от 19 февруари 2003 г. за приемане на Наредба за предварително опакованите количества продукти и на Наредба за опаковките, използвани като съдове за измерване на обема на затворените в тях течности",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101665",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101666",
+      "title": "Постановление № 42 от 21 февруари 2003 г. за изменение на Постановление № 307 на Министерския съвет от 2001 г. за определяне на цени на тютюневите изделия от местно производство и от внос за вътрешния пазар",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101666",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101667",
+      "title": "Постановление № 43 от 21 февруари 2003 г. за изменение и допълнение на Наредбата за пенсиите, приета с Постановление № 30 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101667",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101668",
+      "title": "Постановление № 44 от 21 февруари 2003 г. за приемане на Наредба за реда за извършване на проверките за осъществяване на пряк контрол по защита на класифицираната информация",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101668",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101669",
+      "title": "Постановление № 45 от 21 февруари 2003 г. за приемане на Наредба за изискванията към плодовите конфитюри, желета, мармалади, желе-мармалади и подсладено пюре от кестени",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101669",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101670",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за народната просвета",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101670",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101672",
+      "title": "Наредба за изменение и допълнение на Наредба № 32 от 2001 г. за контрол на растения, растителни продукти, торове и хранителни среди и за изпитване, регистрация и контрол на фитофармацевтични препарати",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101672",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101675",
+      "title": "Наредба за допълнение на Наредба № 11 от г. за реда за писмено деклариране на стоки пред митническите учреждения",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101675",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101676",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 2000 г. за лицензиите и разрешенията, издавани от Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101676",
+      "targetLawCodes": []
+    }
+  ]
+}

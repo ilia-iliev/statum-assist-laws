@@ -1,0 +1,12 @@
+{
+  "idMat": "99199804101",
+  "title": "Закон за изменение и допълнение на Закона за стоковите борси и тържищата (ДВ, бр. 93 от 1996 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZSBT"
+  ],
+  "textSha256": "02b101f9f97d7e14374ec5d3505b82ca1fa01fb803de927412e51777f43029bb",
+  "path": "materials/99199804101.md"
+}

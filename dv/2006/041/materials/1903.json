@@ -1,0 +1,12 @@
+{
+  "idMat": "1903",
+  "title": "Закон за допълнение на Закона за нотариусите и нотариалната дейност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1903",
+  "textSha256": "8b690200489328884789ba2780fd4e9d50861a941b04f6afeac8be5f4b70ed94",
+  "path": "materials/1903.md",
+  "targetLawCodes": [
+    "ZNNDI"
+  ]
+}

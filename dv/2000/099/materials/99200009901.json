@@ -1,0 +1,12 @@
+{
+  "idMat": "99200009901",
+  "title": "Закон за изменение и допълнение на Закона за преобразуване и приватизация на държавни и общински предприятия",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZOSOI"
+  ],
+  "textSha256": "b93b92d8ad8506e43224706c652eee42021cd05d1ba5ab773c1baed1e5eccb4f",
+  "path": "materials/99200009901.md"
+}

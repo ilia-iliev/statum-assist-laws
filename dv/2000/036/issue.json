@@ -1,0 +1,30 @@
+{
+  "number": 36,
+  "year": 2000,
+  "publishedAt": "2000-05-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200003601",
+      "title": "Закон за изменение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "a524e3adf9bc95340d61330f2a529ca9b158259f26be0094c8c65d2930093da6",
+      "path": "materials/99200003601.md"
+    },
+    {
+      "idMat": "99200003602",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZLZ"
+      ],
+      "textSha256": "7fad0aa1366faae63245825156d3b624c9b3583fae30d99e7496e5e75cb24061",
+      "path": "materials/99200003602.md"
+    }
+  ]
+}

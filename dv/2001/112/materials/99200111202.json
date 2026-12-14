@@ -1,0 +1,14 @@
+{
+  "idMat": "99200111202",
+  "title": "Закон за изменение и допълнение на Закона за далекосъобщенията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZPU",
+    "ZNS",
+    "ZRT"
+  ],
+  "textSha256": "09b644ca53b41e2800aad0ac39bbc043a1ae9f4ee98c37d444e4ca1a0be9195a",
+  "path": "materials/99200111202.md"
+}

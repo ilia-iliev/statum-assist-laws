@@ -1,0 +1,60 @@
+{
+  "number": 9,
+  "year": 2022,
+  "publishedAt": "2022-02-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "168409",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=168409",
+      "textSha256": "9eff731cba1f54d4d60ce287ddd68aba2cbcff1731d1e093d7dfc8ab5670bc40",
+      "path": "materials/168409.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "168431",
+      "title": "Постановление № 9 от 27 януари 2022 г. за допълнение на Наредбата за реда за класифициране на растенията и веществата като наркотични, приета с Постановление № 293 на Министерския съвет от 2011 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=168431",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "168391",
+      "title": "Меморандум за разбирателство между Министерството на земеделието на Република България и Министерството на земеделието, горите и водното стопанство на Република Северна Македония за сътрудничество в областта на земеделието, аграрните науки, селските райони и горското стопанство като основа за водене на преговори",
+      "issuer": "Министерство на земеделието",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=168391",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "168435",
+      "title": "Наредба № 1 от 26 януари 2022 г. за придобиване на квалификация по професията „Техник-технолог по качеството на храни и напитки“",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=168435",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "168249",
+      "title": "Правила за използване на радиочестотния спектър за електронни съобщителни мрежи от неподвижна радиослужба след издаване на разрешение",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=168249",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "168250",
+      "title": "Изменение и допълнение на Правилата за свободно използване на радиочестотния спектър",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=168250",
+      "targetLawCodes": []
+    }
+  ]
+}

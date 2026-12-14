@@ -1,0 +1,12 @@
+{
+  "idMat": "99200003602",
+  "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZLZ"
+  ],
+  "textSha256": "7fad0aa1366faae63245825156d3b624c9b3583fae30d99e7496e5e75cb24061",
+  "path": "materials/99200003602.md"
+}

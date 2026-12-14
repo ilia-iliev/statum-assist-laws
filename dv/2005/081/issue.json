@@ -1,0 +1,100 @@
+{
+  "number": 81,
+  "year": 2005,
+  "publishedAt": "2005-10-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "916",
+      "title": "Закон за изменение и допълнение на Закона за статистиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=916",
+      "textSha256": "50c310df3a97cb1496301e786e6ca6f137e84819192a8d48ebd123dc01444d70",
+      "path": "materials/916.md",
+      "targetLawCodes": [
+        "ZS2"
+      ]
+    },
+    {
+      "idMat": "917",
+      "title": "Указ № 310 за освобождаване на Евгений Пенков Еков от длъжността извънреден и пълномощен посланик на Република България в Република Молдова и за назначаване на Николай Илиев Илиев за извънреден и пълномощен посланик на Република България в Република Молдова",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=917",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "918",
+      "title": "Решение № 9 от 29 септември 2005 г. по конституционно дело № 6 от 2005 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=918",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "919",
+      "title": "Постановление № 208 от 3 октомври 2005 г. за изменение и допълнение на Постановление № 40 на Министерския съвет от 2005 г. за условията и реда за отпускане на временни безлихвени заеми на общините от централния бюджет за финансиране на разходи по одобрени проекти по Специалната предприсъединителна програма на Европейския съюз за развитие на земеделието и селските райони в Република България (САПАРД) и за възстановяването им",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=919",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "920",
+      "title": "Постановление № 209 от 3 октомври 2005 г. за осигуряване на средства за издръжка на Комисията за установяване на имущество, придобито от престъпна дейност, за 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=920",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "921",
+      "title": "Постановление № 210 от 3 октомври 2005 г. за финансово осигуряване на дейностите по участието на Република България в НАТО през 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=921",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "922",
+      "title": "Постановление № 211 от 4 октомври 2005 г. за приемане на Наредба за работа с генетично модифицирани организми в контролирани условия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "923",
+      "title": "Постановление № 212 от 4 октомври 2005 г. за приемане на Наредба за освобождаване на генетично модифицирани организми в околната среда и пускането им на пазара",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=923",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "924",
+      "title": "Решение № 782 от 30 септември 2005 г. за обявяване на 16 януари за професионален празник на растително-защитника",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=924",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "925",
+      "title": "Наредба № 3 от 29 септември 2005 г. за паричните преводи и платежните системи",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "926",
+      "title": "Наредба № 16 от 29 септември 2005 г. за електронните платежни инструменти",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=926",
+      "targetLawCodes": []
+    }
+  ]
+}

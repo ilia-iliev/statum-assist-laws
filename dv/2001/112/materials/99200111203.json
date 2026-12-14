@@ -1,0 +1,12 @@
+{
+  "idMat": "99200111203",
+  "title": "Закон за изменение и допълнение на Закона за пощенските услуги (ДВ, бр. 64 от 2000 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZPU"
+  ],
+  "textSha256": "2e591e08ebacef88e7332d56c636a48ae1825376e884faf7b9ae32bfbdbf5b6a",
+  "path": "materials/99200111203.md"
+}

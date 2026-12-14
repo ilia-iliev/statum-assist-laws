@@ -1,0 +1,12 @@
+{
+  "idMat": "77261",
+  "title": "Закон за изменение на Закона за висшето образование",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=77261",
+  "textSha256": "851219d550f49c1af25a8232d45de5885d9a54423b5f1268dca64271182806a5",
+  "path": "materials/77261.md",
+  "targetLawCodes": [
+    "ZVO"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "21122",
+  "title": "Закон за изменение и допълнение на Закона за чуждестранните инвестиции",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21122",
+  "textSha256": "1cd6cd671d22ec8a2735b93b2f040bb121d4f22a317c9fffce3e3857efdd8063",
+  "path": "materials/21122.md",
+  "targetLawCodes": [
+    "ZPPCK"
+  ]
+}

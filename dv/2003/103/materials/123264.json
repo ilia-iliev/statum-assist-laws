@@ -1,0 +1,13 @@
+{
+  "idMat": "123264",
+  "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123264",
+  "textSha256": "dffee2e3e36aba8b9c23eb000032334d7b57e11bedd91167f912ab828d852981",
+  "path": "materials/123264.md",
+  "targetLawCodes": [
+    "ZMVR",
+    "ZQRB"
+  ]
+}

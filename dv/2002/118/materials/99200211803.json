@@ -1,0 +1,12 @@
+{
+  "idMat": "99200211803",
+  "title": "Закон за изменение и допълнение на Закона за акцизите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZP3"
+  ],
+  "textSha256": "9a57a77bf61087c58f1dea69012a49cecbabba0581b697b068afc8548286544a",
+  "path": "materials/99200211803.md"
+}

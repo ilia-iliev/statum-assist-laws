@@ -1,0 +1,133 @@
+{
+  "number": 101,
+  "year": 2004,
+  "publishedAt": "2004-11-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "18406",
+      "title": "Закон за изменение и допълнение на Закона за общинската собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18406",
+      "textSha256": "9e2da9e81ffd7fef3b2a309550332d0af6bb77c34f412c7de318c4c02921a3c0",
+      "path": "materials/18406.md",
+      "targetLawCodes": [
+        "ZOS",
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "18407",
+      "title": "Решение във връзка с разискванията по питането на народния представител Ангел Найденов към заместник министър-председателя и министър на икономиката Лидия Шулева",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18407",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18408",
+      "title": "Указ № 336 за награждаване на г-н Никола Саркози - министър на икономиката, финансите и индустрията на Френската република, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18408",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18409",
+      "title": "Постановление № 295 от 4 ноември 2004 г. за изменение и допълнение на Правилника за прилагане на Закона за концесиите, приет с Постановление № 240 на Министерския съвет от 1995 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18409",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18410",
+      "title": "Решение № 889 от 10 ноември 2004 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - варовици, представляващи изключителна държавна собственост, от находище “Скравена”, разположено в землището на с. Скравена, община Ботевград, Софийска област",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18410",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18411",
+      "title": "Правилник за дейността и организацията на работа на Център “Фонд за лечение на деца”",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18411",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18412",
+      "title": "Правилник за осигуряване и управление на качеството на отбранителни продукти за Министерството на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18412",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18413",
+      "title": "Наредба № 13 от 24 септември 2004 г. за придобиване на квалификация по професия “Камериер”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18413",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18414",
+      "title": "Наредба № 14 от 24 септември 2004 г. за придобиване на квалификация по професия “Дърводелец”",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18414",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18415",
+      "title": "Наредба № 2 от 5 ноември 2004 г. за условията и реда за начисляване и разходване на средствата за развитие на материалната база, за повишаване на квалификацията и за стимулиране на служителите от Агенцията по вписванията",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18415",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18416",
+      "title": "Наредба за изменение на Наредба № 11 от 2004 г. за прегледите на корабите и корабопритежателите",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18416",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18417",
+      "title": "Наредба за изменение и допълнение на Наредба № 5 от 2002 г. за условията и реда за придобиване, изплащане и търговия с държавни ценни книжа",
+      "issuer": "Министерство на финансите, Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18417",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18418",
+      "title": "Решение № 9028 от 4 ноември 2004 г. по адм. д. № 5294 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18418",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70924",
+      "title": "Поправка в Правилника за изменение и допълнение на Правилника за прилагане на Закона за акцизите (ДВ, бр. 97 от 2004 г.)",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70924",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "70925",
+      "title": "Поправка в Наредба № 4 от 9.VI.2004 г. за техническа експлоатация на електрообзавеждането (ДВ, бр. 99 от 2004 г.)",
+      "issuer": "Министерство на енергетиката и енергийните ресурси",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=70925",
+      "targetLawCodes": []
+    }
+  ]
+}

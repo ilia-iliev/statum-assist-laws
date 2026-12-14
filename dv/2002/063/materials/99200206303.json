@@ -1,0 +1,12 @@
+{
+  "idMat": "99200206303",
+  "title": "Закон за изменение и допълнение на Закона за възстановяване на собствеността върху горите и земите от горския фонд",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZVSGZG"
+  ],
+  "textSha256": "c4c84259d6cbd5867cac65b998db64e3f7ee8fd3a405bf158817c2ce194b9eda",
+  "path": "materials/99200206303.md"
+}

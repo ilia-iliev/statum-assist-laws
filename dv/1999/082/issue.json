@@ -1,0 +1,36 @@
+{
+  "number": 82,
+  "year": 1999,
+  "publishedAt": "1999-09-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199908201",
+      "title": "Закон за ратифициране на Консулската конвенция между Република България и Република Македония Член единствен. Ратифицира Консулската конвенция между Република България и Република Македония, подписана на 22 февруари 1999 г. в София. Законът е приет от XXXVIII Народно събрание на 3 септември 1999 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Йордан Соколов 50467",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199908202",
+      "title": "Закон за автомобилните превози Г л а в а п ъ р в а",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "e4f1f4b91e09f81516ed4cf81def56c1ade912e803cbe6b3f392f9ae4a10cb40",
+      "path": "materials/99199908202.md"
+    },
+    {
+      "idMat": "99199908203",
+      "title": "Закон за фуражите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f472494858ce927efa9f204fab0125f38ce4dac029e20c4654e865bb413f2fdf",
+      "path": "materials/99199908203.md"
+    }
+  ]
+}

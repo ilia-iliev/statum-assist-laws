@@ -1,0 +1,21 @@
+{
+  "number": 27,
+  "year": 2000,
+  "publishedAt": "2000-03-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200002701",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZQAV",
+        "ZOOS"
+      ],
+      "textSha256": "948e02d396738961de47f4ea4ae18d46b5e80dcb1002f0eb5b8984cb6494b9f8",
+      "path": "materials/99200002701.md"
+    }
+  ]
+}

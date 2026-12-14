@@ -1,0 +1,286 @@
+{
+  "number": 98,
+  "year": 2007,
+  "publishedAt": "2007-11-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "4450",
+      "title": "Закон за изменение и допълнение на Закона за филмовата индустрия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4450",
+      "textSha256": "4c95c07569cc54fa042ad376c1735ea630cd9f6f02dfa52d1d4a63edec8a06cf",
+      "path": "materials/4450.md",
+      "targetLawCodes": [
+        "ZFI"
+      ]
+    },
+    {
+      "idMat": "4451",
+      "title": "Закон за изменение на Закона за бюджета на Националната здравноосигурителна каса за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4451",
+      "textSha256": "16fabf7d340bde361c79418191ba4e51fcca359fa1bf82b0883155a22969afbf",
+      "path": "materials/4451.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4452",
+      "title": "Указ № 362 за освобождаване на Горан Стефанов Йонов от длъжността извънреден и пълномощен посланик на Република България в Кралство Швеция и за назначаване на Иван Голубинов Цветков за извънреден и пълномощен посланик на Република България в Кралство Швеция",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4452",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4453",
+      "title": "Указ № 363 за назначаване на Бойко Христов Мирчев - извънреден и пълномощен посланик на Република България в Република Индонезия, и за извънреден и пълномощен посланик на Република България в Република Сингапур със седалище в Джакарта",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4453",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4454",
+      "title": "Указ № 364 за освобождаване на Бисерка Василева Бенишева от длъжността извънреден и пълномощен посланик на Република България в Ирландия и за назначаване на Емил Савов Ялнъзов за извънреден и пълномощен посланик на Република България в Ирландия",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4454",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4455",
+      "title": "Указ № 365 за награждаване на Андрей Тимев Иванов с орден “За гражданска заслуга” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4455",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4456",
+      "title": "Указ № 366 за награждаване на Господин Атанасов Господинов с орден “За гражданска заслуга” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4456",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4457",
+      "title": "Указ № 367 за награждаване на Павел Димитров Игнатов с орден “За гражданска заслуга” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4457",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4458",
+      "title": "Указ № 370 за насрочване на нов избор за кмет на кметство Рибник, община Петрич, област Благоевград, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4458",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4459",
+      "title": "Указ № 371 за насрочване на нов избор за кмет на кметство Жеглица, община Видин, област Видин, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4459",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4460",
+      "title": "Указ № 372 за насрочване на нов избор за кмет на кметство Карбинци, община Димово, област Видин, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4460",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4461",
+      "title": "Указ № 373 за насрочване на нов избор за кмет на кметство Ботуня, община Криводол, област Враца, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4461",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4462",
+      "title": "Указ № 374 за насрочване на нов избор за кмет на кметство Бобовец, община Балчик, област Добрич, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4462",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4463",
+      "title": "Указ № 375 за насрочване на нов избор за кмет на кметство Царичино, община Балчик, област Добрич, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4463",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4464",
+      "title": "Указ № 376 за насрочване на нов избор за кмет на кметство Люляково, община Генерал Тошево, област Добрич, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4464",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4465",
+      "title": "Указ № 377 за насрочване на нов избор за кмет на кметство Мала Фуча, община Бобов дол, област Кюстендил, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4465",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4466",
+      "title": "Указ № 378 за насрочване на нов избор за кмет на кметство Малиново, община Ловеч, област Ловеч, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4467",
+      "title": "Указ № 379 за насрочване на нов избор за кмет на кметство Горни Цибър, община Вълчедръм, област Монтана, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4467",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4468",
+      "title": "Указ № 380 за насрочване на нов избор за кмет на кметство Говедаре, община Пазарджик, област Пазарджик, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4468",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4469",
+      "title": "Указ № 381 за насрочване на нов избор за кмет на кметство Мирянци, община Пазарджик, област Пазарджик, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4469",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4470",
+      "title": "Указ № 382 за насрочване на нов избор за кмет на кметство Калугерене, община Главиница, област Силистра, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4470",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4471",
+      "title": "Указ № 383 за насрочване на нов избор за кмет на кметство Върлино, община Неделино, област Смолян, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4471",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4472",
+      "title": "Указ № 384 за насрочване на нов избор за кмет на кметство Трънково, община Елхово, област Ямбол, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4472",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4473",
+      "title": "Указ № 385 за насрочване на нов избор за кмет на кметство с. Пещера, община Земен, област Перник, на 16 февруари 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4473",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4474",
+      "title": "Постановление № 275 от 16 ноември 2007 г. за изменение на Постановление № 260 на Министерския съвет от 2003 г. за определяне възнагражденията на кадровите военнослужещи при участие на Република България в операции по поддържане на мира и в мисии, провеждани под егидата на международни организации",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4474",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4475",
+      "title": "Постановление № 276 от 16 ноември 2007 г. за изменение и допълнение на Наредбата за служебните командировки и специализации в чужбина, приета с Постановление № 115 на Министерския съвет от 2004 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4476",
+      "title": "Постановление № 277 от 19 ноември 2007 г. за приемане на Наредба за реда и начина за нанасяне на специфичната маркировка за идентификация на радиосъоръженията",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4476",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4477",
+      "title": "Постановление № 278 от 19 ноември 2007 г. за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4477",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4478",
+      "title": "Постановление № 279 от 19 ноември 2007 г. за предоставяне на допълнителни средства за увеличаване възнагражденията на заетите в системата на народната просвета",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4478",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4479",
+      "title": "Постановление № 282 от 22 ноември 2007 г. за одобряване на допълнителни средства за еднократно изплащане на допълнителна сума към пенсиите за декември 2007 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4479",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "42855",
+      "title": "Поправка в Постановление № 269 от 2007 г. за изменение на Постановление № 212 от 2007 г. за предоставяне на държавна помощ за компенсиране на загуби на земеделски производители на зърнени храни (ДВ, бр. 95 от 2007 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=42855",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4480",
+      "title": "Наредба № РД-16-996 от 31 октомври 2007 г. за съдържанието, структурата, условията и реда за представяне на информация от предприятията, които осъществяват дейности по добив на енергийни ресурси, преработка и търговия с горива, преобразуване, пренос, разпределение и търговия с енергия и природен газ, за целите на енергийното прогнозиране и планиране",
+      "issuer": "Министерство на икономиката и енергетиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4480",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4481",
+      "title": "Наредба № 1 от 14 ноември 2007 г. за униформеното облекло на работещите в Държавната агенция по горите, нейните структури, специализираните териториални звена, държавните дивечовъдни станции и учебно-опитните горски стопанства",
+      "issuer": "Държавна агенция по горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4481",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "4482",
+      "title": "Решение № 1306 от 25 октомври 2007 г. за Технически изисквания за работа на електронните съобщителни мрежи от радиослужба “Радиоразпръскване” и съоръженията, свързани с тях",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4482",
+      "targetLawCodes": []
+    }
+  ]
+}

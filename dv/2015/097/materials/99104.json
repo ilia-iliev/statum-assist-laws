@@ -1,0 +1,12 @@
+{
+  "idMat": "99104",
+  "title": "Закон за изменение и допълнение на Закона за достъп до обществена информация",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=99104",
+  "textSha256": "2ada4269818145c82318ceff19fefb7a4f9ba1aee55d5852d721c6b8ced59184",
+  "path": "materials/99104.md",
+  "targetLawCodes": [
+    "ZDOI"
+  ]
+}

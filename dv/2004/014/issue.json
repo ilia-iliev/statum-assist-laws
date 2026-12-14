@@ -1,0 +1,130 @@
+{
+  "number": 14,
+  "year": 2004,
+  "publishedAt": "2004-02-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "21623",
+      "title": "Закон за регионалното развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21623",
+      "textSha256": "2b1b122302f009b3e150d93900e52f3765febf58e258754ddf9bec77b6a7663f",
+      "path": "materials/21623.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21624",
+      "title": "Решение за приемане на Годишния доклад за младежта за 2002 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21624",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21625",
+      "title": "Решение за разрешаване изпращането на механизиран взвод от Българската армия на подготовка във Федерална република Германия и транспортирането му до зоната на операцията на Стабилизиращите сили (СФОР) в Босна и Херцеговина по мандат на Съвета за сигурност на ООН и под командването на НАТО",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21625",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21608",
+      "title": "Решение № 84 от 16 февруари 2004 г. за определяне на спечелилия присъствен конкурс кандидат за предоставяне на концесия върху бъдещ обект - водностопански съоръжения язовир “Раков дол”, изравнителен водоем и гравитачна деривация от него - публична държавна собственост, които ще бъдат изградени със средства на концесионера",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21608",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21626",
+      "title": "Решение № 91 от 16 февруари 2004 г. за предоставяне на концесия за добив на подземни богатства - строителни материали - пясъци и чакъли, по чл. 2, т. 5 от Закона за подземните богатства, от находище “Самуилово-изток”, община Сливен, област Сливен, на “Благоустройствени строежи” - ЕООД, Сливен",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21626",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "67084",
+      "title": "Поправка в Постановление № 30 от 2004 г. за изпълнението на държавния бюджет на Република България за 2004 г. (ДВ, бр. 13 от 2004 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=67084",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21609",
+      "title": "Конвенция за опазване и използване на трансграничните водни течения и международните езера",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21609",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21610",
+      "title": "Протокол към Конвенцията от 1979 г. за трансгранично замърсяване на въздуха на далечни разстояния с тежки метали",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21610",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21611",
+      "title": "Правилник за дейността на спасителните центрове",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21611",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21612",
+      "title": "Наредба № 2 от 20 януари 2004 г. за правилата и изискванията за събиране на билки и генетичен материал от лечебни растения",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21612",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21613",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за акцизите",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21613",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21627",
+      "title": "Наредба № 31 от 29 декември 2003 г. за норми за максимално допустимите количества на остатъци от пестициди в храните",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21627",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21614",
+      "title": "Наредба № 2 от 6 февруари 2004 г. за определяне на списък на заразните и паразитните болести, които подлежат на задължително съобщаване, регистрация и отчет",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21614",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21615",
+      "title": "Наредба № 1 от 16 януари 2004 г. за норми за бензен и въглероден оксид в атмосферния въздух",
+      "issuer": "Министерство на околната среда и водите, Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21615",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "21616",
+      "title": "Наредба за изменение на Наредба № 4 от 2003 г. за проектиране, изграждане и експлоатация на електрически уредби в сгради",
+      "issuer": "Министерство на регионалното развитие и благоустройството, Министерство на енергетиката и енергийните ресурси",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21616",
+      "targetLawCodes": []
+    }
+  ]
+}

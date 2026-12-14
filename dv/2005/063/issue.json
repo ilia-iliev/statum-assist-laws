@@ -1,0 +1,148 @@
+{
+  "number": 63,
+  "year": 2005,
+  "publishedAt": "2005-08-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "678",
+      "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=678",
+      "textSha256": "ceb2b7fb878df5f467fcb5386ae7fbecff95c5f09799486f2d39e6e2fdcd30ae",
+      "path": "materials/678.md",
+      "targetLawCodes": [
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "679",
+      "title": "Решение за приемане на процедурни правила за тайно гласуване за избор на министър-председател, приемане структура на Министерския съвет и избор на членове на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=679",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "680",
+      "title": "Решение за избиране на Комисия за провеждане на тайно гласуване за избор на министър-председател, приемане структура на Министерския съвет и избор на членове на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=680",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "681",
+      "title": "Решение за избиране на министър-председател на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=681",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "682",
+      "title": "Решение по предложението за структура и състав на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=682",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "683",
+      "title": "Указ № 243 за награждаване на г-н Джеймс Пардю - извънреден и пълномощен посланик на Съединените американски щати в Република България, с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=683",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "684",
+      "title": "Постановление № 174 от 25 юли 2005 г. за предоставяне на допълнителни средства по бюджета на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "685",
+      "title": "Постановление № 175 от 25 юли 2005 г. за изменение и допълнение на Правилника за устройството и дейността на болница “Лозенец”, приет с Постановление № 147 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=685",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "686",
+      "title": "Правилник за устройството и дейността на Център за контрол и оценка на качеството на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=686",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "687",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2004 г. за условията и реда, при които се осъществява дейността на операторите на електроенергийната система и на разпределителните мрежи, както и на оперативния дежурен персонал от електроенергийните обекти и електрическите уредби на потребителите",
+      "issuer": "Министерство на енергетиката и енергийните ресурси",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=687",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "688",
+      "title": "Наредба № 23 от 19 юли 2005 г. за физиологичните норми за хранене на населението",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=688",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "689",
+      "title": "Наредба за изменение и допълнение на Наредба № 38 от 2004 г. за определяне на списъка на заболяванията, за чието домашно лечение Националната здравноосигурителна каса заплаща лекарствата напълно или частично",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=689",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "690",
+      "title": "Решение № 7028 от 18 юли 2005 г. по административно дело № 1995 от 2005 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=690",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "691",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 13 от 2000 г. за прилагане на Наредбата за категоризиране на труда при пенсиониране",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=691",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "692",
+      "title": "Решение № 7081 от 19 юли 2005 г. по административно дело № 4402 от 2005 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=692",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "693",
+      "title": "Договор за изменение и допълнение на Националния рамков договор между Националната здравноосигурителна каса, Българския лекарски съюз и Съюза на стоматолозите в България за 2005 г.",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "61879",
+      "title": "Поправка на Министерство на транспорта и съобщенията в Европейската спогодба за международен превоз на опасни товари по шосе (ADR) (ДВ, бр. 73 от 1995 г.)",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=61879",
+      "targetLawCodes": []
+    }
+  ]
+}

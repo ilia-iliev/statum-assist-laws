@@ -1,0 +1,84 @@
+{
+  "number": 104,
+  "year": 2008,
+  "publishedAt": "2008-12-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "12581",
+      "title": "Закон за изменение и допълнение на Закона за достъп до обществена информация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12581",
+      "textSha256": "fd0eb8286df4824974ef13294542f80ff8a37b0dd111e049ee550199c2fe85c8",
+      "path": "materials/12581.md",
+      "targetLawCodes": [
+        "ZDOI"
+      ]
+    },
+    {
+      "idMat": "12699",
+      "title": "Решение за приемане на Отчета за изпълнението на държавния бюджет на Република България за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12699",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12700",
+      "title": "Решение по отчета за изпълнението на бюджета на Народното събрание за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12700",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12659",
+      "title": "Решение за приемане на Доклада за дейността на Комисията за разкриване на документите и за обявяване на принадлежност на български граждани към Държавна сигурност и разузнавателните служби на Българската народна армия за периода от 20 декември 2007 г. до 16 юли 2008 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12659",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12660",
+      "title": "Решение за приемане на Доклад за прилагането на закона и дейността на съдилищата за 2007 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12660",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12743",
+      "title": "Указ № 342 за награждаване на генерал-майор доцент Стоян Димитров Тонев - началник на Военномедицинска академия, с орден “Стара планина” първа степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12743",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12621",
+      "title": "Наредба за изменение и допълнение на Наредба № 18 от 2007 г. за условията и реда за разпределяне на храни от интервенционни запаси за социално слаби лица",
+      "issuer": "Министерство на труда и социалната политика, Министерство на здравеопазването, Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12621",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12714",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 1998 г. за задължителните минимални резерви, които банките поддържат при Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12714",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "12583",
+      "title": "Инструкция за изменение на Инструкция № 3 от 2008 г. за организиране и провеждане на изпитите на кандидатите за придобиване на правоспособност за управление на моторно превозно средство",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=12583",
+      "targetLawCodes": []
+    }
+  ]
+}

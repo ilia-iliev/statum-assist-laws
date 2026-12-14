@@ -1,0 +1,12 @@
+{
+  "idMat": "916",
+  "title": "Закон за изменение и допълнение на Закона за статистиката",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=916",
+  "textSha256": "50c310df3a97cb1496301e786e6ca6f137e84819192a8d48ebd123dc01444d70",
+  "path": "materials/916.md",
+  "targetLawCodes": [
+    "ZS2"
+  ]
+}

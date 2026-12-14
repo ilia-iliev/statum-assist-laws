@@ -1,0 +1,12 @@
+{
+  "idMat": "30982",
+  "title": "Закон за изменение и допълнение на Закона за администрацията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30982",
+  "textSha256": "538ad231d68ea72afa3b2b2f52a820c7321536de0e548e4819f05252d0054926",
+  "path": "materials/30982.md",
+  "targetLawCodes": [
+    "ZA2"
+  ]
+}

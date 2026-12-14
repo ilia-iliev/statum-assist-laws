@@ -1,0 +1,18 @@
+{
+  "number": 110,
+  "year": 1997,
+  "publishedAt": "1997-11-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199711001",
+      "title": "Закон за възстановяване на собствеността върху горите и земите от горския фонд",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "13c658445bdfe46e6b9433c1f995afc0301843765d3b6b8c834961fdc156a4ec",
+      "path": "materials/99199711001.md"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "number": 77,
+  "year": 2002,
+  "publishedAt": "2002-08-09",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200207701",
+      "title": "Закон за ратифициране на Финансовото споразумение между правителството на Република България и Френската агенция за развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200207702",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZRT"
+      ],
+      "textSha256": "09bc683b6053bc1b1211bc2fc4b962508b11d241972ef23b55dac1a74bcf5d0d",
+      "path": "materials/99200207702.md"
+    },
+    {
+      "idMat": "99200207703",
+      "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZAPSMP"
+      ],
+      "textSha256": "e18105f31c9cd0568618c2b4b112f564dea368cf2248365645ced78c1df06694",
+      "path": "materials/99200207703.md"
+    },
+    {
+      "idMat": "99200207704",
+      "title": "Закон за ратифициране на измененията и допълненията в Устава на Международната агенция по атомна енергия Член единствен. Ратифицира измененията и допълненията в Устава на Международната агенция по атомна енергия, приети с резолюция GC(43)/RES/19 и GC(43)/RES/8 от Генералната конференция на Международната агенция по атомна енергия на 1 октомври 1999 г. Законът е приет от XXXIX Народно събрание на 31 юли 2002 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Огнян Герджиков 45571",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200207705",
+      "title": "Закон за биологичното разнообразие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "0aadbfcbf2dc1fd9b6d45d2f534e283de43ba85a0e814b3f603d39ca8285e46f",
+      "path": "materials/99200207705.md"
+    }
+  ]
+}

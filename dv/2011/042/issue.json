@@ -1,0 +1,89 @@
+{
+  "number": 42,
+  "year": 2011,
+  "publishedAt": "2011-06-03",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "50895",
+      "title": "Закон за изменение и допълнение на Закона за стоковите борси и тържищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50895",
+      "textSha256": "d5872fcac3a33ddb526180a9f85598cf301b4c412ec67313185ab3b4f9c43c54",
+      "path": "materials/50895.md",
+      "targetLawCodes": [
+        "ZSBT"
+      ]
+    },
+    {
+      "idMat": "50896",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50896",
+      "textSha256": "f654a29928b200b89809c7eb5778e42ee92637a8654cf7aec0df0a128fa355fc",
+      "path": "materials/50896.md",
+      "targetLawCodes": [
+        "ZOOS",
+        "ZQAV"
+      ]
+    },
+    {
+      "idMat": "51295",
+      "title": "Указ № 119 за награждаване на проф. д-р Генчо Кръстев Начев с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51295",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51195",
+      "title": "Постановление № 146 от 26 май 2011 г. за предоставяне на средства на Българския Червен кръст за изпълнение на план за разпределение на храни от интервенционните запаси на Европейския съюз за социално слаби лица",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51195",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51197",
+      "title": "Постановление № 148 от 26 май 2011 г. за предоставяне на допълнителни средства от централния бюджет за 2011 г. по бюджета на Министерството на външните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51198",
+      "title": "Постановление № 149 от 26 май 2011 г. за изменение и допълнение на Постановление № 25 на Министерския съвет от 2009 г. за създаване на Център „Фонд за асистирана репродукция“",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51198",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "51199",
+      "title": "Постановление № 150 от 26 май 2011 г. за предоставяне на допълнителни средства от централния бюджет за 2011 г. по бюджета на Министерството на външните работи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=51199",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50957",
+      "title": "Правилник за устройството и дейността на Стационарната комуникационна и информационна система",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50957",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "50956",
+      "title": "Правилник за устройството и дейността на Военно-географската служба",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=50956",
+      "targetLawCodes": []
+    }
+  ]
+}

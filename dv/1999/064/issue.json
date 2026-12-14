@@ -1,0 +1,28 @@
+{
+  "number": 64,
+  "year": 1999,
+  "publishedAt": "1999-07-16",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199906401",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "fedd31a7b7d28c0be025a8d9cde950c9f375ea2113eab05e7c33cb2b0de9f4ee",
+      "path": "materials/99199906401.md"
+    },
+    {
+      "idMat": "99199906402",
+      "title": "Закон за енергетиката и енергийната ефективност Г л а в а п ъ р в а",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "2a538132c3afc54b79fa4c7966aca22cedd3de92b8f391c6834081a750319b84",
+      "path": "materials/99199906402.md"
+    }
+  ]
+}

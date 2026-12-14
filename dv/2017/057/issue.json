@@ -1,0 +1,82 @@
+{
+  "number": 57,
+  "year": 2017,
+  "publishedAt": "2017-07-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "116019",
+      "title": "Решение по Отчета за дейността на Съвета за електронни медии за периода 1 януари 2016 г. – 30 юни 2016 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116019",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116018",
+      "title": "Решение по Отчета за дейността на Съвета за електронни медии за периода 1 юли 2016 г. – 31 декември 2016 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116018",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116078",
+      "title": "Решение за приемане на процедурни правила за условията и реда за предлагане на кандидати за председател, заместник-председател и членове на Комисията за защита от дискриминация, представянето и публичното оповестяване на документите и изслушването на кандидатите в Комисията по вероизповеданията и правата на човека, както и процедурата за избор от Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116078",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116008",
+      "title": "Указ № 146 за насрочване на частичен избор за кмет на кметство Скалак, община Руен, област Бургас, на 8 октомври 2017 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116008",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "115925",
+      "title": "Решение № 9 от 6 юли 2017 г. по конституционно дело № 9 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=115925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "115926",
+      "title": "Решение № 10 от 6 юли 2017 г. по конституционно дело № 10 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=115926",
+      "textSha256": "cf11cb1fed22b2f70bec7211a8a64ae3c42be7116d4c1d0331219cfa136d22b7",
+      "path": "materials/115926.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "115937",
+      "title": "Правилник за устройството и дейността на Центъра за информационно осигуряване на образованието",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=115937",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "116025",
+      "title": "Наредба за изменениe и допълнение на Наредба № РД-07-5 от 2008 г. за условията и реда за отпускане на целева помощ за отопление",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=116025",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "115921",
+      "title": "Решение № 333 от 21 юни 2017 г. за изменение и допълнение на Правилата за осъществяване на електронни съобщения за собствени нужди чрез радиосъоръжения, които ползват радиочестотен спектър, който не е необходимо да бъде индивидуално определен (приети с Решение № 1368 от 31.05.2012 г.)",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=115921",
+      "targetLawCodes": []
+    }
+  ]
+}

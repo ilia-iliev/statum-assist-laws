@@ -1,0 +1,32 @@
+{
+  "number": 28,
+  "year": 2000,
+  "publishedAt": "2000-04-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200002801",
+      "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZAPSMP"
+      ],
+      "textSha256": "54ce124a224786f1e1a4c986c551f2089d7acae52536140ee5dd4a0c3758092c",
+      "path": "materials/99200002801.md"
+    },
+    {
+      "idMat": "99200002802",
+      "title": "Закон за изменение и допълнение на Закона за защитените територии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZT"
+      ],
+      "textSha256": "82dc70835dfe11aa9bc68598f348f1094bff0c10deb963d11228a1ac587467b6",
+      "path": "materials/99200002802.md"
+    }
+  ]
+}

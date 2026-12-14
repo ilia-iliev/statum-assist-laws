@@ -1,0 +1,12 @@
+{
+  "idMat": "34324",
+  "title": "Закон за изменение и допълнение на Закона за Националната агенция за приходите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34324",
+  "textSha256": "250a495103f9730297fd23e715945451732843b6fe72b9e9e9cc13d88c92c4ab",
+  "path": "materials/34324.md",
+  "targetLawCodes": [
+    "ZNAP"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "103893",
+  "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103893",
+  "textSha256": "cfc36577a4bbe91b373e0ce456f733dfbdd95ee200039b1231677fc6dcd3252e",
+  "path": "materials/103893.md",
+  "targetLawCodes": [
+    "ZNZ"
+  ]
+}

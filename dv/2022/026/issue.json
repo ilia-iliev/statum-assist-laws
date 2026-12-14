@@ -1,0 +1,84 @@
+{
+  "number": 26,
+  "year": 2022,
+  "publishedAt": "2022-04-01",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "171429",
+      "title": "Закон за изменение на Закона за българското гражданство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171429",
+      "textSha256": "d7693a260abca36587986d2171365c7c7d57260d877fa415789c9fe1866b7c7e",
+      "path": "materials/171429.md",
+      "targetLawCodes": [
+        "ZBG"
+      ]
+    },
+    {
+      "idMat": "171422",
+      "title": "Определение № 3 от 22 март 2022 г. по конституционно дело № 2 от 2022 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171422",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171510",
+      "title": "Постановление № 38 от 29 март 2022 г. за създаване на Съвет за електронно управление при Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171510",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171430",
+      "title": "Споразумение за заем между Европейския съюз като заемодател и Република България като заемополучател",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171430",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171449",
+      "title": "Програма между правителството на Република България и правителството на Република Северна Македония за сътрудничество в областта на образованието и науката за периода 2022 – 2025 г.",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171449",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171482",
+      "title": "Наредба за допълнение на Наредба № 10 от 2016 г. за организация на дейностите в училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171482",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171362",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2009 г. за условията, реда, механизма и критериите за заплащане от Националната здравноосигурителна каса на лекарствени продукти, медицински изделия и на диетични храни за специални медицински цели, договаряне на отстъпки и възстановяване на превишените средства при прилагане на механизъм, гарантиращ предвидимост и устойчивост на бюджета на НЗОК",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171357",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 2007 г. за търговия на посевен материал от зърнени култури на пазара на Европейския съюз",
+      "issuer": "Министерство на земеделието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171357",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "171484",
+      "title": "Наредба за изменение и допълнение на Наредба № 38 от 21.05.2020 г. за изискванията към дейността на инвестиционните посредници",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171484",
+      "targetLawCodes": []
+    }
+  ]
+}

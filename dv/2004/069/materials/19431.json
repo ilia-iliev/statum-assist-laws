@@ -1,0 +1,13 @@
+{
+  "idMat": "19431",
+  "title": "Закон за изменение и допълнение на Закона за семейни помощи за деца",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19431",
+  "textSha256": "55e91d424be2a339320ea19ccda5d9a07d0ee5208cec8abffb4589cddfe09bf7",
+  "path": "materials/19431.md",
+  "targetLawCodes": [
+    "ZSPD",
+    "KSOI"
+  ]
+}

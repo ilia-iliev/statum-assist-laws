@@ -1,0 +1,150 @@
+{
+  "number": 99,
+  "year": 2006,
+  "publishedAt": "2006-12-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "2918",
+      "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2918",
+      "textSha256": "b56ebaab5db1536c2d6d01498e80690bec3a55d0af76fcf842d78f4c10543a7f",
+      "path": "materials/2918.md",
+      "targetLawCodes": [
+        "ZQAV",
+        "ZMPVVP",
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "2919",
+      "title": "Решение за изменение на Решението за избиране на наблюдатели от Република България в Европейския парламент, прието на 26 август 2005 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2919",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2920",
+      "title": "Решение № 9 от 30 ноември 2006 г. по конституционно дело № 8 от 2006 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2920",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "47881",
+      "title": "Поправка в Решение № 783 от 2006 г. на Министерския съвет (ДВ, бр. 96 от 2006 г.)",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=47881",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2921",
+      "title": "Наредба за изменение и допълнение на Наредба № 30 от 2005 г. за условията и реда за осигуряване защита на лицата при медицинско облъчване",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2921",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2922",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 1999 г. за таксиметров превоз на пътници",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2922",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2923",
+      "title": "Наредба за изменение и допълнение на Наредба № 46 от 2001 г. за железопътен превоз на опасни товари",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2923",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2924",
+      "title": "Наредба за изменение и допълнение на Наредба № 50 от 2001 г. за работното време на ръководния и изпълнителския персонал, зает с осигуряване на превозите на пътници и товари в железопътния транспорт",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2924",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2925",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2003 г. за свидетелствата за правоспособност на авиационния персонал",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2925",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2926",
+      "title": "Наредба за изменение и допълнение на Наредба № 96 от 2004 г. за одобряване типа на нови моторни превозни средства от категории М1 и N1 по отношение защитата на пътниците при страничен удар",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2926",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2927",
+      "title": "Наредба за изменение и допълнение на Наредба № 98 от 2004 г. за изискванията към формата и размерите на мястото за монтиране на задните регистрационни табели на моторните превозни средства и техните ремаркета при одобряване на типа",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2927",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2928",
+      "title": "Наредба за изменение и допълнение на Наредба № 20 от 2005 г. относно правилата за безопасност и стандартите за пътническите кораби",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2928",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2929",
+      "title": "Наредба № Н-16 от 23 ноември 2006 г. за реда за осигуряване прозрачност на финансовите взаимоотношения между държавните органи и органите на местното самоуправление и държавните и общинските предприятия и финансовата прозрачност в рамките на определените предприятия",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2929",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2930",
+      "title": "Наредба за изменение и допълнение на Наредба № 73 от 2006 г. за одобряване типа на нови моторни превозни средства по отношение на замърсяването на въздуха от емисии от двигателите",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2930",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2931",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 5 от 2001 г. за работата и отчетността с болничните листове за временна неработоспособност",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2931",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "2932",
+      "title": "Решение № 11975 от 30 ноември 2006 г. по административно дело № 8574 от 2006 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2932",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "47882",
+      "title": "Поправка в Наредба за изменение и допълнение на Наредба № I-45 от 2000 г. на Министерство на вътрешните работи (ДВ, бр. 93 от 2006 г.)",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=47882",
+      "targetLawCodes": []
+    }
+  ]
+}

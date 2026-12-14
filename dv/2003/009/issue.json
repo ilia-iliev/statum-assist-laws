@@ -1,0 +1,114 @@
+{
+  "number": 9,
+  "year": 2003,
+  "publishedAt": "2003-01-31",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "100327",
+      "title": "Закон за държавните резерви и военновременните запаси",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100327",
+      "textSha256": "4fbdbedf1be2f2273a54b8216857bf0cbce31c41b20d7c485fe7239b335df37f",
+      "path": "materials/100327.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100328",
+      "title": "Закон за задължителните запаси от нефт и нефтопродукти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100328",
+      "textSha256": "2517c521142f373373beb443d23d693ba7cbd79e2b77ef755f6e45849ebea91a",
+      "path": "materials/100328.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100329",
+      "title": "Закон за изменение и допълнение на Закона за \"Държавен вестник\"",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100329",
+      "textSha256": "fa6724f77626c40e55c24f27b6fb195dceb5f26e7853b230319e8cf3032f0c8e",
+      "path": "materials/100329.md",
+      "targetLawCodes": [
+        "ZV"
+      ]
+    },
+    {
+      "idMat": "100330",
+      "title": "Закон за изменение и допълнение на Закона за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100330",
+      "textSha256": "6b0594f0b15ff860e58b390cb695dce951bacdea07bdcba80bc18e17a2250287",
+      "path": "materials/100330.md",
+      "targetLawCodes": [
+        "ZZK",
+        "ZZKI"
+      ]
+    },
+    {
+      "idMat": "100331",
+      "title": "Закон за изменение и допълнение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100331",
+      "textSha256": "5b3f4f26dc067b5b48ee8ef2c88ed1fc14f5b5bac2634c8bd90e66a293f82023",
+      "path": "materials/100331.md",
+      "targetLawCodes": [
+        "ZP3",
+        "ZMDT"
+      ]
+    },
+    {
+      "idMat": "100332",
+      "title": "Решение за преобразуване на Висшия институт по хранителна и вкусова промишленост - Пловдив, в Университет по хранителни технологии със седалище Пловдив",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100332",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100333",
+      "title": "Правилник за изменение и допълнение на Устройствения правилник на Патентното ведомство",
+      "issuer": "Патентно ведомство",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100333",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100334",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Националната здравноосигурителна каса",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100335",
+      "title": "Правилник за дейността на Комисията за защита на личните данни и нейната администрация",
+      "issuer": "Комисия за защита на личните данни",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100335",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100336",
+      "title": "Наредба № 8 от 21 януари 2003 г. за ветеринарно-санитарните изисквания при производството и предлагането на пазара на охлюви, жабешки бутчета и желатин, предназначен за човешка консумация",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100336",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "100337",
+      "title": "Наредба за изменение на Наредба № 27 от 1994 г. за съдебните заседатели",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100337",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "number": 25,
+  "year": 2024,
+  "publishedAt": "2024-03-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "209840",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=209840",
+      "textSha256": "1f22d261236f925c0aef48343371dd3408bd75d1f7b8387b6a321d88edf04200",
+      "path": "materials/209840.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "209842",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=209842",
+      "textSha256": "dab652ba5470a71c6f438ab7042687df4308d5c64e0a06fc4e9a2cf9be1b9094",
+      "path": "materials/209842.md",
+      "targetLawCodes": [
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "210280",
+      "title": "Указ № 71 за насрочване на частичен избор за кмет на кметство Теплен, община Хаджидимово, област Благоевград, на 23 юни 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210281",
+      "title": "Указ № 72 за насрочване на частичен избор за кмет на кметство Голямо Градище, община Опака, област Търговище, на 23 юни 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210282",
+      "title": "Указ № 73 за насрочване на нов избор за кмет на кметство Факия, община Средец, област Бургас, на 23 юни 2024 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210361",
+      "title": "Постановление № 54 от 20 март 2024 г. за допълнение на Тарифа № 1 към Закона за държавните такси за таксите, събирани от съдилищата, прокуратурата, следствените служби и Министерството на правосъдието, приета с Постановление № 167 на Министерския съвет от 1992 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210361",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "210362",
+      "title": "Решение № 184 от 20 март 2024 г. за отменяне на Решение № 459 на Министерския съвет от 2014 г. за одобряване прилагането на Решение № 565/2014/ЕС на Европейския парламент и на Съвета от 15 май 2014 г., изменено и допълнено с Решение № 284 на Министерския съвет от 2023 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=210362",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "209800",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2007 г. за водене, съхраняване и достъп до търговския регистър и до регистъра на юридическите лица с нестопанска цел",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=209800",
+      "targetLawCodes": []
+    }
+  ]
+}

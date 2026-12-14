@@ -1,0 +1,18 @@
+{
+  "number": 49,
+  "year": 1998,
+  "publishedAt": "1998-04-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199804901",
+      "title": "Закон за гарантиране на влоговете в банките Предмет",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "3a1162c1f07ffef868dc556396f013be85187fd27330eb855db7e1e0cc529897",
+      "path": "materials/99199804901.md"
+    }
+  ]
+}

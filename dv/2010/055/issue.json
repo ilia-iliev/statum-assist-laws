@@ -1,0 +1,173 @@
+{
+  "number": 55,
+  "year": 2010,
+  "publishedAt": "2010-07-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "34764",
+      "title": "Закон за изменение и допълнение на Закона за акцизите и данъчните складове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34764",
+      "textSha256": "72f93d6d734d0d30e09ebf1132c10b36b976d94d5b938c5d612ad91c2d7ce628",
+      "path": "materials/34764.md",
+      "targetLawCodes": [
+        "ZADS",
+        "ZM3"
+      ]
+    },
+    {
+      "idMat": "34723",
+      "title": "Закон за ратифициране на Изменението на Заемното споразумение (Проект за социално включване) между Република България и Международната банка за възстановяване и развитие",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34723",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34954",
+      "title": "Решение за промени в състава на Комисията по културата, гражданското общество и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34954",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34969",
+      "title": "Решение за промени в ръководството и състава на Комисията по икономическата политика, енергетика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34969",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34970",
+      "title": "Решение за избиране на заместник-председател на 41-ото Народно събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34970",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34955",
+      "title": "Решение за промени в състава и ръководството на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34955",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34971",
+      "title": "Решение за промяна в състава на Комисията по правата на човека, вероизповеданията, жалбите и петициите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34971",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34956",
+      "title": "Решение за промени в състава и ръководството на Комисията по европейските въпроси и контрол на европейските фондове",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34956",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34972",
+      "title": "Решение за промени в състава на Комисията по образованието, науката и въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34972",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34973",
+      "title": "Решение за промени в състава на Комисията по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34973",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34783",
+      "title": "Декларация по повод 20-годишнината от свикването на Великото Народно събрание 1990 – 1991 година",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34783",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34814",
+      "title": "Указ № 178 за награждаване на проф. Донка Николова Петканова с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34814",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34815",
+      "title": "Указ № 179 за награждаване на проф. Николай Константинов Мартинов с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34815",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34968",
+      "title": "Постановление № 137 от 13 юли 2010 г. за изменение и допълнение на Устройствения правилник на Министерството на здравеопазването, приет с Постановление № 256 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34968",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35023",
+      "title": "Постановление № 138 от 15 юли 2010 г. за одобряване на допълнителни бюджетни кредити по бюджета на община Пловдив и по бюджета на община Раковски за 2010 г. за финансиране на инфраструктурни обекти във връзка с приемането и обезвреждането на балирани отпадъци на Столичната община",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35023",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34725",
+      "title": "Договор между Република България и Федерална република Германия за сът­рудничество в борбата с транс­граничната злоупотреба при обезщетения и вноски за социална сигурност от заетост и с нерегистрираната заетост, както и при нелегална трансгранична временна заетост",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34725",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34724",
+      "title": "Споразумение между правителството на Република България и правителството на Румъния за трансгранично полицейско сътрудничество по наказателноправни въпроси",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34724",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34502",
+      "title": "Наредба № 23 от 25 юни 2010 г. за утвърждаване на медицински стандарт „Кожни и венерически болести“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34502",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34563",
+      "title": "Наредба № 24 от 28 юни 2010 г. за утвърждаване на медицински стандарт „Вирусология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34563",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34767",
+      "title": "Наредба за изменение и допълнение на Наредба № 32 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Насърчаване на туристическите дейности“ от Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34767",
+      "targetLawCodes": []
+    }
+  ]
+}

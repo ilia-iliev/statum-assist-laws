@@ -1,0 +1,62 @@
+{
+  "number": 31,
+  "year": 2006,
+  "publishedAt": "2006-04-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "1681",
+      "title": "Закон за изменение и допълнение на Закона за храните",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1681",
+      "textSha256": "726508b1b2d331781d2481dd0a5af28d84fe7bee6fe5f2a87f8173486043e997",
+      "path": "materials/1681.md",
+      "targetLawCodes": [
+        "ZH2",
+        "ZVD",
+        "ZZR"
+      ]
+    },
+    {
+      "idMat": "1682",
+      "title": "Решение за даване на съгласие за водене на преговори и сключване на Изменение № 1 на Договора за финансиране между Република България и Европейската инвестиционна банка (България - проект за пречистване на отпадъчни води в басейна на река Марица)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1682",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1683",
+      "title": "Решение за вземане на акт от Препоръка № 195 за развитието на човешките ресурси, 2004 г., приета на 92-ата сесия на Международната конференция на труда",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1683",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1684",
+      "title": "Постановление № 59 от 21 март 2006 г. за приемане на Списък на оръжието и на стоките и технологиите с възможна двойна употреба",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1685",
+      "title": "Постановление № 72 от 4 април 2006 г. за закриване на медицински колежи в структурата на Медицинския университет “Проф. д-р Параскев Стоянов” - Варна",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1685",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "1686",
+      "title": "Решение № 184 от 5 април 2006 г. за обявяване на 7 април за професионален празник на работещите в здравеопазването",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1686",
+      "targetLawCodes": []
+    }
+  ]
+}

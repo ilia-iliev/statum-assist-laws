@@ -1,0 +1,12 @@
+{
+  "idMat": "99199803302",
+  "title": "Закон за изменение на Закона за възстановяване на собствеността върху горите и земите от горския фонд (ДВ, бр. 110 от 1997 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZVSGZG"
+  ],
+  "textSha256": "0ae44a8b0f94a6b44adf219b3e26c7503672949d95aa4505a77feec745071334",
+  "path": "materials/99199803302.md"
+}

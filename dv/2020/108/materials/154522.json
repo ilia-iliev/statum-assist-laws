@@ -1,0 +1,13 @@
+{
+  "idMat": "154522",
+  "title": "Закон за изменение и допълнение на Кодекса на търговското корабоплаване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=154522",
+  "textSha256": "0c5a1c88c83e48a245bf8871922f2af525ee33da614bb263c23ffb8793dcb425",
+  "path": "materials/154522.md",
+  "targetLawCodes": [
+    "KTKI",
+    "ZAP"
+  ]
+}

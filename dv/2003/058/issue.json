@@ -1,0 +1,230 @@
+{
+  "number": 58,
+  "year": 2003,
+  "publishedAt": "2003-06-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "108266",
+      "title": "Закон за изменение и допълнение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108266",
+      "textSha256": "34f1f5b52642d86ebe4fef36cbd6c23af6457361ce18e802d2bd4692bce44c1e",
+      "path": "materials/108266.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108267",
+      "title": "Закон за изменение и допълнение на Закона за съхранение и търговия със зърно",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108267",
+      "textSha256": "097a93af3415b53eef042547fcd4387a70b03bd03ceec586547885d5e8bdcdb8",
+      "path": "materials/108267.md",
+      "targetLawCodes": [
+        "ZF"
+      ]
+    },
+    {
+      "idMat": "108268",
+      "title": "Указ № 236 за награждаване на Негово Превъзходителство генерал Емил Лахуд - президент на Ливанската република, с орден „Стара планина\" с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108268",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108269",
+      "title": "Указ № 237 за награждаване на Нейно Превъзходителство г-жа Андре Лахуд - съпруга на президента на Ливанската република, с „Орден на розата\" - златен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108269",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108270",
+      "title": "Указ № 238 за награждаване на Негово Превъзходителство г-н Исам Фарес - вицепремиер на Ливанската република, с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108270",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108271",
+      "title": "Указ № 239 за награждаване на Негово Превъзходителство г-н Мелхем Мисту - извънреден и пълномощен посланик на Ливанската република в Република България, с орден „Стара планина\" втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108271",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108272",
+      "title": "Указ № 240 за награждаване на д-р Жорж Диб - съветник на президента на Ливанската република по външнополитическите въпроси, с орден „Стара планина\" втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108273",
+      "title": "Указ № 241 за награждаване на посланик Марун Xаймари - началник на Протокола на Президентството на Ливанската република, с орден „Стара планина\" втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108274",
+      "title": "Указ № 242 за награждаване на генерал Мустафа Хамдан - главнокомандващ на Републиканската гвардия на Ливанската република, с орден „Стара планина\" втора степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108275",
+      "title": "Указ № 243 за награждаване на г-н Рафиц Челала - съветник по медийните въпроси на Негово Превъзходителство президента на Ливанската република, с орден „Мадарски конник\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108276",
+      "title": "Указ № 244 за награждаване на генерал Езедин Нафах с орден „Мадарски конник\" първа степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108276",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108277",
+      "title": "Указ № 245 за награждаване на полковник Халил Мсан с орден „Мадарски конник\" втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108277",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108278",
+      "title": "Указ № 246 за награждаване на полковник Милад Танус с орден „Мадарски конник\" втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108278",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108279",
+      "title": "Указ № 247 за награждаване на подполковник Фади Горайеб с орден „Мадарски конник\" втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108279",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108280",
+      "title": "Указ № 248 за награждаване на подполковник Мохамад Хасан с орден „Мадарски конник\" втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108280",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108281",
+      "title": "Указ № 249 за награждаване на подполковник Мохамад Рамал с орден „Мадарски конник\" втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108281",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108282",
+      "title": "Указ № 250 за награждаване на подполковник д-р Усама Муалем с орден „Мадарски конник\" втора степен с мечове",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108282",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108283",
+      "title": "Указ № 251 за награждаване на д-р Емил Кудличка с орден „Мадарски конник\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108283",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108284",
+      "title": "Указ № 252 за награждаване на г-жа Марта Руедас — постоянен представител на Програмата на ООН за развитие в България, с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108284",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108285",
+      "title": "Указ № 253 за награждаване на д-р Дарина Кръстинова-Лолова с орден „Мадарски конник\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108285",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108286",
+      "title": "Указ № 262 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Семейния кодекс и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108286",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108287",
+      "title": "Указ № 263 за връщане за ново обсъждане в Народното събрание на Закона за изменение и допълнение на Закона за държавната собственост и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108287",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108288",
+      "title": "Постановление № 126 от 9 юни 2003 г. за изменение и допълнение на Наредбата за категоризиране на туристическите обекти, приета с Постановление № 222 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108288",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108289",
+      "title": "Постановление № 131 от 19 юни 2003 г. за приемане на Правилник за прилагане на Закона за насърчаване на заетостта",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108289",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108290",
+      "title": "Постановление № 132 от 19 юни 2003 г. за изменение и допълнение на Правилника за дейността на Междуведомствения съвет по експортно застраховане, приет с Постановление № 236 на Министерския съвет от 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108290",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108291",
+      "title": "Постановление № 133 от 23 юни 2003 г. за приемане на Наредба за реда за прикриване на служители на Министерството на вътрешните работи в държавни органи, организации и юридически лица",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108291",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108292",
+      "title": "Постановление № 134 от 23 юни 2003 г. за изменение и допълнение на Постановление № 141 на Министерския съвет от 2002 г. за определяне на горна граница на двукомпонентна продажна цена на топлинната енергия за битови нужди, доставяна от топлопреносните предприятия, които получават субсидии от държавния бюджет, отменено с Постановление № 6 на Министерския съвет от 2003 г. за определяне на горна граница на продажната цена на топлинната енергия за битови нужди, доставяна от топлопреносните предприятия, които получават субсидии от държавния бюджет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108292",
+      "targetLawCodes": []
+    }
+  ]
+}

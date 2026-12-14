@@ -1,0 +1,12 @@
+{
+  "idMat": "105306",
+  "title": "Закон за изменение и допълнение на Закона за сдружения за напояване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105306",
+  "textSha256": "cd5ac88bf18478a6dca0a60aa3265f76edf56a85f6a3ed6bda62b709e6d92001",
+  "path": "materials/105306.md",
+  "targetLawCodes": [
+    "ZSN"
+  ]
+}

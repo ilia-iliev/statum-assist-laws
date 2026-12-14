@@ -1,0 +1,15 @@
+{
+  "idMat": "53997",
+  "title": "Закон за изменение и допълнение на Закона за културното наследство",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=53997",
+  "textSha256": "cd4bc5c971f1cdffba6bd86b3b886a91cf8f594a6969249a60b58607962a24df",
+  "path": "materials/53997.md",
+  "targetLawCodes": [
+    "ZKN",
+    "ZZRK",
+    "ZUT",
+    "ZMGO"
+  ]
+}

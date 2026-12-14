@@ -1,0 +1,30 @@
+{
+  "number": 81,
+  "year": 2000,
+  "publishedAt": "2000-10-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200008101",
+      "title": "Закон за изменение и допълнение на Закона за водите (ДВ, бр. 67 от 1999 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZV3"
+      ],
+      "textSha256": "cbe697752ee0ba891d1f43c67581731bc034c79e5d42ab43e6bec0babf7f02d0",
+      "path": "materials/99200008101.md"
+    },
+    {
+      "idMat": "99200008102",
+      "title": "Закон за юридическите лица с нестопанска цел",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "a26f07a1e76e03379ee68426cebdf7a6318c342778fcef826a80754fa93c37e8",
+      "path": "materials/99200008102.md"
+    }
+  ]
+}

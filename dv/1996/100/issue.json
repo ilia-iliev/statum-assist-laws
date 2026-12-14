@@ -1,0 +1,52 @@
+{
+  "number": 100,
+  "year": 1996,
+  "publishedAt": "1996-11-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199610001",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZMVR"
+      ],
+      "textSha256": "a3247a00400b1bd8c1246288285c1b71e84f090c22802e299fff11be9ba15031",
+      "path": "materials/99199610001.md"
+    },
+    {
+      "idMat": "99199610002",
+      "title": "Закон за особените залози",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "dfb143adfbeae19f87d158c8d0887223b5afaf820fc197ed1f660a55d4d17e99",
+      "path": "materials/99199610002.md"
+    },
+    {
+      "idMat": "99199610003",
+      "title": "Закон за изменение и допълнение на Закона за държавните такси",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZDT"
+      ],
+      "textSha256": "7f5f99c1810b3f9b322c82b8ff226f365b833ef190ca991acc577e7d9b1e548d",
+      "path": "materials/99199610003.md"
+    },
+    {
+      "idMat": "99199610004",
+      "title": "Закон за допитване до народа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "836ddb5efdca4322eb60f33453cf43e08afc037192a9e4ac9f5188296875081b",
+      "path": "materials/99199610004.md"
+    }
+  ]
+}

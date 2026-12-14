@@ -1,0 +1,12 @@
+{
+  "idMat": "99200008101",
+  "title": "Закон за изменение и допълнение на Закона за водите (ДВ, бр. 67 от 1999 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZV3"
+  ],
+  "textSha256": "cbe697752ee0ba891d1f43c67581731bc034c79e5d42ab43e6bec0babf7f02d0",
+  "path": "materials/99200008101.md"
+}

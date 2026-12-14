@@ -1,0 +1,12 @@
+{
+  "idMat": "678",
+  "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=678",
+  "textSha256": "ceb2b7fb878df5f467fcb5386ae7fbecff95c5f09799486f2d39e6e2fdcd30ae",
+  "path": "materials/678.md",
+  "targetLawCodes": [
+    "ZQRB"
+  ]
+}

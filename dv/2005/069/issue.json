@@ -1,0 +1,149 @@
+{
+  "number": 69,
+  "year": 2005,
+  "publishedAt": "2005-08-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "759",
+      "title": "Закон за изменение и допълнение на Закона за съхранение и търговия със зърно",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=759",
+      "textSha256": "00d2e32da304a4551ef1a695b8336b1dc5c33c49c4ec2e85e97979978c1e99b8",
+      "path": "materials/759.md",
+      "targetLawCodes": [
+        "ZF",
+        "ZDRVZ"
+      ]
+    },
+    {
+      "idMat": "760",
+      "title": "Правилник за организацията и дейността на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=760",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "761",
+      "title": "Указ № 264 за награждаване на г-н Мохамед Абдул Расул Ал-Ауади - извънреден и пълномощен посланик на Държавата Кувейт, с орден “Мадарски конник” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=761",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "769",
+      "title": "Постановление № 192 от 16 август 2005 г. за изменение и допълнение на Наредбата за изискванията за качеството на течните горива, условията, реда и начина за техния контрол, приета с Постановление № 156 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=769",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "770",
+      "title": "Постановление № 193 от 16 август 2005 г. за подпомагане на лицата или семействата, пострадали от наводненията",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=770",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "762",
+      "title": "Постановление № 185 от 12 август 2005 г. за изменение и допълнение на Устройствения правилник на Министерството на икономиката, приет с Постановление № 243 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=762",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "763",
+      "title": "Постановление № 186 от 12 август 2005 г. за предоставяне на допълнителни средства от централния бюджет за 2005 г. по бюджета на Министерския съвет за покриване на разходите по организирането и провеждането на международното откриване на Десетилетието на ромското включване 2005 ­- 2015 г., София, 1 -­ 2 февруари 2005 г., и свързаните с него регионални прояви",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=763",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "764",
+      "title": "Постановление № 187 от 12 август 2005 г. за изменение и допълнение на Наредбата за изискванията към храните със специално предназначение, приета с Постановление № 249 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=764",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "765",
+      "title": "Постановление № 188 от 16 август 2005 г. за разрешаване на бюджетни кредити за сметка на държавни инвестиционни заеми по бюджетите на Министерството на финансите и Министерството на труда и социалната политика за 2005 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=765",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "766",
+      "title": "Постановление № 189 от 16 август 2005 г. за изменение и допълнение на Наредбата за представителите по индустриална собственост, приета с Постановление № 137 на Министерския съвет от 1993 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=766",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "767",
+      "title": "Постановление № 190 от 16 август 2005 г. за изменение на Наредбата за единните държавни изисквания за придобиване на висше образование по специалността “Право” и професионална квалификация “юрист”, приета с Постановление № 75 на Министерския съвет от 1996 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=767",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "768",
+      "title": "Постановление № 191 от 16 август 2005 г. за приемане на Наредба за маркировката за съответствие",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=768",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "771",
+      "title": "Спогодба между правителството на Република България и правителството на Федерална република Германия за техническо сътрудничество за 2004 г.",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=771",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "772",
+      "title": "Споразумение между правителството на Република България и правителството на Румъния за сътрудничество между органите за охрана на границата",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=772",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "773",
+      "title": "Правилник за устройството и дейността на Фонда за компенсиране на инвеститорите в ценни книжа",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=773",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "774",
+      "title": "Инструкция за допълнение на Инструкция № 11 от 2001 г. за кадровата работа в Министерството на отбраната",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=774",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "775",
+      "title": "Определение от 5 август 2005 г. по административно дело № 7172 от 2005 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=775",
+      "targetLawCodes": []
+    }
+  ]
+}

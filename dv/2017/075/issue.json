@@ -1,0 +1,100 @@
+{
+  "number": 75,
+  "year": 2017,
+  "publishedAt": "2017-09-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "117794",
+      "title": "Закон за изменение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117794",
+      "textSha256": "8a2649e7c14701c2ec16425baf1f72f78060ab9713b8b703331fd0a89bdfa333",
+      "path": "materials/117794.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "117776",
+      "title": "Закон за ратифициране на Спогодбата за социална сигурност между Република България и Кралство Мароко",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117776",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117777",
+      "title": "Закон за ратифициране на Меморандума за изпълнение на Програма за трансгранично сътрудничество ИНТЕРРЕГ – ИПП България – Сърбия ССI 2014ТС16I5СВ007 между правителството на Република България и правителството на Република Сърбия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117777",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117798",
+      "title": "Постановление № 192 от 8 септември 2017 г. за одобряване на допълнителни трансфери за бюджетите на общини за 2017 г. за ремонт, възстановяване, изграждане и довършване на военни паметници",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117799",
+      "title": "Постановление № 193 от 8 септември 2017 г. за одобряване на допълнителни разходи по бюджета на Министерския съвет за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117800",
+      "title": "Постановление № 194 от 8 септември 2017 г. за одобряване на допълнителни разходи по бюджета на Министерството на регионалното развитие и благоустройството за 2017 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117801",
+      "title": "Постановление № 195 от 8 септември 2017 г. за приемане на Тарифа за таксите, които се събират в системата на предучилищното и училищното образование",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117813",
+      "title": "Наредба № 5 от 8 септември 2017 г. за условията и реда за прилагане на временна извънредна мярка за подпомагане на пазара в сектора на плодовете",
+      "issuer": "Министерство на земеделието, храните и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117813",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117824",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2016 г. за информацията и документите за системата на предучилищното и училищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117824",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117797",
+      "title": "Инструкция № 8121з-1161 от 5 септември 2017 г. за организацията и реда за осъществяване на конвойната дейност в Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117797",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117745",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 8121з-929 от 2014 г. за патрулно-постова дейност",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117745",
+      "targetLawCodes": []
+    }
+  ]
+}

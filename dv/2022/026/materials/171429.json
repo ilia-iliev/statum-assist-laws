@@ -1,0 +1,12 @@
+{
+  "idMat": "171429",
+  "title": "Закон за изменение на Закона за българското гражданство",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=171429",
+  "textSha256": "d7693a260abca36587986d2171365c7c7d57260d877fa415789c9fe1866b7c7e",
+  "path": "materials/171429.md",
+  "targetLawCodes": [
+    "ZBG"
+  ]
+}

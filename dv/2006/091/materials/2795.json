@@ -1,0 +1,13 @@
+{
+  "idMat": "2795",
+  "title": "Закон за изменение и допълнение на Закона за защита на личните данни",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2795",
+  "textSha256": "2be7d9ec1a4968e28d3395d92ae4d2bd39adb787ea6678e3e0a4f78f5c6bd479",
+  "path": "materials/2795.md",
+  "targetLawCodes": [
+    "ZZLD",
+    "ZOVSRB"
+  ]
+}

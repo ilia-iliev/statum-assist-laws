@@ -1,0 +1,12 @@
+{
+  "idMat": "99199903501",
+  "title": "Закон за изменение и допълнение на Закона за арендата в земеделието (ДВ, бр. 82 от 1996 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZAZ"
+  ],
+  "textSha256": "754cadf59ad1f84ba00cbfd76e5e958eeb9bb4742a01dfce201fc0269712992e",
+  "path": "materials/99199903501.md"
+}

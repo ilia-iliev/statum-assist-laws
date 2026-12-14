@@ -1,0 +1,12 @@
+{
+  "idMat": "30753",
+  "title": "Закон за изменение и допълнение на Закона за контрол върху наркотичните вещества и прекурсорите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30753",
+  "textSha256": "3629fa12d7a5d9ebd7f115804a89e66dc8c803f447a13d39e5df2c8fb17198b6",
+  "path": "materials/30753.md",
+  "targetLawCodes": [
+    "ZKNVP"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "number": 56,
+  "year": 2010,
+  "publishedAt": "2010-07-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "34857",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2010 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34857",
+      "textSha256": "61d9272be7e8f420f7e6e5162b3683a1abb6598a74ede24d1fae3fd351383e02",
+      "path": "materials/34857.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "34957",
+      "title": "Решение за избиране на членове на Комисията за финансов надзор",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34957",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35043",
+      "title": "Постановление № 139 от 16 юли 2010 г. за предоставяне на средства от републиканския бюджет за придобиване на акции от държавата във връзка с увеличаването на капитала на търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35043",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35044",
+      "title": "Постановление № 140 от 16 юли 2010 г. за изменение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35044",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "35063",
+      "title": "Постановление № 141 от 16 юли 2010 г. за изменение и допълнение на Устройствения правилник на Изпълнителна агенция „Електронни съобщителни мрежи и информационни системи“, приет с Постановление № 232 на Министерския съвет от 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=35063",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34564",
+      "title": "Наредба № 25 от 29 юни 2010 г. за утвърждаване на медицински стандарт „Гастроентерология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34564",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34565",
+      "title": "Наредба № 26 от 29 юни 2010 г. за утвърждаване на медицински стандарт „Урология“",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34565",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "34923",
+      "title": "Наредба за изменение и допълнение на Наредба № 23 от 2008 г. за условията и реда за предоставяне на безвъзмездна финансова помощ по мярка „Професионално обучение, информационни дейности и разпространение на научни знания“ по Програмата за развитие на селските райони за периода 2007 – 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34923",
+      "targetLawCodes": []
+    }
+  ]
+}

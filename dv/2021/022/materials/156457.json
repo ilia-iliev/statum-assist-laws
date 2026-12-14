@@ -1,0 +1,12 @@
+{
+  "idMat": "156457",
+  "title": "Закон за изменение и допълнение на Закона за автомобилните превози",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=156457",
+  "textSha256": "b964565c5139ef9e11fdf1e3286bd23ebd96248d8762893bbaf4ddf335968ebe",
+  "path": "materials/156457.md",
+  "targetLawCodes": [
+    "ZAP"
+  ]
+}

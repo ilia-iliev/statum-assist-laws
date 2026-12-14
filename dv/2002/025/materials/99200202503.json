@@ -1,0 +1,12 @@
+{
+  "idMat": "99200202503",
+  "title": "Закон за изменение на Закона за юридическите лица с нестопанска цел",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZULNC"
+  ],
+  "textSha256": "59bb53aeeeb5c40214014181f4e45655c1dba43946667869037a2ec05bc9d848",
+  "path": "materials/99200202503.md"
+}

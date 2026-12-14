@@ -1,0 +1,42 @@
+{
+  "number": 118,
+  "year": 2002,
+  "publishedAt": "2002-12-20",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200211801",
+      "title": "Закон за изменение на Закона за гарантиране на влоговете в банките",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZGVB"
+      ],
+      "textSha256": "9b6d2b17777269c1715110162f6d9d61b9c5320208f6b04866608ce51734db36",
+      "path": "materials/99200211801.md"
+    },
+    {
+      "idMat": "99200211802",
+      "title": "Закон за изменение и допълнение на Закона за облагане доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "8e58bbe42d91ab1b405de8c268cc1d63b74b3e3bf4a87564464a522b4418d0f4",
+      "path": "materials/99200211802.md"
+    },
+    {
+      "idMat": "99200211803",
+      "title": "Закон за изменение и допълнение на Закона за акцизите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZP3"
+      ],
+      "textSha256": "9a57a77bf61087c58f1dea69012a49cecbabba0581b697b068afc8548286544a",
+      "path": "materials/99200211803.md"
+    }
+  ]
+}

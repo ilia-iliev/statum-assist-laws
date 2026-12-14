@@ -1,0 +1,176 @@
+{
+  "number": 63,
+  "year": 2003,
+  "publishedAt": "2003-07-15",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "109118",
+      "title": "Закон за денонсиране на Спогодбата между Народна република България и Съюза на съветските социалистически републики за социално обезпечаване",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109118",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109119",
+      "title": "Закон за ратифициране Споразумението за свободна търговия между Република България и Република Албания",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109120",
+      "title": "Закон за изменение и допълнение на Семейния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109120",
+      "textSha256": "541a04036f270a9b4bb8cbbf95666e5c822f516ed1dca2e4dcc1310173d12093",
+      "path": "materials/109120.md",
+      "targetLawCodes": [
+        "ZZD3"
+      ]
+    },
+    {
+      "idMat": "109121",
+      "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109121",
+      "textSha256": "a116175ed820e91a516d759f18c778d2a01ee87cbfed9cbe0c55b13a7d91c980",
+      "path": "materials/109121.md",
+      "targetLawCodes": [
+        "ZDS2"
+      ]
+    },
+    {
+      "idMat": "109122",
+      "title": "Решение за разрешаване пребиваването на румънски военен кораб с щатното си въоръжение и военнослужещи с личното си оръжие в морските пространства на Република България, пристанище Бургас и военноморските бази Атия и Созопол за участие в учението на българските Военноморски сили в духа на Партньорство за мир — „Бриз 2003\"",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109122",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109123",
+      "title": "Постановление № 144 от 7 юли 2003 г. за изменение и допълнение на Устройствения правилник на Агенцията за социално подпомагане, приет с Постановление № 25 на Министерския съвет от 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109123",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109124",
+      "title": "Постановление № 145 от 7 юли 2003 г. за преобразуване на държавни културни институти",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109124",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109125",
+      "title": "Постановление № 146 от 7 юли 2003 г. за предоставяне на средства от централния бюджет за организиране честването на 100-годишнината от Илинденско-Преображенското въстание",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109125",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109126",
+      "title": "Постановление № 147 от 7 юли 2003 г. за изменение на Постановление № 16 на Министерския съвет от 2003 г. за изпълнението на държавния бюджет на Република България за 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109126",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109127",
+      "title": "Договор между Република България и Република Македония за социално осигуряване",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109127",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109128",
+      "title": "Спогодба между Република България и Монголия за избягване на двойното данъчно облагане на доходите и имуществото",
+      "issuer": "Министерство на финансите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109128",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109129",
+      "title": "Наредба за изменение и допълнение на Наредба № 2 от 1999 г. за възстановяване на платен данък върху добавената стойност на чуждестранни физически лица",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109130",
+      "title": "Споразумение между Република България и Международната банка за възстановяване и развитие за предоставяне на отпусната безвъзмездна помощ от японското правителство за изпълнение на проект „Устойчиво използване на геотермалните ресурси в България\"",
+      "issuer": "Министерство на енергетиката и енергийните ресурси",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109130",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109131",
+      "title": "Протокол между Министерството на отбраната на Република България и Генералния щаб на Република Турция за сътрудничество по военна история и стратегия, военните музеи и публикациите в тези области",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109131",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109132",
+      "title": "Протокол между Министерството на отбраната на Република България и Министерството на Националната отбрана на Португалската република за сътрудничество в областта на военната география",
+      "issuer": "Министерство на отбраната",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109132",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109133",
+      "title": "Правилник за изменение и допълнение на Правилника за дейността и структурата на държавно предприятие „Транспортно строителство и възстановяване\"",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109133",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109134",
+      "title": "Наредба за изменение на Наредба № 13 от 2000 г. за условията и реда за одобряване на рекламата на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109134",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109135",
+      "title": "Наредба № 21 от 3 юни 2003 г. за одобрение на типа на нови колесни трактори",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109135",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109136",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2002 г. за граничен ветеринарномедицински контрол",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109136",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "109137",
+      "title": "Наредба за изменение и допълнение на Наредба № 247 от 1995 г. за звената за обработка на архивни фондове и документи на физически и юридически лица",
+      "issuer": "Главно управление на архивите при Министерския съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=109137",
+      "targetLawCodes": []
+    }
+  ]
+}

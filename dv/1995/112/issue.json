@@ -1,0 +1,48 @@
+{
+  "number": 112,
+  "year": 1995,
+  "publishedAt": "1995-12-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199511201",
+      "title": "Закон за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "8f785d767c1458aaeb3b474a415b4c22554b29b020d0e941535cf4c4e7e30bb7",
+      "path": "materials/99199511201.md"
+    },
+    {
+      "idMat": "99199511202",
+      "title": "Закон за отбраната и въоръжените сили на Република България ЧАСТ ПЪРВА ОСНОВИ НА ОТБРАНАТА НА РЕПУБЛИКА БЪЛГАРИЯ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "162a3c0257868adf6c20b6c0a696642372af3cd00d1f8da374732efc87256070",
+      "path": "materials/99199511202.md"
+    },
+    {
+      "idMat": "99199511203",
+      "title": "Закон за защита, рехабилитация и социална интеграция на инвалидите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "23b7e5cc0cb8830c2d41cb95ae6ce21ba08b3ed4428ac25fdce9bf0e64301004",
+      "path": "materials/99199511203.md"
+    },
+    {
+      "idMat": "99199511204",
+      "title": "Закон за изменение и допълнение на Закона за паметниците на културата и музеите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "a4053a958ac7fa9dc4139c84b86496841ea8476c05ab8e5fd3271142fd635c2d",
+      "path": "materials/99199511204.md"
+    }
+  ]
+}

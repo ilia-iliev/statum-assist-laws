@@ -1,0 +1,12 @@
+{
+  "idMat": "99200202505",
+  "title": "Закон за изменение на Закона за административните нарушения и наказания",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZANN"
+  ],
+  "textSha256": "810ce5e7c0ed6b5848c73a337f0877b3ca626a79a818ba90a0106fdc3025cb86",
+  "path": "materials/99200202505.md"
+}

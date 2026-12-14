@@ -1,0 +1,116 @@
+{
+  "number": 51,
+  "year": 2025,
+  "publishedAt": "2025-06-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "235467",
+      "title": "Закон за допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235467",
+      "textSha256": "5181b6db1f6611dfaf011d76e3f922c65b7db5395f6fd28bcceda7bd4c7b14ca",
+      "path": "materials/235467.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "235576",
+      "title": "Указ № 97 за насрочване на частичен избор за кмет на кметство Хрищени, община Стара Загора, област Стара Загора, на 12 октомври 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235576",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235605",
+      "title": "Указ № 99 за награждаване на проф. Александер Наумов – гражданин на Република Полша, с орден „Св. св. Кирил и Методий“ втора степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235605",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235599",
+      "title": "Постановление № 94 от 19 юни 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на транспорта и съобщенията за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235599",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235600",
+      "title": "Постановление № 95 от 19 юни 2025 г. за определяне на минималните основни заплати за най-ниската академична длъжност и за лицата по чл. 53, ал. 1 от Закона за висшето образование в държавните висши училища",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235600",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235601",
+      "title": "Постановление № 96 от 19 юни 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на туризма за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235601",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235616",
+      "title": "Постановление № 97 от 20 юни 2025 г. за одобряване на допълнителни разходи по бюджета на Министерството на правосъдието за 2025 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235616",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235617",
+      "title": "Постановление № 98 от 20 юни 2025 г. за изменение и допълнение на Наредбата за възлагане извършването на дейности, свързани с подготовката за приватизация или със следприватизационния контрол, включително процесуално представителство, или на дейности, свързани с функциите по Закона за публичните предприятия, приета с Постановление № 121 на Министерския съвет от 2018 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235617",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235618",
+      "title": "Постановление № 99 от 20 юни 2025 г. за изменение и допълнение на Постановление № 168 на Министерския съвет от 2015 г. за създаване на Координационен съвет за подготовка на Република България за членство в еврозоната",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235618",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235583",
+      "title": "Решение № 397 от 18 юни 2025 г. за признаване на Сдружение „Национална асоциация на сляпо-глухите в България“ за национално представителна организация",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235583",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235602",
+      "title": "Решение № 402 от 19 юни 2025 г. за признаване на Сдружение „Съюз на глухите в България“ за национално представителна организация",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235602",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235519",
+      "title": "Наредба за изменение и допълнение на Наредба № 44 от 2006 г. за ветеринарномедицинските изисквания към животновъдните обекти",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235512",
+      "title": "Наредба № 76 от 12 юни 2025 г. за таксите, събирани от Комисията за финансов надзор",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235512",
+      "targetLawCodes": []
+    }
+  ]
+}

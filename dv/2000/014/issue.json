@@ -1,0 +1,30 @@
+{
+  "number": 14,
+  "year": 2000,
+  "publishedAt": "2000-02-18",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200001401",
+      "title": "Закон за изменение и допълнение на Закона за териториално и селищно устройство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "d277377ba0527bb03d46e545e07350e6a1c8b4ac4a86ad2adf4ec661f0a57b25",
+      "path": "materials/99200001401.md"
+    },
+    {
+      "idMat": "99200001402",
+      "title": "Закон за изменение и допълнение на Закона за опазване на земеделските земи(ДВ, бр. 35 от 1996 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOZZ"
+      ],
+      "textSha256": "131a8a2b7491faec3a8aa108d5419f1c523c335880fb4221e3979ae7c8c41ef8",
+      "path": "materials/99200001402.md"
+    }
+  ]
+}

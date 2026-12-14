@@ -1,0 +1,12 @@
+{
+  "idMat": "99200211801",
+  "title": "Закон за изменение на Закона за гарантиране на влоговете в банките",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZGVB"
+  ],
+  "textSha256": "9b6d2b17777269c1715110162f6d9d61b9c5320208f6b04866608ce51734db36",
+  "path": "materials/99200211801.md"
+}

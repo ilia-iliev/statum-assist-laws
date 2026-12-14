@@ -1,0 +1,132 @@
+{
+  "number": 44,
+  "year": 2025,
+  "publishedAt": "2025-05-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "235129",
+      "title": "Закон за ратифициране на Споразумението за създаване на Европейската конференция по молекулярна биология (EMBC)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235129",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235130",
+      "title": "Закон за изменение и допълнение на Закона за енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235130",
+      "textSha256": "e434465a9d2c5029664f3a75671cc5abefba1a3fd9d1efbec8822be86d6b8928",
+      "path": "materials/235130.md",
+      "targetLawCodes": [
+        "ZE"
+      ]
+    },
+    {
+      "idMat": "235092",
+      "title": "Решение за избиране на председател на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235092",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235093",
+      "title": "Решение за избиране на заместник-председател на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235093",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235094",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235094",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235095",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235095",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235096",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235096",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235097",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235097",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235098",
+      "title": "Решение за избиране на член на Комисията за защита на конкуренцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235098",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235117",
+      "title": "Указ № 81 за насрочване на частичен избор за кмет на кметство Столник, община Елин Пелин, Софийска област, на 12 октомври 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235117",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235118",
+      "title": "Указ № 82 за насрочване на частичен избор за кмет на кметство Зараево, община Попово, област Търговище, на 12 октомври 2025 г.",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235118",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235034",
+      "title": "Наредба за изменение на Наредба № 8121з-1060 от 26 септември 2019 г. за условията, реда и максималните размери за изплащане на допълнително възнаграждение за изпълнение на специфични служебни дейности на държавните служители в МВР",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235034",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235008",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-14 от 27 август 2009 г. за начина на провеждане, обхвата и организацията на контролните проверки на пътя и в предприятията и за класифицирането на превозвачите и на лицата, извършващи превози за собствена сметка",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235008",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "234998",
+      "title": "Наредба за изменение на Наредба № 9 от 30 октомври 2023 г. за условията и реда за предоставяне от Висшия съдебен съвет на информацията по чл. 24, параграф 2 от Регламент (ЕС) 2015/848 на Европейския парламент и на Съвета от 20 май 2015 г. относно производството по несъстоятелност, както и данни относно производствата по несъстоятелност, стабилизация и погасяване на задължения",
+      "issuer": "Висш съдебен съвет",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=234998",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "235133",
+      "title": "Условия и ред за изменение и допълнение на Условия и ред за сключване на индивидуални договори за заплащане на лекарствени продукти по чл. 262, ал. 6, т. 1 от Закона за лекарствените продукти в хуманната медицина, на медицински изделия и на диетични храни за специални медицински цели, заплащани напълно или частично от НЗОК",
+      "issuer": "Национална здравноосигурителна каса",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235133",
+      "targetLawCodes": []
+    }
+  ]
+}

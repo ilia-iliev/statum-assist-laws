@@ -1,0 +1,83 @@
+{
+  "number": 55,
+  "year": 2007,
+  "publishedAt": "2007-07-06",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "3894",
+      "title": "Закон за изменение и допълнение на Закона за контрол върху наркотичните вещества и прекурсорите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3894",
+      "textSha256": "e6b614b8da18b5233a4670e96ea94ae877e52504256ed7c7dbcd30bb0278ebe7",
+      "path": "materials/3894.md",
+      "targetLawCodes": [
+        "ZKNVP"
+      ]
+    },
+    {
+      "idMat": "3895",
+      "title": "Закон за изменение и допълнение на Закона за енергийната ефективност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3895",
+      "textSha256": "c37e7d8f9ae043e488eb16b6fbab4753718c71d156cb29b8f7b043e46f347fc6",
+      "path": "materials/3895.md",
+      "targetLawCodes": [
+        "ZEE",
+        "ZE",
+        "ZMDT",
+        "ZPB"
+      ]
+    },
+    {
+      "idMat": "3896",
+      "title": "Решение за възнагражденията на членовете на Европейския парламент от Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3897",
+      "title": "Указ № 202 за връщане за ново обсъждане в Народното събрание Закона за допълнение на Закона за чужденците в Република България и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3898",
+      "title": "Допълнение № 1 към споразумението от 9 април 2002 г. за финансиране на строежа и проучванията на мост над река Дунав между Видин и Калафат",
+      "issuer": "Министерство на транспорта",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3898",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3899",
+      "title": "Наредба № 28 от 20 юни 2007 г. за дейности по асистирана репродукция",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3899",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3900",
+      "title": "Наредба № Н-5 от 27 юни 2007 г. за условията и реда за провеждане на конкурси за предоставяне на средства от Национален фонд “Култура”",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3900",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "3901",
+      "title": "Наредба за изменение и допълнение на Наредба № 24 от 2006 г. за задължителното застраховане по чл. 249, т. 1 и 2 от Кодекса за застраховането и за методиката за уреждане на претенции за обезщетение на вреди, причинени на моторни превозни средства",
+      "issuer": "Комисия за финансов надзор",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3901",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "idMat": "32230",
+  "title": "Закон за изменение и допълнение на Закона за българското гражданство",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32230",
+  "textSha256": "21b7978b9283c680f0dc8b4a447df05c857d4b5ae4d84c00208ae2c7451a14e6",
+  "path": "materials/32230.md",
+  "targetLawCodes": [
+    "ZBG",
+    "ZGR"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "number": 48,
+  "year": 2004,
+  "publishedAt": "2004-06-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "20254",
+      "title": "Закон за изменение и допълнение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20254",
+      "textSha256": "d310bc0deb164466df4975d09cae7ef60277f560a7552315d90fd595679788c3",
+      "path": "materials/20254.md",
+      "targetLawCodes": [
+        "ZVO"
+      ]
+    },
+    {
+      "idMat": "20255",
+      "title": "Указ № 190 за насрочване на нов избор за кмет на кметство с. Дърманци, община Мездра, област Враца, на 4 септември 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20255",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20207",
+      "title": "Указ № 191 за насрочване на частичен избор за кмет на кметство с. Боздуганово, община Раднево, област Стара Загора, на 24 юли 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20207",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20256",
+      "title": "Указ № 192 за насрочване на нов избор за кмет на кметство с. Слаковци, община Брезник, област Перник, на 4 септември 2004 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20256",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20257",
+      "title": "Постановление № 104 от 25 май 2004 г. за приемане на Тарифа за таксите, които се събират от Изпълнителна агенция “Национален филмов център” по Закона за филмовата индустрия",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20257",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20258",
+      "title": "Постановление № 105 от 26 май 2004 г. за приемане на Правилник за организацията и дейността на Националния съвет за научни изследвания",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20258",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20259",
+      "title": "Решение № 439 от 25 май 2004 г. за определяне на спечелилия конкурса кандидат за предоставяне на концесия върху част от минералната вода от находище “Търговище - Боаза”, с. Пролаз, община Търговище, област Търговище, разкрита чрез сондаж № 1 - “Боаза”",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20259",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20208",
+      "title": "Решение № 440 от 25 май 2004 г. за предоставяне на концесия за част от минералната вода, обект - изключителна държавна собственост, от находище “Шипково”, с. Шипково, община Троян, област Ловеч, разкрита чрез сондаж № Л-2",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20208",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20260",
+      "title": "Програма за културно, образователно, научно, техническо и междуведомствено сътрудничество между правителството на Република България и правителството на Френската република за периода 2004 - 2006 г.",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20260",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20261",
+      "title": "Наредба № Н-7 от 11 май 2004 г. за регистрация на военните въздухоплавателни средства в Република България",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20261",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20262",
+      "title": "Наредба за изменение и допълнение на Наредба № 21 от 1998 г. за задължителните минимални резерви, които банките поддържат при Българската народна банка",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20262",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "20263",
+      "title": "Решение № 4701 от 25 май 2004 г. по административно дело № 1149 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20263",
+      "targetLawCodes": []
+    }
+  ]
+}

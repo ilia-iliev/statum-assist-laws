@@ -1,0 +1,133 @@
+{
+  "number": 103,
+  "year": 2003,
+  "publishedAt": "2003-11-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "123264",
+      "title": "Закон за изменение и допълнение на Закона за Министерството на вътрешните работи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123264",
+      "textSha256": "dffee2e3e36aba8b9c23eb000032334d7b57e11bedd91167f912ab828d852981",
+      "path": "materials/123264.md",
+      "targetLawCodes": [
+        "ZMVR",
+        "ZQRB"
+      ]
+    },
+    {
+      "idMat": "123265",
+      "title": "Закон за изменение и допълнение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123265",
+      "textSha256": "ebf8daa058d1be77e19b39e3b3927f56021fd716e9192a9c862a4441b8763cc3",
+      "path": "materials/123265.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "123266",
+      "title": "Закон за изменение на Закона за акцизите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123266",
+      "textSha256": "dcb7fa8dd53970683aa88b283ea14d0f56419a0f96f311ff79534c708d600ab4",
+      "path": "materials/123266.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123267",
+      "title": "Закон за изменение на Закона за ратифициране на Европейската конвенция за взаимопомощ по наказателноправни въпроси и Допълнителния протокол към нея, Конвенцията за трансфер на осъдени лица и Европейската конвенция за екстрадиция с двата допълнителни протокола към нея",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123267",
+      "textSha256": "820d35061844be6c3ad8ddb103b05730c7a24e1e252a05307a2ce06fd70edc47",
+      "path": "materials/123267.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123268",
+      "title": "Декларация на Тридесет и деветото Народно събрание от 21 ноември 2003 г. по повод серията терористични актове в Истанбул",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123268",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123269",
+      "title": "Постановление № 266 от 13 ноември 2003 г. за предоставяне на допълнителни средства за еднократно изплащане на допълнителна сума към пенсиите за декември 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123269",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123270",
+      "title": "Постановление № 267 от 17 ноември 2003 г. за изменение и допълнение на Наредбата за условията и реда за участие на държавата в заплащането на цената на услугата „водоподаване\", приета с Постановление № 75 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123270",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123271",
+      "title": "Постановление № 268 от 17 ноември 2003 г. за предоставяне на средства от централния бюджет по бюджетите на общините за 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123271",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123272",
+      "title": "Постановление № 269 от 17 ноември 2003 г. за предоставяне на допълнителни средства от републиканския бюджет за 2003 г. по бюджета на Министерството на културата",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123272",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123273",
+      "title": "Правилник за дейността и структурата на държавното предприятие „Строителство и възстановяване\"",
+      "issuer": "Министерство на териториалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123273",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123274",
+      "title": "Наредба № 46 от 29 октомври 2003 г. за производство и търговия на семена от маслодайни и влакнодайни култури",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123274",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123275",
+      "title": "Наредба № 47 от 11 ноември 2003 г. за производство и предлагане на пазара на елитни и племенни пчелни майки и отводки (рояци) и реда за водене на регистър",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123275",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123276",
+      "title": "Наредба № 48 от 11 ноември 2003 г. за реда и начините за вземане на проби и използваните методи за анализ на пчелния мед",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123276",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "123277",
+      "title": "Наредба № 56 от 11 ноември 2003 г. за защита на горите от вредители, болести и други повреди",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=123277",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "99200010201",
+  "title": "Закон за изменение и допълнение на Закона за данък върху добавената стойност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZDDS"
+  ],
+  "textSha256": "bd4364ec302fcbe423ba5eb2425e71894c3119faa0e729f31732da825a77d9fa",
+  "path": "materials/99200010201.md"
+}

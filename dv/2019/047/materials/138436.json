@@ -1,0 +1,14 @@
+{
+  "idMat": "138436",
+  "title": "Закон за изменение и допълнение на Закона за авторското право и сродните му права",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138436",
+  "textSha256": "460ed43ed3c0775e0b05bd0d88d0fade2bc06afc92faaa48c53a177dfdc568b2",
+  "path": "materials/138436.md",
+  "targetLawCodes": [
+    "ZAPSMP",
+    "ZES",
+    "ZZRK"
+  ]
+}

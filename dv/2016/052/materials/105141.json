@@ -1,0 +1,12 @@
+{
+  "idMat": "105141",
+  "title": "Закон за изменение и допълнение на Закона за водите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=105141",
+  "textSha256": "c6414cfc05afc9208e939e90286a75edfbeddb028c45d61954036cf0efe7cbc6",
+  "path": "materials/105141.md",
+  "targetLawCodes": [
+    "ZV3"
+  ]
+}

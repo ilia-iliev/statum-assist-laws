@@ -1,0 +1,50 @@
+{
+  "number": 63,
+  "year": 1995,
+  "publishedAt": "1995-07-14",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199506301",
+      "title": "Закон за изменение и допълнение на Закона за опазване на околната среда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOOS"
+      ],
+      "textSha256": "c5b120a6303f1d5ed2cb055e53cd874093a567c6dda67c51d3d0352b47ef5ef9",
+      "path": "materials/99199506301.md"
+    },
+    {
+      "idMat": "99199506302",
+      "title": "Закон за изменение и допълнение на Закона за териториално и селищно устройство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "73460c66cc2fe4d7d0d4d4a18e210cfaa5cee536a584c960e9e777e3a4a0805e",
+      "path": "materials/99199506302.md"
+    },
+    {
+      "idMat": "99199506303",
+      "title": "Закон за административно-териториалното устройство на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "d0668f9e832e67f1b716680e1b0230e461252ade19a44fe15b1f898eb7dd4fd9",
+      "path": "materials/99199506303.md"
+    },
+    {
+      "idMat": "99199506304",
+      "title": "Закон за ценните книжа, фондовите борси и инвестиционните дружества",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f42c1ad4b692842b37db708ba168767359bb5370c5f40d4f8fff091fcd1ecb71",
+      "path": "materials/99199506304.md"
+    }
+  ]
+}

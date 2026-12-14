@@ -1,0 +1,12 @@
+{
+  "idMat": "208025",
+  "title": "Закон за изменение и допълнение на Закона за насърчаване на инвестициите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=208025",
+  "textSha256": "8fe460ed4cc0c01932b8a2f68041fe1ebdcf8f7398d5f4f74781ce9fa4455d14",
+  "path": "materials/208025.md",
+  "targetLawCodes": [
+    "ZNII"
+  ]
+}

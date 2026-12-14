@@ -1,0 +1,12 @@
+{
+  "idMat": "138916",
+  "title": "Закон за изменение и допълнение на Закона за пощенските услуги",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138916",
+  "textSha256": "df914224d2af68d81434cdbc737c3a1755b763bf36880782f5aa874c3ad0abcd",
+  "path": "materials/138916.md",
+  "targetLawCodes": [
+    "ZPU"
+  ]
+}

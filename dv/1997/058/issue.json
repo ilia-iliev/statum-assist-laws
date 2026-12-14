@@ -1,0 +1,50 @@
+{
+  "number": 58,
+  "year": 1997,
+  "publishedAt": "1997-07-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199705801",
+      "title": "Закон за ратифициране на Договора за заем (рехабилитационен заем за критичен внос) между Република България и Международната банка за възстановяване и развитие Член единствен. На основание чл. 85, ал. 1, т. 4 и 5 от Конституцията на Република България ратифицира Договора за заем (рехабилитационен заем за критичен внос) между Република България и Международната банка за възстановяване и развитие. Законът е приет от XXXVIII Народно събрание на 16 юли 1997 г. и е подпечатан с държавния печат. Председател на Народното събрание: Йордан Соколов &\"$#\"",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199705802",
+      "title": "Закон за изменение на Закона за съдебната власт",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZSV"
+      ],
+      "textSha256": "c4bab776f1a2ec58ca5ee47a307dff0c9fc7c8e1e79344df8749a2c6b560a091",
+      "path": "materials/99199705802.md"
+    },
+    {
+      "idMat": "99199705803",
+      "title": "Закон за изменение на Закона за висшето образование",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZVO"
+      ],
+      "textSha256": "d9f28af401caadfb67e684c5dba0909ed793df6a95dc2a6127a677008345a84c",
+      "path": "materials/99199705803.md"
+    },
+    {
+      "idMat": "99199705804",
+      "title": "Закон за изменение и допълнение на Закона за застраховането",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "59b45dcfd75cc53f7f10b8078b6c5472e5e3a6440cca0486e23feeaf6d0e61a7",
+      "path": "materials/99199705804.md"
+    }
+  ]
+}

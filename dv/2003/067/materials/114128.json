@@ -1,0 +1,15 @@
+{
+  "idMat": "114128",
+  "title": "Закон за изменение и допълнение на Кодекса за задължително обществено осигуряване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114128",
+  "textSha256": "ab4c88600899c0f24ad0c463d414a9f88e2a4df3107e072cbb6abe11a40806cf",
+  "path": "materials/114128.md",
+  "targetLawCodes": [
+    "ZKFN",
+    "KSOI",
+    "ZPPCK",
+    "ZBN"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "2894",
+  "title": "Закон за изменение и допълнение на Закона за посевния и посадъчния материал",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2894",
+  "textSha256": "c278cbc61f89581f762fc86ddee379cc9af18f80db42ac721d1eec5f3bcb8e4d",
+  "path": "materials/2894.md",
+  "targetLawCodes": [
+    "ZPPM"
+  ]
+}

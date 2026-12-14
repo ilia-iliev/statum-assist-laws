@@ -1,0 +1,12 @@
+{
+  "idMat": "99199708602",
+  "title": "Закон за изменение и допълнение на Закона за особените залози (ДВ, бр. 100 от 1996 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZOZ"
+  ],
+  "textSha256": "993380149b7ff5da476997670bb5ad8c2ebcfc5ca24a5034281c25d5ab6a5e23",
+  "path": "materials/99199708602.md"
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "99200205602",
+  "title": "Закон за изменение и допълнение на Закона за виното и спиртните напитки (ДВ, бр. 86 от 1999 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZVSN"
+  ],
+  "textSha256": "de678e2a58ed19f8824be2a212a66a336d3d56d808fd5f0ae6206b907205e481",
+  "path": "materials/99200205602.md"
+}

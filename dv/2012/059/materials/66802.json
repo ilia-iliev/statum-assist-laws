@@ -1,0 +1,14 @@
+{
+  "idMat": "66802",
+  "title": "Закон за изменение и допълнение на Закона за рибарството и аквакултурите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=66802",
+  "textSha256": "93db0765eb76004bb2a80d24a3ec6d18ad148c006460230481fda7c6d32b5e66",
+  "path": "materials/66802.md",
+  "targetLawCodes": [
+    "ZRA",
+    "ZBR",
+    "ZJ"
+  ]
+}

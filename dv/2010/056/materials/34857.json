@@ -1,0 +1,12 @@
+{
+  "idMat": "34857",
+  "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 2010 г.",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=34857",
+  "textSha256": "61d9272be7e8f420f7e6e5162b3683a1abb6598a74ede24d1fae3fd351383e02",
+  "path": "materials/34857.md",
+  "targetLawCodes": [
+    "ZVO"
+  ]
+}

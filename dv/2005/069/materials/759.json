@@ -1,0 +1,13 @@
+{
+  "idMat": "759",
+  "title": "Закон за изменение и допълнение на Закона за съхранение и търговия със зърно",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=759",
+  "textSha256": "00d2e32da304a4551ef1a695b8336b1dc5c33c49c4ec2e85e97979978c1e99b8",
+  "path": "materials/759.md",
+  "targetLawCodes": [
+    "ZF",
+    "ZDRVZ"
+  ]
+}

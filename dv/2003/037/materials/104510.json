@@ -1,0 +1,12 @@
+{
+  "idMat": "104510",
+  "title": "Закон за изменение и допълнение на Закона за чужденците в Република България",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104510",
+  "textSha256": "f5f25880abfa7ff027ea9b72601d256c94f5ebf38b40f8983b9dbff661dd13ca",
+  "path": "materials/104510.md",
+  "targetLawCodes": [
+    "ZQRB"
+  ]
+}

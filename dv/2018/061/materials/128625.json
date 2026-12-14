@@ -1,0 +1,12 @@
+{
+  "idMat": "128625",
+  "title": "Закон за допълнение на Закона за лова и опазване на дивеча",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=128625",
+  "textSha256": "d49b7283e2d9c54a0ca6c70228a87112a5f5fc4cb8fe905aab7b00ff486d71b9",
+  "path": "materials/128625.md",
+  "targetLawCodes": [
+    "ZLOD"
+  ]
+}

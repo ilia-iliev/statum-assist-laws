@@ -1,0 +1,12 @@
+{
+  "idMat": "85450",
+  "title": "Закон за допълнение на Закона за лечебните заведения",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=85450",
+  "textSha256": "b6ed866644047b2cc135ab0167ac7411969d28b7c8e702f76a36735508886175",
+  "path": "materials/85450.md",
+  "targetLawCodes": [
+    "ZLZ"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "4450",
+  "title": "Закон за изменение и допълнение на Закона за филмовата индустрия",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4450",
+  "textSha256": "4c95c07569cc54fa042ad376c1735ea630cd9f6f02dfa52d1d4a63edec8a06cf",
+  "path": "materials/4450.md",
+  "targetLawCodes": [
+    "ZFI"
+  ]
+}

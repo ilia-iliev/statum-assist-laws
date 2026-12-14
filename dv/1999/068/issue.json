@@ -1,0 +1,30 @@
+{
+  "number": 68,
+  "year": 1999,
+  "publishedAt": "1999-07-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199906801",
+      "title": "Закон за професионалното образование и обучение",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "e99bc49ebdb1d615bf67d8a4e294324a3dd3c91c8c26998661cca63b5a0b1545",
+      "path": "materials/99199906801.md"
+    },
+    {
+      "idMat": "99199906802",
+      "title": "Закон за изменение и допълнение на Закона за собствеността и ползуването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "aed031c718fd2ef9d6f9526142e322d3737dafd40bdf5e5a452f52aab912ecb9",
+      "path": "materials/99199906802.md"
+    }
+  ]
+}

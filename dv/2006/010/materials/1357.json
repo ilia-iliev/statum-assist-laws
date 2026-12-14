@@ -1,0 +1,12 @@
+{
+  "idMat": "1357",
+  "title": "Закон за изменение и допълнение на Закона за адвокатурата",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1357",
+  "textSha256": "04cb9014679d46c65c238cef02a53aa12173584f4babd9e792d98600ca3bf375",
+  "path": "materials/1357.md",
+  "targetLawCodes": [
+    "ZA"
+  ]
+}

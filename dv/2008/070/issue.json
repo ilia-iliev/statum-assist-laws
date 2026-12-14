@@ -1,0 +1,122 @@
+{
+  "number": 70,
+  "year": 2008,
+  "publishedAt": "2008-08-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "7488",
+      "title": "Закон за ратифициране на Договора за продажба на два броя фрегати клас Е-71 “ВИЛИНГЕН” и минен ловец клас “ФЛАУЕР” между Република България и Кралство Белгия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7488",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7509",
+      "title": "Закон за изменение и допълнение на Закона за подземните богатства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7509",
+      "textSha256": "10b1833f63ea12609716b0f8ca5346bb1d3cf4eafb805e61fd2a84c6cf6553c6",
+      "path": "materials/7509.md",
+      "targetLawCodes": [
+        "ZPB",
+        "ZV3",
+        "ZZ2",
+        "ZG",
+        "ZMDT",
+        "ZOS",
+        "ZUO"
+      ]
+    },
+    {
+      "idMat": "7426",
+      "title": "Решение за даване на съгласие за сключване на заемно споразумение за заем между Република България и Японската банка за международно сътрудничество за проект “Изграждане на нови контейнерни терминали в пристанища Варна и Бургас”",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7426",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7529",
+      "title": "Решение за налагане на мораториум върху застрояването на устройствени зони, предвидени за комплексно застрояване",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7529",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7385",
+      "title": "Указ № 237 за насрочване на частичен избор за кмет на кметство Медовница, община Димово, област Видин, на 11 октомври 2008 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7385",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7581",
+      "title": "Постановление № 188 от 1 август 2008 г. за приемане на Наредба за командировъчните средства при задграничен мандат",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7581",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7384",
+      "title": "Решение № 493 от 29 юли 2008 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали - доломити и доломитни варовици, от находище “Студена”, участък “Благоустройствени строежи”, в землището на с. Студена, община Перник, област Перник, на “Благоустройствени строежи” - ЕООД, Перник",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7384",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7165",
+      "title": "Наредба № 2 от 17 юли 2008 г. за условията и реда за провеждане на конкурсите за дипломатически служители",
+      "issuer": "Министерство на външните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7165",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7166",
+      "title": "Наредба № 3 от 17 юли 2008 г. за условията и реда за организиране и провеждане на обучения от Дипломатическия институт към министъра на външните работи",
+      "issuer": "Министерство на външните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7166",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7466",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2003 г. за фуражите със специално предназначение",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7466",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7188",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 2008 г. за условията и реда за прилагане на мярка 214 “Агроекологични плащания” от Програмата за развитие на селските райони за периода 2007 -­ 2013 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7188",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7382",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2003 г. за системата за оценяване",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7382",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "7187",
+      "title": "Наредба за изменение и допълнение на Наредба № 41 от 2001 г. за достъп и използване на железопътната инфраструктура",
+      "issuer": "Министерство на транспорта",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7187",
+      "targetLawCodes": []
+    }
+  ]
+}

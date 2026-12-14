@@ -1,0 +1,12 @@
+{
+  "idMat": "101532",
+  "title": "Закон за изменение и допълнение на Закона за кооперациите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101532",
+  "textSha256": "12f538abf50a036f6326bced02b395a82ba3b14fc28af23c141f7d020e7dd5cb",
+  "path": "materials/101532.md",
+  "targetLawCodes": [
+    "ZK3"
+  ]
+}

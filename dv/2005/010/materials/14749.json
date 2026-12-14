@@ -1,0 +1,12 @@
+{
+  "idMat": "14749",
+  "title": "Закон за изменение и допълнение на Закона за Българската народна банка",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=14749",
+  "textSha256": "07c94e4e4de5f2e88ebc8807ac8c695c1147a0e391fbee07f8377115021226f2",
+  "path": "materials/14749.md",
+  "targetLawCodes": [
+    "ZBNB"
+  ]
+}

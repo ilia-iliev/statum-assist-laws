@@ -1,0 +1,12 @@
+{
+  "idMat": "99200201102",
+  "title": "Закон за изменение и допълнение на Закона за автомобилните превози (ДВ, бр. 82 от 1999 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZAP"
+  ],
+  "textSha256": "fa18c9a624549ee0e24cb988e4963d8a651ba815b3979bf4b0a729cb9163b0f2",
+  "path": "materials/99200201102.md"
+}

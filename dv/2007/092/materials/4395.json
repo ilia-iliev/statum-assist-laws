@@ -1,0 +1,12 @@
+{
+  "idMat": "4395",
+  "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4395",
+  "textSha256": "82610e51e3cdf4a0dd6883b3aa99bb907aec98893c9800bed6a690828ee41dac",
+  "path": "materials/4395.md",
+  "targetLawCodes": [
+    "ZMSIP"
+  ]
+}

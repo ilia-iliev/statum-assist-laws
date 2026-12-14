@@ -1,0 +1,12 @@
+{
+  "idMat": "37363",
+  "title": "Закон за изменение на Закона за Селскостопанската академия",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=37363",
+  "textSha256": "70889191754c5c4f30ecd54fe47b67a6f5063a102598451f5474dc59989ec1ff",
+  "path": "materials/37363.md",
+  "targetLawCodes": [
+    "ZSAI"
+  ]
+}

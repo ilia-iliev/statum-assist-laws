@@ -1,0 +1,13 @@
+{
+  "idMat": "152240",
+  "title": "Закон за изменение и допълнение на Закона за убежището и бежанците",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152240",
+  "textSha256": "a977feef20bfe29d5d13ccf74d3450f6f8f2bba34c9c1b44ecfbdfdde2a7ad6f",
+  "path": "materials/152240.md",
+  "targetLawCodes": [
+    "ZUB",
+    "ZQRB"
+  ]
+}

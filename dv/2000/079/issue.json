@@ -1,0 +1,21 @@
+{
+  "number": 79,
+  "year": 2000,
+  "publishedAt": "2000-09-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200007901",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZRT",
+        "ZAPSMP"
+      ],
+      "textSha256": "756fce889aeb2445701716527eced2d009ed689d6e0b88e5b3ea18f7d2c3367a",
+      "path": "materials/99200007901.md"
+    }
+  ]
+}

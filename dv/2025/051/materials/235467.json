@@ -1,0 +1,12 @@
+{
+  "idMat": "235467",
+  "title": "Закон за допълнение на Закона за висшето образование",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=235467",
+  "textSha256": "5181b6db1f6611dfaf011d76e3f922c65b7db5395f6fd28bcceda7bd4c7b14ca",
+  "path": "materials/235467.md",
+  "targetLawCodes": [
+    "ZVO"
+  ]
+}

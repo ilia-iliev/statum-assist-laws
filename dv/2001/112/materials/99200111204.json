@@ -1,0 +1,12 @@
+{
+  "idMat": "99200111204",
+  "title": "Закон за изменение на Закона за занаятите (ДВ, бр. 42 от 2001 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZ"
+  ],
+  "textSha256": "da5fa83d973675c26c8f8736272b52b689a042e4f6697ba0f0f4ad43fbb02e83",
+  "path": "materials/99200111204.md"
+}

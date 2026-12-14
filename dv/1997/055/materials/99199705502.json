@@ -1,0 +1,12 @@
+{
+  "idMat": "99199705502",
+  "title": "Закон за изменение и допълнение на Закона за държавната собственост",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZDS2"
+  ],
+  "textSha256": "de3e8fc9311baad64ff2f69946308c93cbac405128a0aefa157c255ac1ff07d8",
+  "path": "materials/99199705502.md"
+}

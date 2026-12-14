@@ -1,0 +1,137 @@
+{
+  "number": 26,
+  "year": 2003,
+  "publishedAt": "2003-03-21",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "103889",
+      "title": "Закон за изменение и допълнение на Закона за пощенските услуги",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103889",
+      "textSha256": "9a51151243a112881433b44de10e96db647c7b741e639f06ab6f98f659a9731d",
+      "path": "materials/103889.md",
+      "targetLawCodes": [
+        "ZPU",
+        "ZMVR"
+      ]
+    },
+    {
+      "idMat": "103890",
+      "title": "Закон за ратифициране на Четвъртия допълнителен протокол към Споразумението за Многонационалните мирни сили в Югоизточна Европа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103890",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103891",
+      "title": "Закон за ратифициране на Рамковото споразумение на Прототипния въглероден фонд и държава-домакин между Република България и Международната банка за възстановяване и развитие от свое име и в качеството й на попечител на Прототипния въглероден фонд",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103891",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103892",
+      "title": "Закон за ратифициране на Споразумението за създаване на Международна организация за развитие на рибарството в Централна и Източна Европа ЕВРОфИШ",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103892",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103893",
+      "title": "Закон за изменение и допълнение на Закона за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103893",
+      "textSha256": "cfc36577a4bbe91b373e0ce456f733dfbdd95ee200039b1231677fc6dcd3252e",
+      "path": "materials/103893.md",
+      "targetLawCodes": [
+        "ZNZ"
+      ]
+    },
+    {
+      "idMat": "103894",
+      "title": "Указ № 87 за награждаване на проф. Боян Асенов Биолчев с орден „Стара планина\" първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103894",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103895",
+      "title": "Решение № 2 от 13 март 2003 г. по конституционно дело № 20 от 2002 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103896",
+      "title": "Постановление № 60 от 12 март 2003 г. за предоставяне на средства от централния бюджет за 2003 г. за придобиване от държавата на акционерно участие в търговско дружество",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103896",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103897",
+      "title": "Постановление № 61 от 12 март 2003 г. за приемане на Наредба за Националната схема за управление по околна среда и одитиране",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103897",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103898",
+      "title": "Постановление № 62 от 12 март 2003 г. за приемане на Наредба за условията и реда за издаване на комплексни разрешителни за изграждането и експлоатацията на нови и експлоатацията на действащи промишлени инсталации и съоръжения",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103898",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103899",
+      "title": "Постановление № 64 от 12 март 2003 г. за изменение и допълнение на Устройствения правилник на Държавна агенция „Гражданска защита\", приет с Постановление № 53 на Министерския съвет от 2001 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103899",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103900",
+      "title": "Постановление № 65 от 14 март 2003 г. за приемане на Устройствен правилник на Министерството на регионалното развитие и благоустройството",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103900",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103901",
+      "title": "Конвенция № 108 на Съвета на Европа от 28 януари 1981 г. за защита на лицата при автоматизираната обработка на лични данни",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103901",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103902",
+      "title": "Договор между Република България и Украйна за социално осигуряване",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103902",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "103903",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 1 от 2000 г. за събиране на данни от осигурителите за осигурените при тях лица и от самоосигуряващите се лица",
+      "issuer": "Национален осигурителен институт",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=103903",
+      "targetLawCodes": []
+    }
+  ]
+}

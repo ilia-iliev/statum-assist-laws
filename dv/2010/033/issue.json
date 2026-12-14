@@ -1,0 +1,85 @@
+{
+  "number": 33,
+  "year": 2010,
+  "publishedAt": "2010-04-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "32230",
+      "title": "Закон за изменение и допълнение на Закона за българското гражданство",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32230",
+      "textSha256": "21b7978b9283c680f0dc8b4a447df05c857d4b5ae4d84c00208ae2c7451a14e6",
+      "path": "materials/32230.md",
+      "targetLawCodes": [
+        "ZBG",
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "32404",
+      "title": "Решение по доклада на Временната анкетна комисия за проверка на разходите, назначенията и сделките, извършени в последната една година от мандата на правителството на Сергей Станишев",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32404",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32383",
+      "title": "Указ № 94 за освобождаване на Анета Иванова Павлова-Иванова като член на Комисията за регулиране на съобщенията",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32383",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32536",
+      "title": "Указ № 99 за връщане за ново обсъждане в Народното събрание на Закона за развитието на академичния състав в Република България и мотивите към указа",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32536",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32334",
+      "title": "Постановление № 77 от 22 април 2010 г. за предоставяне на безвъзмездна хуманитарна помощ на Република Чили",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32334",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32266",
+      "title": "Наредба № Із-809 от 13 април 2010 г. за реда за осъществяване на превантивна дейност от органите за пожарна безопасност и спасяване на Министерството на вътрешните работи",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32266",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32292",
+      "title": "Наредба за изменение и допълнение на Наредба № 27 от 2007 г. за изискванията към данните и документацията за разрешаване за употреба и регистрация на лекарствени продукти",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32292",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32306",
+      "title": "Наредба за допълнение на Наредба № 32 от 1997 г. за служебните архиви на нотариусите и нотариалните кантори",
+      "issuer": "Министерство на правосъдието",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32306",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "32264",
+      "title": "Инструкция № 3 от 15 април 2010 г. за реда и организацията на работа на комисиите за кариерно развитие на военнослужещите в Министерството на отбраната, структурите на пряко подчинение на министъра на отбраната и Българската армия",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=32264",
+      "targetLawCodes": []
+    }
+  ]
+}

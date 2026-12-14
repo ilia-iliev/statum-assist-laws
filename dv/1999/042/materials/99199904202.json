@@ -1,0 +1,12 @@
+{
+  "idMat": "99199904202",
+  "title": "Закон за изменение и допълнение на Закона за особените залози",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZOZ"
+  ],
+  "textSha256": "54cea8e4d0e7ff644c830d79ce8f496308fc4f8af41c879cc947d8a36c69344f",
+  "path": "materials/99199904202.md"
+}

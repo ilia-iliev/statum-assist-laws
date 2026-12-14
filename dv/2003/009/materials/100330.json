@@ -1,0 +1,13 @@
+{
+  "idMat": "100330",
+  "title": "Закон за изменение и допълнение на Закона за защита на конкуренцията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100330",
+  "textSha256": "6b0594f0b15ff860e58b390cb695dce951bacdea07bdcba80bc18e17a2250287",
+  "path": "materials/100330.md",
+  "targetLawCodes": [
+    "ZZK",
+    "ZZKI"
+  ]
+}

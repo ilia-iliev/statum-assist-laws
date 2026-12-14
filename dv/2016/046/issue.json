@@ -1,0 +1,228 @@
+{
+  "number": 46,
+  "year": 2016,
+  "publishedAt": "2016-06-17",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "104313",
+      "title": "Закон за допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104313",
+      "textSha256": "5a70f7f2057c942ac79d55fda9a17bb9ee3b34da32ce6f75993ada42af1255e5",
+      "path": "materials/104313.md",
+      "targetLawCodes": [
+        "ZRT"
+      ]
+    },
+    {
+      "idMat": "104710",
+      "title": "Решение по Доклада за дейността на Временната анкетна комисия за проверка и оценка на състоянието на енергетиката в Република България към 31 януари 2015 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104710",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104714",
+      "title": "Решение за промени в състава и ръководството на постоянната делегация на Народното събрание в Парламентарната асамблея на Черноморското икономическо сътрудничество",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104714",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104715",
+      "title": "Решение за промени в състава и ръководството на Комисията по икономическа политика и туризъм",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104715",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104716",
+      "title": "Решение за промени в състава и ръководството на Комисията по културата и медиите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104716",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104717",
+      "title": "Решение за промяна в състава на Комисията по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104717",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104718",
+      "title": "Решение за промяна в състава на Комисията по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104718",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104719",
+      "title": "Решение за промяна в състава на Комисията по енергетика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104719",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104720",
+      "title": "Решение за промяна в състава на Комисията за борба с корупцията, конфликт на интереси и парламентарна етика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104720",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104721",
+      "title": "Решение за промяна в състава на Комисията по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104721",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104722",
+      "title": "Решение за промяна в състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104722",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104711",
+      "title": "Указ № 171 за награждаване на г-н Клаус Йоханис – президент на Румъния, с орден „Стара планина“ с лента",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104711",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104712",
+      "title": "Указ № 173 за награждаване на г-н Димостенис Стоидис – извънреден и пълномощен посланик на Република Гърция в Република България, с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104712",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104713",
+      "title": "Указ № 174 за награждаване на г-н Антон Пакурецу – извънреден и пълномощен посланик на Румъния в Република България, с орден „Стара планина“ първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104713",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104770",
+      "title": "Указ № 177 за освобождаване на Елена Бориславова Поптодорова-Петрова от длъжността извънреден и пълномощен посланик на Република България в Съединените американски щати",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104770",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104771",
+      "title": "Указ № 178 за назначаване на Тихомир Ангелов Стойчев за извънреден и пълномощен посланик на Република България в Съединените американски щати",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104771",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104772",
+      "title": "Указ № 180 за насрочване на частичен избор за кмет на кметство Баба Тонка, община Попово, област Търговище, на 2 октомври 2016 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104772",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104731",
+      "title": "Постановление № 140 от 10 юни 2016 г. за определяне размера на еднократната помощ за ученици, записани в първи клас на държавно или общинско училище, за покриване на част от разходите в началото на учебната 2016 – 2017 година",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104731",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104732",
+      "title": "Постановление № 141 от 10 юни 2016 г. за одобряване на допълнителни трансфери за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104732",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104808",
+      "title": "Постановление № 142 от 14 юни 2016 г. за изменение и допълнение на Постановление № 79 на Министерския съвет от 2014 г. за създаване на комитети за наблюдение на Споразумението за партньорство на Република България и на програмите, съфинансирани от Европейските структурни и инвестиционни фондове, за програмен период 2014 – 2020 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104808",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104809",
+      "title": "Постановление № 143 от 14 юни 2016 г. за изменение и допълнение на Постановление № 125 на Министерския съвет от 2016 г. за одобряване на прогнозно разпределение на разходите за подготовка и провеждане на Българското председателство на Съвета на Европейския съюз през 2018 г. и на допълнителни разходи за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104809",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104652",
+      "title": "Правилник за изменение и допълнение на Правилника за устройството и дейността на Комисията за отнемане на незаконно придобито имущество и на нейната администрация",
+      "issuer": "Комисия за отнемане на незаконно придобито имущество",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104652",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104756",
+      "title": "Наредба № 10 от 10 юни 2016 г. за прилагане на подмярка 6.3 „Стартова помощ за развитието на малки стопанства“ от мярка 6 „Развитие на стопанства и предприятия“ от Програмата за развитие на селските райони за периода 2014 – 2020 г.",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104756",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104723",
+      "title": "Наредба за изменение и допълнение на Наредба № 4 от 2014 г. за специфичните изисквания към производството на суровини и храни от животински произход в кланични пунктове, тяхното транспортиране и пускане на пазара",
+      "issuer": "Министерство на земеделието и храните",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104723",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104406",
+      "title": "Наредба № 5 от 3 юни 2016 г. за предучилищното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104406",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104450",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-9 от 2011 г. за военно-почивното дело",
+      "issuer": "Министерство на отбраната",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104450",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "104390",
+      "title": "Наредба № Н-1 от 3 юни 2016 г. за условията и реда за извършване на изследване за професионална и психологическа пригодност при назначаване и повишаване в длъжност в Агенция „Митници“",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=104390",
+      "targetLawCodes": []
+    }
+  ]
+}

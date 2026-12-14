@@ -1,0 +1,12 @@
+{
+  "idMat": "1057",
+  "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=1057",
+  "textSha256": "287e86938cd4ab7fa162bb2740624278a10fa0185f733fe6fc65cd5755094756",
+  "path": "materials/1057.md",
+  "targetLawCodes": [
+    "ZRT"
+  ]
+}

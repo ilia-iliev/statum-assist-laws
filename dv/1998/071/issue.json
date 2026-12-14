@@ -1,0 +1,38 @@
+{
+  "number": 71,
+  "year": 1998,
+  "publishedAt": "1998-06-23",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199807101",
+      "title": "Закон за изменение и допълнение на Закона за облагане доходите на физическите лица",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "1a30d49a393d879c66a9a89a663b58638bc6d88a072fac1d143c8e73f0b55d79",
+      "path": "materials/99199807101.md"
+    },
+    {
+      "idMat": "99199807102",
+      "title": "Закон за туризма Глава",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "c8dd60da68c683541ef7d54d30a65726edd5aa919353459c068c1ae0e13c1bb8",
+      "path": "materials/99199807102.md"
+    },
+    {
+      "idMat": "99199807103",
+      "title": "Закон за изменение на Закона за използуване на атомната енергия за мирни цели",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "ca207ec716546eaf65e6a1ecb57cb7f8aa5a9bcb48321386ad871ce0363dfd4b",
+      "path": "materials/99199807103.md"
+    }
+  ]
+}

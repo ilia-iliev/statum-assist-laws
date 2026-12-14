@@ -1,0 +1,13 @@
+{
+  "idMat": "99199911101",
+  "title": "Закон за изменение и допълнение на Закона за облагане доходите на физическите лица",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZKPO",
+    "ZDDS"
+  ],
+  "textSha256": "41a4aa742fb6a432cfbec5979072b9cb807bdc59a502071670fd75febcd752fc",
+  "path": "materials/99199911101.md"
+}

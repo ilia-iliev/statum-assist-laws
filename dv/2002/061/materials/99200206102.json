@@ -1,0 +1,14 @@
+{
+  "idMat": "99200206102",
+  "title": "Закон за изменение и допълнение на Закона за публичното предлагане на ценни книжа",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZPPCK",
+    "ZANN",
+    "ZKPO"
+  ],
+  "textSha256": "b519e1effa0a86729b26f0f2d89b3d9115cfd91ce7d3607f655f7b8e6dfb3ab3",
+  "path": "materials/99200206102.md"
+}

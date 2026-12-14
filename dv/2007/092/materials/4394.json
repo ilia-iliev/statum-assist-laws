@@ -1,0 +1,14 @@
+{
+  "idMat": "4394",
+  "title": "Закон за допълнение на Закона за задълженията и договорите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4394",
+  "textSha256": "3f5b41dc66db084f72e7030528a295c05ce52851a37b2bb78647bda5179da74d",
+  "path": "materials/4394.md",
+  "targetLawCodes": [
+    "ZZD",
+    "ZDS2",
+    "ZOS"
+  ]
+}

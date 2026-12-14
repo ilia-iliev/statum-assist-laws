@@ -1,0 +1,68 @@
+{
+  "number": 112,
+  "year": 2001,
+  "publishedAt": "2001-12-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200111201",
+      "title": "Закон за насърчаване на заетостта",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "594d3026b51a13f214daf8d14c63c8cc9700376e2d372ae7ad5d57fc0a09ce30",
+      "path": "materials/99200111201.md"
+    },
+    {
+      "idMat": "99200111202",
+      "title": "Закон за изменение и допълнение на Закона за далекосъобщенията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZPU",
+        "ZNS",
+        "ZRT"
+      ],
+      "textSha256": "09b644ca53b41e2800aad0ac39bbc043a1ae9f4ee98c37d444e4ca1a0be9195a",
+      "path": "materials/99200111202.md"
+    },
+    {
+      "idMat": "99200111203",
+      "title": "Закон за изменение и допълнение на Закона за пощенските услуги (ДВ, бр. 64 от 2000 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZPU"
+      ],
+      "textSha256": "2e591e08ebacef88e7332d56c636a48ae1825376e884faf7b9ae32bfbdbf5b6a",
+      "path": "materials/99200111203.md"
+    },
+    {
+      "idMat": "99200111204",
+      "title": "Закон за изменение на Закона за занаятите (ДВ, бр. 42 от 2001 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZ"
+      ],
+      "textSha256": "da5fa83d973675c26c8f8736272b52b689a042e4f6697ba0f0f4ad43fbb02e83",
+      "path": "materials/99200111204.md"
+    },
+    {
+      "idMat": "99200111205",
+      "title": "Закон за изменение и допълнение на Закона за експортното застраховане (ДВ, бр. 61 от 1998 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZEZ"
+      ],
+      "textSha256": "2213c1c2cc03138f5b77e4d0a1d55962b2c21ff8f06505256ebeae628cfa06f5",
+      "path": "materials/99200111205.md"
+    }
+  ]
+}

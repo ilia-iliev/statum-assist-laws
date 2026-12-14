@@ -1,0 +1,218 @@
+{
+  "number": 71,
+  "year": 2005,
+  "publishedAt": "2005-08-30",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "784",
+      "title": "Закон за допълнение на Закона за българските документи за самоличност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=784",
+      "textSha256": "bdca30224b59b1190551b0bd468250c4aacfc3be0c5588ca659a348cf8229cf0",
+      "path": "materials/784.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "785",
+      "title": "Решение за избиране на Комисия по икономическата политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=785",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "786",
+      "title": "Решение за избиране на Комисия по бюджет и финанси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=786",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "787",
+      "title": "Решение за избиране на Комисия по правни въпроси",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=787",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "788",
+      "title": "Решение за избиране на Комисия по местно самоуправление, регионална политика и благоустройство",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=788",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "789",
+      "title": "Решение за избиране на Комисия по външна политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=789",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "790",
+      "title": "Решение за избиране на Комисия по отбраната",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=790",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "791",
+      "title": "Решение за избиране на Комисия по вътрешна сигурност и обществен ред",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=791",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "792",
+      "title": "Решение за избиране на Комисия по земеделието и горите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=792",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "793",
+      "title": "Решение за избиране на Комисия по труда и социалната политика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=793",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "794",
+      "title": "Решение за избиране на Комисия по образованието и науката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=794",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "795",
+      "title": "Решение за избиране на Комисия по здравеопазването",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=795",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "796",
+      "title": "Решение за избиране на Комисия по въпросите на децата, младежта и спорта",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=796",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "797",
+      "title": "Решение за избиране на Комисия по околната среда и водите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=797",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "798",
+      "title": "Решение за избиране на Комисия по енергетиката",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=798",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "799",
+      "title": "Решение за избиране на Комисия по културата",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=799",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "800",
+      "title": "Решение за избиране на Комисия по правата на човека и вероизповеданията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=800",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "801",
+      "title": "Решение за избиране на Комисия по жалбите и петициите на гражданите",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=801",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "802",
+      "title": "Решение за избиране на Комисия по европейска интеграция",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=802",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "803",
+      "title": "Решение за избиране на Комисия по транспорт и съобщения",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=803",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "804",
+      "title": "Решение за избиране на Комисия по гражданското общество и медии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=804",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "805",
+      "title": "Решение за избиране на Комисия по въпросите на държавната администрация",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=805",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "806",
+      "title": "Решение за избиране на Комисия по парламентарна етика",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=806",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "807",
+      "title": "Решение за избиране на Комисия за борба с корупцията",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=807",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "808",
+      "title": "Решение за избиране на Комисия по политиката при бедствия и аварии",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=808",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "809",
+      "title": "Спогодба между правителството на Република България и правителството на Република Латвия за сътрудничество в областта на образованието, науката и културата",
+      "issuer": "Министерство на външните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=809",
+      "targetLawCodes": []
+    }
+  ]
+}

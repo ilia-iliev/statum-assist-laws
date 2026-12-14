@@ -1,0 +1,164 @@
+{
+  "number": 96,
+  "year": 2004,
+  "publishedAt": "2004-10-29",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "18462",
+      "title": "Закон за изменение и допълнение на Закона за гражданската регистрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18462",
+      "textSha256": "ff55dafb073e60597b746bf9ab9c70770e370d5550680a1a38ea5964add889ff",
+      "path": "materials/18462.md",
+      "targetLawCodes": [
+        "ZGR"
+      ]
+    },
+    {
+      "idMat": "18467",
+      "title": "Закон за изменение и допълнение на Закона за счетоводството",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18467",
+      "textSha256": "130770eb82b90fa4f7430f4fee9f22d6a40ae4fada69707d498802120a4aaa56",
+      "path": "materials/18467.md",
+      "targetLawCodes": [
+        "ZS3",
+        "ZMSP",
+        "ZNFOIS"
+      ]
+    },
+    {
+      "idMat": "18468",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между правителството на Република България и Върховното главно командване на Обединените въоръжени сили на НАТО в Европа и Щаба на Върховния главнокомандващ на НАТО по трансформацията относно осигуряването на поддръжка от страната домакин за провеждане на операции и учения на НАТО",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18468",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18469",
+      "title": "Закон за опазване на обществения ред при провеждането на спортни мероприятия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18469",
+      "textSha256": "e43bb1ba34c408739f727fe5e674662b377b971704c065ea83626b749e700833",
+      "path": "materials/18469.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18470",
+      "title": "Указ № 285 за насрочване на нов избор за кмет на кметство с. Перперек, община Кърджали, област Кърджали, на 29 януари 2005 г.",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18470",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18471",
+      "title": "Указ № 332 за награждаване на Негово Светейшество Максим Патриарх Български и митрополит Софийски с орден “Стара планина” първа степен",
+      "issuer": "Президент на републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18471",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18472",
+      "title": "Постановление № 280 от 18 октомври 2004 г. за създаване на Център “Фонд за лечение на деца”",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18472",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18473",
+      "title": "Постановление № 281 от 18 октомври 2004 г. за приемане на Наредба за износ и временен износ на движими паметници на културата",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18473",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18474",
+      "title": "Решение № 833 от 20 октомври 2004 г. за предоставяне на концесия за добив на подземни богатства по чл. 2, т. 5 от Закона за подземните богатства - строителни материали­ - варовици, представляващи изключителна държавна собственост, от находище “Драгоево”, разположено в землището на с. Драгоево, община Велики Преслав, област Шумен",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18474",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18483",
+      "title": "Решение № 834 от 20 октомври 2004 г. за предоставяне на концесия за добив на въглища - ­подземни богатства по чл. 2, т. 4 от Закона за подземните богатства, от участък “1 май” на находище “Бобовдолски въглищен басейн”, община Бобов дол, област Кюстендил",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18483",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18475",
+      "title": "Споразумение между правителството на Република България и правителството на Република Молдова за сътрудничество в борбата срещу организираната престъпност, незаконния трафик на наркотични вещества, психотропни вещества и прекурсори, тероризма и други тежки престъпления",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18475",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18476",
+      "title": "Наредба за изменение и допълнение на Наредба № I-139 от 2002 г. за определяне на първоначалния максимален размер на контролните точки на водач на моторно превозно средство и нарушенията, за които се отнемат",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18476",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18477",
+      "title": "Протокол от 1988 г. към Международната конвенция за товарните водолинии - 1966 г.",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18477",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18484",
+      "title": "Наредба за отмяна на Наредба № 2 от 2002 г. за условията и реда за отнемане на разрешенията за промишлена обработка на тютюн и за производство на тютюневи изделия",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18484",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18478",
+      "title": "Наредба № 8 от 19 октомври 2004 г. за допълнителните правила за тарифно класиране на стоки",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18478",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18479",
+      "title": "Инструкция № 1 от 12 октомври 2004 г. за идентифициране на водите във водните обекти или части от тях за обитаване от риби и районите с крайбрежни морски води за развъждане на черупкови организми",
+      "issuer": "Министерство на околната среда и водите, Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18479",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18485",
+      "title": "Решение № 8265 от 14 октомври 2004 г. по адм. д. № 1369 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18485",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "18480",
+      "title": "Решение № 8267 от 14 октомври 2004 г. по адм. д. № 1988 от 2004 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18480",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "number": 75,
+  "year": 2019,
+  "publishedAt": "2019-09-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "141403",
+      "title": "Решение по Доклада на Междуведомствената комисия за експортен контрол и неразпространение на оръжията за масово унищожение към министъра на икономиката за 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141403",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141419",
+      "title": "Решение по Годишен доклад за дейността на Държавна агенция „Национална сигурност“ за 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141419",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141420",
+      "title": "Решение по Годишен доклад на Държавната комисия по сигурността на информацията относно цялостната дейност по състоянието на защитата на класифицираната информация в Република България през 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141420",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141421",
+      "title": "Решение по Годишен доклад за дейността на Служба „Военна информация“ през 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141421",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141422",
+      "title": "Решение по Доклад за дейността на Държавна агенция „Разузнаване“ през 2018 г.",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141422",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141389",
+      "title": "Решение № 7 от 17 септември 2019 г. по конституционно дело № 7 от 2019 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141389",
+      "textSha256": "02a392a868ac6f8871b7f06a119b302eddb1644c95469c5bf6fb71034cce5bb2",
+      "path": "materials/141389.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141406",
+      "title": "Постановление № 235 от 19 септември 2019 г. за одобряване на допълнителни разходи по бюджета на Министерството на икономиката за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141406",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141407",
+      "title": "Постановление № 236 от 19 септември 2019 г. за допълнение на Правилника за прилагане на Закона за тютюна, тютюневите и свързаните с тях изделия, приет с Постановление № 39 на Министерския съвет от 1994 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141407",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141405",
+      "title": "Наредба за изменение и допълнение на Наредба № Н-18 от 2006 г. за регистриране и отчитане чрез фискални устройства на продажбите в търговските обекти, изискванията към софтуерите за управлението им и изисквания към лицата, които извършват продажби чрез електронен магазин",
+      "issuer": "Министерство на финансите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141405",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "141390",
+      "title": "Решение № 343 от 13 септември 2019 г. за изменение и допълнение на Технически изисквания за работа на наземни мрежи, позволяващи предоставяне на електронни съобщителни услуги",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=141390",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "number": 12,
+  "year": 2010,
+  "publishedAt": "2010-02-12",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "29297",
+      "title": "Закон за допълнение на Закона за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29297",
+      "textSha256": "a8362a5f14d7d6d5ab24d39386ded2ceb1121d68786a06e3be8ddc3ad941a20e",
+      "path": "materials/29297.md",
+      "targetLawCodes": [
+        "ZZBUT"
+      ]
+    },
+    {
+      "idMat": "29348",
+      "title": "Закон за изменение и допълнение на Закона за радиото и телевизията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29348",
+      "textSha256": "1289049fd78b67d116cc3e0853c82d9b131da27210de5b014f1d2c1dfe1dead7",
+      "path": "materials/29348.md",
+      "targetLawCodes": [
+        "ZRT",
+        "ZES"
+      ]
+    },
+    {
+      "idMat": "29483",
+      "title": "Закон за ратифициране на Споразумението между Република Австрия, Република България, Република Унгария, Румъния и Република Турция относно проекта „Набуко“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29483",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29570",
+      "title": "Решение за спиране промяната на предназначението на земеделски земи, придобити чрез замяна от Държавния поземлен фонд, находящи се в охранителните зони „А“ и „Б“ съгласно Закона за устройството на Черноморското крайбрежие – собственост на физически или юридически лица, с изключение на общините",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29570",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29732",
+      "title": "Решение за избиране на директор на Националната здравноосигурителна каса",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29732",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29503",
+      "title": "Постановление № 11 от 3 февруари 2010 г. за приемане на Устройствен правилник на Министерството на образованието, младежта и науката и определяне на първостепенния и второстепенните разпоредители с бюджетни кредити в Министерството на образованието, младежта и науката",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29503",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29603",
+      "title": "Постановление № 12 от 4 февруари 2010 г. за изменение на Постановление № 72 на Министерския съвет от 2009 г. за одобряване на бюджетни кредити по инвестиционната програма за 2009 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29603",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29693",
+      "title": "Постановление № 13 от 8 февруари 2010 г. за приемане на Правилник за издаване на българските лични документи",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29604",
+      "title": "Решение № 50 от 4 февруари 2010 г. за обявяване на 11 ноември за професионален празник на охранителя и частната охранителна дейност",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29604",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29413",
+      "title": "Спогодба за социална сигурност меж­ду Република България и Република Корея",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29413",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "29458",
+      "title": "Наредба за изменение и допълнение на Наредба № 34 от 2006 г. за придобиване на специалност в системата на здравеопазването",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=29458",
+      "targetLawCodes": []
+    }
+  ]
+}

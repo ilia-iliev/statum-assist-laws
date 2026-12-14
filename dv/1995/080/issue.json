@@ -1,0 +1,20 @@
+{
+  "number": 80,
+  "year": 1995,
+  "publishedAt": "1995-09-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199508001",
+      "title": "Закон за изменение на Закона за териториалното деление на столичната община и големите градове (ДВ, бр. 66 от 1995 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZTDSOG"
+      ],
+      "textSha256": "197fbe660f3f07ea374442d14f1ad7a494e46a1572786250169c28f0ad1c5eb1",
+      "path": "materials/99199508001.md"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "2415",
+  "title": "Закон за изменение и допълнение на Закона за тютюна и тютюневите изделия",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2415",
+  "textSha256": "a4edc4e996ad05e77411a8021bb20e00f4ba3a2c60ffad6fbe1bfdab621f271a",
+  "path": "materials/2415.md",
+  "targetLawCodes": [
+    "ZRT"
+  ]
+}

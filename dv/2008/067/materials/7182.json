@@ -1,0 +1,13 @@
+{
+  "idMat": "7182",
+  "title": "Закон за изменение и допълнение на Закона за концесиите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=7182",
+  "textSha256": "2bb8a8e27b94f4e9a4c872c5454962f1acd419b4c1be836ca02197ab40261b9b",
+  "path": "materials/7182.md",
+  "targetLawCodes": [
+    "ZK2",
+    "ZUQK"
+  ]
+}

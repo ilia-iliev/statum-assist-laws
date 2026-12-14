@@ -1,0 +1,12 @@
+{
+  "idMat": "95629",
+  "title": "Закон за допълнение на Закона за държавната собственост",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=95629",
+  "textSha256": "c4b903c7ea5d25edca631aedb31ed369be172aded5e08a4b087936fd39df0141",
+  "path": "materials/95629.md",
+  "targetLawCodes": [
+    "ZDS2"
+  ]
+}

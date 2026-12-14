@@ -1,0 +1,18 @@
+{
+  "number": 56,
+  "year": 1999,
+  "publishedAt": "1999-06-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199905601",
+      "title": "Закон за обществените поръчки",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "eec5132ffa2fd5d0ca4b243f85740fa332c829c04ad50910be28286e2f0e6dfb",
+      "path": "materials/99199905601.md"
+    }
+  ]
+}

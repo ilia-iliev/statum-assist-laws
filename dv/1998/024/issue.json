@@ -1,0 +1,20 @@
+{
+  "number": 24,
+  "year": 1998,
+  "publishedAt": "1998-02-27",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199802401",
+      "title": "Закон за изменение и допълнение на Закона за нотариусите и нотариалната дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZNNDI"
+      ],
+      "textSha256": "c5b440168b6a6774aec395ad16b743b6a84739b209dde98ed0608871440a6ac8",
+      "path": "materials/99199802401.md"
+    }
+  ]
+}

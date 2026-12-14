@@ -1,0 +1,114 @@
+{
+  "number": 69,
+  "year": 2003,
+  "publishedAt": "2003-08-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "114146",
+      "title": "Закон за изменение и допълнение на Закона за местните избори",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114146",
+      "textSha256": "6c92593190e270e8a8dfbed85d473729c6b8c6946330445f0ac80c1527574114",
+      "path": "materials/114146.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114147",
+      "title": "Закон за изменение и допълнение на Закона за местното самоуправление и местната администрация",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114147",
+      "textSha256": "96b29d817b30aaf224911338cb7a9e0c0baf45fd9ca9ba5f8dc0b7e03c6b1953",
+      "path": "materials/114147.md",
+      "targetLawCodes": [
+        "ZMSMA"
+      ]
+    },
+    {
+      "idMat": "114148",
+      "title": "Закон за изменение на Закона за водите",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114148",
+      "textSha256": "72bda9d4fd58e56a393af051778178d284aa386247328c384cb2faaf8e8023ac",
+      "path": "materials/114148.md",
+      "targetLawCodes": [
+        "ZV3"
+      ]
+    },
+    {
+      "idMat": "114149",
+      "title": "Решение за даване на разрешение за пребиваване на военен контингент от Обединеното кралство Великобритания и Северна Ирландия на територията на Република България за участие в учението „Бългериън Експрес 2003\"",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114149",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114150",
+      "title": "Решение за одобряване на Стратегията за приватизапия на електроразпределителните дружества в Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114150",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114151",
+      "title": "Постановление № 166 от 25 юли 2003 г. за изменение и допълнение на Устройствения правилник на Министерството на правосъдието, приет с Постановление № 192 на Министерския съвет от 2002 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114151",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114152",
+      "title": "Постановление № 167 от 25 юли 2003 г. за приемане на Тарифа за таксите, които се събират от Националната служба по зърното и фуражите към министъра на земеделието и горите",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114152",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114153",
+      "title": "Постановление № 168 от 25 юли 2003 г. за изменение и допълнение на Устройствения правилник на Изпълнителната агенция „Пътища\", приет с Постановление № 143 на Министерския съвет от 2000 г. за преобразуване на Главното управление на пътищата в Изпълнителна агенция „Пътища\" към министъра на регионалното развитие и благоустройството и за приемане на Устройствен правилник на Изпълнителната агенция „Пътища\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114153",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114154",
+      "title": "Постановление № 169 от 29 юли 2003 г. за приемане на Наредба за реда за определяне и налагане на санкции при увреждане или замърсяване на околната среда над допустимите норми",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114154",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114155",
+      "title": "Наредба № 27 от 24 юли 2003 г. за статистиката на платежния баланс",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114155",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114156",
+      "title": "Наредба за изменение и допълнение на Наредба № 28 от 1999 г. за презграничните преводи и плащания",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114156",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114157",
+      "title": "Инструкция № 1 от 3 юли 2003 г. за изискванията към процедурите за регистриране, обработка,съхранение, представяне и оценка на резултатите от собствените непрекъснати измервания на емисиите на вредни вещества, изпускани в атмосферния въздух от обекти с неподвижни източници",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114157",
+      "targetLawCodes": []
+    }
+  ]
+}

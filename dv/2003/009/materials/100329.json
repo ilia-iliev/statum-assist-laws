@@ -1,0 +1,12 @@
+{
+  "idMat": "100329",
+  "title": "Закон за изменение и допълнение на Закона за \"Държавен вестник\"",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=100329",
+  "textSha256": "fa6724f77626c40e55c24f27b6fb195dceb5f26e7853b230319e8cf3032f0c8e",
+  "path": "materials/100329.md",
+  "targetLawCodes": [
+    "ZV"
+  ]
+}

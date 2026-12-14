@@ -1,0 +1,84 @@
+{
+  "number": 89,
+  "year": 2017,
+  "publishedAt": "2017-11-07",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "119313",
+      "title": "Закон за изменение на Закона за пътищата",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119313",
+      "textSha256": "aa71cba29c7a0a7cfe680ccdba57ad37b9e21e62d3f53138d5cb722dc53a42d0",
+      "path": "materials/119313.md",
+      "targetLawCodes": [
+        "ZP3"
+      ]
+    },
+    {
+      "idMat": "119470",
+      "title": "Решение за попълване състава на Комисията по вероизповеданията и правата на човека",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119470",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119571",
+      "title": "Указ № 221 за награждаване на проф. Анна Манолова Недялкова с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119571",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119572",
+      "title": "Указ № 222 за награждаване на доц. Тодор Ангелов Тодоров с орден „Св. св. Кирил и Методий“ първа степен",
+      "issuer": "Президент на Републиката",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119572",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119568",
+      "title": "Постановление № 246 от 2 ноември 2017 г. за изменение и допълнение на Правилника за прилагане на Закона за социално подпомагане, приет с Постановление № 243 на Министерския съвет oт 1998 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119568",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119471",
+      "title": "Наредба за изменение и допълнение на Наредба № 10 от 2009 г. за условията и реда за заплащане на лекарствени продукти по чл. 262, ал. 6, т. 1 и т. 2 от Закона за лекарствените продукти в хуманната медицина, на медицински изделия и на диетични храни за специални медицински цели, както и на лекарствени продукти за здравни дейности по чл. 82, ал. 2, т. 3 от Закона за здравето",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119471",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119358",
+      "title": "Наредба за изменение на Наредба № 4 от 2016 г. за определяне заболяванията и отклоненията, които застрашават живота и здравето на децата и учениците",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119358",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119401",
+      "title": "Наредба № РД-04-01 от 27 октомври 2017 г. за регистъра на лицата, които извършват дейности с дестилационни съоръжения",
+      "issuer": "Министерство на икономиката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119401",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "119323",
+      "title": "Решение № 3179 от 15 март 2017 г. по административно дело № 4681 от 2016 г.",
+      "issuer": "Върховен административен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=119323",
+      "targetLawCodes": []
+    }
+  ]
+}

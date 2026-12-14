@@ -1,0 +1,18 @@
+{
+  "number": 92,
+  "year": 2000,
+  "publishedAt": "2000-11-10",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200009201",
+      "title": "Закон за държавния вътрешен финансов контрол",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "6375af3bf6bd26202e207ca29e7ab27347a615a79d9c4613af2e93c355221eab",
+      "path": "materials/99200009201.md"
+    }
+  ]
+}

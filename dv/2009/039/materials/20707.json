@@ -1,0 +1,12 @@
+{
+  "idMat": "20707",
+  "title": "Закон за изменение и допълнение на Закона за държавния протокол",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=20707",
+  "textSha256": "306e6ab5b3165cfb5d788c76058570c3c94f0923cf969fabc40c4b1ced14eb26",
+  "path": "materials/20707.md",
+  "targetLawCodes": [
+    "ZDP3"
+  ]
+}

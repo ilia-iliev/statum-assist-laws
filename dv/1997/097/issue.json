@@ -1,0 +1,18 @@
+{
+  "number": 97,
+  "year": 1997,
+  "publishedAt": "1997-10-24",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199709701",
+      "title": "Закон за чуждестранните инвестиции",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "3b8b0aa523483356b1664a5100545daafdc90baa16611907b75d4efe9ffe67ff",
+      "path": "materials/99199709701.md"
+    }
+  ]
+}
