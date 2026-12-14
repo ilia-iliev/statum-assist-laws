@@ -78,9 +78,14 @@
       "diff_from_prev": "diffs/2019-04-05_to_2021-02-26.diff"
     },
     {
+      "date": "2021-11-01",
+      "path": "versions/2021-11-01.md",
+      "diff_from_prev": "diffs/2021-02-26_to_2021-11-01.diff"
+    },
+    {
       "date": "2023-10-06",
       "path": "versions/2023-10-06.md",
-      "diff_from_prev": "diffs/2021-02-26_to_2023-10-06.diff"
+      "diff_from_prev": "diffs/2021-11-01_to_2023-10-06.diff"
     },
     {
       "date": "2025-11-07",

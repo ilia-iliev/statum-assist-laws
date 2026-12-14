@@ -58,19 +58,19 @@
       "diff_from_prev": "diffs/2009-09-01_to_2009-11-01.diff"
     },
     {
-      "date": "2009-11-24",
-      "path": "versions/2009-11-24.md",
-      "diff_from_prev": "diffs/2009-11-01_to_2009-11-24.diff"
-    },
-    {
       "date": "2009-12-01",
       "path": "versions/2009-12-01.md",
-      "diff_from_prev": "diffs/2009-11-24_to_2009-12-01.diff"
+      "diff_from_prev": "diffs/2009-11-01_to_2009-12-01.diff"
+    },
+    {
+      "date": "2009-12-24",
+      "path": "versions/2009-12-24.md",
+      "diff_from_prev": "diffs/2009-12-01_to_2009-12-24.diff"
     },
     {
       "date": "2010-12-31",
       "path": "versions/2010-12-31.md",
-      "diff_from_prev": "diffs/2009-12-01_to_2010-12-31.diff"
+      "diff_from_prev": "diffs/2009-12-24_to_2010-12-31.diff"
     },
     {
       "date": "2011-04-30",
@@ -425,11 +425,7 @@
     {
       "date": "2026-08-07",
       "path": "versions/2026-08-07.md",
-      "diff_from_prev": "diffs/2026-07-24_to_2026-08-07.diff",
-      "amendment_id": "167078",
-      "state_gazette": "ДВ, бр. 167078",
-      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244694",
-      "bill_url": "https://www.parliament.bg/bg/bills/ID/167078"
+      "diff_from_prev": "diffs/2026-07-24_to_2026-08-07.diff"
     },
     {
       "date": "2027-01-11",

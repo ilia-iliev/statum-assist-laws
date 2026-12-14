@@ -4,20 +4,6 @@
   "aliases": [],
   "history": [
     {
-      "date": "2018-11-02",
-      "path": "versions/2018-11-02.md"
-    },
-    {
-      "date": "2019-03-22",
-      "path": "versions/2019-03-22.md",
-      "diff_from_prev": "diffs/2018-11-02_to_2019-03-22.diff"
-    },
-    {
-      "date": "2019-05-02",
-      "path": "versions/2019-05-02.md",
-      "diff_from_prev": "diffs/2019-03-22_to_2019-05-02.diff"
-    },
-    {
       "date": "2019-05-04",
       "path": "versions/2019-05-04.md"
     },

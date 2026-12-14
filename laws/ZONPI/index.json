@@ -8,24 +8,24 @@
       "path": "versions/2018-01-19.md"
     },
     {
-      "date": "2018-01-23",
-      "path": "versions/2018-01-23.md",
-      "diff_from_prev": "diffs/2018-01-19_to_2018-01-23.diff"
-    },
-    {
       "date": "2018-03-06",
       "path": "versions/2018-03-06.md",
-      "diff_from_prev": "diffs/2018-01-23_to_2018-03-06.diff"
+      "diff_from_prev": "diffs/2018-01-19_to_2018-03-06.diff"
     },
     {
-      "date": "2018-05-14",
-      "path": "versions/2018-05-14.md",
-      "diff_from_prev": "diffs/2018-03-06_to_2018-05-14.diff"
+      "date": "2018-03-09",
+      "path": "versions/2018-03-09.md",
+      "diff_from_prev": "diffs/2018-03-06_to_2018-03-09.diff"
+    },
+    {
+      "date": "2018-05-18",
+      "path": "versions/2018-05-18.md",
+      "diff_from_prev": "diffs/2018-03-09_to_2018-05-18.diff"
     },
     {
       "date": "2019-01-03",
       "path": "versions/2019-01-03.md",
-      "diff_from_prev": "diffs/2018-05-14_to_2019-01-03.diff"
+      "diff_from_prev": "diffs/2018-05-18_to_2019-01-03.diff"
     },
     {
       "date": "2019-01-07",
@@ -53,14 +53,9 @@
       "diff_from_prev": "diffs/2019-10-22_to_2020-08-04.diff"
     },
     {
-      "date": "2020-08-07",
-      "path": "versions/2020-08-07.md",
-      "diff_from_prev": "diffs/2020-08-04_to_2020-08-07.diff"
-    },
-    {
       "date": "2021-02-12",
       "path": "versions/2021-02-12.md",
-      "diff_from_prev": "diffs/2020-08-07_to_2021-02-12.diff"
+      "diff_from_prev": "diffs/2020-08-04_to_2021-02-12.diff"
     },
     {
       "date": "2022-12-30",
@@ -88,14 +83,14 @@
       "diff_from_prev": "diffs/2023-12-08_to_2024-05-10.diff"
     },
     {
-      "date": "2025-07-29",
-      "path": "versions/2025-07-29.md",
-      "diff_from_prev": "diffs/2024-05-10_to_2025-07-29.diff"
+      "date": "2026-01-29",
+      "path": "versions/2026-01-29.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-01-29.diff"
     },
     {
       "date": "2026-02-10",
       "path": "versions/2026-02-10.md",
-      "diff_from_prev": "diffs/2025-07-29_to_2026-02-10.diff"
+      "diff_from_prev": "diffs/2026-01-29_to_2026-02-10.diff"
     },
     {
       "date": "2026-06-05",

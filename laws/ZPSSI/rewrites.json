@@ -14,5 +14,17 @@
   {
     "date": "2020-02-25",
     "reason": "Notes of acts whose entry into force depends on a month term or an exception now carry the date the act prints (from to): ДВ 17/2020 (no date) to 25.02.2020. Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it. Earlier: The number the State Gazette's text carries under the signature of the chair of the Assembly is taken out: it is no part of the act. Only those lines change. Earlier: Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source."
+  },
+  {
+    "date": "2018-11-02",
+    "reason": "The law enters into force six months after its publication (§ 8), on 04.05.2019; the versions before that day go, and the changes made to it before then are in that version."
+  },
+  {
+    "date": "2019-03-22",
+    "reason": "The law enters into force six months after its publication (§ 8), on 04.05.2019; the versions before that day go, and the changes made to it before then are in that version."
+  },
+  {
+    "date": "2019-05-02",
+    "reason": "The law enters into force six months after its publication (§ 8), on 04.05.2019; the versions before that day go, and the changes made to it before then are in that version."
   }
 ]

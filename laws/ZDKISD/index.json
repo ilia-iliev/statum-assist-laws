@@ -98,9 +98,14 @@
       "diff_from_prev": "diffs/2019-11-29_to_2019-12-31.diff"
     },
     {
+      "date": "2020-01-01",
+      "path": "versions/2020-01-01.md",
+      "diff_from_prev": "diffs/2019-12-31_to_2020-01-01.diff"
+    },
+    {
       "date": "2020-03-22",
       "path": "versions/2020-03-22.md",
-      "diff_from_prev": "diffs/2019-12-31_to_2020-03-22.diff"
+      "diff_from_prev": "diffs/2020-01-01_to_2020-03-22.diff"
     },
     {
       "date": "2020-08-21",
@@ -198,9 +203,14 @@
       "diff_from_prev": "diffs/2026-01-01_to_2026-03-10.diff"
     },
     {
+      "date": "2026-06-25",
+      "path": "versions/2026-06-25.md",
+      "diff_from_prev": "diffs/2026-03-10_to_2026-06-25.diff"
+    },
+    {
       "date": "2026-07-24",
       "path": "versions/2026-07-24.md",
-      "diff_from_prev": "diffs/2026-03-10_to_2026-07-24.diff"
+      "diff_from_prev": "diffs/2026-06-25_to_2026-07-24.diff"
     },
     {
       "date": "2026-08-07",

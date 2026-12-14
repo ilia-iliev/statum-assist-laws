@@ -4080,6 +4080,13 @@
       "materialCount": 13
     },
     {
+      "number": 41,
+      "year": 2018,
+      "publishedAt": "2018-05-18",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 10
+    },
+    {
       "number": 42,
       "year": 2018,
       "publishedAt": "2018-05-22",
@@ -5289,6 +5296,13 @@
       "publishedAt": "2023-06-02",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 9
+    },
+    {
+      "number": 53,
+      "year": 2023,
+      "publishedAt": "2023-06-20",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 8
     },
     {
       "number": 54,

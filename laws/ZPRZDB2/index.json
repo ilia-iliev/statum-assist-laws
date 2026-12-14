@@ -8,14 +8,14 @@
       "path": "versions/2023-01-01.md"
     },
     {
-      "date": "2023-06-10",
-      "path": "versions/2023-06-10.md",
-      "diff_from_prev": "diffs/2023-01-01_to_2023-06-10.diff"
+      "date": "2023-06-20",
+      "path": "versions/2023-06-20.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-06-20.diff"
     },
     {
       "date": "2023-07-01",
       "path": "versions/2023-07-01.md",
-      "diff_from_prev": "diffs/2023-06-10_to_2023-07-01.diff"
+      "diff_from_prev": "diffs/2023-06-20_to_2023-07-01.diff"
     }
   ]
 }

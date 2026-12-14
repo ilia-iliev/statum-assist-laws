@@ -2,5 +2,13 @@
   {
     "date": "2025-03-25",
     "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2025-01-01",
+    "reason": "Rebuilt from the State Gazette with the current reader: the sums of the tables are no headings of articles, and the version of 25.03.2025, which changed nothing, goes."
+  },
+  {
+    "date": "2025-03-25",
+    "reason": "Rebuilt from the State Gazette with the current reader: the sums of the tables are no headings of articles, and the version of 25.03.2025, which changed nothing, goes."
   }
 ]

@@ -1,0 +1,12 @@
+{
+  "idMat": "126433",
+  "title": "Закон за допълнение на Закона за противодействие на корупцията и за отнемане на незаконно придобитото имущество",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=126433",
+  "textSha256": "a76981131c1249dbdadda49afe67717b237961b795cdf4da1af9c472a0980e75",
+  "path": "materials/126433.md",
+  "targetLawCodes": [
+    "ZONPI"
+  ]
+}
