@@ -1,0 +1,119 @@
+{
+  "number": 83,
+  "year": 2003,
+  "publishedAt": "2003-09-19",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "117517",
+      "title": "Закон за трансплантация на органи, тъкани и клетки",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117517",
+      "textSha256": "6dcd1d81a4c45013926dfee9886553de41728a147ce3019195c602ca7f2b7da1",
+      "path": "materials/117517.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117518",
+      "title": "Закон за изменение и допълнение на Закона за ветеринарномедицинската дейност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117518",
+      "textSha256": "eb5c74bf25beb4fcfb022265304a392a0056a43bcee8505833ff2f8cef66e60f",
+      "path": "materials/117518.md",
+      "targetLawCodes": [
+        "ZVD",
+        "ZOOS"
+      ]
+    },
+    {
+      "idMat": "117519",
+      "title": "Закон за ратифициране на Споразумението за удължаване срока на действие на Рамковото споразумение за прилагане на компенсационен механизъм за изплащане на дълга на Стопанска банка и Минералбанк към САЧЕ, Италия, посредством конвертирането му в участие на инвеститори в приватизацията на български държавни предприятия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117519",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117520",
+      "title": "Постановление № 195 от 5 септември 2003 г. за допълнение на Правилника за дейността на Националния съвет по рехабилитация и социална интеграция и критериите за представителство в него, приет с Постановление № 112 на Министерския съвет от 1996 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117520",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117521",
+      "title": "Постановление № 200 от 11 септември 2003 г. за приемане на Правилник за устройството и дейността на Националния военен университет „Васил Левски\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117521",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117522",
+      "title": "Постановление № 201 от 11 септември 2003 г. за приемане на Правилник за устройството и дейността на Висшето военноморско училище „Никола Йонков Вапцаров\"",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117522",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117523",
+      "title": "Постановление № 202 от 11 септември 2003 г. за приемане на Устройствен правилник на Дирекцията за национален строителен контрол",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117523",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117524",
+      "title": "Договор за финансиране между Република България и Европейската инвестиционна банка (България - проект за пречистване на отпадъчни води в басейна на река Марица)",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117524",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117525",
+      "title": "Споразумение за сътрудничество в енергийния сектор между Министерството на енергетиката и енергийните ресурси на Република България и Министерството на промишлеността и ресурсите на Румъния",
+      "issuer": "Министерство на енергетиката и енергийните ресурси",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117525",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117526",
+      "title": "Протокол от Картахена по биологична безопасност към Конвенцията по биологично разнообразие",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117526",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117527",
+      "title": "Наредба № I-199 от 2 септември 2003 г. за условията и реда за провеждане на курсове за безопасно боравене с огнестрелно оръжие",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117527",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117528",
+      "title": "Наредба за изменение и допълнение на Наредба № 12 от 1993 г. за санитарните правила при внос, производство и употреба на азбест и азбестосъдържащи материали и изделия",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117528",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "117529",
+      "title": "Наредба № 6 от 25 юли 2003 г. за компетентност на морските лица в Република България",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117529",
+      "targetLawCodes": []
+    }
+  ]
+}

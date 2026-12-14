@@ -1,0 +1,56 @@
+{
+  "law_code": "ZZHOKT",
+  "law_title": "Закон за забрана на химическото оръжие и за контрол на токсичните химически вещества и техните прекурсори",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2000-01-31",
+      "path": "versions/2000-01-31.md"
+    },
+    {
+      "date": "2002-09-02",
+      "path": "versions/2002-09-02.md",
+      "diff_from_prev": "diffs/2000-01-31_to_2002-09-02.diff"
+    },
+    {
+      "date": "2007-02-05",
+      "path": "versions/2007-02-05.md",
+      "diff_from_prev": "diffs/2002-09-02_to_2007-02-05.diff"
+    },
+    {
+      "date": "2009-10-16",
+      "path": "versions/2009-10-16.md",
+      "diff_from_prev": "diffs/2007-02-05_to_2009-10-16.diff"
+    },
+    {
+      "date": "2012-06-30",
+      "path": "versions/2012-06-30.md",
+      "diff_from_prev": "diffs/2009-10-16_to_2012-06-30.diff"
+    },
+    {
+      "date": "2015-02-23",
+      "path": "versions/2015-02-23.md",
+      "diff_from_prev": "diffs/2012-06-30_to_2015-02-23.diff"
+    },
+    {
+      "date": "2019-08-09",
+      "path": "versions/2019-08-09.md",
+      "diff_from_prev": "diffs/2015-02-23_to_2019-08-09.diff"
+    },
+    {
+      "date": "2024-03-22",
+      "path": "versions/2024-03-22.md",
+      "diff_from_prev": "diffs/2019-08-09_to_2024-03-22.diff"
+    },
+    {
+      "date": "2024-05-10",
+      "path": "versions/2024-05-10.md",
+      "diff_from_prev": "diffs/2024-03-22_to_2024-05-10.diff"
+    },
+    {
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-19.diff"
+    }
+  ]
+}

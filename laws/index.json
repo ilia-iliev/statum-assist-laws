@@ -885,6 +885,16 @@
     "versionCount": 46
   },
   {
+    "code": "ZM",
+    "bgCode": "ЗМ",
+    "title": "Закон за медиацията",
+    "aliases": [
+      "Zakon Za Mediatsiyata"
+    ],
+    "latestDate": "2025-07-08",
+    "versionCount": 1
+  },
+  {
     "code": "ZM2",
     "bgCode": "ЗМ",
     "title": "Закон за меценатството",
@@ -1420,6 +1430,16 @@
     "versionCount": 4
   },
   {
+    "code": "ZPP",
+    "bgCode": "ЗПП",
+    "title": "Закон за политическите партии",
+    "aliases": [
+      "Zakon Za Politicheskite Partii"
+    ],
+    "latestDate": "2024-09-17",
+    "versionCount": 1
+  },
+  {
     "code": "ZPP2",
     "bgCode": "ЗПП",
     "title": "Закон за правната помощ",
@@ -1771,6 +1791,16 @@
     "versionCount": 9
   },
   {
+    "code": "ZTOTK",
+    "bgCode": "ЗТОТК",
+    "title": "Закон за трансплантация на органи, тъкани и клетки",
+    "aliases": [
+      "Zakon Za Transplantatsiya Na Organi, Takani I Kletki"
+    ],
+    "latestDate": "2020-06-16",
+    "versionCount": 1
+  },
+  {
     "code": "ZTRRUL",
     "bgCode": "ЗТРРЮЛ",
     "title": "Закон за търговския регистър и регистъра на юридическите лица с нестопанска цел (загл. изм. - дв, бр. 74 от 2016 г., в сила от 01.01.2018 г.)",
@@ -1990,6 +2020,16 @@
     ],
     "latestDate": "2024-08-01",
     "versionCount": 11
+  },
+  {
+    "code": "ZZHOKT",
+    "bgCode": "ЗЗХОКТ",
+    "title": "Закон за забрана на химическото оръжие и за контрол на токсичните химически вещества и техните прекурсори",
+    "aliases": [
+      "Zakon Za Zabrana Na Himicheskoto Orazhie I Za Kontrol Na Toksichnite Himicheski Veshtestva I Tehnite Prekursori"
+    ],
+    "latestDate": "2024-05-10",
+    "versionCount": 1
   },
   {
     "code": "ZZJ",

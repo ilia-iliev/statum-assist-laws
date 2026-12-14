@@ -1,0 +1,81 @@
+{
+  "law_code": "ZTOTK",
+  "law_title": "Закон за трансплантация на органи, тъкани и клетки",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2004-01-01",
+      "path": "versions/2004-01-01.md"
+    },
+    {
+      "date": "2005-11-07",
+      "path": "versions/2005-11-07.md",
+      "diff_from_prev": "diffs/2004-01-01_to_2005-11-07.diff"
+    },
+    {
+      "date": "2007-01-01",
+      "path": "versions/2007-01-01.md",
+      "diff_from_prev": "diffs/2005-11-07_to_2007-01-01.diff"
+    },
+    {
+      "date": "2009-05-18",
+      "path": "versions/2009-05-18.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2009-05-18.diff"
+    },
+    {
+      "date": "2009-06-02",
+      "path": "versions/2009-06-02.md",
+      "diff_from_prev": "diffs/2009-05-18_to_2009-06-02.diff"
+    },
+    {
+      "date": "2010-12-14",
+      "path": "versions/2010-12-14.md",
+      "diff_from_prev": "diffs/2009-06-02_to_2010-12-14.diff"
+    },
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md",
+      "diff_from_prev": "diffs/2010-12-14_to_2011-01-01.diff"
+    },
+    {
+      "date": "2011-01-31",
+      "path": "versions/2011-01-31.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2011-01-31.diff"
+    },
+    {
+      "date": "2012-08-07",
+      "path": "versions/2012-08-07.md",
+      "diff_from_prev": "diffs/2011-01-31_to_2012-08-07.diff"
+    },
+    {
+      "date": "2012-08-10",
+      "path": "versions/2012-08-10.md",
+      "diff_from_prev": "diffs/2012-08-07_to_2012-08-10.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2012-08-10_to_2014-01-01.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2019-01-01.diff"
+    },
+    {
+      "date": "2019-03-01",
+      "path": "versions/2019-03-01.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-03-01.diff"
+    },
+    {
+      "date": "2019-04-01",
+      "path": "versions/2019-04-01.md",
+      "diff_from_prev": "diffs/2019-03-01_to_2019-04-01.diff"
+    },
+    {
+      "date": "2020-06-16",
+      "path": "versions/2020-06-16.md",
+      "diff_from_prev": "diffs/2019-04-01_to_2020-06-16.diff"
+    }
+  ]
+}

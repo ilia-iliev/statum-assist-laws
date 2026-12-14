@@ -1,0 +1,12 @@
+{
+  "idMat": "47042",
+  "title": "Закон за изменение и допълнение на Закона за медиацията",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=47042",
+  "textSha256": "8e09a4a431c3de0cb1aafab67630216161cbedb5d08c99e2dc27dfed5400cc15",
+  "path": "materials/47042.md",
+  "targetLawCodes": [
+    "ZM"
+  ]
+}

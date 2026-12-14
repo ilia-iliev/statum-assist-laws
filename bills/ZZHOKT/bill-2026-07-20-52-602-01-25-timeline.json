@@ -1,0 +1,70 @@
+{
+  "billId": "167206",
+  "lastScraped": "2026-11-20",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-07-20",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-07-20",
+      "subEvents": [
+        {
+          "date": "2026-09-10",
+          "committee": "Комисия по икономическа политика, инвестиции и индустрия"
+        }
+      ]
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "date": "2026-09-24",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-10-01",
+      "subEvents": [
+        {
+          "date": "2026-11-16",
+          "committee": "Комисия по икономическа политика, инвестиции и индустрия"
+        }
+      ]
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-11-19",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "active",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по икономическа политика, инвестиции и индустрия",
+      "leading": true,
+      "id": "3794"
+    }
+  ]
+}

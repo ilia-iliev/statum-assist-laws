@@ -1,0 +1,124 @@
+{
+  "number": 50,
+  "year": 2019,
+  "publishedAt": "2019-06-25",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "138585",
+      "title": "Закон за ратифициране на Споразумението за предоставяне на консултантски услуги между Министерството на регионалното развитие и благоустройството на Република България и Международната банка за възстановяване и развитие, подписано на 8 април 2019 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138585",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138624",
+      "title": "Закон за изменение на Закона за политическите партии",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138624",
+      "textSha256": "7e45928a8d4845b41ae26660f82ffa46558a3a093f42c97c8d8c80acbaebab1c",
+      "path": "materials/138624.md",
+      "targetLawCodes": [
+        "ZPP"
+      ]
+    },
+    {
+      "idMat": "138905",
+      "title": "Решение за приватизация на обособена част от имуществото на „Пристанище Видин“ – ЕООД, Видин",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138905",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138914",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138914",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138915",
+      "title": "Решение за прекратяване пълномощията на народен представител",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138915",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138903",
+      "title": "Постановление № 152 от 20 юни 2019 г. за изменение и допълнение на Правилника за издаване на българските лични документи, приет с Постановление № 13 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138903",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138904",
+      "title": "Постановление № 153 от 20 юни 2019 г. за одобряване на допълни­телни разходи по бюджета на Ми­нистерството на здравеопазването за 2019 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138904",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138895",
+      "title": "Решение № 353 от 19 юни 2019 г. за обявяване на 29 юни за ден на безопасността на движението по пътищата",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138895",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138760",
+      "title": "Изменения към Международния кодекс за конструкциятa и оборудванетo на кораби, превозващи опасни химикали в наливно състояние (IBC Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138760",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138605",
+      "title": "Изменения към Международния кодекс за конструкциятa и оборудванетo на кораби, превозващи опасни химикали в наливно състояние (IBC Code)",
+      "issuer": "Министерство на транспорта, информационните технологии и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138605",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138625",
+      "title": "Споразумение за извършване на Икономически преглед на Република България между Република България, от една страна, и Организацията за икономическо сътрудничество и развитие (ОИСР), от друга страна, сключено чрез размяна на писма",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138625",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138894",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2019 г. за медицинските дейности извън обхвата на задължителното здравно осигуряване, за които Министерството на здравеопазването субсидира лечебни заведения, и за критериите и реда за субсидиране на лечебни заведения",
+      "issuer": "Министерство на здравеопазването",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138894",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138907",
+      "title": "Наредба за изменение и допълнение на Наредба № 1 от 2017 г. за регулиране на цените на електрическата енергия",
+      "issuer": "Комисия за енергийно и водно регулиране",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138907",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "138858",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 2018 г. за условията и реда за откриване на платежни сметки, за изпълнение на платежни операции и за използване на платежни инструменти",
+      "issuer": "Българска народна банка",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138858",
+      "targetLawCodes": []
+    }
+  ]
+}

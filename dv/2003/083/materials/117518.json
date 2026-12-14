@@ -1,0 +1,13 @@
+{
+  "idMat": "117518",
+  "title": "Закон за изменение и допълнение на Закона за ветеринарномедицинската дейност",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=117518",
+  "textSha256": "eb5c74bf25beb4fcfb022265304a392a0056a43bcee8505833ff2f8cef66e60f",
+  "path": "materials/117518.md",
+  "targetLawCodes": [
+    "ZVD",
+    "ZOOS"
+  ]
+}

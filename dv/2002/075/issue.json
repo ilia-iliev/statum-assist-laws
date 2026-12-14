@@ -1,0 +1,36 @@
+{
+  "number": 75,
+  "year": 2002,
+  "publishedAt": "2002-08-02",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99200207501",
+      "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZFVS",
+        "ZZRK",
+        "ZZD3",
+        "ZKNVP",
+        "ZH"
+      ],
+      "textSha256": "4474a2486f013650a99f9681448153a9ef926bb2d6823dae7bcd0e161f3b735a",
+      "path": "materials/99200207501.md"
+    },
+    {
+      "idMat": "99200207502",
+      "title": "Закон за изменение и допълнение на Закона за контрол на външнотърговската дейност с оръжие и със стоки и технологии с възможна двойна употреба (ДВ, бр. 102 от 1995 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZHOKT"
+      ],
+      "textSha256": "f6f3e4778947aa597a7fd158f15915408b0c13d61579a7361eaa0539dec9a9ff",
+      "path": "materials/99200207502.md"
+    }
+  ]
+}

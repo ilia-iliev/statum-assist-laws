@@ -1,0 +1,12 @@
+{
+  "idMat": "138624",
+  "title": "Закон за изменение на Закона за политическите партии",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=138624",
+  "textSha256": "7e45928a8d4845b41ae26660f82ffa46558a3a093f42c97c8d8c80acbaebab1c",
+  "path": "materials/138624.md",
+  "targetLawCodes": [
+    "ZPP"
+  ]
+}

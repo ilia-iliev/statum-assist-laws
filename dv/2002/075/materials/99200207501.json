@@ -1,0 +1,16 @@
+{
+  "idMat": "99200207501",
+  "title": "Закон за изменение и допълнение на Закона за физическото възпитание и спорта",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZFVS",
+    "ZZRK",
+    "ZZD3",
+    "ZKNVP",
+    "ZH"
+  ],
+  "textSha256": "4474a2486f013650a99f9681448153a9ef926bb2d6823dae7bcd0e161f3b735a",
+  "path": "materials/99200207501.md"
+}

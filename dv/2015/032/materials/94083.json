@@ -1,0 +1,12 @@
+{
+  "idMat": "94083",
+  "title": "Закон за допълнение на Закона за политическите партии",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=94083",
+  "textSha256": "29f7ac108fa20bd50e4fe2ea86e3b32cb3ae6b3794f67e0edb0747a3684f4def",
+  "path": "materials/94083.md",
+  "targetLawCodes": [
+    "ZPP"
+  ]
+}
