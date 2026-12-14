@@ -1,18 +1,24 @@
 """parliament.bg API and published files, cached on disk."""
 
 import json
+import os
 import subprocess
 import sys
 import time
 from datetime import date, timedelta
 from functools import cache
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
+from urllib.robotparser import RobotFileParser
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(os.environ.get("LAWS_REPO_PATH", Path(__file__).parent.parent)).resolve()  # as the scraper names it
 CACHE = REPO / ".cache/parliament"
 API = "https://www.parliament.bg/api/v1"
 SITE = "https://www.parliament.bg"
+CONTACT = os.environ.get("SCRAPER_CONTACT")
+USER_AGENT = "StatumAssist/1.0 (+https://statum-assist.vercel.app; open legislation tracker" + (
+    f"; contact: {CONTACT})" if CONTACT else ")"
+)  # the scraper's crawler, which the laws pipeline runs as
 GAP = 1.0  # seconds between requests, to stay a polite client
 SETTLE = 30  # days after which a sitting's files and a month's listings stop changing
 STARTED = time.time()
@@ -24,6 +30,24 @@ class NotServed(Exception):
     """parliament.bg answered a request with an error, or not at all."""
 
 
+class Disallowed(Exception):
+    """robots.txt asks the crawler not to request this URL."""
+
+
+@cache
+def robots(origin):
+    """The origin's robots.txt rules: none (4xx) allows everything."""
+    done = subprocess.run(
+        ["curl", "-s", "-m", "60", "-A", USER_AGENT, "-w", "\n%{http_code}", f"{origin}/robots.txt"], capture_output=True, text=True
+    )
+    text, _, code = done.stdout.rpartition("\n")
+    if done.returncode or code[0] not in "24":
+        raise NotServed(f"{origin}/robots.txt: HTTP {code}")
+    rules = RobotFileParser()
+    rules.parse(text.splitlines() if code[0] == "2" else [])
+    return rules
+
+
 def warn(message):
     print(f"warning: {message}", file=sys.stderr)
 
@@ -31,11 +55,14 @@ def warn(message):
 def download(url, path):
     """One request, spaced GAP seconds from the last; written whole or not at all."""
     global _last, requests
+    parts = urlsplit(url)
+    if not robots(f"{parts.scheme}://{parts.netloc}").can_fetch(USER_AGENT, url):
+        raise Disallowed(url)
     time.sleep(max(0.0, _last + GAP - time.monotonic()))
     path.parent.mkdir(parents=True, exist_ok=True)
     part = path.with_name(path.name + ".part")
     try:
-        done = subprocess.run(["curl", "-sf", "-m", "180", "--retry", "3", "-w", "%{http_code}", "-o", str(part), url], capture_output=True, text=True)
+        done = subprocess.run(["curl", "-sf", "-m", "180", "--retry", "3", "-A", USER_AGENT, "-w", "%{http_code}", "-o", str(part), url], capture_output=True, text=True)
     finally:
         _last = time.monotonic()
         requests += 1
