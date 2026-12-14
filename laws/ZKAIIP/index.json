@@ -4,18 +4,18 @@
   "aliases": [],
   "history": [
     {
-      "date": "2003-03-04",
-      "path": "versions/2003-03-04.md"
+      "date": "2003-03-07",
+      "path": "versions/2003-03-07.md"
     },
     {
-      "date": "2003-07-22",
-      "path": "versions/2003-07-22.md",
-      "diff_from_prev": "diffs/2003-03-04_to_2003-07-22.diff"
+      "date": "2003-07-25",
+      "path": "versions/2003-07-25.md",
+      "diff_from_prev": "diffs/2003-03-07_to_2003-07-25.diff"
     },
     {
       "date": "2005-09-27",
       "path": "versions/2005-09-27.md",
-      "diff_from_prev": "diffs/2003-07-22_to_2005-09-27.diff"
+      "diff_from_prev": "diffs/2003-07-25_to_2005-09-27.diff"
     },
     {
       "date": "2006-07-11",
@@ -23,14 +23,19 @@
       "diff_from_prev": "diffs/2005-09-27_to_2006-07-11.diff"
     },
     {
-      "date": "2006-09-29",
-      "path": "versions/2006-09-29.md",
-      "diff_from_prev": "diffs/2006-07-11_to_2006-09-29.diff"
+      "date": "2006-10-02",
+      "path": "versions/2006-10-02.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2006-10-02.diff"
+    },
+    {
+      "date": "2007-01-01",
+      "path": "versions/2007-01-01.md",
+      "diff_from_prev": "diffs/2006-10-02_to_2007-01-01.diff"
     },
     {
       "date": "2008-02-08",
       "path": "versions/2008-02-08.md",
-      "diff_from_prev": "diffs/2006-09-29_to_2008-02-08.diff"
+      "diff_from_prev": "diffs/2007-01-01_to_2008-02-08.diff"
     },
     {
       "date": "2008-03-01",
@@ -38,14 +43,14 @@
       "diff_from_prev": "diffs/2008-02-08_to_2008-03-01.diff"
     },
     {
-      "date": "2009-04-14",
-      "path": "versions/2009-04-14.md",
-      "diff_from_prev": "diffs/2008-03-01_to_2009-04-14.diff"
+      "date": "2009-04-17",
+      "path": "versions/2009-04-17.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2009-04-17.diff"
     },
     {
       "date": "2010-02-23",
       "path": "versions/2010-02-23.md",
-      "diff_from_prev": "diffs/2009-04-14_to_2010-02-23.diff"
+      "diff_from_prev": "diffs/2009-04-17_to_2010-02-23.diff"
     },
     {
       "date": "2012-11-25",
@@ -58,24 +63,24 @@
       "diff_from_prev": "diffs/2012-11-25_to_2013-07-26.diff"
     },
     {
-      "date": "2013-09-24",
-      "path": "versions/2013-09-24.md",
-      "diff_from_prev": "diffs/2013-07-26_to_2013-09-24.diff"
+      "date": "2013-09-27",
+      "path": "versions/2013-09-27.md",
+      "diff_from_prev": "diffs/2013-07-26_to_2013-09-27.diff"
     },
     {
       "date": "2014-11-28",
       "path": "versions/2014-11-28.md",
-      "diff_from_prev": "diffs/2013-09-24_to_2014-11-28.diff"
+      "diff_from_prev": "diffs/2013-09-27_to_2014-11-28.diff"
     },
     {
-      "date": "2016-04-05",
-      "path": "versions/2016-04-05.md",
-      "diff_from_prev": "diffs/2014-11-28_to_2016-04-05.diff"
+      "date": "2016-04-08",
+      "path": "versions/2016-04-08.md",
+      "diff_from_prev": "diffs/2014-11-28_to_2016-04-08.diff"
     },
     {
-      "date": "2025-10-17",
-      "path": "versions/2025-10-17.md",
-      "diff_from_prev": "diffs/2016-04-05_to_2025-10-17.diff"
+      "date": "2025-10-20",
+      "path": "versions/2025-10-20.md",
+      "diff_from_prev": "diffs/2016-04-08_to_2025-10-20.diff"
     }
   ]
 }

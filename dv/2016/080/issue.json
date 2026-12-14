@@ -1,0 +1,98 @@
+{
+  "number": 80,
+  "year": 2016,
+  "publishedAt": "2016-10-11",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "108010",
+      "title": "Закон за ограничаване носенето на облекло, прикриващо или скриващо лицето",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108010",
+      "textSha256": "16e15a0e152eb0e53369b255c7eeb904754df16378e5b183e3be275bd1e9d55e",
+      "path": "materials/108010.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108197",
+      "title": "Поправка в Закона за допълнение на Закона за местните данъци и такси (ДВ, бр. 32 от 2016 г.)",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108197",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108066",
+      "title": "Решение № 11 от 4 октомври 2016 г. по конституционно дело № 7 от 2016 г.",
+      "issuer": "Конституционен съд",
+      "kind": "court-decision",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108066",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108149",
+      "title": "Постановление № 260 от 7 октомври 2016 г. за изменение и допълнение на Устройствения правилник на Министерството на образованието и науката, приет с Постановление № 11 на Министерския съвет от 2010 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108149",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108150",
+      "title": "Постановление № 261 от 7 октомври 2016 г. за одобряване на допълнителни разходи/трансфери за 2016 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108150",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108118",
+      "title": "Спогодба между Република България и Черна гора за социална сигурност",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108118",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108119",
+      "title": "Административно споразумение за прилагане на Спогодбата между Република България и Черна гора за социална сигурност",
+      "issuer": "Министерство на труда и социалната политика",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108119",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108045",
+      "title": "Наредба № 13 от 21 септември 2016 г. за гражданското, здравното, екологичното и интеркултурното образование",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108045",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108033",
+      "title": "Наредба № РД-02-20-3 от 29 септември 2016 г. за структурата и съдържанието на идентификатора на недвижимия имот и на номера на зоната на ограничение в кадастъра",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108033",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108063",
+      "title": "Инструкция за изменение и допълнение на Инструкция № 03-04-357 от 2015 г. за мерките и средствата за защита на личните данни, получавани, обработвани, предоставяни и съхранявани в Министерството на регионалното развитие и благоустройст­вото чрез Главна дирекция „Гражданска регистрация и административно обслужване“ и нейните териториални звена",
+      "issuer": "Министерство на регионалното развитие и благоустройството",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108063",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "108184",
+      "title": "Поправка в Решение № 458 от 1 септември 2016 г. (ДВ, бр. 74 от 2016 г.)",
+      "issuer": "Комисия за регулиране на съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=108184",
+      "targetLawCodes": []
+    }
+  ]
+}

@@ -6,5 +6,17 @@
   {
     "date": "2024-04-23",
     "reason": "Notes of acts whose entry into force depends on a month term or an exception now carry the date the act prints (from to): ДВ 32/2022 26.04.2022 to 26.07.2022; ДВ 36/2024 (no date) to 23.04.2024. Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "2018-02-20",
+    "reason": "Rebuilt from the State Gazette, its issues now archived: acts that name no day are in force three days after publication; the version of 26.04.2022 changed nothing and goes."
+  },
+  {
+    "date": "2022-04-26",
+    "reason": "Rebuilt from the State Gazette, its issues now archived: acts that name no day are in force three days after publication; the version of 26.04.2022 changed nothing and goes."
+  },
+  {
+    "date": "2024-04-23",
+    "reason": "Rebuilt from the State Gazette, its issues now archived: acts that name no day are in force three days after publication; the version of 26.04.2022 changed nothing and goes."
   }
 ]

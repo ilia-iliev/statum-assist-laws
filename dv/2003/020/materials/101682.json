@@ -1,0 +1,12 @@
+{
+  "idMat": "101682",
+  "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101682",
+  "textSha256": "8588c89aa814b0ae963ad43525f33b9f803cbb4175fb562404da729826b00d08",
+  "path": "materials/101682.md",
+  "targetLawCodes": [
+    "ZPSK"
+  ]
+}

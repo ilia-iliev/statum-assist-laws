@@ -1,0 +1,12 @@
+{
+  "idMat": "101679",
+  "title": "Закон за изменение и допълнение на Закона за Икономически и социален съвет",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101679",
+  "textSha256": "86802284c075089698a53e4eeda461c93b068e33e33d48a1e0a72b79d0252756",
+  "path": "materials/101679.md",
+  "targetLawCodes": [
+    "ZISS"
+  ]
+}

@@ -4,22 +4,18 @@
   "aliases": [],
   "history": [
     {
-      "date": "2018-02-20",
-      "path": "versions/2018-02-20.md"
-    },
-    {
-      "date": "2022-04-26",
-      "path": "versions/2022-04-26.md"
+      "date": "2018-02-23",
+      "path": "versions/2018-02-23.md"
     },
     {
       "date": "2022-07-26",
       "path": "versions/2022-07-26.md",
-      "diff_from_prev": "diffs/2022-04-26_to_2022-07-26.diff"
+      "diff_from_prev": "diffs/2018-02-23_to_2022-07-26.diff"
     },
     {
-      "date": "2024-04-23",
-      "path": "versions/2024-04-23.md",
-      "diff_from_prev": "diffs/2022-07-26_to_2024-04-23.diff"
+      "date": "2024-04-26",
+      "path": "versions/2024-04-26.md",
+      "diff_from_prev": "diffs/2022-07-26_to_2024-04-26.diff"
     }
   ]
 }

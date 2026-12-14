@@ -1,0 +1,84 @@
+{
+  "number": 65,
+  "year": 2003,
+  "publishedAt": "2003-07-22",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "114095",
+      "title": "Закон за изменение и допълнение на Закона за устройство на територията",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114095",
+      "textSha256": "47b1bf99c77496e061341de31b50e03615ee4232330b8dc068a750b064e273b4",
+      "path": "materials/114095.md",
+      "targetLawCodes": [
+        "ZUT"
+      ]
+    },
+    {
+      "idMat": "114096",
+      "title": "Решение за персонални промени в Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114096",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114097",
+      "title": "Решение за изменение на Решение на Народното събрание от 24 юли 2001 г. за структурата на Министерския съвет на Република България",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114097",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114098",
+      "title": "Изменение и допълнение № 1 към Споразумението между правителството на Република България и правителството на Съединените американски щати, представено от Агенцията за международно развитие на САЩ, за отпускане на помощ в ограничени размери за Народното събрание на Република България (получател на помощ)",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114098",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114099",
+      "title": "Устройствен правилник на Държавен музикално-драматичен театър „Кадрие Лятифова\"",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114099",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114100",
+      "title": "Устройствен правилник на Държавен музикално-драматичен театър „Назъм Хикмет\"",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114100",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114101",
+      "title": "Устройствен правилник на Музикален център „Борис Христов\"",
+      "issuer": "Министерство на културата",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114101",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114102",
+      "title": "Правилник за изменение и допълнение на Правилника за прилагане на Закона за народната просвета",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114102",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "114103",
+      "title": "Наредба № 4 от 8 юли 2003 г. за условията и реда за издаване на разрешителни за въвеждане на неместни или повторно въвеждане на местни животински и растителни видове в природата",
+      "issuer": "Министерство на околната среда и водите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=114103",
+      "targetLawCodes": []
+    }
+  ]
+}

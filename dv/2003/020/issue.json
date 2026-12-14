@@ -1,0 +1,182 @@
+{
+  "number": 20,
+  "year": 2003,
+  "publishedAt": "2003-03-04",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "101677",
+      "title": "Закон за ратифициране на Хагската конвенция за гражданските аспекти на международното отвличане на деца",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101677",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101678",
+      "title": "Закон за камарите на архитектите и инженерите в инвестиционното проектиране",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101678",
+      "textSha256": "e8a6bcc6cc8db3b21118b91fdec576f2e007f518dae8229ac6c056103c1120f5",
+      "path": "materials/101678.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101679",
+      "title": "Закон за изменение и допълнение на Закона за Икономически и социален съвет",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101679",
+      "textSha256": "86802284c075089698a53e4eeda461c93b068e33e33d48a1e0a72b79d0252756",
+      "path": "materials/101679.md",
+      "targetLawCodes": [
+        "ZISS"
+      ]
+    },
+    {
+      "idMat": "101680",
+      "title": "Закон за посевния и посадъчния материал",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101680",
+      "textSha256": "f129ef3c01e23611f7f2cf4a23a211c31bd37f68b1195782b3c8a4636d67056c",
+      "path": "materials/101680.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101681",
+      "title": "Закон за допълнение на Закона за тютюна и тютюневите изделия",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101681",
+      "textSha256": "b71a34abd45375bfc784a5c3b05d8e270b85c28a2af6567dc3e5212bfb715aca",
+      "path": "materials/101681.md",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101682",
+      "title": "Закон за изменение и допълнение на Закона за приватизация и следприватизационен контрол",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101682",
+      "textSha256": "8588c89aa814b0ae963ad43525f33b9f803cbb4175fb562404da729826b00d08",
+      "path": "materials/101682.md",
+      "targetLawCodes": [
+        "ZPSK"
+      ]
+    },
+    {
+      "idMat": "101683",
+      "title": "Решение за удължаване срока на действие на Временната комисия по искането на главния прокурор за разрешение за възбуждане на наказателно преследване срещу народния представител Никола Джипов Николов",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101683",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101684",
+      "title": "Решение за удължаване срока на действие на Временната комисия за изготвяне на Правилник за устройството и дейността на администрацията на Народното събрание",
+      "issuer": "Народно събрание",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101684",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101685",
+      "title": "Определение № 3 от 28 февруари 2003 г.",
+      "issuer": "Конституционен съд",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101685",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101686",
+      "title": "Постановление № 46 от 24 февруари 2003 г. за изменение и допълнение на Устройствения правилник на Държавната парично-предметна лотария, приет с Постановление № 26 на Министерския съвет от 2000 г.",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101686",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101687",
+      "title": "Постановление № 47 от 24 февруари 2003 г. за приемане на Устройствен правилник на Държавната агенция за метрология и технически надзор",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101687",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101688",
+      "title": "Постановление № 49 от 27 февруари за изменение и допълнение на нормативни актове на Министерския съвет",
+      "issuer": "Министерски съвет",
+      "kind": "decree",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101688",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101689",
+      "title": "Решение № 117 от 21 февруари 2003 г. за приемане на годишен списък на търговските дружества с държавно участие в капитала, при приватизацията на които се допуска плащане с непарични платежни средства през 2003 г.",
+      "issuer": "Министерски съвет",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101689",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101690",
+      "title": "Търговска спогодба между правителството на Република България и правителството на Държавата Кувейт",
+      "issuer": "Министерство на икономиката",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101690",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101691",
+      "title": "Споразумение между Министерството на транспорта и съобщенията на Република България и Министерството на транспорта, пощите и телекомуникациите на Словашката република за сътрудничество в областта на пощите и далекосъобщенията",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "other",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101691",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101692",
+      "title": "Наредба № 6 от 14 февруари 2003 г. за изискванията, условията и реда за обучение на кандидатите за придобиване на правоспособност за длъжностите от железопътния транспорт и реда за провеждане на изпитите на лицата от персонала, отговорен за безопасността на превозите",
+      "issuer": "Министерство на транспорта и съобщенията",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101692",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101693",
+      "title": "Наредба № I-13 от 12 февруари 2003 г. за условията и реда за издаване на разрешение за провеждане на допълнително обучение на водачите на моторни превозни средства за частично възстановяване на отнети контролни точки",
+      "issuer": "Министерство на вътрешните работи",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101693",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101694",
+      "title": "Наредба № 10 от 17 февруари 2003 г. за фуражите със специално предназначение",
+      "issuer": "Министерство на земеделието и горите",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101694",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101695",
+      "title": "Наредба за изменение и допълнение на Наредба № 3 от 1999 г. за приемане на деца и ученици в Националния учебен комплекс по култура с Лицей за изучаване на италиански език и култура с участието на Република Италия",
+      "issuer": "Министерство на културата",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101695",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "101696",
+      "title": "Наредба за изменение и допълнение на Наредба № 8 от 2001 г. за приемане на ученици в училища с държавен прием и в непрофилирани паралелки",
+      "issuer": "Министерство на образованието и науката",
+      "kind": "ordinance",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101696",
+      "targetLawCodes": []
+    }
+  ]
+}

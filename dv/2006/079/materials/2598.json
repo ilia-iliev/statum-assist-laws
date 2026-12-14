@@ -1,0 +1,14 @@
+{
+  "idMat": "2598",
+  "title": "Закон за изменение и допълнение на Закона за камарите на архитектите и инженерите в инвестиционното проектиране",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=2598",
+  "textSha256": "2e0defe756a6496687d2b280e389c397948b26372cd7a85454f2977a1a53d249",
+  "path": "materials/2598.md",
+  "targetLawCodes": [
+    "ZKAIIP",
+    "ZUT",
+    "ZOP"
+  ]
+}
