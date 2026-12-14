@@ -6,8 +6,6 @@ sitting, named for another day, cut short, or published only as PDF. Each vote s
 
 import difflib
 import json
-import subprocess
-import sys
 from datetime import date, timedelta
 from functools import cache
 
@@ -43,32 +41,37 @@ def parsed(pub):
     return t and {**t, "votes": {int(n): v for n, v in t["votes"].items()}}
 
 
-def read(pub):
+def downloaded(pub):
+    """The file on disk, or None when parliament.bg does not serve it."""
     try:
-        path = fetch.file(pub)
-    except (
-        subprocess.CalledProcessError
-    ):  # e.g. 2023-12: an attachment that answers 404
+        return fetch.file(pub)
+    except fetch.NotServed as e:  # e.g. 2023-12: an attachment that answers 500
+        fetch.warn(f"{e}; the sitting's votes are read without it")
+        return None
+
+
+def read(pub):
+    path = downloaded(pub)
+    if path is None:
         return None
     if suffix(pub) == ".pdf":
         try:
             return {**pdf.members(path), "source": pub, "format": "pdf"}
         except ValueError as e:  # a layout whose mark columns don't line up with its header, e.g. 2020-07
-            print(f"warning: {pub}: {e}", file=sys.stderr)
+            fetch.warn(f"{fetch.url(pub)} is unreadable, {e}; the sitting's votes are read without it")
             return None
     try:
         return {**tables.table(tables.rows(path)), "source": pub, "format": "sheet"}
-    except xlrd.XLRDError:  # e.g. 2018: an xls of zero bytes
+    except xlrd.XLRDError as e:  # e.g. 2018: an xls of zero bytes
+        fetch.warn(f"{fetch.url(pub)} is unreadable, {e}; the sitting's votes are read without it")
         return None
 
 
 @cache
 def heading(pub):
     """A PDF's first words, from its first page only: a cheap look at its kind and date before parsing it."""
-    try:
-        return pdf.heading(fetch.file(pub))
-    except subprocess.CalledProcessError:  # e.g. 2023-12: an attachment that answers 404
-        return ""
+    path = downloaded(pub)
+    return pdf.heading(path) if path else ""
 
 
 def readable(pub):
@@ -139,7 +142,8 @@ def sources(sten):
 def neighbour_files(sten_id):
     try:
         return attachments(fetch.sten(sten_id))
-    except subprocess.CalledProcessError:  # 21 sittings answer 500, e.g. pl-sten/5365
+    except fetch.NotServed as e:  # 21 sittings answer 500, e.g. pl-sten/5365
+        fetch.warn(f"{e}; its files are not searched for a neighbouring sitting's votes")
         return []
 
 

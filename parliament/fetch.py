@@ -4,8 +4,6 @@ import json
 import subprocess
 import sys
 import time
-from contextlib import contextmanager
-from contextvars import ContextVar
 from datetime import date, timedelta
 from functools import cache
 from pathlib import Path
@@ -15,7 +13,6 @@ REPO = Path(__file__).resolve().parent.parent
 CACHE = REPO / ".cache/parliament"
 API = "https://www.parliament.bg/api/v1"
 SITE = "https://www.parliament.bg"
-_OFFLINE = ContextVar('parliament_offline', default=False)
 GAP = 1.0  # seconds between requests, to stay a polite client
 SETTLE = 30  # days after which a sitting's files and a month's listings stop changing
 STARTED = time.time()
@@ -23,13 +20,12 @@ _last = 0.0
 requests = 0
 
 
-@contextmanager
-def offline(enabled):
-    token = _OFFLINE.set(enabled)
-    try:
-        yield
-    finally:
-        _OFFLINE.reset(token)
+class NotServed(Exception):
+    """parliament.bg answered a request with an error, or not at all."""
+
+
+def warn(message):
+    print(f"warning: {message}", file=sys.stderr)
 
 
 def download(url, path):
@@ -39,10 +35,12 @@ def download(url, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     part = path.with_name(path.name + ".part")
     try:
-        subprocess.run(["curl", "-sf", "-m", "180", "--retry", "3", "-o", str(part), url], check=True)
+        done = subprocess.run(["curl", "-sf", "-m", "180", "--retry", "3", "-w", "%{http_code}", "-o", str(part), url], capture_output=True, text=True)
     finally:
         _last = time.monotonic()
         requests += 1
+    if done.returncode:
+        raise NotServed(f"{url}: HTTP {done.stdout}" if done.stdout.strip("0") else f"{url}: no answer, curl exit {done.returncode}")
     part.replace(path)
     print("fetched", url, file=sys.stderr)
 
@@ -50,10 +48,8 @@ def download(url, path):
 def get(url, path, stale=None):
     """The cached copy, fetched again once per run while `stale` says it may still change."""
     path = CACHE / path
-    if path.exists() and not (stale and not _OFFLINE.get() and path.stat().st_mtime < STARTED and stale(path)):
+    if path.exists() and not (stale and path.stat().st_mtime < STARTED and stale(path)):
         return path
-    if _OFFLINE.get():
-        raise FileNotFoundError(path)
     download(url, path)
     return path
 

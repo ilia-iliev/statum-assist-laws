@@ -133,3 +133,8 @@ def test_counts_read_in_any_order():
     ):
         t = transcript.votes("Моля, гласувайте. " + text)
         assert [tuple(v["tally"][k] for k in ("voted", "for", "against", "abstained")) for v in t] == [expected], text
+
+
+def test_outcome_not_fooled_by_a_word_ending_in_ne():
+    after = " Предложенията са приети, а с това и Законопроектът за изменение и допълнение на Кодекса за социално осигуряване е приет"
+    assert transcript.outcome(after) == "adopted"

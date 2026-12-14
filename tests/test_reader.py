@@ -178,3 +178,19 @@ def test_a_question_voted_in_each_hall_in_turn_is_one_vote():
     assert len(out[0]["members"]) == 163 and {b["vote"] for b in out[0]["members"]} == {"for"}
     assert [g["name"] for g in out[0]["groups"]] == ["БСП", "ГЕРБ"]
     assert out[0]["data"] == {"totals": "groups", "groups": "published", "members": "complete", "rounds": [13, 50]}
+
+
+def not_served(path):
+    raise reader.fetch.NotServed(f"https://www.parliament.bg{path}: HTTP 500")
+
+
+def test_a_file_parliament_does_not_serve_is_a_warning(monkeypatch, capsys):
+    monkeypatch.setattr(reader.fetch, "file", not_served)
+    assert reader.heading("/upload/2023-12/missing.pdf") == ""
+    assert "warning: https://www.parliament.bg/upload/2023-12/missing.pdf: HTTP 500; the sitting's votes are read without it" in capsys.readouterr().err
+
+
+def test_a_sitting_parliament_does_not_serve_is_a_warning(monkeypatch, capsys):
+    monkeypatch.setattr(reader.fetch, "sten", lambda sten_id: not_served(f"/api/v1/pl-sten/{sten_id}"))
+    assert reader.neighbour_files(5365) == []
+    assert "warning: https://www.parliament.bg/api/v1/pl-sten/5365: HTTP 500; its files are not searched for a neighbouring sitting's votes" in capsys.readouterr().err

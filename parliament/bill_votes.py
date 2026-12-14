@@ -23,6 +23,7 @@ ANNOUNCE = re.compile(
 )
 DETAIL = re.compile(r"\s[-–]\s")
 READING = re.compile(r"\b(?:първо|второ)\s+гласуване", re.I)
+PARTS = re.compile(r"наименование|параграф|член|предложение", re.I)  # what second-reading votes are on
 FIRST = re.compile(r"първо\s+(?:гласуване|четене)", re.IGNORECASE)
 SIGNATURE = re.compile(r"№\s*(\d{2,3}(?:-\d{1,3}){2,3})")
 SPONSOR = re.compile(r"вносител\w*\s*[-–]?\s*([А-Я][а-я]+)\s+([А-Я][а-я]+)")
@@ -70,6 +71,11 @@ def kind(reading, label):
     return "proposal" if PROPOSAL.search(label) else "text"
 
 
+def revote(vote):
+    """The roll call names a revote; without one, the chair's motion does."""
+    return bool(re.search(r"прегласув", label(vote), re.IGNORECASE))
+
+
 def label(vote):
     return vote["topic"] or vote["said"]["motion"]
 
@@ -80,9 +86,16 @@ def covered(vote):
 
 
 def reading_of(topic, reading):
-    """The reading a roll call's topic states first, else the one the sitting was listed for."""
+    """The reading a roll call's topic states first, else the one the sitting was listed for.
+
+    Both readings in one sitting can leave "първо гласуване" on votes on parts of the bill: those are the second.
+    """
     m = READING.search(topic)
-    return reading if not m else "first" if m[0].lower().startswith("първо") else "second"
+    if not m:
+        return reading
+    if m[0].lower().startswith("първо"):
+        return "second" if PARTS.search(topic, m.end()) else "first"
+    return "second"
 
 
 def details(topic):
@@ -105,13 +118,18 @@ def sponsors(family):
     }
 
 
+def undashed(signature):
+    """Roll calls sometimes drop a dash from a bill's signature: 51-602-024 for 51-602-02-4."""
+    return signature.replace("-", "")
+
+
 def foreign(vote, family):
     """True when a first-reading vote is on a competing bill that was not merged into ours."""
     said = vote["said"]
     text = label(vote) + " " + (said["motion"] if said else "")
-    signs = set(SIGNATURE.findall(text))
+    signs = {undashed(s) for s in SIGNATURE.findall(text)}
     if signs:
-        return not signs & {b["L_Act_sign"] for b in family}
+        return not signs & {undashed(b["L_Act_sign"]) for b in family}
     m = SPONSOR.search(label(vote))
     return (
         bool(m)
@@ -156,11 +174,6 @@ def transcript_segment(said, pattern, reading):
     return out
 
 
-def by_number(provisions):
-    return sorted(
-        provisions, key=lambda p: int(re.match(r"\d+", p)[0]) if p[0].isdigit() else 0
-    )
-
 
 def bill_ref(b):
     return {
@@ -193,13 +206,7 @@ def vote_record(sten, assembly, reading, vote, bill, scope, act=None):
         else transcript.day(sten),
         "reading": reading,
         "kind": kind(reading, label(vote)),
-        "revote": bool(
-            re.search(
-                r"прегласув",
-                label(vote) + " " + (said["motion"] if said else ""),
-                re.IGNORECASE,
-            )
-        ),
+        "revote": revote(vote),
         "result": (said and said["result"])
         or ("adopted" if tally["for"] * 2 > tally["voted"] else "rejected"),
         "topic": roll,
