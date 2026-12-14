@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-14T10:37:23.882Z",
+    "validatedAt": "2026-12-14T14:48:46.644Z",
     "totalOperations": 80,
     "appliedOperations": 80,
     "skippedOperations": []
@@ -53,8 +53,8 @@
       "quotes": [
         "собственик на капитала на еднолично акционерно дружество, управител или"
       ],
-      "beforeHash": "bd55a9c2f3c7d0050d2ecfa10e81f1f58b59631bf40c5a9b55dad75ba6ff5b9b",
-      "afterHash": "21ce5df176440c377f6b1a2d0a8b886ec07dd7d9c633bf2366fb5e6e83fb7c67",
+      "beforeHash": "bbbd45ad78237044d1170f4112f1c8e806021a329cd3632deb474a75d7bff080",
+      "afterHash": "cf992d923817afffd0061bfdc1ef3e5338af2a30e73f85a10dc456e56de9bbc0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -94,8 +94,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "21ce5df176440c377f6b1a2d0a8b886ec07dd7d9c633bf2366fb5e6e83fb7c67",
-      "afterHash": "5960296d25871f3bf613e13c8f461e79e1aa878119f5450ca725f04e9d399ceb",
+      "beforeHash": "cf992d923817afffd0061bfdc1ef3e5338af2a30e73f85a10dc456e56de9bbc0",
+      "afterHash": "d701f037f3ea6b9fb8262e9de4a68e123c236d25bc7532c77f18ba9a65b3eb6a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -137,8 +137,8 @@
       "quotes": [
         "5"
       ],
-      "beforeHash": "5960296d25871f3bf613e13c8f461e79e1aa878119f5450ca725f04e9d399ceb",
-      "afterHash": "60ebcd4ad1f2f7c49c78948d155be4c6a6c32f89ec2c4ad26afcce180a151c0d",
+      "beforeHash": "d701f037f3ea6b9fb8262e9de4a68e123c236d25bc7532c77f18ba9a65b3eb6a",
+      "afterHash": "6ab325e56397938032ae1a1acb2022454f78902a9b52e71d206073b4fdb20f64",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -183,8 +183,8 @@
       "quotes": [
         "8"
       ],
-      "beforeHash": "60ebcd4ad1f2f7c49c78948d155be4c6a6c32f89ec2c4ad26afcce180a151c0d",
-      "afterHash": "60054e5e8083ae6418993824cd900b5687ac53a1effe4b2720f9f8ff48195f21",
+      "beforeHash": "6ab325e56397938032ae1a1acb2022454f78902a9b52e71d206073b4fdb20f64",
+      "afterHash": "df3170d656faea3587bb3a1a512debad5c67a318b013221d191eb2473bd8c44e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -227,8 +227,8 @@
       "quotes": [
         "7"
       ],
-      "beforeHash": "60054e5e8083ae6418993824cd900b5687ac53a1effe4b2720f9f8ff48195f21",
-      "afterHash": "049de9dda09b27117db803b0867c37fc61b693d42da11a36b8369d66a669abf8",
+      "beforeHash": "df3170d656faea3587bb3a1a512debad5c67a318b013221d191eb2473bd8c44e",
+      "afterHash": "02a265af33b094b87e98ce8437a306130d86780e1b54456b28e80b3976199485",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -271,8 +271,8 @@
       "renumberTo": "6",
       "derived": true,
       "quotes": [],
-      "beforeHash": "049de9dda09b27117db803b0867c37fc61b693d42da11a36b8369d66a669abf8",
-      "afterHash": "92ad6bdbb9d996c2a22a18eaa575813f81d2d9a1d149ade96917b71d21d3e12b",
+      "beforeHash": "02a265af33b094b87e98ce8437a306130d86780e1b54456b28e80b3976199485",
+      "afterHash": "f37992a822f8596b342dbfcd851aa263abe144fd75a437f8725f7e5081cb6fb7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -317,8 +317,8 @@
       "renumberTo": "5",
       "derived": true,
       "quotes": [],
-      "beforeHash": "92ad6bdbb9d996c2a22a18eaa575813f81d2d9a1d149ade96917b71d21d3e12b",
-      "afterHash": "38c218801412281b2a8a52823bc0cf7e9ce550e08b7ec33aec15652e407a3eed",
+      "beforeHash": "f37992a822f8596b342dbfcd851aa263abe144fd75a437f8725f7e5081cb6fb7",
+      "afterHash": "fee5b2b6a331a325ad8205d1c1603729913cd2271207a14aba069547d9e01a42",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -366,8 +366,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "38c218801412281b2a8a52823bc0cf7e9ce550e08b7ec33aec15652e407a3eed",
-      "afterHash": "1530662f446cb053c3d0380cade23217dfd8ff8a57e522a1141d9e7d4721e38e",
+      "beforeHash": "fee5b2b6a331a325ad8205d1c1603729913cd2271207a14aba069547d9e01a42",
+      "afterHash": "5c1c93522e1497a0e168c439aed396db391e824449a126485d30809792138886",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -413,8 +413,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "1530662f446cb053c3d0380cade23217dfd8ff8a57e522a1141d9e7d4721e38e",
-      "afterHash": "10ba8ec4bd973000d6d51030492aa96f191ab28fa9c4934b5d3ed55c17353ead",
+      "beforeHash": "5c1c93522e1497a0e168c439aed396db391e824449a126485d30809792138886",
+      "afterHash": "cfb2b9e63ef0b138bcb404b7ba1731e34b17da9f7dff78ac64d3e7356fad5960",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -460,8 +460,8 @@
       "quotes": [
         "10"
       ],
-      "beforeHash": "10ba8ec4bd973000d6d51030492aa96f191ab28fa9c4934b5d3ed55c17353ead",
-      "afterHash": "07fd2762468e25df770aed09e2939dfbaa0974ab26c89cf69db829a0d52994f3",
+      "beforeHash": "cfb2b9e63ef0b138bcb404b7ba1731e34b17da9f7dff78ac64d3e7356fad5960",
+      "afterHash": "339c6745fbd16f3550f782f959adda78e5b4fe212f72f59f7bcb36e070ec5755",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -509,8 +509,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "07fd2762468e25df770aed09e2939dfbaa0974ab26c89cf69db829a0d52994f3",
-      "afterHash": "5bba4851be034c1ad2280ded3c68669c1c44ae1729489df72ae679c4a467bf83",
+      "beforeHash": "339c6745fbd16f3550f782f959adda78e5b4fe212f72f59f7bcb36e070ec5755",
+      "afterHash": "dcabe60a1cc17dc1566396a915fc75ea01885ab410bf1a2897bb3c160dbd045f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -557,8 +557,8 @@
       "renumberTo": "8",
       "derived": true,
       "quotes": [],
-      "beforeHash": "5bba4851be034c1ad2280ded3c68669c1c44ae1729489df72ae679c4a467bf83",
-      "afterHash": "cbd6faf41f6a76e3fd6bdf29d561200c1ef96963515a43934a6f042d2abe7aec",
+      "beforeHash": "dcabe60a1cc17dc1566396a915fc75ea01885ab410bf1a2897bb3c160dbd045f",
+      "afterHash": "a1daa64779183babe59879d14b96979092a5ed83bd8623895475dbecbf17b410",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -602,8 +602,8 @@
       "renumberTo": "7",
       "derived": true,
       "quotes": [],
-      "beforeHash": "cbd6faf41f6a76e3fd6bdf29d561200c1ef96963515a43934a6f042d2abe7aec",
-      "afterHash": "b0421adaf4ec0530cd1c784f3dfe4288b148be3d7d2e5915e0d4937220e45c63",
+      "beforeHash": "a1daa64779183babe59879d14b96979092a5ed83bd8623895475dbecbf17b410",
+      "afterHash": "2f89134d96f6e9daa0429952e2ceba16ead214dabf35d110b44056c1b0694b2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -652,8 +652,8 @@
       "renumberTo": "6",
       "derived": true,
       "quotes": [],
-      "beforeHash": "b0421adaf4ec0530cd1c784f3dfe4288b148be3d7d2e5915e0d4937220e45c63",
-      "afterHash": "9c4a4023cde3fe282a2884fd8497dfa8e1aadffec066cc47b589ef9aca982f4f",
+      "beforeHash": "2f89134d96f6e9daa0429952e2ceba16ead214dabf35d110b44056c1b0694b2a",
+      "afterHash": "55aeb0a5269fca00e2f3d1f4ec03e781f2950931cb03746b92dc67b438b76b8b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -699,8 +699,8 @@
       "renumberTo": "5",
       "derived": true,
       "quotes": [],
-      "beforeHash": "9c4a4023cde3fe282a2884fd8497dfa8e1aadffec066cc47b589ef9aca982f4f",
-      "afterHash": "aa047e7e521e55b3768f094f158995566133b7e80089a4e9b1e8f5734e83f340",
+      "beforeHash": "55aeb0a5269fca00e2f3d1f4ec03e781f2950931cb03746b92dc67b438b76b8b",
+      "afterHash": "23c5479ad87c91085abee4d32099334adfd11fe865b175bf0aaeb87da9853fa6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -744,8 +744,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "aa047e7e521e55b3768f094f158995566133b7e80089a4e9b1e8f5734e83f340",
-      "afterHash": "426fac6c2c2f5dbc3b51cf76c9d0b2027fde5cf4f76edd44d8d09e369c496757",
+      "beforeHash": "23c5479ad87c91085abee4d32099334adfd11fe865b175bf0aaeb87da9853fa6",
+      "afterHash": "319c28750489c8ca71442fb580fc1d76ab33ba53446823de61068016429f47ae",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -790,8 +790,8 @@
       "quotes": [
         "(4) За издаване на удостоверение се събира държавна такса в размер, определен с тарифа, приета от Министерския съвет по предложение на министъра на вътрешните работи."
       ],
-      "beforeHash": "426fac6c2c2f5dbc3b51cf76c9d0b2027fde5cf4f76edd44d8d09e369c496757",
-      "afterHash": "7022455294e75d2c1fbbb4a1e531aaf55dbe4419a19939270ecc62c781cd3cd9",
+      "beforeHash": "319c28750489c8ca71442fb580fc1d76ab33ba53446823de61068016429f47ae",
+      "afterHash": "cd762f4b14bffce2e02fc8cfcbdc2ce8850680a0d68239a3328743122b0304a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -818,8 +818,8 @@
       "newText": "",
       "description": "Отменя чл. 5, ал. 1, т. 5",
       "quotes": [],
-      "beforeHash": "7022455294e75d2c1fbbb4a1e531aaf55dbe4419a19939270ecc62c781cd3cd9",
-      "afterHash": "1d34e73b6311fb1efbec7f17e5922ff04656de53db0644b454adc9d6acfed17a",
+      "beforeHash": "cd762f4b14bffce2e02fc8cfcbdc2ce8850680a0d68239a3328743122b0304a7",
+      "afterHash": "2f513ccc1a56cee621cae6994721ffa39b81c584d6ffc39f582b1a678654f089",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -856,8 +856,8 @@
       "newText": "",
       "description": "Отменя чл. 5, ал. 1, т. 9",
       "quotes": [],
-      "beforeHash": "1d34e73b6311fb1efbec7f17e5922ff04656de53db0644b454adc9d6acfed17a",
-      "afterHash": "5e19b54493ccbfc3f4534859a902a48003ddba1b354953dd41476fa326997bb4",
+      "beforeHash": "2f513ccc1a56cee621cae6994721ffa39b81c584d6ffc39f582b1a678654f089",
+      "afterHash": "2fb0c78a1d4f5dd5af3950a64abf871bdaa163fd894fc59d1744d6d390a8a8ab",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -893,8 +893,8 @@
       "newText": "",
       "description": "Изменя чл. 6, ал. 4",
       "quotes": [],
-      "beforeHash": "5e19b54493ccbfc3f4534859a902a48003ddba1b354953dd41476fa326997bb4",
-      "afterHash": "66880b5057fb75df9a290ba7b3ff26bfb411084ccc3ffea46408ee9d5adb710e",
+      "beforeHash": "2fb0c78a1d4f5dd5af3950a64abf871bdaa163fd894fc59d1744d6d390a8a8ab",
+      "afterHash": "00467d1e2c6ba796941d5a9f9ab859ba9647632e8e7690ec3301db4b36477c77",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -932,8 +932,8 @@
       "quotes": [
         "чл. 5, ал. 1, т. 2 - 4"
       ],
-      "beforeHash": "66880b5057fb75df9a290ba7b3ff26bfb411084ccc3ffea46408ee9d5adb710e",
-      "afterHash": "d56e9dd2ed94547697e9db602371de5401ab8e698e767dbd1b0dfa943d0ecdd6",
+      "beforeHash": "00467d1e2c6ba796941d5a9f9ab859ba9647632e8e7690ec3301db4b36477c77",
+      "afterHash": "a9643dbf24b764cc68830529a3ead147c8abc996b74a00650b861d585a2731cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -969,8 +969,8 @@
       "quotes": [
         "или юридическо лице"
       ],
-      "beforeHash": "d56e9dd2ed94547697e9db602371de5401ab8e698e767dbd1b0dfa943d0ecdd6",
-      "afterHash": "2c64123f54ecb2354d9a4393a562c6650df3a24c055fef9329275f9274afbd55",
+      "beforeHash": "a9643dbf24b764cc68830529a3ead147c8abc996b74a00650b861d585a2731cd",
+      "afterHash": "18a74eb8287cd366f73f906eae7a0d72d5260c916a1513b76db6dbe10756ed83",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -999,8 +999,8 @@
       "newText": "",
       "description": "Отменя глава втора, раздел V",
       "quotes": [],
-      "beforeHash": "2c64123f54ecb2354d9a4393a562c6650df3a24c055fef9329275f9274afbd55",
-      "afterHash": "a5a173af0d2ed8080a6d2eed920cb4e9a399c68cf8c6cdef8c0fe21deccc8046",
+      "beforeHash": "18a74eb8287cd366f73f906eae7a0d72d5260c916a1513b76db6dbe10756ed83",
+      "afterHash": "43f0ddb899af7eabe294a34f3e04f888beaeece1705b5cb17b8406aae497857d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1029,8 +1029,8 @@
       "quotes": [
         "до 1 000 000 евро"
       ],
-      "beforeHash": "a5a173af0d2ed8080a6d2eed920cb4e9a399c68cf8c6cdef8c0fe21deccc8046",
-      "afterHash": "4b9ff3738dc2e8d8c032921bee0156569c61576e2e6a5ac64eac8b987f7e8d2e",
+      "beforeHash": "43f0ddb899af7eabe294a34f3e04f888beaeece1705b5cb17b8406aae497857d",
+      "afterHash": "47806e52c159df6535c28c06363a4108015ff023175962b7674fb506dca4cbe8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1065,8 +1065,8 @@
       "quotes": [
         "над 1 000 000 евро"
       ],
-      "beforeHash": "4b9ff3738dc2e8d8c032921bee0156569c61576e2e6a5ac64eac8b987f7e8d2e",
-      "afterHash": "ca58cd03457ef09619a1e74f023a8fe7bd065221b4e56e0dff8a91387c3ede7b",
+      "beforeHash": "47806e52c159df6535c28c06363a4108015ff023175962b7674fb506dca4cbe8",
+      "afterHash": "450a0a8534db525d7775a82e143caf66275db5907b2030afc23b80d369b5c206",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1099,8 +1099,8 @@
       "quotes": [
         "Чл. 37. (1) Ценните пратки и товари на стойност до 500 000 евро се транспортират със специализирани автомобили минимум клас FB2, по БДС EN 1522 и оборудвани с видеонаблюдение, които отговарят на изискванията, определени с наредбата по чл. 5, ал. 4.\n(2) Ценните пратки и товари на стойност от 500 000 до 1 000 000 евро се транспортират със специализирани автомобили минимум клас FB3, по БДС EN 1522, оборудвани с видеонаблюдение, които отговарят на изискванията, определени с наредбата по чл. 5, ал. 4.\n(3) Ценните пратки и товари на стойност от 1 000 000 до 2 500 000 евро се транспортират със специализирани автомобили минимум клас FB4, по БДС EN 1522, оборудвани с видеонаблюдение, които отговарят на изискванията, определени с наредбата по чл. 5, ал. 4.\n(4) Ценните пратки и товари на стойност над 2 500 000 евро се транспортират със специализирани автомобили минимум клас FB4, по БДС EN 1522, оборудвани с видеонаблюдение, и задължително със съпътстващ автомобил с двама изпълнители на охранителна дейност, които отговарят на изискванията, определени с наредбата по чл. 5, ал. 4."
       ],
-      "beforeHash": "ca58cd03457ef09619a1e74f023a8fe7bd065221b4e56e0dff8a91387c3ede7b",
-      "afterHash": "cbaf3ba360e2e8bde5a5314d2ace186c77fd13ad8ed3c94698d5f56390a1694d",
+      "beforeHash": "450a0a8534db525d7775a82e143caf66275db5907b2030afc23b80d369b5c206",
+      "afterHash": "be5be79f77e22e1bfb745dbe79fe03a327f2b6054e2cd3736254e82b3715af4d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1132,8 +1132,8 @@
       "newText": "",
       "description": "Отменя глава втора, раздел IX",
       "quotes": [],
-      "beforeHash": "cbaf3ba360e2e8bde5a5314d2ace186c77fd13ad8ed3c94698d5f56390a1694d",
-      "afterHash": "561f12bbde0a548cd0e33fc4a82b09038727376615ff20546e546474d61bdec6",
+      "beforeHash": "be5be79f77e22e1bfb745dbe79fe03a327f2b6054e2cd3736254e82b3715af4d",
+      "afterHash": "2e1d8e139bf29600cee20ea1452d2b9c33560257541d3a3b0b37424e4c220b38",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1166,8 +1166,8 @@
       "quotes": [
         "Чл. 39а. (1) Изпълнител по договор за охрана може да възлага изпълнение на дейности по предмета на договора частично или изцяло на подизпълнител.\n(2) В случаите по ал. 1 подизпълнителят трябва да притежава съответните лиценз или удостоверение по смисъла на чл. 4, ал. 1, съобразно вида на дейността по чл. 5, ал. 1 - предмет на договора за охрана."
       ],
-      "beforeHash": "561f12bbde0a548cd0e33fc4a82b09038727376615ff20546e546474d61bdec6",
-      "afterHash": "b7511808d7f9f6e1663202d403e220d1575c9ca84a2b659ee07b3d3f3b9d8c9a",
+      "beforeHash": "2e1d8e139bf29600cee20ea1452d2b9c33560257541d3a3b0b37424e4c220b38",
+      "afterHash": "278eeb20f079f77bc7f35fe1ab03cb96e4af18245252a74cbad69d2e2ac8eb24",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1195,8 +1195,8 @@
       "quotes": [
         "Чл. 39б. Отговорността за изпълнението на договора за охрана спрямо възложителя е на изпълнителя. При възлагане на дейности по предмета на договора за охрана на подизпълнител, последният отговаря за изпълнението на тези дейности пред изпълнителя."
       ],
-      "beforeHash": "b7511808d7f9f6e1663202d403e220d1575c9ca84a2b659ee07b3d3f3b9d8c9a",
-      "afterHash": "139c0f39185bbdb7a70d97c5166e33df6bc5b7aee95589f7c910122f9baf6ac7",
+      "beforeHash": "278eeb20f079f77bc7f35fe1ab03cb96e4af18245252a74cbad69d2e2ac8eb24",
+      "afterHash": "3b4f3756688b6cdb7160afe51ab3504d96f3438bd32e7f5d0d03357a5d7cffa5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1224,8 +1224,8 @@
       "quotes": [
         "(1) За получаване на лиценз за извършване на частна охранителна дейност лицата по чл. 2, ал. 2, т. 1 и ал. 3, т. 2 подават заявление по образец до директора на Главна дирекция „Национална полиция“ при МВР. Заявлението може да се подаде и чрез областната дирекция на МВР, на чиято територия е седалището на лицето, или по електронен път съгласно Закона за електронното управление, включително чрез Системата за сигурно електронно връчване, поддържана от Министерството на иновациите и дигиталната трансформация. Образецът на заявление и документите, удостоверяващи изпълнението на изискванията за получаване на лиценз, се определят с наредбата по чл. 2, ал. 4."
       ],
-      "beforeHash": "139c0f39185bbdb7a70d97c5166e33df6bc5b7aee95589f7c910122f9baf6ac7",
-      "afterHash": "9bdfdad4867850d7919be6157137a8359d9a47c8ee37dd198c9291b0c8e7fe52",
+      "beforeHash": "3b4f3756688b6cdb7160afe51ab3504d96f3438bd32e7f5d0d03357a5d7cffa5",
+      "afterHash": "ea7173eaf5694d3be14c40fb608f9486fdc5e9f89d4c2b8d363cf940f5880f08",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1267,8 +1267,8 @@
       "quotes": [
         "2. нямат публични задължения с изключение на задълженията по невлезли в сила актове, както и разсрочени, отсрочени или обезпечени задължения; това изискване се прилага и за неограничено отговорните съдружници в командитно или събирателно дружество;"
       ],
-      "beforeHash": "9bdfdad4867850d7919be6157137a8359d9a47c8ee37dd198c9291b0c8e7fe52",
-      "afterHash": "ce86f85c9b0cee35a82c4abdbffeafe087df79a9d62e86a24f6bc1794f7670a8",
+      "beforeHash": "ea7173eaf5694d3be14c40fb608f9486fdc5e9f89d4c2b8d363cf940f5880f08",
+      "afterHash": "f19aadba743a70fbc136807cf8436bddae9b079ab8d8eeca0c1daab0bd7f5f27",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1310,8 +1310,8 @@
       "newText": "",
       "description": "Отменя чл. 41, ал. 2, т. 3",
       "quotes": [],
-      "beforeHash": "ce86f85c9b0cee35a82c4abdbffeafe087df79a9d62e86a24f6bc1794f7670a8",
-      "afterHash": "c8b2fe1307ca9cd6c4e8ed4d23d2bd0e2944ea46e8a1aa51fcaa704053f30615",
+      "beforeHash": "f19aadba743a70fbc136807cf8436bddae9b079ab8d8eeca0c1daab0bd7f5f27",
+      "afterHash": "95a757fbf6bc358fb635c260df487e5d8c7b26f088994011c028e4fe67a933ea",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1352,8 +1352,8 @@
       "quotes": [
         "собственик на капитала на еднолично акционерно дружество, управителите или"
       ],
-      "beforeHash": "c8b2fe1307ca9cd6c4e8ed4d23d2bd0e2944ea46e8a1aa51fcaa704053f30615",
-      "afterHash": "2e4cc0d7945430f9170cbdc11c717e3b3d2cb88627f8cefaac921c0fe8f232c7",
+      "beforeHash": "95a757fbf6bc358fb635c260df487e5d8c7b26f088994011c028e4fe67a933ea",
+      "afterHash": "c4cd34e1a8199a8512f8948775c342be46835c16c0641e4be68bdc79fba54bd9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1400,8 +1400,8 @@
       "quotes": [
         "(4) Обстоятелствата по ал. 2, т. 1, 2 и 5 и ал. 3, т. 1, 2, 4 и 5 се установяват служебно."
       ],
-      "beforeHash": "2e4cc0d7945430f9170cbdc11c717e3b3d2cb88627f8cefaac921c0fe8f232c7",
-      "afterHash": "da46c02e3e8ae58c051ac1f2b8f4b9ff489d64943c7af9986dec4ad12bc944d0",
+      "beforeHash": "c4cd34e1a8199a8512f8948775c342be46835c16c0641e4be68bdc79fba54bd9",
+      "afterHash": "d1df815607691987e491b80dafc96beef3c681afea06d021adb657bc63dc0cc8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1443,8 +1443,8 @@
       "quotes": [
         "и удостоверение"
       ],
-      "beforeHash": "da46c02e3e8ae58c051ac1f2b8f4b9ff489d64943c7af9986dec4ad12bc944d0",
-      "afterHash": "aa323e163f5a0d330be25f6dd43496f4b2ea49bcb28fd183d613bd95c104102e",
+      "beforeHash": "d1df815607691987e491b80dafc96beef3c681afea06d021adb657bc63dc0cc8",
+      "afterHash": "47f2e38b028863abe1e479ade41410ce7a534fa521ac117e7b2d1e327ff51c79",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1483,8 +1483,8 @@
       "quotes": [
         "или удостоверение"
       ],
-      "beforeHash": "aa323e163f5a0d330be25f6dd43496f4b2ea49bcb28fd183d613bd95c104102e",
-      "afterHash": "d16b95a9f30d9da05f545ff4ccaf8733bc21b0ed5ef763d33c703306525cea57",
+      "beforeHash": "47f2e38b028863abe1e479ade41410ce7a534fa521ac117e7b2d1e327ff51c79",
+      "afterHash": "ca576aae8a0f9673c7f5038f35b4d9ef3544728f05ed563f9a48bdd6eb2d8585",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1522,8 +1522,8 @@
       "quotes": [
         "имат публични задължения с изключение на задълженията по невлезли в сила актове, както и разсрочени, отсрочени или обезпечени задължения"
       ],
-      "beforeHash": "d16b95a9f30d9da05f545ff4ccaf8733bc21b0ed5ef763d33c703306525cea57",
-      "afterHash": "85b3d3a35d483256a7f2ca00967dc532b4d4f66438b2c182c109e2735a1f9020",
+      "beforeHash": "ca576aae8a0f9673c7f5038f35b4d9ef3544728f05ed563f9a48bdd6eb2d8585",
+      "afterHash": "b1ea4025b9b3f53c8f675518d8c6f9f237663fa6f0b54fac1ec383aaac978afc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1563,8 +1563,8 @@
       "quotes": [
         "собственик на капитала на еднолично акционерно дружество, управител или"
       ],
-      "beforeHash": "85b3d3a35d483256a7f2ca00967dc532b4d4f66438b2c182c109e2735a1f9020",
-      "afterHash": "7d36a6eda85ca580521efe77b65a9c0a66eecfd1e5a5887c59a5c0ade2d78e08",
+      "beforeHash": "b1ea4025b9b3f53c8f675518d8c6f9f237663fa6f0b54fac1ec383aaac978afc",
+      "afterHash": "9e86c22282c6883f2c3eeb6fd6e4f9f45d735fccda1ca64bc0aa83596477ea46",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1594,8 +1594,8 @@
       "quotes": [
         "3. в случаите на чл. 47, т. 5, при настъпила промяна в обстоятелствата по чл. 46, ал. 1 на физическото лице, регистрирано като едноличен търговец, собственик на еднолично дружество с ограничена отговорност, съдружник в дружество с ограничена отговорност, собственик на капитала на еднолично акционерно дружество, управител или член на управителния орган на търговското дружество или на юридическото лице, както и неограничено отговорен съдружник в командитно или събирателно дружество;"
       ],
-      "beforeHash": "7d36a6eda85ca580521efe77b65a9c0a66eecfd1e5a5887c59a5c0ade2d78e08",
-      "afterHash": "c330d7f958b4d6e216f3316a5e3d1a9adaf943cc738411aa2b62094566278b7c",
+      "beforeHash": "9e86c22282c6883f2c3eeb6fd6e4f9f45d735fccda1ca64bc0aa83596477ea46",
+      "afterHash": "d468fd48854882c35b056c6c735e9bc53b4dd45871be93eceb36a4879d866e9a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1634,8 +1634,8 @@
       "quotes": [
         "т. 4"
       ],
-      "beforeHash": "c330d7f958b4d6e216f3316a5e3d1a9adaf943cc738411aa2b62094566278b7c",
-      "afterHash": "4bcee4292106c55edecf724e8e818235dd18d5116aabc3d42b3bd086d38d75bb",
+      "beforeHash": "d468fd48854882c35b056c6c735e9bc53b4dd45871be93eceb36a4879d866e9a",
+      "afterHash": "148441680394df1086799760dc25ff375672794a6d15d46810ed66f934e662a8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1676,8 +1676,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 1",
       "quotes": [],
-      "beforeHash": "4bcee4292106c55edecf724e8e818235dd18d5116aabc3d42b3bd086d38d75bb",
-      "afterHash": "436846ddc888b146d6c558498684b53c4989045a09c0e0a295118aa8261d805d",
+      "beforeHash": "148441680394df1086799760dc25ff375672794a6d15d46810ed66f934e662a8",
+      "afterHash": "cc65bd32426d9b18086e46fd4c312b36cc34d70c7ba2027a5d33247055cbe225",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1716,8 +1716,8 @@
       "newText": "",
       "description": "Отменя чл. 50, ал. 2",
       "quotes": [],
-      "beforeHash": "436846ddc888b146d6c558498684b53c4989045a09c0e0a295118aa8261d805d",
-      "afterHash": "2f4861ac3d838a81bc1048fba5cd4c133f94812ce0e98bcc1e47b0cc239d89d2",
+      "beforeHash": "cc65bd32426d9b18086e46fd4c312b36cc34d70c7ba2027a5d33247055cbe225",
+      "afterHash": "19154a10304089f49cb56c78d043a4d240084139aba7e87ba9510ef7a949ad40",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1755,8 +1755,8 @@
       "newText": "",
       "description": "Отменя чл. 50, ал. 4",
       "quotes": [],
-      "beforeHash": "2f4861ac3d838a81bc1048fba5cd4c133f94812ce0e98bcc1e47b0cc239d89d2",
-      "afterHash": "1f6f1e01becf5fb20114314b2a69731f8a5df75f3886dbefe1e7cc9d68219082",
+      "beforeHash": "19154a10304089f49cb56c78d043a4d240084139aba7e87ba9510ef7a949ad40",
+      "afterHash": "ec4ebcdc66a0fdc0366e55e516bcb2e684b0d7723af00fc6410ef7f9bbb80fb2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1800,8 +1800,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 5",
       "quotes": [],
-      "beforeHash": "1f6f1e01becf5fb20114314b2a69731f8a5df75f3886dbefe1e7cc9d68219082",
-      "afterHash": "09c957077d7bf50d568e6c88688260484abf8e9062e1d2616b13b0184e40ded0",
+      "beforeHash": "ec4ebcdc66a0fdc0366e55e516bcb2e684b0d7723af00fc6410ef7f9bbb80fb2",
+      "afterHash": "5bc8d968f03fad6ce3cc376183d3aab93df12a1fe1c71c14ba62f92c147da33b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1851,8 +1851,8 @@
       "quotes": [
         "1. документ за самоличност, удостоверяващ гражданство по ал. 3, т. 1;"
       ],
-      "beforeHash": "09c957077d7bf50d568e6c88688260484abf8e9062e1d2616b13b0184e40ded0",
-      "afterHash": "d101f12a1c77ceb86ccffacfce6985558cd4a1fa2f44b9152b7048a83e55e602",
+      "beforeHash": "5bc8d968f03fad6ce3cc376183d3aab93df12a1fe1c71c14ba62f92c147da33b",
+      "afterHash": "b3a2eff824b05e0e51360a08f8aae1d048270479c06c921cbe6c181aef48cd1e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1900,8 +1900,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 5, т. 7",
       "quotes": [],
-      "beforeHash": "d101f12a1c77ceb86ccffacfce6985558cd4a1fa2f44b9152b7048a83e55e602",
-      "afterHash": "f3d0a263c6df9f94d355f91c166a5debcf8276a698a0d00b380b3112e580ea5e",
+      "beforeHash": "b3a2eff824b05e0e51360a08f8aae1d048270479c06c921cbe6c181aef48cd1e",
+      "afterHash": "e684b08d1eb0321c4f7a90ecfcfec06819b1fa8713c91155f54981cf678a6641",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1945,8 +1945,8 @@
       "description": "Изменя чл. 51, ал. 1",
       "sentence": 1,
       "quotes": [],
-      "beforeHash": "f3d0a263c6df9f94d355f91c166a5debcf8276a698a0d00b380b3112e580ea5e",
-      "afterHash": "fef10e5910c79665f1ec87559456b3f4f5ca65e3fc6c9938837756dd1d98750c",
+      "beforeHash": "e684b08d1eb0321c4f7a90ecfcfec06819b1fa8713c91155f54981cf678a6641",
+      "afterHash": "04266005aa97c374759f351afa2d3e64ac6d1fa3d0d98960dab74cb3d875d770",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1984,8 +1984,8 @@
       "quotes": [
         "или"
       ],
-      "beforeHash": "fef10e5910c79665f1ec87559456b3f4f5ca65e3fc6c9938837756dd1d98750c",
-      "afterHash": "3e0a8cd2d2f25d4dcecadb20261d431fb4d1c3d932be7e7369b39443a1c28fe9",
+      "beforeHash": "04266005aa97c374759f351afa2d3e64ac6d1fa3d0d98960dab74cb3d875d770",
+      "afterHash": "942e9af54e5fe327e225c7524ff1bbe6f4fb4529971b7f58ba71b7ada07526d1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2021,8 +2021,8 @@
       "newText": "",
       "description": "Изменя чл. 52, ал. 1, т. 6",
       "quotes": [],
-      "beforeHash": "3e0a8cd2d2f25d4dcecadb20261d431fb4d1c3d932be7e7369b39443a1c28fe9",
-      "afterHash": "955be20a4d884a5a6809338bb0dd421e565a33e944b71c7fd3035269d0ae73bc",
+      "beforeHash": "942e9af54e5fe327e225c7524ff1bbe6f4fb4529971b7f58ba71b7ada07526d1",
+      "afterHash": "d9244cb5261f14c692ad533b551e62b7c5c63f64c8a580dfcc5a908a06a0d3a4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2072,8 +2072,8 @@
       "quotes": [
         "удостоверена"
       ],
-      "beforeHash": "955be20a4d884a5a6809338bb0dd421e565a33e944b71c7fd3035269d0ae73bc",
-      "afterHash": "ebc3702a0eef0a11e012ab7f00129633f49570fdc6a3d2b47a0ac4bbb80e4cf3",
+      "beforeHash": "d9244cb5261f14c692ad533b551e62b7c5c63f64c8a580dfcc5a908a06a0d3a4",
+      "afterHash": "5a367d7f9d4a435a7622b7e494815c1a27834a7f18e20d6f48ac7637eefd67b9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2122,8 +2122,8 @@
       "quotes": [
         "(3) При сключване или прекратяване на договор за охрана по чл. 5, ал. 1, т. 3 лицето по ал. 1 в тримесечен срок от сключването или прекратяването уведомява за това органа, издал лиценза, чрез началника на районното управление в областната дирекция на МВР, на чиято територия се осъществява дейността, или по електронен път съгласно Закона за електронното управление, включително чрез Системата за сигурно електронно връчване, поддържана от Министерството на иновациите и дигиталната трансформация."
       ],
-      "beforeHash": "ebc3702a0eef0a11e012ab7f00129633f49570fdc6a3d2b47a0ac4bbb80e4cf3",
-      "afterHash": "d5babb9bd1ea43fbcb600efdd1058f45373128618d651a1832e87dd13f27fe68",
+      "beforeHash": "5a367d7f9d4a435a7622b7e494815c1a27834a7f18e20d6f48ac7637eefd67b9",
+      "afterHash": "bc4531f91d9a1963d8f2dea59cba56d095d5279d6844be33e0a8f8010a473015",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2170,8 +2170,8 @@
       "quotes": [
         "чл. 5, ал. 1, т. 1, 2, 7 и 8"
       ],
-      "beforeHash": "d5babb9bd1ea43fbcb600efdd1058f45373128618d651a1832e87dd13f27fe68",
-      "afterHash": "8ce2f7461beef7c5545bb89a63314e7d342e5ddfca69ce43efa66853dac41796",
+      "beforeHash": "bc4531f91d9a1963d8f2dea59cba56d095d5279d6844be33e0a8f8010a473015",
+      "afterHash": "49c037cc9759d6dfb58c73ee5d32b12ca6e0727113f3a2935cc7fdbbff218093",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2214,8 +2214,8 @@
       "newText": "",
       "description": "Изменя чл. 52, ал. 5",
       "quotes": [],
-      "beforeHash": "8ce2f7461beef7c5545bb89a63314e7d342e5ddfca69ce43efa66853dac41796",
-      "afterHash": "ecad0641e60e4a7e5c654f1148fd035ff08d0c465830438abbba626d244900b2",
+      "beforeHash": "49c037cc9759d6dfb58c73ee5d32b12ca6e0727113f3a2935cc7fdbbff218093",
+      "afterHash": "91a8fc72efcf28ce2750e1441194f45e202904ecae70e437073018a5a3700188",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2258,8 +2258,8 @@
       "newText": "",
       "description": "Отменя чл. 66, ал. 2",
       "quotes": [],
-      "beforeHash": "ecad0641e60e4a7e5c654f1148fd035ff08d0c465830438abbba626d244900b2",
-      "afterHash": "da547fb4b47c1f8bfdb4cf3509379e5618cb4a9f7cf4a4792f3dbae870870981",
+      "beforeHash": "91a8fc72efcf28ce2750e1441194f45e202904ecae70e437073018a5a3700188",
+      "afterHash": "233de0e69a95119bfec0819845362710d3a8b3d54f9a150d4c461976000c156b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2294,8 +2294,8 @@
       "quotes": [
         "Съветът се състои от председател - заместник-директор на Главна дирекция „Национална полиция“ - МВР, и членове - по един упълномощен представител на всяко сдружение на лица, извършващи частна охранителна дейност, и брой служители на дирекцията, равен на броя представители на сдруженията."
       ],
-      "beforeHash": "da547fb4b47c1f8bfdb4cf3509379e5618cb4a9f7cf4a4792f3dbae870870981",
-      "afterHash": "a055d383c0fa14390f09e2a33d2ef8db9c67716d6634e12287ac1a44180f0759",
+      "beforeHash": "233de0e69a95119bfec0819845362710d3a8b3d54f9a150d4c461976000c156b",
+      "afterHash": "43f919406a55b8c4a50029a07713286140f9c8f8a3961f515bfc5ddf86b08174",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2338,8 +2338,8 @@
       "quotes": [
         "Председателят и членовете на съвета - служители на Главна дирекция „Национална полиция“ - МВР, се определят със заповед на директора на Главна дирекция „Национална полиция“ - МВР."
       ],
-      "beforeHash": "a055d383c0fa14390f09e2a33d2ef8db9c67716d6634e12287ac1a44180f0759",
-      "afterHash": "26ad2a51027a48b9a9c88fcd903311024fff0de70b887a7d6553851589079d8c",
+      "beforeHash": "43f919406a55b8c4a50029a07713286140f9c8f8a3961f515bfc5ddf86b08174",
+      "afterHash": "6c10b87356c5bd3e7040987115cf2e53f980002d469559369bbb4b47f5d8c7a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2378,8 +2378,8 @@
       "quotes": [
         "(2) Информацията за предстоящо провеждане на заседание на съвета се публикува на интернет страницата на Главна дирекция „Национална полиция“ – МВР, не по-късно от 14 дни преди датата на провеждане на заседанието и в същия срок се изпраща на упълномощените представители на сдруженията на лица, извършващи частна охранителна дейност, на посочени от тях адреси на електронни пощи."
       ],
-      "beforeHash": "26ad2a51027a48b9a9c88fcd903311024fff0de70b887a7d6553851589079d8c",
-      "afterHash": "96cbd3612218e793418033ef90ed1929f3a6714efaa08ec2275cabe41467e3db",
+      "beforeHash": "6c10b87356c5bd3e7040987115cf2e53f980002d469559369bbb4b47f5d8c7a1",
+      "afterHash": "d6d68d422dcb21d96ea62b63e8a4720860050b73b4c090331e205df3a7afd9b5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2420,8 +2420,8 @@
       "quotes": [
         "по ал. 4, т. 1"
       ],
-      "beforeHash": "96cbd3612218e793418033ef90ed1929f3a6714efaa08ec2275cabe41467e3db",
-      "afterHash": "3070bd14c8e818cde6abcb5f33857682642b4f38df1e1fabaf0929daf49be293",
+      "beforeHash": "d6d68d422dcb21d96ea62b63e8a4720860050b73b4c090331e205df3a7afd9b5",
+      "afterHash": "57400d23aa37337c2f02dc3753244757622dbd8f6386ebe956a13787f6024dd3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2468,8 +2468,8 @@
       "quotes": [
         "Регистърът се води при спазване изискванията на Закона за ограничаване на административното регулиране и административния контрол върху стопанската дейност и Закона за електронното управление."
       ],
-      "beforeHash": "3070bd14c8e818cde6abcb5f33857682642b4f38df1e1fabaf0929daf49be293",
-      "afterHash": "e3e5a2c456c9772e9d4aaa0e9a97e557c9b7196515a9d181a47419348ad9f1fb",
+      "beforeHash": "57400d23aa37337c2f02dc3753244757622dbd8f6386ebe956a13787f6024dd3",
+      "afterHash": "a5ea8ede57be2ca7caab9fb8170a89b54b74d8bd0ad49876a8251a42b88b6bbe",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2508,8 +2508,8 @@
       "quotes": [
         "(5) Обстоятелства и данни, вписани в публичния регистър по ал. 4, се установяват служебно от административните органи, от лицата, осъществяващи публични функции, от организациите, предоставящи обществени услуги, и от органите на съдебната власт."
       ],
-      "beforeHash": "e3e5a2c456c9772e9d4aaa0e9a97e557c9b7196515a9d181a47419348ad9f1fb",
-      "afterHash": "ae1b22bd566c79fc5e91e81f70261835aa9241b6632dd53e3e9e6871650d1f2d",
+      "beforeHash": "a5ea8ede57be2ca7caab9fb8170a89b54b74d8bd0ad49876a8251a42b88b6bbe",
+      "afterHash": "62dd6c563b3e39bfad58f61872823b9697f5e4873add592dd8098cd63a59b6ec",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2535,8 +2535,8 @@
       "newText": "",
       "description": "Изменя чл. 74, ал. 1",
       "quotes": [],
-      "beforeHash": "ae1b22bd566c79fc5e91e81f70261835aa9241b6632dd53e3e9e6871650d1f2d",
-      "afterHash": "52a486d9ec393a7f5d5c9259f7f8aee8ca020a885f500908a9eac398cd4d8294",
+      "beforeHash": "62dd6c563b3e39bfad58f61872823b9697f5e4873add592dd8098cd63a59b6ec",
+      "afterHash": "ab9aaea0ca3854f6a818c967e567bc0bda0dfc3fb2eee4574dfdc4de539c3be0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2571,8 +2571,8 @@
       "quotes": [
         "(2) Физическо лице, регистрирано като едноличен търговец, член на управителен орган на търговско дружество или на юридическо лице, или друго лице, оправомощено да го управлява и представлява, което е сключило трудов договор с лице от охранителния си състав, без да отговаря на изискванията на чл. 50, ал. 3, се наказва с глоба от 300 до 500 евро за всяко отделно нарушение."
       ],
-      "beforeHash": "52a486d9ec393a7f5d5c9259f7f8aee8ca020a885f500908a9eac398cd4d8294",
-      "afterHash": "98c412723a911d088ba26bf3867fe729a802e2e98edf3c54ded8fc5fca75b612",
+      "beforeHash": "ab9aaea0ca3854f6a818c967e567bc0bda0dfc3fb2eee4574dfdc4de539c3be0",
+      "afterHash": "254dd2a58d5755c3d39e0c81815f515e6b060a899ceddbaefbd5e34b37f80d89",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2605,8 +2605,8 @@
       "newText": "",
       "description": "Изменя чл. 75, ал. 1",
       "quotes": [],
-      "beforeHash": "98c412723a911d088ba26bf3867fe729a802e2e98edf3c54ded8fc5fca75b612",
-      "afterHash": "d642692b747cacb2b3840696db058b5a5b18812d229208933dd03ef0928409ff",
+      "beforeHash": "254dd2a58d5755c3d39e0c81815f515e6b060a899ceddbaefbd5e34b37f80d89",
+      "afterHash": "b4177924d13129074d16b3d74e6512730877720b430cc5b706f6969fdb48f0ea",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2641,8 +2641,8 @@
       "quotes": [
         "удостоверена"
       ],
-      "beforeHash": "d642692b747cacb2b3840696db058b5a5b18812d229208933dd03ef0928409ff",
-      "afterHash": "168f12a9fca10faad240fe2f6cd7f01e1c560c9fcf8a3204630a247619920b54",
+      "beforeHash": "b4177924d13129074d16b3d74e6512730877720b430cc5b706f6969fdb48f0ea",
+      "afterHash": "c7b2120f7d654635a0fcb9474201c5be966aeb734ceeef8d2dc705aa9154ce04",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2677,8 +2677,8 @@
       "quotes": [
         "се наказва с глоба от 150 до 500 евро"
       ],
-      "beforeHash": "168f12a9fca10faad240fe2f6cd7f01e1c560c9fcf8a3204630a247619920b54",
-      "afterHash": "df70d6d9b9c21dc837e71bd76a347f1400b83426270fa2b83b8236d085d039a3",
+      "beforeHash": "c7b2120f7d654635a0fcb9474201c5be966aeb734ceeef8d2dc705aa9154ce04",
+      "afterHash": "dfa7a10c73cc53323d1eac5559c79ccb123087222631a1aedc9bcf92562bf542",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2713,8 +2713,8 @@
       "quotes": [
         "се наказва с глоба от 150 до 500 евро"
       ],
-      "beforeHash": "df70d6d9b9c21dc837e71bd76a347f1400b83426270fa2b83b8236d085d039a3",
-      "afterHash": "dea10058bb384eed80adfc284ed3eedd9a3b137a887a5f08f93f95eb73fd5fcd",
+      "beforeHash": "dfa7a10c73cc53323d1eac5559c79ccb123087222631a1aedc9bcf92562bf542",
+      "afterHash": "f8e9d2c904f8929bfa27299afbb9668ec81d603336e292f1a6a5164338966954",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2747,8 +2747,8 @@
       "quotes": [
         "чл. 52, ал. 3 – 7 или по чл. 54, се наказва с глоба от 150 до 500 евро"
       ],
-      "beforeHash": "dea10058bb384eed80adfc284ed3eedd9a3b137a887a5f08f93f95eb73fd5fcd",
-      "afterHash": "d91b23fa16926745ba6c8bafb0dfcbe1d1b580c4ed3dc795f47c234671ec8c27",
+      "beforeHash": "f8e9d2c904f8929bfa27299afbb9668ec81d603336e292f1a6a5164338966954",
+      "afterHash": "f25c8a40db69956bc95a325a88c7f9125114fc17c43ef2dfe1f86981166d7679",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2779,8 +2779,8 @@
       "quotes": [
         "се наказва с глоба от 150 до 500 евро"
       ],
-      "beforeHash": "d91b23fa16926745ba6c8bafb0dfcbe1d1b580c4ed3dc795f47c234671ec8c27",
-      "afterHash": "ccb2be9c47467e48c0eda9f2cb117f43fe167abcf1b43a621eb796c835a9f0d4",
+      "beforeHash": "f25c8a40db69956bc95a325a88c7f9125114fc17c43ef2dfe1f86981166d7679",
+      "afterHash": "b1010987465b7cb523eb59af389d5efae8f9a4dd51a9511384c56ef288dc9907",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2811,8 +2811,8 @@
       "quotes": [
         "се наказва с глоба от 150 до 500 евро"
       ],
-      "beforeHash": "ccb2be9c47467e48c0eda9f2cb117f43fe167abcf1b43a621eb796c835a9f0d4",
-      "afterHash": "c7eb4e04f2c877904131dea2fb248356ca1c0307dd351ea92868d11e0a648da9",
+      "beforeHash": "b1010987465b7cb523eb59af389d5efae8f9a4dd51a9511384c56ef288dc9907",
+      "afterHash": "93d29522aeffdfd196b8065190713d3fda8607d22073e4e6cfc97de665277b35",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2843,8 +2843,8 @@
       "quotes": [
         "се наказва с глоба от 150 до 500 евро"
       ],
-      "beforeHash": "c7eb4e04f2c877904131dea2fb248356ca1c0307dd351ea92868d11e0a648da9",
-      "afterHash": "cb98cd39726702b4bdd2a9077c8c5cc66dc189d437058936b0195d023bb06d57",
+      "beforeHash": "93d29522aeffdfd196b8065190713d3fda8607d22073e4e6cfc97de665277b35",
+      "afterHash": "c3dfd33d6b0a28acc7b75642e5e58fcc5c22eefc895cbf8190f81f5219a37970",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2875,8 +2875,8 @@
       "quotes": [
         "се налага имуществена санкция в размер от 150 до 1000 евро"
       ],
-      "beforeHash": "cb98cd39726702b4bdd2a9077c8c5cc66dc189d437058936b0195d023bb06d57",
-      "afterHash": "dc37812ae1b6abea590728d4df4a22123524f732ea44f8a54d96b483375644ab",
+      "beforeHash": "c3dfd33d6b0a28acc7b75642e5e58fcc5c22eefc895cbf8190f81f5219a37970",
+      "afterHash": "a85e2a653b9e29f2bb2965906a2feeaaa9cc5627f98d88807f611da01b40d5cb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2907,8 +2907,8 @@
       "quotes": [
         "в размер от 150 до 250 евро"
       ],
-      "beforeHash": "dc37812ae1b6abea590728d4df4a22123524f732ea44f8a54d96b483375644ab",
-      "afterHash": "7071500c3127cbd588a0e10ade7b5703b09f53606576ecc96624da238ceaedbb",
+      "beforeHash": "a85e2a653b9e29f2bb2965906a2feeaaa9cc5627f98d88807f611da01b40d5cb",
+      "afterHash": "3a2562e5ebf532000c488f7d9888ba69fe52ee2f0127eb28358440297e5519ec",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2938,8 +2938,8 @@
       "newText": "",
       "description": "Изменя § 1, т. 2",
       "quotes": [],
-      "beforeHash": "7071500c3127cbd588a0e10ade7b5703b09f53606576ecc96624da238ceaedbb",
-      "afterHash": "766801f6c240a8212af87348afe6bb868e32fc62730865aae2c8d659e2a957ea",
+      "beforeHash": "3a2562e5ebf532000c488f7d9888ba69fe52ee2f0127eb28358440297e5519ec",
+      "afterHash": "391ca5854b4e256801fbadecbe0a651bd6bcd9ae5ed13cff53ae0bb9b5315bf0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2950,11 +2950,11 @@
         "expandedContextBefore": [],
         "expandedContextAfter": [
           "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.",
-          "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+          "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
           "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
           "5. (отм. - ДВ, бр. 92 от 2018 г.)"
         ],
-        "beforeText": "По смисъла на този закон:\n1. \"Ръководител на охранителната дейност\" е служител по трудово правоотношение с работодателя - едноличен търговец или юридическо лице, на който писмено е възложено да организира, ръководи и контролира охранителна дейност на своя работодател.\n2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.\n3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.\n4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.\n5. (отм. - ДВ, бр. 92 от 2018 г.)\n6. \"Мониторен контрол\" е ограничена форма на видеонаблюдение - наблюдение с технически средства на охранявания обект, без възможност за запис на получените данни.\n7. \"Системно\" е извършването на три или повече нарушения в продължение на една година, установени с влязъл в сила акт на компетентен орган.\n8. \"Повторно\" е нарушението, извършено в едногодишен срок от влизането в сила на наказателното постановление, с което на нарушителя е наложено наказание за същото по вид нарушение.\n9. \"Селскостопанско имущество\" е имуществото по чл. 2, ал. 1 от Закона за опазване на селскостопанското имущество."
+        "beforeText": "По смисъла на този закон:\n1. \"Ръководител на охранителната дейност\" е служител по трудово правоотношение с работодателя - едноличен търговец или юридическо лице, на който писмено е възложено да организира, ръководи и контролира охранителна дейност на своя работодател.\n2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.\n3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.\n4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.\n5. (отм. - ДВ, бр. 92 от 2018 г.)\n6. \"Мониторен контрол\" е ограничена форма на видеонаблюдение - наблюдение с технически средства на охранявания обект, без възможност за запис на получените данни.\n7. \"Системно\" е извършването на три или повече нарушения в продължение на една година, установени с влязъл в сила акт на компетентен орган.\n8. \"Повторно\" е нарушението, извършено в едногодишен срок от влизането в сила на наказателното постановление, с което на нарушителя е наложено наказание за същото по вид нарушение.\n9. \"Селскостопанско имущество\" е имуществото по чл. 2, ал. 1 от Закона за опазване на селскостопанското имущество."
       }
     },
     {
@@ -2974,8 +2974,8 @@
       "newText": "",
       "description": "Изменя § 1, т. 2",
       "quotes": [],
-      "beforeHash": "766801f6c240a8212af87348afe6bb868e32fc62730865aae2c8d659e2a957ea",
-      "afterHash": "19bc75586fd14937983e118d8c447723154f48e50493f42c454c006459adce3f",
+      "beforeHash": "391ca5854b4e256801fbadecbe0a651bd6bcd9ae5ed13cff53ae0bb9b5315bf0",
+      "afterHash": "714bb6ce61419324367eea422179cb7472af2c20b09477bdd08cbc9f82b3ed67",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2986,11 +2986,11 @@
         "expandedContextBefore": [],
         "expandedContextAfter": [
           "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.",
-          "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+          "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
           "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
           "5. (отм. - ДВ, бр. 92 от 2018 г.)"
         ],
-        "beforeText": "По смисъла на този закон:\n1. \"Ръководител на охранителната дейност\" е служител по трудово правоотношение с работодателя - едноличен търговец или юридическо лице, на който писмено е възложено да организира, ръководи и контролира охранителна дейност на своя работодател.\n2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.\n3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.\n4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.\n5. (отм. - ДВ, бр. 92 от 2018 г.)\n6. \"Мониторен контрол\" е ограничена форма на видеонаблюдение - наблюдение с технически средства на охранявания обект, без възможност за запис на получените данни.\n7. \"Системно\" е извършването на три или повече нарушения в продължение на една година, установени с влязъл в сила акт на компетентен орган.\n8. \"Повторно\" е нарушението, извършено в едногодишен срок от влизането в сила на наказателното постановление, с което на нарушителя е наложено наказание за същото по вид нарушение.\n9. \"Селскостопанско имущество\" е имуществото по чл. 2, ал. 1 от Закона за опазване на селскостопанското имущество."
+        "beforeText": "По смисъла на този закон:\n1. \"Ръководител на охранителната дейност\" е служител по трудово правоотношение с работодателя - едноличен търговец или юридическо лице, на който писмено е възложено да организира, ръководи и контролира охранителна дейност на своя работодател.\n2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.\n3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.\n4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.\n5. (отм. - ДВ, бр. 92 от 2018 г.)\n6. \"Мониторен контрол\" е ограничена форма на видеонаблюдение - наблюдение с технически средства на охранявания обект, без възможност за запис на получените данни.\n7. \"Системно\" е извършването на три или повече нарушения в продължение на една година, установени с влязъл в сила акт на компетентен орган.\n8. \"Повторно\" е нарушението, извършено в едногодишен срок от влизането в сила на наказателното постановление, с което на нарушителя е наложено наказание за същото по вид нарушение.\n9. \"Селскостопанско имущество\" е имуществото по чл. 2, ал. 1 от Закона за опазване на селскостопанското имущество."
       }
     },
     {
@@ -3010,8 +3010,8 @@
       "newText": "",
       "description": "Отменя § 1, т. 9",
       "quotes": [],
-      "beforeHash": "19bc75586fd14937983e118d8c447723154f48e50493f42c454c006459adce3f",
-      "afterHash": "e9a0bf232081c8cc6407587ea63cc7b00976cf3691e97baba5192bb1bdfd53e1",
+      "beforeHash": "714bb6ce61419324367eea422179cb7472af2c20b09477bdd08cbc9f82b3ed67",
+      "afterHash": "d45f72dbf872a44c1b36c6986fc643417988abdbedc8e5d25ffd231f77861f12",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3022,11 +3022,11 @@
         "expandedContextBefore": [],
         "expandedContextAfter": [
           "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.",
-          "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+          "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
           "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
           "5. (отм. - ДВ, бр. 92 от 2018 г.)"
         ],
-        "beforeText": "По смисъла на този закон:\n1. \"Ръководител на охранителната дейност\" е служител по трудово правоотношение с работодателя - едноличен търговец или юридическо лице, на който писмено е възложено да организира, ръководи и контролира охранителна дейност на своя работодател.\n2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.\n3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.\n4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.\n5. (отм. - ДВ, бр. 92 от 2018 г.)\n6. \"Мониторен контрол\" е ограничена форма на видеонаблюдение - наблюдение с технически средства на охранявания обект, без възможност за запис на получените данни.\n7. \"Системно\" е извършването на три или повече нарушения в продължение на една година, установени с влязъл в сила акт на компетентен орган.\n8. \"Повторно\" е нарушението, извършено в едногодишен срок от влизането в сила на наказателното постановление, с което на нарушителя е наложено наказание за същото по вид нарушение.\n9. \"Селскостопанско имущество\" е имуществото по чл. 2, ал. 1 от Закона за опазване на селскостопанското имущество."
+        "beforeText": "По смисъла на този закон:\n1. \"Ръководител на охранителната дейност\" е служител по трудово правоотношение с работодателя - едноличен търговец или юридическо лице, на който писмено е възложено да организира, ръководи и контролира охранителна дейност на своя работодател.\n2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.\n3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.\n4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.\n5. (отм. - ДВ, бр. 92 от 2018 г.)\n6. \"Мониторен контрол\" е ограничена форма на видеонаблюдение - наблюдение с технически средства на охранявания обект, без възможност за запис на получените данни.\n7. \"Системно\" е извършването на три или повече нарушения в продължение на една година, установени с влязъл в сила акт на компетентен орган.\n8. \"Повторно\" е нарушението, извършено в едногодишен срок от влизането в сила на наказателното постановление, с което на нарушителя е наложено наказание за същото по вид нарушение.\n9. \"Селскостопанско имущество\" е имуществото по чл. 2, ал. 1 от Закона за опазване на селскостопанското имущество."
       }
     },
     {
@@ -3045,8 +3045,8 @@
       "newText": "",
       "description": "Отменя Приложение към чл. 41, ал. 1",
       "quotes": [],
-      "beforeHash": "e9a0bf232081c8cc6407587ea63cc7b00976cf3691e97baba5192bb1bdfd53e1",
-      "afterHash": "212f3fd577edc4d31dfd407d7beab2fef52674f72358c53d51f9e1e07c690742",
+      "beforeHash": "d45f72dbf872a44c1b36c6986fc643417988abdbedc8e5d25ffd231f77861f12",
+      "afterHash": "7970d6ad36e6a250c3cf2acf95a8805c5b2cb5921bb92414e06cea3bb3acfd4a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3083,8 +3083,8 @@
       "quotes": [
         "(1) Издадените до влизането в сила на този закон лицензи за извършване на частна охранителна дейност по чл. 5, ал. 1, т. 5 и 9 запазват действието си. В срок два месеца от влизането в сила на закона в притежаваните лицензи служебно се отразява промяна на вида дейност - чл. 5, ал. 1, т. 2 - „охрана на имуществото на физически или юридически лица“.\n(2) Неприключените до влизането в сила на този закон производства за издаване или отнемане на лиценз за извършване на частна охранителна дейност по чл. 5, ал. 1, т. 5 и 9, се довършват по досегашния ред, като в издаваните актове като вид дейност се посочва - „охрана на имуществото на физически или юридически лица“."
       ],
-      "beforeHash": "212f3fd577edc4d31dfd407d7beab2fef52674f72358c53d51f9e1e07c690742",
-      "afterHash": "cfb4520abe50138fe6aa5eb4b2f56ac6452767055638dbae542713dc54490a39",
+      "beforeHash": "7970d6ad36e6a250c3cf2acf95a8805c5b2cb5921bb92414e06cea3bb3acfd4a",
+      "afterHash": "b71c94a0dde14d2fcda514f163788fdd569e162794bdc01193c45cfed8979317",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3110,8 +3110,8 @@
       "quotes": [
         "Прекратява се действието на лицензите на лицата, които не са изпълнили задължението си по § 4, ал. 2 от Преходните и заключителните разпоредби на Закона за частната охранителна дейност."
       ],
-      "beforeHash": "cfb4520abe50138fe6aa5eb4b2f56ac6452767055638dbae542713dc54490a39",
-      "afterHash": "19e4e40601c13ee052b6bc5ed3317c40846b1a9c61e0b941c62cd952bda9ac4d",
+      "beforeHash": "b71c94a0dde14d2fcda514f163788fdd569e162794bdc01193c45cfed8979317",
+      "afterHash": "9ea80588f8872a02ddeb524a50523254c248a4a531cae0d0ca5fd2d50e64a4c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3137,8 +3137,8 @@
       "quotes": [
         "В срок до 4 месеца от влизането в сила на този закон министърът на вътрешните работи привежда в съответствие с него наредбите по чл. 2, ал. 4 и чл. 5, ал. 4."
       ],
-      "beforeHash": "19e4e40601c13ee052b6bc5ed3317c40846b1a9c61e0b941c62cd952bda9ac4d",
-      "afterHash": "9eca4cd76977d8839667388e460f46c9299f4394427d98e3ec1a035b9920ca2c",
+      "beforeHash": "9ea80588f8872a02ddeb524a50523254c248a4a531cae0d0ca5fd2d50e64a4c4",
+      "afterHash": "fecb193fe2d86e1a80a6e3bea7135c82cf3b8496238c1cc9679b848e076f8437",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3164,8 +3164,8 @@
       "quotes": [
         "Законът влиза в сила от деня на обнародването му в „Държавен вестник“ с изключение на § 7 относно чл. 36 и § 8 относно чл. 37, които влизат в сила шест месеца след обнародването на закона в „Държавен вестник“."
       ],
-      "beforeHash": "9eca4cd76977d8839667388e460f46c9299f4394427d98e3ec1a035b9920ca2c",
-      "afterHash": "dff44ccf65360bf2a19ee28b7519229437f35677f24966aa68077905c4aae0d9",
+      "beforeHash": "fecb193fe2d86e1a80a6e3bea7135c82cf3b8496238c1cc9679b848e076f8437",
+      "afterHash": "6b88c875ad38a97ab7d46a40bbf06c63a7345f204956209e0aa2ec5f3f73efa3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4022,7 +4022,7 @@
             },
             {
               "type": "delete",
-              "text": "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули."
+              "text": "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули."
             }
           ]
         }
@@ -4033,7 +4033,7 @@
         "",
         "**(1)** (Изм. - ДВ, бр. 92 от 2018 г.) Охраната на обекти - недвижими имоти, е дейност по осигуряване на пропускателен режим в охранявания обект, по опазване на телесната неприкосновеност на физически лица, пребиваващи в обекта, и физическа защита от противоправни посегателства на имуществото, находящо се в него, както и по тяхното предотвратяване.",
         "",
-        "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули.",
+        "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули.",
         ""
       ],
       "modifiedLines": [],
@@ -5361,7 +5361,7 @@
             },
             {
               "type": "context",
-              "text": "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни."
+              "text": "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни."
             }
           ]
         },
@@ -5396,7 +5396,7 @@
         "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.",
         "",
         "",
-        "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+        "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
         "",
         "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
         "",
@@ -5421,7 +5421,7 @@
         "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност;; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие;.",
         "",
         "",
-        "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+        "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
         "",
         "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
         "",
@@ -6279,7 +6279,7 @@
           },
           {
             "type": "delete",
-            "text": "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули."
+            "text": "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули."
           },
           {
             "type": "delete",
@@ -8669,7 +8669,7 @@
       "",
       "**(1)** Охраната на имущество на физически или юридически лица е дейност по неговата физическа защита от противоправни посегателства, както и по тяхното предотвратяване и пресичане, и противодействие на противоправно посегателство спрямо физическо лице в обекта.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Охраната на имуществото може да включва и осигуряване на пропускателен режим в охраняваните обекти и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Охраната на имуществото може да включва и осигуряване на пропускателен режим в охраняваните обекти и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
       "",
       "## Член 12.",
       "",
@@ -8765,7 +8765,7 @@
       "",
       "**(1)** Самоохраната на имущество е дейност по неговата физическа защита от противоправни посегателства, както и по тяхното предотвратяване и пресичане, осъществявана от служители на лице по чл. 2, ал. 3, които отговарят на изискванията на този закон.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Самоохраната на имуществото може да включва и осигуряване на пропускателен режим в охранявания обект и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Самоохраната на имуществото може да включва и осигуряване на пропускателен режим в охранявания обект и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
       "",
       "## Член 23.",
       "",
@@ -8779,7 +8779,7 @@
       "",
       "**(1)** (Изм. - ДВ, бр. 92 от 2018 г.) Охраната на обекти - недвижими имоти, е дейност по осигуряване на пропускателен режим в охранявания обект, по опазване на телесната неприкосновеност на физически лица, пребиваващи в обекта, и физическа защита от противоправни посегателства на имуществото, находящо се в него, както и по тяхното предотвратяване.",
       "",
-      "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули.",
+      "**(2)** (Изм. и доп. - ДВ, бр. 92 от 2018 г., изм. - ДВ, бр. 17 от 2019 г.) Охраната по ал. 1 може да включва и извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, мониторен контрол и реакция с мобилни охранителни патрули.",
       "",
       "## Член 25.",
       "",
@@ -9115,7 +9115,7 @@
       "",
       "3. използват униформено облекло, символи и отличителни знаци, полицейски лампи, маскировъчни качулки или надписи, въведени за структурни звена на МВР или за други държавни органи и показващи принадлежност към тях;",
       "",
-      "4. (изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) извършват видеонаблюдение в нарушение на изискванията за защита на личните данни;",
+      "4. (изм. - ДВ, бр. 17 от 2019 г.) извършват видеонаблюдение в нарушение на изискванията за защита на личните данни;",
       "",
       "5. възпрепятстват държавните органи при изпълнение на техните правомощия;",
       "",
@@ -9437,7 +9437,7 @@
       "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност; недвижим имот и намиращите се в него лица и движимо имущество - при охрана на обекти - недвижими имоти; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие; селскостопанското имущество - при охрана на селскостопанско имущество.",
       "",
       "",
-      "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+      "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
       "",
       "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
       "",
@@ -9710,7 +9710,7 @@
       "",
       "**(1)** Охраната на имущество на физически или юридически лица е дейност по неговата физическа защита от противоправни посегателства, както и по тяхното предотвратяване и пресичане, и противодействие на противоправно посегателство спрямо физическо лице в обекта.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Охраната на имуществото може да включва и осигуряване на пропускателен режим в охраняваните обекти и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Охраната на имуществото може да включва и осигуряване на пропускателен режим в охраняваните обекти и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
       "",
       "## Член 12.",
       "",
@@ -9806,7 +9806,7 @@
       "",
       "**(1)** Самоохраната на имущество е дейност по неговата физическа защита от противоправни посегателства, както и по тяхното предотвратяване и пресичане, осъществявана от служители на лице по чл. 2, ал. 3, които отговарят на изискванията на този закон.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Самоохраната на имуществото може да включва и осигуряване на пропускателен режим в охранявания обект и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Самоохраната на имуществото може да включва и осигуряване на пропускателен режим в охранявания обект и/или извършване на видеонаблюдение при спазване на изискванията за защита на личните данни, и/или мониторен контрол.",
       "",
       "## Член 23.",
       "",
@@ -10145,7 +10145,7 @@
       "",
       "3. използват униформено облекло, символи и отличителни знаци, полицейски лампи, маскировъчни качулки или надписи, въведени за структурни звена на МВР или за други държавни органи и показващи принадлежност към тях;",
       "",
-      "4. (изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) извършват видеонаблюдение в нарушение на изискванията за защита на личните данни;",
+      "4. (изм. - ДВ, бр. 17 от 2019 г.) извършват видеонаблюдение в нарушение на изискванията за защита на личните данни;",
       "",
       "5. възпрепятстват държавните органи при изпълнение на техните правомощия;",
       "",
@@ -10472,7 +10472,7 @@
       "2. (изм. - ДВ, бр. 92 от 2018 г.) \"Охраняван обект\" е физическо лице при лична охрана; движимо или недвижимо имущество - при охрана или самоохрана на имуществото на физически или юридически лица; недвижим имот и намиращото се в него движимо имущество - при сигнално-охранителна дейност;; пътното превозно средство и намиращите се в него ценности - при охрана при транспортиране на ценни пратки или товари; конкретното мероприятие - при охрана на мероприятие;.",
       "",
       "",
-      "3. (изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
+      "3. (изм. и доп. - ДВ, бр. 17 от 2019 г.) \"Видеонаблюдение\" е техническа форма на обработка и съхранение в предвидения в закона срок на лични данни, извършвани при спазване на изискванията за защита на личните данни и на разпоредбите на този закон, свързани с изискванията при обработката на лични данни съгласно чл. 5 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 г. относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), включваща заснемане на лица в охраняван обект и запис на получените данни.",
       "",
       "4. \"Сигнално-охранителни известителни системи\" са алармени системи против проникване и нападение, включващи централни или местни пултове, контролни панели, датчици, средства за сигнализация и устройства за предаване на сигнали на разстояние, които подават сигнал при опит да бъдат преодолени или разрушени физическите бариери от системи за физическа защита или при нападение на даден обект.",
       "",

@@ -58,7 +58,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-14T10:42:53.399Z",
+    "validatedAt": "2026-12-14T14:46:42.783Z",
     "totalOperations": 76,
     "appliedOperations": 76,
     "skippedOperations": []
@@ -88,8 +88,8 @@
       "quotes": [
         "чл. 14, т. 2, 3 и 4"
       ],
-      "beforeHash": "b590cb09331ecb24676e57f1f6102801f089233b9c08457dac7f229065fc2202",
-      "afterHash": "b1496c1ae6710afeede067c1e287273bd1629b593a462011585d079fad57fb6c",
+      "beforeHash": "db8ce02c6353640526bb10c9229a53c388012d03f3f81c095680d5f449799336",
+      "afterHash": "d4d4608a492298fc32ff2932de4c51d9ce8bbb7d0d0296f3997afe3f6391429e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -125,8 +125,8 @@
       "quotes": [
         "Чл. 14. Избирателните секции извън страната се образуват:\n\n1. където има дипломатическо или консулско представителство;\n\n2. извън т. 1 - при наличие на не по-малко от 40 избиратели, подали заявление по чл. 16, ал. 1; при избори за членове на Европейския парламент от Република България такива секции се образуват само в държави - членки на Европейския съюз;\n\n3. в местата, в които на проведени до 5 години преди изборния ден избори е имало образувана поне една избирателна секция, в която са гласували не по-малко от 100 избиратели; списъкът на местата се обявява от Централната избирателна комисия не по-късно от 50 дни преди изборния ден; при избори за членове на Европейския парламент от Република България такива секции се образуват само в държави - членки на Европейския съюз;\n\n4. извън местата по т. 1 - 3 по преценка на ръководителите на дипломатическите и консулските представителства въз основа на общия брой подадени заявления или на общия брой на гласувалите на предходни избори, включително и когато броят на подадените заявления за определено място е с по-малък от 40; при избори за членове на Европейския парламент от Република България такива секции се образуват само в държави - членки на Европейския съюз; ръководителите на дипломатическите и консулските представителства на Република България изпращат мотивирано\n\nпредложение до Централната избирателна комисия не по-късно от 22 дни преди изборния ден."
       ],
-      "beforeHash": "b1496c1ae6710afeede067c1e287273bd1629b593a462011585d079fad57fb6c",
-      "afterHash": "fdd904279d5c8b9d34b41a2d88641f5aff5f3209ff4b7f23028bc4c81e143789",
+      "beforeHash": "d4d4608a492298fc32ff2932de4c51d9ce8bbb7d0d0296f3997afe3f6391429e",
+      "afterHash": "dfb9330b19a1991bb507d1b5a0675e26d6e3cd165a61e53ec62c05854664905d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -164,8 +164,8 @@
       "quotes": [
         "чл. 14, т. 2 - 4"
       ],
-      "beforeHash": "fdd904279d5c8b9d34b41a2d88641f5aff5f3209ff4b7f23028bc4c81e143789",
-      "afterHash": "0d7206c5125900c0d0bbb9062f4127eb4017577aea122ec23c933d675d1c4bf3",
+      "beforeHash": "dfb9330b19a1991bb507d1b5a0675e26d6e3cd165a61e53ec62c05854664905d",
+      "afterHash": "f3bd35b50d6f98ae62d668a545d373cb1503223ae383c04fbee49de5115cbb90",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -198,8 +198,8 @@
       "quotes": [
         "(1) В избирателната секция избирателят гласува с бюлетина за машинно гласуване, освен в случаите по чл. 212, ал. 5 и чл. 269."
       ],
-      "beforeHash": "0d7206c5125900c0d0bbb9062f4127eb4017577aea122ec23c933d675d1c4bf3",
-      "afterHash": "7c99a6c4c98c3621c0638beace5a08db039648052a933b98537574d1c06462ab",
+      "beforeHash": "f3bd35b50d6f98ae62d668a545d373cb1503223ae383c04fbee49de5115cbb90",
+      "afterHash": "4ce3dddc10f01ae8429c629aea7ee12955bc050c6bfdb16f6fa43496dcfe5103",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -237,8 +237,8 @@
       "quotes": [
         "(3) Избирател, който гласува с бюлетина за машинно гласуване, не може да гласува с хартиена бюлетина."
       ],
-      "beforeHash": "7c99a6c4c98c3621c0638beace5a08db039648052a933b98537574d1c06462ab",
-      "afterHash": "7199cf37423cfee8de4c6dfe6054f148e5baab8a8c31b819ee9d94b4f2b544a7",
+      "beforeHash": "4ce3dddc10f01ae8429c629aea7ee12955bc050c6bfdb16f6fa43496dcfe5103",
+      "afterHash": "c791e5737158f59571e603606edc38850ec7529746c4ce5f75070256eb33a3a9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -277,8 +277,8 @@
       "quotes": [
         "В случаите по чл. 212, ал. 5 и чл. 269"
       ],
-      "beforeHash": "7199cf37423cfee8de4c6dfe6054f148e5baab8a8c31b819ee9d94b4f2b544a7",
-      "afterHash": "8e69b8e13bce5ecda31031d412581d714c9c8f7341e2ded984363f26c48a1b91",
+      "beforeHash": "c791e5737158f59571e603606edc38850ec7529746c4ce5f75070256eb33a3a9",
+      "afterHash": "aabef48e14c98ce1f54332fbf925e2d342b84da540698fec8d5aa7be0d26daa8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -312,8 +312,8 @@
       "quotes": [
         "в секциите за гласуване с хартиени бюлетини"
       ],
-      "beforeHash": "8e69b8e13bce5ecda31031d412581d714c9c8f7341e2ded984363f26c48a1b91",
-      "afterHash": "d68a561056cbc4b029b7e5b8934dc2d30bfb9f3bd265835e7686a97f6cf1da02",
+      "beforeHash": "aabef48e14c98ce1f54332fbf925e2d342b84da540698fec8d5aa7be0d26daa8",
+      "afterHash": "65089e6f27cfe2ec6da60a09eb4e01f837fb0c98ae45ce2a81cf701c8917470b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -349,8 +349,8 @@
       "quotes": [
         "В секциите за гласуване с бюлетина за машинно гласуване броят на отпечатаните бюлетини по ал. 1 е равен на броя на избирателите в съответните секции."
       ],
-      "beforeHash": "d68a561056cbc4b029b7e5b8934dc2d30bfb9f3bd265835e7686a97f6cf1da02",
-      "afterHash": "fb1f5daeb6927541b5319417194e33ef520a9dab0b79a5395976c25f931851ff",
+      "beforeHash": "65089e6f27cfe2ec6da60a09eb4e01f837fb0c98ae45ce2a81cf701c8917470b",
+      "afterHash": "3e671327ba6de2d24b9f03416f0f9df1cd775051dc6e2a440dea1e92e59a55b1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -382,8 +382,8 @@
       "newText": "",
       "description": "Изменя чл. 212, ал. 1",
       "quotes": [],
-      "beforeHash": "fb1f5daeb6927541b5319417194e33ef520a9dab0b79a5395976c25f931851ff",
-      "afterHash": "9e1cda7115858c90a73f20aa25a9b462e7a7075a33aac621de66159c9588033d",
+      "beforeHash": "3e671327ba6de2d24b9f03416f0f9df1cd775051dc6e2a440dea1e92e59a55b1",
+      "afterHash": "2ab02187e374d25dd31cc5987f458ad82413e8afb452b5b0b7dcd8b5df445972",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -422,8 +422,8 @@
       "quotes": [
         "контролна разписка"
       ],
-      "beforeHash": "9e1cda7115858c90a73f20aa25a9b462e7a7075a33aac621de66159c9588033d",
-      "afterHash": "b356200ff95211ccc61f2f4f23ab348c558857429e9710dad0c8c200bb8fbfea",
+      "beforeHash": "2ab02187e374d25dd31cc5987f458ad82413e8afb452b5b0b7dcd8b5df445972",
+      "afterHash": "53152b2064569cdce872ef3400edfc65f8d941f7f47c05dde04cde6758e89018",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -463,8 +463,8 @@
       "quotes": [
         "(5) Машинно гласуване не се произвежда в избирателни секции в страната с по-малко от 300 избиратели, при гласуване с подвижна избирателна кутия, в избирателни секции в лечебни заведения, домове за стари хора и други специализирани институции за предоставяне на социални услуги, в избирателни секции на плавателни съдове под българско знаме както и в избирателни секции извън страната, за образуването на които са подадени по-малко от 300 заявления по чл. 16, ал. 1 или в които на последните избори са гласували по-малко от 300 избиратели."
       ],
-      "beforeHash": "b356200ff95211ccc61f2f4f23ab348c558857429e9710dad0c8c200bb8fbfea",
-      "afterHash": "74d61f5b12ecef5e0d9a9867aad0ab6f85e267107c63a9033b069a40b9ac2cc1",
+      "beforeHash": "53152b2064569cdce872ef3400edfc65f8d941f7f47c05dde04cde6758e89018",
+      "afterHash": "e7ea9873c73911af9c8b597fd0611fdd6da42b3d775af7e28da082c0814a7f6e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -502,8 +502,8 @@
       "quotes": [
         "(1) Централната избирателна комисия осигурява техническите устройства за машинно гласуване чрез наемане или закупуване."
       ],
-      "beforeHash": "74d61f5b12ecef5e0d9a9867aad0ab6f85e267107c63a9033b069a40b9ac2cc1",
-      "afterHash": "7893e0944680028533f9c70fb837048973c3e63d77afe24f371f3fc689dafc2e",
+      "beforeHash": "e7ea9873c73911af9c8b597fd0611fdd6da42b3d775af7e28da082c0814a7f6e",
+      "afterHash": "436ce4677de7fc6eb8d11e4b39dd227d7fcd47bd7631a6a7f9a8a5d5a43672c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -545,8 +545,8 @@
       "quotes": [
         "и възлага на доставчика на устройствата да отстрани несъответствията"
       ],
-      "beforeHash": "7893e0944680028533f9c70fb837048973c3e63d77afe24f371f3fc689dafc2e",
-      "afterHash": "70fbcddec629b7c8085304c65e5d7e05d689d03331f639c13648a43ee2fabeb3",
+      "beforeHash": "436ce4677de7fc6eb8d11e4b39dd227d7fcd47bd7631a6a7f9a8a5d5a43672c6",
+      "afterHash": "142c9242836fe6394aa95fe776eadd726de7a5c2eed6c3adcd6703f586474636",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -586,8 +586,8 @@
         "както и на всеки български гражданин, подал заявление до Централната избирателна комисия"
       ],
       "occurrence": 1,
-      "beforeHash": "70fbcddec629b7c8085304c65e5d7e05d689d03331f639c13648a43ee2fabeb3",
-      "afterHash": "1e1c657701a27e78e76b3450082d4518d25f29f56318878fd26480d6f4a7db70",
+      "beforeHash": "142c9242836fe6394aa95fe776eadd726de7a5c2eed6c3adcd6703f586474636",
+      "afterHash": "b937ab693df67d3ae986f9a344f9f310babcd433ae023a640216be2b53607d79",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -629,8 +629,8 @@
       "quotes": [
         "Достъпът се предоставя целогодишно, като редът за предоставяне на достъпа се определя от Централната избирателна комисия."
       ],
-      "beforeHash": "1e1c657701a27e78e76b3450082d4518d25f29f56318878fd26480d6f4a7db70",
-      "afterHash": "50b13aaa18d046d3de19b3cc729fdb05e4c285d25bec5c3dcc6a1ff767cd4935",
+      "beforeHash": "b937ab693df67d3ae986f9a344f9f310babcd433ae023a640216be2b53607d79",
+      "afterHash": "32ab1f89c7fa42c6bca0b111432091850e5276963b231b705a8b78d553f66018",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -671,8 +671,8 @@
       "quotes": [
         "Чл. 213в. (1) За отпечатване на контролна разписка от машинно гласуване се използва специализирана хартия, при съобразяване на техническите спецификации относно хартията на производителя на машините за машинно гласуване"
       ],
-      "beforeHash": "50b13aaa18d046d3de19b3cc729fdb05e4c285d25bec5c3dcc6a1ff767cd4935",
-      "afterHash": "b07d216f5f10e280bcdf2c059494ff381f169ef08e33dfe3536b80b3c080fc05",
+      "beforeHash": "32ab1f89c7fa42c6bca0b111432091850e5276963b231b705a8b78d553f66018",
+      "afterHash": "b17d7bb165eba193795ef3f68a2509a173f246057ba139d31b17371d13339b83",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -712,8 +712,8 @@
       "quotes": [
         "и обработката на данните от него"
       ],
-      "beforeHash": "b07d216f5f10e280bcdf2c059494ff381f169ef08e33dfe3536b80b3c080fc05",
-      "afterHash": "b29c1c5991091f8a3407792eebad9c1befa69a992aff91d2bb91aa9d96f66757",
+      "beforeHash": "b17d7bb165eba193795ef3f68a2509a173f246057ba139d31b17371d13339b83",
+      "afterHash": "e44961c4b8293cde39f222fe357cf1ff787b7e89ab5a84f1bdd1f3a73d5c9864",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -748,8 +748,8 @@
       "quotes": [
         "(4) Гласът на избирателя, след потвърждаване на избора, се записва и съхранява в електронна избирателна кутия, която не позволява разкриване на самоличността на избирателя и начина на гласуване. Избирателят получава съобщение за приключване на гласуването, отпечатва се контролна разписка с отразения вот, която се пуска в специална кутия за машинното гласуване."
       ],
-      "beforeHash": "b29c1c5991091f8a3407792eebad9c1befa69a992aff91d2bb91aa9d96f66757",
-      "afterHash": "a5661cbfa63fd27e67d536f63f59e47ed0fbd6d8658fa3b24644be940f4e028e",
+      "beforeHash": "e44961c4b8293cde39f222fe357cf1ff787b7e89ab5a84f1bdd1f3a73d5c9864",
+      "afterHash": "7f951912d256fda3d78b4efca15780c1ec38a2d93bb079425189ccfd78ac95f1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -791,8 +791,8 @@
       "quotes": [
         "контролната разписка"
       ],
-      "beforeHash": "a5661cbfa63fd27e67d536f63f59e47ed0fbd6d8658fa3b24644be940f4e028e",
-      "afterHash": "943df6cf45b7179e6848118e162889e0bf43f003b9c3edd480ae22f37b3cb2f8",
+      "beforeHash": "7f951912d256fda3d78b4efca15780c1ec38a2d93bb079425189ccfd78ac95f1",
+      "afterHash": "514dcc57e3247e220c46b1dc8cf6bbe3c9266b3989bcd1d3502a2b78c812450f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -832,8 +832,8 @@
         "за"
       ],
       "everywhere": true,
-      "beforeHash": "943df6cf45b7179e6848118e162889e0bf43f003b9c3edd480ae22f37b3cb2f8",
-      "afterHash": "afd9e87d017b30ca5933a92bd92096a4a11c851f131126d4eacf4ed261bdfe87",
+      "beforeHash": "514dcc57e3247e220c46b1dc8cf6bbe3c9266b3989bcd1d3502a2b78c812450f",
+      "afterHash": "566b546d7434f7b37f47137a5839eb641c2631af884f095ce84f73d55a808790",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -872,8 +872,8 @@
       "quotes": [
         "Гласовете от техническото устройство за гласуване се отчитат като се преброяват контролните разписки по чл. 268 ал. 5."
       ],
-      "beforeHash": "afd9e87d017b30ca5933a92bd92096a4a11c851f131126d4eacf4ed261bdfe87",
-      "afterHash": "4e93f84319da237fd61848d5c342c4ce5a831f8b7dacec298378106ff8623211",
+      "beforeHash": "566b546d7434f7b37f47137a5839eb641c2631af884f095ce84f73d55a808790",
+      "afterHash": "17c6532128d6ea5799dde78c1fd86372353ea8c6a1b6f01714ba276d74cb6dfb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -903,8 +903,8 @@
       "quotes": [
         "и контролните разписки от машинното гласуване"
       ],
-      "beforeHash": "4e93f84319da237fd61848d5c342c4ce5a831f8b7dacec298378106ff8623211",
-      "afterHash": "9e8506930b65ee286b2144554101f98484649ed1e50744147db7b07ccb55734a",
+      "beforeHash": "17c6532128d6ea5799dde78c1fd86372353ea8c6a1b6f01714ba276d74cb6dfb",
+      "afterHash": "8f321c8a3e6d1b810eb158c171c1958551c658b774d64f0f0e837175d275735c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -939,8 +939,8 @@
       "quotes": [
         "поотделно"
       ],
-      "beforeHash": "9e8506930b65ee286b2144554101f98484649ed1e50744147db7b07ccb55734a",
-      "afterHash": "a669589700c1c110b883815f1b02cf95ea505c32a71b3e936365329373e593be",
+      "beforeHash": "8f321c8a3e6d1b810eb158c171c1958551c658b774d64f0f0e837175d275735c",
+      "afterHash": "ef67e83e21d7a27555e238926e24552beb14532ead1c637c3f4a817aeee6c457",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -971,8 +971,8 @@
       "quotes": [
         "Чл. 271. (1) След приключване на гласуването секционната избирателна комисия отчита резултатите от машинното гласуване в избирателната секция чрез отпечатване на протокол от системата при спазване на разпоредбите на този раздел по ред, определен от Централната избирателна комисия по чл. 57, ал. 1, т. 29.\n\n(2) При установяване на резултатите от гласуването броят на машинно гласувалите избиратели е равен на броя на потвърдените гласове от машинното гласуване, които гласове са равни на броя на отпечатаните от системата контролни разписки.\n\n(3) Секционната избирателна комисия извършва контролно преброяване на контролните разписки от машинно гласуване."
       ],
-      "beforeHash": "a669589700c1c110b883815f1b02cf95ea505c32a71b3e936365329373e593be",
-      "afterHash": "2406ad387a1e6d61d5630332081f27550896a96557256bbd2e9699012ac41113",
+      "beforeHash": "ef67e83e21d7a27555e238926e24552beb14532ead1c637c3f4a817aeee6c457",
+      "afterHash": "9c45d57ca844e804971293504ea5e76976359ccbb59e43a086d38343c248959d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1003,8 +1003,8 @@
       "newText": "",
       "description": "Изменя чл. 276, ал. 1",
       "quotes": [],
-      "beforeHash": "2406ad387a1e6d61d5630332081f27550896a96557256bbd2e9699012ac41113",
-      "afterHash": "82fa5ae61e57448d4c2956df5071648c023b2cb652504bde4680153627049eb7",
+      "beforeHash": "9c45d57ca844e804971293504ea5e76976359ccbb59e43a086d38343c248959d",
+      "afterHash": "dc2f3c62f02c0861efb954a71394848161fc2f231e85954fa4638e704710a09a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1035,8 +1035,8 @@
       "newText": "",
       "description": "Изменя чл. 277",
       "quotes": [],
-      "beforeHash": "82fa5ae61e57448d4c2956df5071648c023b2cb652504bde4680153627049eb7",
-      "afterHash": "fae20d6b0a96a1a521fa1b705f7cbfa2251203ccd8026caf907c792feac387e5",
+      "beforeHash": "dc2f3c62f02c0861efb954a71394848161fc2f231e85954fa4638e704710a09a",
+      "afterHash": "193fb73fbb7f4fba6b7f13cffdf44805945b169f28fdacaa62ee1623d66ebd62",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1069,8 +1069,8 @@
       "newText": "",
       "description": "Изменя чл. 278, ал. 6",
       "quotes": [],
-      "beforeHash": "fae20d6b0a96a1a521fa1b705f7cbfa2251203ccd8026caf907c792feac387e5",
-      "afterHash": "3aa5360b87be0b4dca57d583d0a9383c7e8bb15c1bce2b1e6b8cfff863a1afa9",
+      "beforeHash": "193fb73fbb7f4fba6b7f13cffdf44805945b169f28fdacaa62ee1623d66ebd62",
+      "afterHash": "de99b1e4d0ab8c32cd3dc6d1a9929a3df97420cc4f45f3bc1d34b7066edf556b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1111,8 +1111,8 @@
       "quotes": [
         "избирателните кутии"
       ],
-      "beforeHash": "3aa5360b87be0b4dca57d583d0a9383c7e8bb15c1bce2b1e6b8cfff863a1afa9",
-      "afterHash": "d5655aebcebbbc5acc391195dcc24d4cd76b0772f36ab4ab710ec2afc2facc2b",
+      "beforeHash": "de99b1e4d0ab8c32cd3dc6d1a9929a3df97420cc4f45f3bc1d34b7066edf556b",
+      "afterHash": "c9e640bb1bed61754c7b25ec7c068a7226445b3460bdf520ea8e545dc8e029e7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1151,8 +1151,8 @@
       "newText": "",
       "description": "Изменя чл. 279, ал. 1",
       "quotes": [],
-      "beforeHash": "d5655aebcebbbc5acc391195dcc24d4cd76b0772f36ab4ab710ec2afc2facc2b",
-      "afterHash": "b6692a26fcc4f0353cfd36610c2615b9bee8c079b861535fb0890d6b1370c5b8",
+      "beforeHash": "c9e640bb1bed61754c7b25ec7c068a7226445b3460bdf520ea8e545dc8e029e7",
+      "afterHash": "68b29b2b8bc5c4cde0ce694f945b21b8fb70dea1cc8aa9aeaed938765513b46a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1191,8 +1191,8 @@
       "newText": "",
       "description": "Изменя чл. 279, ал. 1",
       "quotes": [],
-      "beforeHash": "b6692a26fcc4f0353cfd36610c2615b9bee8c079b861535fb0890d6b1370c5b8",
-      "afterHash": "63bbcc9610deb015a657c3a99c93b4a260ae2b03f7a9129f40dde0195148daad",
+      "beforeHash": "68b29b2b8bc5c4cde0ce694f945b21b8fb70dea1cc8aa9aeaed938765513b46a",
+      "afterHash": "3e44cd8f6dbd99fbd393ccdb66713ac9dba8a4bb3d8cb443a66d541c0944c7a8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1231,8 +1231,8 @@
       "newText": "",
       "description": "Изменя чл. 279, ал. 2",
       "quotes": [],
-      "beforeHash": "63bbcc9610deb015a657c3a99c93b4a260ae2b03f7a9129f40dde0195148daad",
-      "afterHash": "eec669afc7da85a0de4f199c45404e94e798af6336891462d76c07bb92d657d2",
+      "beforeHash": "3e44cd8f6dbd99fbd393ccdb66713ac9dba8a4bb3d8cb443a66d541c0944c7a8",
+      "afterHash": "ccf88c1f2aeafc3a1c2cca6e7bdefcceb3c306657c65e700370995af30d0e2d9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1271,8 +1271,8 @@
       "newText": "",
       "description": "Заличава „и бюлетини от машинно гласуване“ от заглавието на чл. 279",
       "quotes": [],
-      "beforeHash": "eec669afc7da85a0de4f199c45404e94e798af6336891462d76c07bb92d657d2",
-      "afterHash": "18ed551f51407af5019bd9a1b90c9a2cbf3fec8d11c2027132044b890d7d2b06",
+      "beforeHash": "ccf88c1f2aeafc3a1c2cca6e7bdefcceb3c306657c65e700370995af30d0e2d9",
+      "afterHash": "3413830773dfa7d9d4cc0666f4f634e43acccef0d06f1da5bf63430676fe34d2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1310,8 +1310,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "18ed551f51407af5019bd9a1b90c9a2cbf3fec8d11c2027132044b890d7d2b06",
-      "afterHash": "4a96dca4d97d44a32561f8f12466d70b7acbf4fc1efb965e204b25442c132b7a",
+      "beforeHash": "3413830773dfa7d9d4cc0666f4f634e43acccef0d06f1da5bf63430676fe34d2",
+      "afterHash": "e52905470b90c223c4f76221093e4f2df717cb3fbb57996ef5f551de4739dbb6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1347,8 +1347,8 @@
       "newText": "",
       "description": "Изменя чл. 281, ал. 1",
       "quotes": [],
-      "beforeHash": "4a96dca4d97d44a32561f8f12466d70b7acbf4fc1efb965e204b25442c132b7a",
-      "afterHash": "e543eeae9e872115035f19d79bc84770b2bc387009ffe375fba79bef4cb54d97",
+      "beforeHash": "e52905470b90c223c4f76221093e4f2df717cb3fbb57996ef5f551de4739dbb6",
+      "afterHash": "147f3fe0d3500efba78e0fa031013a83662904efd38cfe08fe894dd70d3ddb0b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1391,8 +1391,8 @@
       "quotes": [
         "и броят на потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "e543eeae9e872115035f19d79bc84770b2bc387009ffe375fba79bef4cb54d97",
-      "afterHash": "fb4e764f6e45c2d2a88c308d0f5d7b6dbe37f2e3ea11c90494e7a9e27a2dcba6",
+      "beforeHash": "147f3fe0d3500efba78e0fa031013a83662904efd38cfe08fe894dd70d3ddb0b",
+      "afterHash": "dff5a0982c19ae45f2d2d7946571554400dadde84180c62f53a1c6d77f67bc72",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1431,8 +1431,8 @@
       "quotes": [
         "(3) Протоколът от машинното гласуване се прилага към протокола по ал. 1 и е неразделна част от него."
       ],
-      "beforeHash": "fb4e764f6e45c2d2a88c308d0f5d7b6dbe37f2e3ea11c90494e7a9e27a2dcba6",
-      "afterHash": "53163af3b77b04a67c4242d68db5155e1cd28500ce08af9447fd72bf95147142",
+      "beforeHash": "dff5a0982c19ae45f2d2d7946571554400dadde84180c62f53a1c6d77f67bc72",
+      "afterHash": "ea90c97abc6e9af1730c2089d906439c2bda6e2f910fe6fc5c36529275d57946",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1472,8 +1472,8 @@
       "quotes": [
         "(4) Данните от протокола от машинното гласуване се прибавят към данните от\nпротокола на секционната избирателна комисия по ал. 1 и 2 при въвеждането им в изчислителния пункт на районната избирателна комисия чрез прехвърляне от записващото техническо устройство."
       ],
-      "beforeHash": "53163af3b77b04a67c4242d68db5155e1cd28500ce08af9447fd72bf95147142",
-      "afterHash": "d0749f7ffba56f7e4a0df3d578800bb7e01e7617d652a800e988930db96b2957",
+      "beforeHash": "ea90c97abc6e9af1730c2089d906439c2bda6e2f910fe6fc5c36529275d57946",
+      "afterHash": "549be952c4f3929eb7d631901b0a933a86e9a060e0a4c03a12933e9016fd5a99",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1511,8 +1511,8 @@
       "quotes": [
         "включително протокола с данните от машинното гласуване"
       ],
-      "beforeHash": "d0749f7ffba56f7e4a0df3d578800bb7e01e7617d652a800e988930db96b2957",
-      "afterHash": "0cb2fcdaec4498133ce392ab096695b56831906c666e8638ac87236e39226a0e",
+      "beforeHash": "549be952c4f3929eb7d631901b0a933a86e9a060e0a4c03a12933e9016fd5a99",
+      "afterHash": "b1017329c907158fa1f066f299896df8b5222a36e408490ef0ef72cd53f49655",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1540,8 +1540,8 @@
       "quotes": [
         "Чл. 288. (1) Членовете на секционната избирателна комисия по чл. 285, ал. 1 проследяват прехвърлянето на данните от записващото техническо устройство от машинното гласуване в изчислителния пункт на районната избирателна комисия.\n\n(2) Данните от записващото техническо устройство се сверяват с данните от протокола от машинното гласуване, неразделна част от протокола на секционната избирателна комисия."
       ],
-      "beforeHash": "0cb2fcdaec4498133ce392ab096695b56831906c666e8638ac87236e39226a0e",
-      "afterHash": "a947e470f1db56eab4dc0d7b8bcb6baf88a80f6d3f852ccc6476690783a2226d",
+      "beforeHash": "b1017329c907158fa1f066f299896df8b5222a36e408490ef0ef72cd53f49655",
+      "afterHash": "4648bae05b9cd5e754597d21f1cc06388f85cb0d7e7a26dcdb21631193d6bf76",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1568,8 +1568,8 @@
       "quotes": [
         "и прехвърляне на данните от записващото техническо устройство"
       ],
-      "beforeHash": "a947e470f1db56eab4dc0d7b8bcb6baf88a80f6d3f852ccc6476690783a2226d",
-      "afterHash": "d78ed034825a73549ff6aa3998cf53bce06e9b8891a8cf7f96604c79df03d15f",
+      "beforeHash": "4648bae05b9cd5e754597d21f1cc06388f85cb0d7e7a26dcdb21631193d6bf76",
+      "afterHash": "5f32b4828f97a0a435ec3256e718148586a8285d5d3d8d743ef26acd374e9592",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1597,8 +1597,8 @@
       "quotes": [
         "както и при прехвърлянето на данните,"
       ],
-      "beforeHash": "d78ed034825a73549ff6aa3998cf53bce06e9b8891a8cf7f96604c79df03d15f",
-      "afterHash": "3bb933b81dae31f6a4477dae21d26abc66f1817f83ccda1d287df7d64b132623",
+      "beforeHash": "5f32b4828f97a0a435ec3256e718148586a8285d5d3d8d743ef26acd374e9592",
+      "afterHash": "65e8c57ac87633251925df13dd20a5ac9bbc54f6aa6adb0258710f01b8fbd2ab",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1628,8 +1628,8 @@
       "quotes": [
         "от гласуването с хартиени бюлетини и протоколите от машинното гласуване"
       ],
-      "beforeHash": "3bb933b81dae31f6a4477dae21d26abc66f1817f83ccda1d287df7d64b132623",
-      "afterHash": "1af692a1480fd6ba71e1cd4545f90bc2f0c7ea2282848ed641b7cd0f7a75fc8c",
+      "beforeHash": "65e8c57ac87633251925df13dd20a5ac9bbc54f6aa6adb0258710f01b8fbd2ab",
+      "afterHash": "8c9d3bbb564f1a9b595acc5931f062d68318381051084f88f6aa06c901927390",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1664,8 +1664,8 @@
       "quotes": [
         "данните от машинното гласуване"
       ],
-      "beforeHash": "1af692a1480fd6ba71e1cd4545f90bc2f0c7ea2282848ed641b7cd0f7a75fc8c",
-      "afterHash": "d8c27f72569e1ec77d7357e53870821df38982d154851af1042dbada3e55eb4f",
+      "beforeHash": "8c9d3bbb564f1a9b595acc5931f062d68318381051084f88f6aa06c901927390",
+      "afterHash": "99cccf0c1963f39cdc2b7708f49060c1c7103c8873cc1c7d3e5a3ca97dcfe162",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1706,8 +1706,8 @@
       "quotes": [
         "и данните от машинно гласуване"
       ],
-      "beforeHash": "d8c27f72569e1ec77d7357e53870821df38982d154851af1042dbada3e55eb4f",
-      "afterHash": "9e41cd18d7100575f044d30924494d8f004764170ad8d9c5c0008e5c6d392a14",
+      "beforeHash": "99cccf0c1963f39cdc2b7708f49060c1c7103c8873cc1c7d3e5a3ca97dcfe162",
+      "afterHash": "28f90391a1ad1255f999aaf171f1c539060fa91944a6c8e9256b45252836a6c7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1746,8 +1746,8 @@
       "newText": "",
       "description": "Изменя чл. 333, ал. 1",
       "quotes": [],
-      "beforeHash": "9e41cd18d7100575f044d30924494d8f004764170ad8d9c5c0008e5c6d392a14",
-      "afterHash": "0e01389a291c0cfb7fc1e91a4e710ff913481372d7ee9a74c09f7737f9686710",
+      "beforeHash": "28f90391a1ad1255f999aaf171f1c539060fa91944a6c8e9256b45252836a6c7",
+      "afterHash": "470fd762f06b61a25ce8cbf511628b172a24d2229a6939e0d9e1daa04deb6760",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1784,8 +1784,8 @@
       "newText": "",
       "description": "Заличава „и бюлетините от машинно гласуване“ от заглавието на чл. 333",
       "quotes": [],
-      "beforeHash": "0e01389a291c0cfb7fc1e91a4e710ff913481372d7ee9a74c09f7737f9686710",
-      "afterHash": "3ca07658cce88d389f49f2257fc837670c4f7f2587a7997e4d16daf513c08ace",
+      "beforeHash": "470fd762f06b61a25ce8cbf511628b172a24d2229a6939e0d9e1daa04deb6760",
+      "afterHash": "02ca6526a90e3a1b33db6ec8f9f858a22293fddd0ff27139160641d24a2f2b7c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1823,8 +1823,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "3ca07658cce88d389f49f2257fc837670c4f7f2587a7997e4d16daf513c08ace",
-      "afterHash": "95aeda3521aaa2d4d74ad9a090401d156002af0adee0ca4ede92c006bad4367d",
+      "beforeHash": "02ca6526a90e3a1b33db6ec8f9f858a22293fddd0ff27139160641d24a2f2b7c",
+      "afterHash": "41fc99a0855f2bde863c2abf3249ced4e5b9363a43781b080cc5be182ba40199",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1863,8 +1863,8 @@
       "newText": "",
       "description": "Изменя чл. 334, ал. 1",
       "quotes": [],
-      "beforeHash": "95aeda3521aaa2d4d74ad9a090401d156002af0adee0ca4ede92c006bad4367d",
-      "afterHash": "e8549f2a5fdcbad5531328624a9b724ec5fc67264ed653a62871a5a8960901c1",
+      "beforeHash": "41fc99a0855f2bde863c2abf3249ced4e5b9363a43781b080cc5be182ba40199",
+      "afterHash": "d7a2ffcd214039257793254fc113881b0f99a7ff90879be73b2a7660390dcc22",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1899,8 +1899,8 @@
       "newText": "",
       "description": "Изменя чл. 335, ал. 1",
       "quotes": [],
-      "beforeHash": "e8549f2a5fdcbad5531328624a9b724ec5fc67264ed653a62871a5a8960901c1",
-      "afterHash": "fc06c2e164be63c333bae0a429e9e1d9833b8a76d6912a24ba5bf6d3f8d9f0ae",
+      "beforeHash": "d7a2ffcd214039257793254fc113881b0f99a7ff90879be73b2a7660390dcc22",
+      "afterHash": "824b0ea6fcda62fa7034dcc8c7087dbad61c762850e32ea16b350171bb7262b5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1943,8 +1943,8 @@
       "quotes": [
         "и броят на потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "fc06c2e164be63c333bae0a429e9e1d9833b8a76d6912a24ba5bf6d3f8d9f0ae",
-      "afterHash": "ae2c0779b34a83a4ba6b7f2c8110dadbbe37065881878329a9f69494ed840d1b",
+      "beforeHash": "824b0ea6fcda62fa7034dcc8c7087dbad61c762850e32ea16b350171bb7262b5",
+      "afterHash": "142d63048a8dbd6e3526f33ce01f7d98bcbc18c6a7a86ab99eb77609b3e85fb1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1983,8 +1983,8 @@
       "quotes": [
         "(2) Протоколът от машинното гласуване се прилага към протокола по ал. 1 и е неразделна част от него."
       ],
-      "beforeHash": "ae2c0779b34a83a4ba6b7f2c8110dadbbe37065881878329a9f69494ed840d1b",
-      "afterHash": "978bf8f5c6257e7621f11bdf09a2f9a9d75b33e0f3e036bb1ad390bbb42bf9a4",
+      "beforeHash": "142d63048a8dbd6e3526f33ce01f7d98bcbc18c6a7a86ab99eb77609b3e85fb1",
+      "afterHash": "b0294e969221264d8c0018beeadf8046c892c657970ddaf4b84cc043b95f0e61",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2024,8 +2024,8 @@
       "quotes": [
         "(3) Данните от протокола от машинното гласуване се прибавят към данните от протокола на секционната избирателна комисия по ал. 1 при въвеждането им в изчислителния пункт на районната избирателна комисия чрез прехвърляне от\nзаписващото техническо устройство."
       ],
-      "beforeHash": "978bf8f5c6257e7621f11bdf09a2f9a9d75b33e0f3e036bb1ad390bbb42bf9a4",
-      "afterHash": "b0811fae59a4e21dfa89329aa787112ae6b05b08fba91af68fad2f1a8b5e32e5",
+      "beforeHash": "b0294e969221264d8c0018beeadf8046c892c657970ddaf4b84cc043b95f0e61",
+      "afterHash": "1f8d40597805a62c577983e54ce7ef4eea26d4e8f1cbd6e7ac8b24036c501412",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2063,8 +2063,8 @@
       "quotes": [
         "комисии” се добавят думите “от гласуването с хартиени бюлетини и протоколите от машинното гласуване"
       ],
-      "beforeHash": "b0811fae59a4e21dfa89329aa787112ae6b05b08fba91af68fad2f1a8b5e32e5",
-      "afterHash": "19a43af85c5475affdf52c4eae5fa3f3024aacb2dd0d554243d9e2f521786e59",
+      "beforeHash": "1f8d40597805a62c577983e54ce7ef4eea26d4e8f1cbd6e7ac8b24036c501412",
+      "afterHash": "d67959addca63b2932b8eb83877bdfd6f888b1306d00e0f53ff5c405d2c21228",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2101,8 +2101,8 @@
       "quotes": [
         "данните от машинното гласуване"
       ],
-      "beforeHash": "19a43af85c5475affdf52c4eae5fa3f3024aacb2dd0d554243d9e2f521786e59",
-      "afterHash": "b72f0369031e64e3489904bc0e5b2bacce138698bbd47a6e2bd9030a285bba52",
+      "beforeHash": "d67959addca63b2932b8eb83877bdfd6f888b1306d00e0f53ff5c405d2c21228",
+      "afterHash": "36377f43d7f71fd3de0b7ceea0218f699595cad6de4d49687c929f679bb498f3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2143,8 +2143,8 @@
         "и данните от машинно гласуване"
       ],
       "occurrence": 1,
-      "beforeHash": "b72f0369031e64e3489904bc0e5b2bacce138698bbd47a6e2bd9030a285bba52",
-      "afterHash": "032129ae789a5a1c2558f9d60a4809705f484fef658fbc78ab040cb166c5b0c2",
+      "beforeHash": "36377f43d7f71fd3de0b7ceea0218f699595cad6de4d49687c929f679bb498f3",
+      "afterHash": "9a98e8928770902da3dfec4fa8b721779d1d06e52e177ae13c355ddafa296842",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2184,8 +2184,8 @@
       "quotes": [
         "от гласуването с хартиени бюлетини и от машинното гласуване"
       ],
-      "beforeHash": "032129ae789a5a1c2558f9d60a4809705f484fef658fbc78ab040cb166c5b0c2",
-      "afterHash": "ca08432606987b9320b84d4887fff4f2118eb256440bc77e31c912f2e9016a13",
+      "beforeHash": "9a98e8928770902da3dfec4fa8b721779d1d06e52e177ae13c355ddafa296842",
+      "afterHash": "67a78b3e324e1e36c4d38018c5d35397cd9a57b4140a829f57f872f3b5548126",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2216,8 +2216,8 @@
       "quotes": [
         "и контролните разписки от машинното гласуване"
       ],
-      "beforeHash": "ca08432606987b9320b84d4887fff4f2118eb256440bc77e31c912f2e9016a13",
-      "afterHash": "e9a532abfa9b16bd66105ba1673230ea8d5d96fa44376e0a206e272a6990e225",
+      "beforeHash": "67a78b3e324e1e36c4d38018c5d35397cd9a57b4140a829f57f872f3b5548126",
+      "afterHash": "eb3071d679abd32d44f44afdb0394761fc9ee8034aafc2f1dbc60a82a25a1a45",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2252,8 +2252,8 @@
       "quotes": [
         "поотделно"
       ],
-      "beforeHash": "e9a532abfa9b16bd66105ba1673230ea8d5d96fa44376e0a206e272a6990e225",
-      "afterHash": "966b1d98686a2098c0669a93719dcdb3622e59597db27bbf4b6ada72dd291031",
+      "beforeHash": "eb3071d679abd32d44f44afdb0394761fc9ee8034aafc2f1dbc60a82a25a1a45",
+      "afterHash": "af0668f41861d2561d5a455e2e8ea3786b854a9721d2de68f798a8402f0ee9ba",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2284,8 +2284,8 @@
       "quotes": [
         "Чл. 430. (1) След приключване на гласуването секционната избирателна комисия отчита резултатите от машинното гласуване в избирателната секция чрез отпечатване на\n\nпротокол от системата при спазване на разпоредбите на този раздел по ред, определен\nот Централната избирателна комисия по чл. 57, ал. 1, т. 29.\n\n(2) При установяване на резултатите от гласуването броят на машинно гласувалите\nизбиратели е равен на броя на потвърдените гласове от машинното гласуване."
       ],
-      "beforeHash": "966b1d98686a2098c0669a93719dcdb3622e59597db27bbf4b6ada72dd291031",
-      "afterHash": "f9fcd8670fa9e44bb510a4e2211eff183dce1f3462cca9cccf05e9889cf5acfd",
+      "beforeHash": "af0668f41861d2561d5a455e2e8ea3786b854a9721d2de68f798a8402f0ee9ba",
+      "afterHash": "8f5e9b75dc262ac127d03913084157233585cafaf62c92967d14c6b5ea523668",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2318,8 +2318,8 @@
       "quotes": [
         "(6) Броят на гласувалите избиратели с хартиени бюлетини е равен на броя на\nнамерените в избирателните кутии бюлетини."
       ],
-      "beforeHash": "f9fcd8670fa9e44bb510a4e2211eff183dce1f3462cca9cccf05e9889cf5acfd",
-      "afterHash": "b250d5f1ebd534f9c21afbebf0dfb6ef573d6572edd0f632f9c77f71dca64725",
+      "beforeHash": "8f5e9b75dc262ac127d03913084157233585cafaf62c92967d14c6b5ea523668",
+      "afterHash": "470acd630fef166056592df0d435a53f0a1968ecf1bed4b34c47c2a8d5e768c0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2358,8 +2358,8 @@
       "newText": "",
       "description": "Изменя чл. 438, ал. 1",
       "quotes": [],
-      "beforeHash": "b250d5f1ebd534f9c21afbebf0dfb6ef573d6572edd0f632f9c77f71dca64725",
-      "afterHash": "2ca88ccbc475769252630ba10799ba027c5b75c62035f4aab4cf94aebed06c0a",
+      "beforeHash": "470acd630fef166056592df0d435a53f0a1968ecf1bed4b34c47c2a8d5e768c0",
+      "afterHash": "a0d77c0fcface0509d9f712c5e3795274c6d380ced3f86e06c531711dfb6e7fb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2398,8 +2398,8 @@
       "newText": "",
       "description": "Изменя чл. 438, ал. 1",
       "quotes": [],
-      "beforeHash": "2ca88ccbc475769252630ba10799ba027c5b75c62035f4aab4cf94aebed06c0a",
-      "afterHash": "f1ff3b2a917c470a0200bafca9255efbe1e586770573e812ed484bd3be7b136d",
+      "beforeHash": "a0d77c0fcface0509d9f712c5e3795274c6d380ced3f86e06c531711dfb6e7fb",
+      "afterHash": "a179b76aa57281d8b8282c1e2e3e815ecd49898eb3f4f6696efd610c659ea936",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2438,8 +2438,8 @@
       "newText": "",
       "description": "Изменя чл. 438, ал. 2",
       "quotes": [],
-      "beforeHash": "f1ff3b2a917c470a0200bafca9255efbe1e586770573e812ed484bd3be7b136d",
-      "afterHash": "27c4d4eee1bf526786cf34db62a572b223e9d172744887d9b69c1d118c7e8192",
+      "beforeHash": "a179b76aa57281d8b8282c1e2e3e815ecd49898eb3f4f6696efd610c659ea936",
+      "afterHash": "a70b5aac71302835e8caa85c4528bdd6a2a5e4f666f44f9f086abd354debceba",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2478,8 +2478,8 @@
       "newText": "",
       "description": "Заличава „и бюлетините от машинно гласуване“ от заглавието на чл. 438",
       "quotes": [],
-      "beforeHash": "27c4d4eee1bf526786cf34db62a572b223e9d172744887d9b69c1d118c7e8192",
-      "afterHash": "f453f0eaefa58cbc69c2fa968414b0d58d16e44525ea1a4672a325fd0641d127",
+      "beforeHash": "a70b5aac71302835e8caa85c4528bdd6a2a5e4f666f44f9f086abd354debceba",
+      "afterHash": "3ca1494a8d1a8b0519992fef7d1291cb450795eff795bd6927d17803308cbd0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2516,8 +2516,8 @@
       "newText": "",
       "description": "Изменя чл. 439, ал. 1",
       "quotes": [],
-      "beforeHash": "f453f0eaefa58cbc69c2fa968414b0d58d16e44525ea1a4672a325fd0641d127",
-      "afterHash": "202cfe29144c5113c9aa4eb7f37b97e78c80e1a245eaf21cbd7eaff45797141a",
+      "beforeHash": "3ca1494a8d1a8b0519992fef7d1291cb450795eff795bd6927d17803308cbd0d",
+      "afterHash": "cf295d85ef5411b9b7b1ab2ae4d9b45103c21b7d692bb0f5f5a95444d447f004",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2555,8 +2555,8 @@
       "newText": "",
       "description": "Изменя чл. 440, ал. 1",
       "quotes": [],
-      "beforeHash": "202cfe29144c5113c9aa4eb7f37b97e78c80e1a245eaf21cbd7eaff45797141a",
-      "afterHash": "1979596a43e0878bfe33a4aad39f00587045db505e8ab8f24f2245701d027777",
+      "beforeHash": "cf295d85ef5411b9b7b1ab2ae4d9b45103c21b7d692bb0f5f5a95444d447f004",
+      "afterHash": "4b8345d73b3de9141d3d04d84b1def15eca1dafe9307f1fadc093f5714e7c8bd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2599,8 +2599,8 @@
       "quotes": [
         "и броят на потвърдените\nгласове от машинното гласуване"
       ],
-      "beforeHash": "1979596a43e0878bfe33a4aad39f00587045db505e8ab8f24f2245701d027777",
-      "afterHash": "4c5504c0657d3ceacc41f317cf942b17f66ebab6d8ecab101e561fb4bdd74d8e",
+      "beforeHash": "4b8345d73b3de9141d3d04d84b1def15eca1dafe9307f1fadc093f5714e7c8bd",
+      "afterHash": "4bdfae86a9d0eb72a213b61035d921a116c8c9900a35499d4db2c3db8c163178",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2639,8 +2639,8 @@
       "quotes": [
         "(3) Протоколът от машинното гласуване се прилага към протокола по ал. 1 и е неразделна част от него."
       ],
-      "beforeHash": "4c5504c0657d3ceacc41f317cf942b17f66ebab6d8ecab101e561fb4bdd74d8e",
-      "afterHash": "861b95805af8c5cbdd8f665a22926784a854acf299a4fa14f84ecb9ad580828f",
+      "beforeHash": "4bdfae86a9d0eb72a213b61035d921a116c8c9900a35499d4db2c3db8c163178",
+      "afterHash": "52f2dea8361da5b3502338b2ff02e4e1cc5fbc5f255a0a01cd328bdee3fea353",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2680,8 +2680,8 @@
       "quotes": [
         "(4) Данните от протокола от машинното гласуване се прибавят към данните от\nпротокола на секционната избирателна комисия по ал. 1 при въвеждането им в\nизчислителния пункт на общинската избирателна комисия чрез прехвърляне от\nзаписващото техническо устройство."
       ],
-      "beforeHash": "861b95805af8c5cbdd8f665a22926784a854acf299a4fa14f84ecb9ad580828f",
-      "afterHash": "a1d5f8d2381b2edf377542cde81d4e95ccbf79629dc45ad3995a09a1e7f9aa17",
+      "beforeHash": "52f2dea8361da5b3502338b2ff02e4e1cc5fbc5f255a0a01cd328bdee3fea353",
+      "afterHash": "608d97d02930c3de87e99958ac0f251d073e6eaf676e305413d74708c8ddfe22",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2718,8 +2718,8 @@
       "quotes": [
         "Чл. 446. (1) Членовете на секционната избирателна комисия по чл. 444, ал. 1\nпроследяват прехвърлянето на данните от записващото техническо устройство от\nмашинното гласуване в изчислителния пункт на общинската избирателна комисия.\n\n(2) Данните от записващото техническо устройство се сверяват с данните от протоколите от машинното гласуване, неразделна част от протоколите на секционната избирателна комисия."
       ],
-      "beforeHash": "a1d5f8d2381b2edf377542cde81d4e95ccbf79629dc45ad3995a09a1e7f9aa17",
-      "afterHash": "f9923b890177a85d5a53413cd1ede24767fad9e2b65dcc6203a4971387581d8b",
+      "beforeHash": "608d97d02930c3de87e99958ac0f251d073e6eaf676e305413d74708c8ddfe22",
+      "afterHash": "a87043f3365c34bdf5f4d7d80de04396b41a8522ccf1df73b3ba595d19fc1a87",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2745,8 +2745,8 @@
       "quotes": [
         "Чл. 446а. При приемане и проверка на протоколите на секционните избирателни комисии и прехвърляне на данните от записващото техническо устройство в общинската избирателна комисия може да присъстват кандидати, застъпници и\n\nпредставители на партии, коалиции и инициативни комитети съгласно чл. 117, ал. 6 и чл. 124, ал. 1, наблюдатели - при спазване изискването на чл. 114, ал. 2, по един регистриран анкетьор от регистрирана социологическа агенция и представители на средствата за масово осведомяване, като им се осигурява пряка видимост при приемането и проверката на протоколите, както и при прехвърлянето на данните, включително чрез видеозаснемане или видеоизлъчване в реално време при спазване изискванията за защита на личните данни."
       ],
-      "beforeHash": "f9923b890177a85d5a53413cd1ede24767fad9e2b65dcc6203a4971387581d8b",
-      "afterHash": "3c8925ecb9e646067d185fced256a0459754918848970b21547511b197517108",
+      "beforeHash": "a87043f3365c34bdf5f4d7d80de04396b41a8522ccf1df73b3ba595d19fc1a87",
+      "afterHash": "f5e3095b20a7a37319dcd46cc6248765affd41108ac56cd28764f0aa184fcb56",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2778,8 +2778,8 @@
       "quotes": [
         "от гласуването с хартиени бюлетини и протоколите от машинното гласуване"
       ],
-      "beforeHash": "3c8925ecb9e646067d185fced256a0459754918848970b21547511b197517108",
-      "afterHash": "a5d7c3f6635351d6a53bb93cb15fad5741bfeacdc6e3c89fcdbf9b7ff80c3074",
+      "beforeHash": "f5e3095b20a7a37319dcd46cc6248765affd41108ac56cd28764f0aa184fcb56",
+      "afterHash": "e5f0505d1d5ad491f0f062d57335c5625f1cb2ab4307193f499462dceba66dcf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2810,8 +2810,8 @@
       "quotes": [
         "и потвърдените гласове от машинното гласуване"
       ],
-      "beforeHash": "a5d7c3f6635351d6a53bb93cb15fad5741bfeacdc6e3c89fcdbf9b7ff80c3074",
-      "afterHash": "2b1b283a252391c592b0437e7aca2fc02b4285e1fce57f41c48520aea84ede67",
+      "beforeHash": "e5f0505d1d5ad491f0f062d57335c5625f1cb2ab4307193f499462dceba66dcf",
+      "afterHash": "692acb2c30db06e02fa8426d7911bc23029915a6e5a6c1c0416edf826149cec9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2851,8 +2851,8 @@
       "quotes": [
         "18. данните от машинното гласуване."
       ],
-      "beforeHash": "2b1b283a252391c592b0437e7aca2fc02b4285e1fce57f41c48520aea84ede67",
-      "afterHash": "2a92b0ecaa2989a38fe8893e99d40ef10f4476bfb55f5d1291e9a4331d9c5374",
+      "beforeHash": "692acb2c30db06e02fa8426d7911bc23029915a6e5a6c1c0416edf826149cec9",
+      "afterHash": "0ee5e259a399d79cbd1c1a8bf36c81fbcda16c18eed5a1470c6a53ddf185ad02",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2891,8 +2891,8 @@
       "quotes": [
         "(3) Данните от гласуването с хартиени бюлетини и от машинното гласуване се сумират, като общият брой на гласувалите избиратели с хартиени бюлетини и на машинно гласувалите избиратели е равен на общия брой на намерените в избирателните кутии бюлетини и на броя на потвърдените гласове от машинното гласуване.”\n\nЗАКЛЮЧИТЕЛНА РАЗПОРЕДБА"
       ],
-      "beforeHash": "2a92b0ecaa2989a38fe8893e99d40ef10f4476bfb55f5d1291e9a4331d9c5374",
-      "afterHash": "bcb51a312608c607a67edb3b68413136cc3831c2463397c5eb342448a9cd3885",
+      "beforeHash": "0ee5e259a399d79cbd1c1a8bf36c81fbcda16c18eed5a1470c6a53ddf185ad02",
+      "afterHash": "5656e7f8ef9d992412775ff6b0300ffae1deac2c7bfe4e6d7aec882ee8711936",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2931,8 +2931,8 @@
       "quotes": [
         "Централната избирателна комисия предприема необходимите действия по осигуряване на специализираната хартия по чл. 213в, в това число провежда консултации с производителя на машините за машинно гласуване, негови представители или доставчика, в срок от три седмици след приемането на този закон."
       ],
-      "beforeHash": "bcb51a312608c607a67edb3b68413136cc3831c2463397c5eb342448a9cd3885",
-      "afterHash": "b55917cb826059128d3211110e391e7fff89056818838904f5cde9a257ea349e",
+      "beforeHash": "5656e7f8ef9d992412775ff6b0300ffae1deac2c7bfe4e6d7aec882ee8711936",
+      "afterHash": "924dd647ee5a98ccbdee60054cd4d0e16521f74cfab5d4e5e9586e3e3fc33460",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10283,7 +10283,7 @@
       "",
       "**(1)** Ръководителите на дипломатическото или консулското представителство на Република България изпращат незабавно на Централната избирателна комисия по електронен път заявленията, постъпили по чл. 16, ал. 1.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Постъпилите заявления се публикуват незабавно на интернет страницата на Централната избирателна комисия при спазване изискванията за защита на личните данни.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Постъпилите заявления се публикуват незабавно на интернет страницата на Централната избирателна комисия при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** (Изм. и доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Централната избирателна комисия извършва проверка на данните по чл. 16, ал. 2 не по-късно от 22 дни преди изборния ден. За постъпилите електронни заявления проверката се извършва автоматизирано едновременно с подаването им. Данните в заявленията, постъпили в писмена форма чрез дипломатическите и консулските представителства, се проверяват при въвеждането им по реда на ал. 1. Избирател, чието заявление не е потвърдено, но е посочил електронен адрес, се уведомява незабавно. Имената на лицата, чиито заявления не са потвърдени, се публикуват незабавно на интернет страницата на Централната избирателна комисия.",
       "",
@@ -10479,7 +10479,7 @@
       "",
       "**(1)** Удостоверенията за гласуване на друго място имат единна номерация за цялата страна, включваща номера на изборния район (района), на чиято територия се издават, номера на съответната избирателна секция, в която трябва да гласува лицето според постоянния си адрес, и поредния номер в регистъра за издаване на удостоверения за гласуване на друго място на съответната общинска администрация.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Общинската администрация води публичен регистър за издадените удостоверения за гласуване на друго място, в който се вписват номерът на издаденото удостоверение, имената и единният граждански номер (личният номер) на лицето, на което е издадено, датата на издаване и подписът на лицето, получило удостоверението, като се отбелязва дали удостоверението е получено лично или чрез пълномощник. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Общинската администрация води публичен регистър за издадените удостоверения за гласуване на друго място, в който се вписват номерът на издаденото удостоверение, имената и единният граждански номер (личният номер) на лицето, на което е издадено, датата на издаване и подписът на лицето, получило удостоверението, като се отбелязва дали удостоверението е получено лично или чрез пълномощник. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** Общинските администрации и кметствата представят на районните избирателни комисии копие от регистъра за издадените удостоверения за гласуване на друго място не по-късно от 10 дни преди изборния ден.",
       "",
@@ -10753,7 +10753,7 @@
       "",
       "**(1)** (Изм. и доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.) Всички заседания на Централната избирателна комисия, включително работните заседания се излъчват в цялост със звук и картина в реално време в интернет чрез интернет страницата на комисията, на която предварително се обявява проект за дневен ред.",
       "",
-      "**(2)** (Доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г., изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Централната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните стенографски протоколи от заседанията си включително от работните заседания, методическите указания, предварителните и окончателните резултати от изборите, включително и резултатите от гласуването с машини и от гласуването с хартиени бюлетини след обобщаването им по райони, сканираните и получените по електронен път екземпляри от протоколите на секционните избирателни комисии, районните и общинските избирателни комисии и други документи и данни. От деня на насрочване на съответния вид избор до един месец след обявяването на резултатите от изборите Централната избирателна комисия публикува пълните стенографски протоколи не по-късно от 24 часа от приключване на съответното заседание. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
+      "**(2)** (Доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г., изм. - ДВ, бр. 17 от 2019 г.) Централната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните стенографски протоколи от заседанията си включително от работните заседания, методическите указания, предварителните и окончателните резултати от изборите, включително и резултатите от гласуването с машини и от гласуването с хартиени бюлетини след обобщаването им по райони, сканираните и получените по електронен път екземпляри от протоколите на секционните избирателни комисии, районните и общинските избирателни комисии и други документи и данни. От деня на насрочване на съответния вид избор до един месец след обявяването на резултатите от изборите Централната избирателна комисия публикува пълните стенографски протоколи не по-късно от 24 часа от приключване на съответното заседание. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** (Доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.) Централната избирателна комисия публикува на интернет страницата си видеозапис (архив) от заседанията на комисията включително от работните заседания незабавно след приключване на съответното заседание както и дневния ред, по който е протекло заседанието, в т.ч. и времеви индекс, позволяващ визуализирането на видеозаписа от заседанието по части съобразно точките от дневния ред.",
       "",
@@ -10908,7 +10908,7 @@
       "",
       "48. (нова - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) приема правила по прилагането на кодекса.",
       "",
-      "49. (нова - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) съвместно с Комисията за защита на личните данни издава указания относно обработването и защитата на личните данни в изборния процес.",
+      "49. (нова - ДВ, бр. 17 от 2019 г.) съвместно с Комисията за защита на личните данни издава указания относно обработването и защитата на личните данни в изборния процес.",
       "",
       "**(2)** Решенията на Централната избирателна комисия се обявяват незабавно чрез публикуване на интернет страницата на комисията и в бюлетина на Българската телеграфна агенция.",
       "",
@@ -11092,7 +11092,7 @@
       "",
       "**(1)** Заседанията на районната избирателна комисия се излъчват в реално време в интернет чрез интернет страницата на комисията, на която предварително се обявява проект за дневен ред.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Районната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район (район), включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Районната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район (район), включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** Районната избирателна комисия публикува на интернет страницата си видеозапис (архив) от заседанията на комисията незабавно след приключване на съответното заседание.",
       "",
@@ -11318,7 +11318,7 @@
       "",
       "## Член 86. Прозрачност в работата на комисията",
       "",
-      "(Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Общинската избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район, включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата си комисията публикува и всички публични регистри, водени от нея при спазване изискванията за защита на личните данни.",
+      "(Изм. - ДВ, бр. 17 от 2019 г.) Общинската избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район, включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата си комисията публикува и всички публични регистри, водени от нея при спазване изискванията за защита на личните данни.",
       "",
       "## Член 87. Правомощия на комисията",
       "",
@@ -11714,7 +11714,7 @@
       "",
       "## Член 113. Регистър на наблюдателите. Публичност",
       "",
-      "(Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Централната избирателна комисия публикува на интернет страницата си регистър на наблюдателите, който съдържа организациите и упълномощените представители, регистрирани като наблюдатели в съответния вид избор. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
+      "(Изм. - ДВ, бр. 17 от 2019 г.) Централната избирателна комисия публикува на интернет страницата си регистър на наблюдателите, който съдържа организациите и упълномощените представители, регистрирани като наблюдатели в съответния вид избор. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
       "",
       "## Член 114. Права на наблюдателите",
       "",
@@ -11834,7 +11834,7 @@
       "",
       "## Член 122. Регистър на застъпниците. Публичност",
       "",
-      "**(1)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Районната или общинската избирателна комисия публикува на интернет страницата си регистър на застъпниците по кандидатски листи. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
+      "**(1)** (Изм. - ДВ, бр. 17 от 2019 г.) Районната или общинската избирателна комисия публикува на интернет страницата си регистър на застъпниците по кандидатски листи. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
       "",
       "**(2)** Централната избирателна комисия публикува на интернет страницата си регистър на застъпниците извън страната по кандидатски листи.",
       "",
@@ -11852,7 +11852,7 @@
       "",
       "**(3)** Общият брой на представителите на партия и коалиция и на инициативен комитет извън страната при избори за народни представители, президент и вицепрезидент на републиката и за членове на Европейския парламент от Република България не може да надвишава броя на избирателните секции извън страната.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Всяка партия, коалиция или инициативен комитет изготвя списък с имената, единния граждански номер, номер и дата на пълномощното на лицата, които са упълномощени да ги представляват в изборния ден. Списъкът се подписва и предава до изборния ден на районните, съответно общинските избирателни комисии в съответния изборен район (район) от представляващия партията или представляващите коалицията или от изрично упълномощени от тях лица. Районните, съответно общинските избирателни комисии публикуват списъка на интернет страницата си при спазване изискванията за защита на личните данни.",
+      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г.) Всяка партия, коалиция или инициативен комитет изготвя списък с имената, единния граждански номер, номер и дата на пълномощното на лицата, които са упълномощени да ги представляват в изборния ден. Списъкът се подписва и предава до изборния ден на районните, съответно общинските избирателни комисии в съответния изборен район (район) от представляващия партията или представляващите коалицията или от изрично упълномощени от тях лица. Районните, съответно общинските избирателни комисии публикуват списъка на интернет страницата си при спазване изискванията за защита на личните данни.",
       "",
       "**(5)** Представителят на партия, коалиция и инициативен комитет се легитимира с пълномощно от представляващия съответната партия, коалиция или инициативен комитет или от упълномощено от него лице.",
       "",
@@ -11974,7 +11974,7 @@
       "",
       "4. банков документ за внесен депозит по чл. 129, ал. 1 - само при избори за народни представители, за президент и вицепрезидент на републиката и за членове на Европейския парламент от Република България;",
       "",
-      "5. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от партията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и при избори за общински съветници и за кметове регистрацията на партията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
+      "5. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от партията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и при избори за общински съветници и за кметове регистрацията на партията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
       "",
       "6. удостоверение от Сметната палата по чл. 37, ал. 1 от Закона за политическите партии за внесени финансови отчети на партията за всяка от последните три години, а за новорегистрираните партии - от датата на съдебната им регистрация;",
       "",
@@ -11984,7 +11984,7 @@
       "",
       "9. изрично пълномощно от лицето, представляващо партията, когато документите се подават от упълномощено лице.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Личните данни по ал. 3, т. 5 се обработват и предоставят при спазване изискванията за тяхната защита.",
+      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г.) Личните данни по ал. 3, т. 5 се обработват и предоставят при спазване изискванията за тяхната защита.",
       "",
       "## Член 134. Условия за регистрация. Отказ за регистрация",
       "",
@@ -12070,7 +12070,7 @@
       "",
       "5. банков документ за внесен депозит по чл. 129, ал. 1 - само при избори за народни представители, за президент и вицепрезидент на републиката и за членове на Европейския парламент от Република България;",
       "",
-      "6. (изм. и доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от коалицията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и за общински съветници и за кметове регистрацията на коалицията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
+      "6. (изм. и доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от коалицията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и за общински съветници и за кметове регистрацията на коалицията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
       "",
       "7. удостоверение за банкова сметка на името на партията по чл. 164, ал. 2, която ще обслужва само предизборната кампания;",
       "",
@@ -12078,7 +12078,7 @@
       "",
       "9. пълномощно от лицата, представляващи коалицията, в случаите, когато документите се подават от упълномощени лица.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Личните данни по ал. 3, т. 6 се обработват и предоставят при спазване изискванията за тяхната защита.",
+      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г.) Личните данни по ал. 3, т. 6 се обработват и предоставят при спазване изискванията за тяхната защита.",
       "",
       "## Член 141. Условия за регистрация. Отказ за регистрация",
       "",
@@ -13512,9 +13512,9 @@
       "",
       "**(1)** Независим кандидат се регистрира, когато кандидатурата му е подкрепена от най-малко едно на сто, но не повече от 1000, от избирателите с постоянен адрес на територията на изборния район.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената, единния граждански номер и постоянния си адрес. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер и постоянния адрес на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената, единния граждански номер и постоянния си адрес. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер и постоянния адрес на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 година относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), наричан по-нататък \"Регламент (ЕС) 2016/679\".",
+      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 година относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), наричан по-нататък \"Регламент (ЕС) 2016/679\".",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на районната избирателна комисия заедно с документите по чл. 255, ал. 1, т. 2, и 3 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -14246,9 +14246,9 @@
       "",
       "**(1)** Независими кандидати за президент и вицепрезидент на републиката се регистрират, когато кандидатурата им е подкрепена най-малко от 2500 избиратели.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независимите кандидати, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената и единния граждански номер. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независимите кандидати, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената и единния граждански номер. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
+      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на Централната избирателна комисия заедно с документите по чл. 318, ал. 1, т. 2, и 3 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -14767,9 +14767,9 @@
       "",
       "**(1)** Независим кандидат за член на Европейския парламент от Република България се регистрира, когато кандидатурата му е подкрепена най-малко от 2500 избиратели.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят - български гражданин, посочва имената и единния граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят - български гражданин, посочва имената и единния граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
+      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на Централната избирателна комисия заедно с документите по чл. 365, ал. 1, т. 2, 3, и 6 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -15273,9 +15273,9 @@
       "",
       "4. за кмет на район - една пета от избирателите на района, но не повече от 500;",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат за общински съветник или кмет, удостоверява това с подписа си пред член на инициативния комитет. Избирателите български граждани посочват имената, постоянния си адрес в общината, съответно в кметството или района, единния си граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи у нас - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него, и адреса на пребиваване в съответната община, кметство или район. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер (личен номер) и постоянен адрес (адрес на пребиваване) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат за общински съветник или кмет, удостоверява това с подписа си пред член на инициативния комитет. Избирателите български граждани посочват имената, постоянния си адрес в общината, съответно в кметството или района, единния си граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи у нас - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него, и адреса на пребиваване в съответната община, кметство или район. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер (личен номер) и постоянен адрес (адрес на пребиваване) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
+      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на общинската избирателна комисия заедно с документите по чл. 414, ал. 1, т. 2, 3, 6 и 7 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -17397,7 +17397,7 @@
       "",
       "**(1)** Ръководителите на дипломатическото или консулското представителство на Република България изпращат незабавно на Централната избирателна комисия по електронен път заявленията, постъпили по чл. 16, ал. 1.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Постъпилите заявления се публикуват незабавно на интернет страницата на Централната избирателна комисия при спазване изискванията за защита на личните данни.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Постъпилите заявления се публикуват незабавно на интернет страницата на Централната избирателна комисия при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** (Изм. и доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Централната избирателна комисия извършва проверка на данните по чл. 16, ал. 2 не по-късно от 22 дни преди изборния ден. За постъпилите електронни заявления проверката се извършва автоматизирано едновременно с подаването им. Данните в заявленията, постъпили в писмена форма чрез дипломатическите и консулските представителства, се проверяват при въвеждането им по реда на ал. 1. Избирател, чието заявление не е потвърдено, но е посочил електронен адрес, се уведомява незабавно. Имената на лицата, чиито заявления не са потвърдени, се публикуват незабавно на интернет страницата на Централната избирателна комисия.",
       "",
@@ -17593,7 +17593,7 @@
       "",
       "**(1)** Удостоверенията за гласуване на друго място имат единна номерация за цялата страна, включваща номера на изборния район (района), на чиято територия се издават, номера на съответната избирателна секция, в която трябва да гласува лицето според постоянния си адрес, и поредния номер в регистъра за издаване на удостоверения за гласуване на друго място на съответната общинска администрация.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Общинската администрация води публичен регистър за издадените удостоверения за гласуване на друго място, в който се вписват номерът на издаденото удостоверение, имената и единният граждански номер (личният номер) на лицето, на което е издадено, датата на издаване и подписът на лицето, получило удостоверението, като се отбелязва дали удостоверението е получено лично или чрез пълномощник. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Общинската администрация води публичен регистър за издадените удостоверения за гласуване на друго място, в който се вписват номерът на издаденото удостоверение, имената и единният граждански номер (личният номер) на лицето, на което е издадено, датата на издаване и подписът на лицето, получило удостоверението, като се отбелязва дали удостоверението е получено лично или чрез пълномощник. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** Общинските администрации и кметствата представят на районните избирателни комисии копие от регистъра за издадените удостоверения за гласуване на друго място не по-късно от 10 дни преди изборния ден.",
       "",
@@ -17867,7 +17867,7 @@
       "",
       "**(1)** (Изм. и доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.) Всички заседания на Централната избирателна комисия, включително работните заседания се излъчват в цялост със звук и картина в реално време в интернет чрез интернет страницата на комисията, на която предварително се обявява проект за дневен ред.",
       "",
-      "**(2)** (Доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г., изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Централната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните стенографски протоколи от заседанията си включително от работните заседания, методическите указания, предварителните и окончателните резултати от изборите, включително и резултатите от гласуването с машини и от гласуването с хартиени бюлетини след обобщаването им по райони, сканираните и получените по електронен път екземпляри от протоколите на секционните избирателни комисии, районните и общинските избирателни комисии и други документи и данни. От деня на насрочване на съответния вид избор до един месец след обявяването на резултатите от изборите Централната избирателна комисия публикува пълните стенографски протоколи не по-късно от 24 часа от приключване на съответното заседание. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
+      "**(2)** (Доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г., изм. - ДВ, бр. 17 от 2019 г.) Централната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните стенографски протоколи от заседанията си включително от работните заседания, методическите указания, предварителните и окончателните резултати от изборите, включително и резултатите от гласуването с машини и от гласуването с хартиени бюлетини след обобщаването им по райони, сканираните и получените по електронен път екземпляри от протоколите на секционните избирателни комисии, районните и общинските избирателни комисии и други документи и данни. От деня на насрочване на съответния вид избор до един месец след обявяването на резултатите от изборите Централната избирателна комисия публикува пълните стенографски протоколи не по-късно от 24 часа от приключване на съответното заседание. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** (Доп. - ДВ, бр. 57 от 2016 г., в сила от 22.07.2016 г.) Централната избирателна комисия публикува на интернет страницата си видеозапис (архив) от заседанията на комисията включително от работните заседания незабавно след приключване на съответното заседание както и дневния ред, по който е протекло заседанието, в т.ч. и времеви индекс, позволяващ визуализирането на видеозаписа от заседанието по части съобразно точките от дневния ред.",
       "",
@@ -18022,7 +18022,7 @@
       "",
       "48. (нова - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) приема правила по прилагането на кодекса.",
       "",
-      "49. (нова - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) съвместно с Комисията за защита на личните данни издава указания относно обработването и защитата на личните данни в изборния процес.",
+      "49. (нова - ДВ, бр. 17 от 2019 г.) съвместно с Комисията за защита на личните данни издава указания относно обработването и защитата на личните данни в изборния процес.",
       "",
       "**(2)** Решенията на Централната избирателна комисия се обявяват незабавно чрез публикуване на интернет страницата на комисията и в бюлетина на Българската телеграфна агенция.",
       "",
@@ -18206,7 +18206,7 @@
       "",
       "**(1)** Заседанията на районната избирателна комисия се излъчват в реално време в интернет чрез интернет страницата на комисията, на която предварително се обявява проект за дневен ред.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Районната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район (район), включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
+      "**(2)** (Изм. - ДВ, бр. 17 от 2019 г.) Районната избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район (район), включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата на комисията се публикуват и всички публични регистри при спазване изискванията за защита на личните данни.",
       "",
       "**(3)** Районната избирателна комисия публикува на интернет страницата си видеозапис (архив) от заседанията на комисията незабавно след приключване на съответното заседание.",
       "",
@@ -18432,7 +18432,7 @@
       "",
       "## Член 86. Прозрачност в работата на комисията",
       "",
-      "(Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Общинската избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район, включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата си комисията публикува и всички публични регистри, водени от нея при спазване изискванията за защита на личните данни.",
+      "(Изм. - ДВ, бр. 17 от 2019 г.) Общинската избирателна комисия поддържа интернет страница, на която публикува незабавно решенията си, пълните протоколи от заседанията си, предварителните и окончателните резултати от изборите в съответния изборен район, включително от машинното гласуване, сканираните протоколи на секционните избирателни комисии и други документи и данни. На интернет страницата си комисията публикува и всички публични регистри, водени от нея при спазване изискванията за защита на личните данни.",
       "",
       "## Член 87. Правомощия на комисията",
       "",
@@ -18828,7 +18828,7 @@
       "",
       "## Член 113. Регистър на наблюдателите. Публичност",
       "",
-      "(Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Централната избирателна комисия публикува на интернет страницата си регистър на наблюдателите, който съдържа организациите и упълномощените представители, регистрирани като наблюдатели в съответния вид избор. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
+      "(Изм. - ДВ, бр. 17 от 2019 г.) Централната избирателна комисия публикува на интернет страницата си регистър на наблюдателите, който съдържа организациите и упълномощените представители, регистрирани като наблюдатели в съответния вид избор. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
       "",
       "## Член 114. Права на наблюдателите",
       "",
@@ -18948,7 +18948,7 @@
       "",
       "## Член 122. Регистър на застъпниците. Публичност",
       "",
-      "**(1)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Районната или общинската избирателна комисия публикува на интернет страницата си регистър на застъпниците по кандидатски листи. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
+      "**(1)** (Изм. - ДВ, бр. 17 от 2019 г.) Районната или общинската избирателна комисия публикува на интернет страницата си регистър на застъпниците по кандидатски листи. Достъпът до личните данни в регистъра се осъществява при спазване изискванията за защита на личните данни.",
       "",
       "**(2)** Централната избирателна комисия публикува на интернет страницата си регистър на застъпниците извън страната по кандидатски листи.",
       "",
@@ -18966,7 +18966,7 @@
       "",
       "**(3)** Общият брой на представителите на партия и коалиция и на инициативен комитет извън страната при избори за народни представители, президент и вицепрезидент на републиката и за членове на Европейския парламент от Република България не може да надвишава броя на избирателните секции извън страната.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Всяка партия, коалиция или инициативен комитет изготвя списък с имената, единния граждански номер, номер и дата на пълномощното на лицата, които са упълномощени да ги представляват в изборния ден. Списъкът се подписва и предава до изборния ден на районните, съответно общинските избирателни комисии в съответния изборен район (район) от представляващия партията или представляващите коалицията или от изрично упълномощени от тях лица. Районните, съответно общинските избирателни комисии публикуват списъка на интернет страницата си при спазване изискванията за защита на личните данни.",
+      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г.) Всяка партия, коалиция или инициативен комитет изготвя списък с имената, единния граждански номер, номер и дата на пълномощното на лицата, които са упълномощени да ги представляват в изборния ден. Списъкът се подписва и предава до изборния ден на районните, съответно общинските избирателни комисии в съответния изборен район (район) от представляващия партията или представляващите коалицията или от изрично упълномощени от тях лица. Районните, съответно общинските избирателни комисии публикуват списъка на интернет страницата си при спазване изискванията за защита на личните данни.",
       "",
       "**(5)** Представителят на партия, коалиция и инициативен комитет се легитимира с пълномощно от представляващия съответната партия, коалиция или инициативен комитет или от упълномощено от него лице.",
       "",
@@ -19088,7 +19088,7 @@
       "",
       "4. банков документ за внесен депозит по чл. 129, ал. 1 - само при избори за народни представители, за президент и вицепрезидент на републиката и за членове на Европейския парламент от Република България;",
       "",
-      "5. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от партията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и при избори за общински съветници и за кметове регистрацията на партията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
+      "5. (доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от партията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и при избори за общински съветници и за кметове регистрацията на партията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
       "",
       "6. удостоверение от Сметната палата по чл. 37, ал. 1 от Закона за политическите партии за внесени финансови отчети на партията за всяка от последните три години, а за новорегистрираните партии - от датата на съдебната им регистрация;",
       "",
@@ -19098,7 +19098,7 @@
       "",
       "9. изрично пълномощно от лицето, представляващо партията, когато документите се подават от упълномощено лице.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Личните данни по ал. 3, т. 5 се обработват и предоставят при спазване изискванията за тяхната защита.",
+      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г.) Личните данни по ал. 3, т. 5 се обработват и предоставят при спазване изискванията за тяхната защита.",
       "",
       "## Член 134. Условия за регистрация. Отказ за регистрация",
       "",
@@ -19184,7 +19184,7 @@
       "",
       "5. банков документ за внесен депозит по чл. 129, ал. 1 - само при избори за народни представители, за президент и вицепрезидент на републиката и за членове на Европейския парламент от Република България;",
       "",
-      "6. (изм. и доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от коалицията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и за общински съветници и за кметове регистрацията на коалицията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
+      "6. (изм. и доп. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) списък, съдържащ имената, единния граждански номер и саморъчен подпис на не по-малко от 2500 избиратели, подкрепящи регистрацията положен пред упълномощени от коалицията лица или квалифициран електронен подпис; при избори за членове на Европейския парламент от Република България и за общински съветници и за кметове регистрацията на коалицията може да бъде подкрепена и от избиратели - граждани на друга държава - членка на Европейския съюз, като в списъците се посочват имената, личният номер, номерът на удостоверението за пребиваване, датата на регистрация, посочена в него, и подпис; всеки избирател може да участва само в един списък; при полагане на подписа си в списъка избирателят удостоверява своята самоличност; списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис или квалифициран електронен подпис, в последователността, в която са вписани в списъка;",
       "",
       "7. удостоверение за банкова сметка на името на партията по чл. 164, ал. 2, която ще обслужва само предизборната кампания;",
       "",
@@ -19192,7 +19192,7 @@
       "",
       "9. пълномощно от лицата, представляващи коалицията, в случаите, когато документите се подават от упълномощени лица.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Личните данни по ал. 3, т. 6 се обработват и предоставят при спазване изискванията за тяхната защита.",
+      "**(4)** (Изм. - ДВ, бр. 17 от 2019 г.) Личните данни по ал. 3, т. 6 се обработват и предоставят при спазване изискванията за тяхната защита.",
       "",
       "## Член 141. Условия за регистрация. Отказ за регистрация",
       "",
@@ -20636,9 +20636,9 @@
       "",
       "**(1)** Независим кандидат се регистрира, когато кандидатурата му е подкрепена от най-малко едно на сто, но не повече от 1000, от избирателите с постоянен адрес на територията на изборния район.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената, единния граждански номер и постоянния си адрес. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер и постоянния адрес на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената, единния граждански номер и постоянния си адрес. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер и постоянния адрес на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 година относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), наричан по-нататък \"Регламент (ЕС) 2016/679\".",
+      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679 на Европейския парламент и на Съвета от 27 април 2016 година относно защитата на физическите лица във връзка с обработването на лични данни и относно свободното движение на такива данни и за отмяна на Директива 95/46/ЕО (Общ регламент относно защитата на данните) (ОВ, L 119/1 от 4 май 2016 г.), наричан по-нататък \"Регламент (ЕС) 2016/679\".",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на районната избирателна комисия заедно с документите по чл. 255, ал. 1, т. 2, и 3 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -21376,9 +21376,9 @@
       "",
       "**(1)** Независими кандидати за президент и вицепрезидент на републиката се регистрират, когато кандидатурата им е подкрепена най-малко от 2500 избиратели.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независимите кандидати, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената и единния граждански номер. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независимите кандидати, удостоверява това с подписа си пред член на инициативния комитет. Избирателят посочва имената и единния граждански номер. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
+      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на Централната избирателна комисия заедно с документите по чл. 318, ал. 1, т. 2, и 3 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -21895,9 +21895,9 @@
       "",
       "**(1)** Независим кандидат за член на Европейския парламент от Република България се регистрира, когато кандидатурата му е подкрепена най-малко от 2500 избиратели.",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят - български гражданин, посочва имената и единния граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат, удостоверява това с подписа си пред член на инициативния комитет. Избирателят - български гражданин, посочва имената и единния граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената и единния граждански номер (личен номер) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
+      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на Централната избирателна комисия заедно с документите по чл. 365, ал. 1, т. 2, 3, и 6 не по-късно от 32 дни преди изборния ден.",
       "",
@@ -22401,9 +22401,9 @@
       "",
       "4. за кмет на район - една пета от избирателите на района, но не повече от 500;",
       "",
-      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат за общински съветник или кмет, удостоверява това с подписа си пред член на инициативния комитет. Избирателите български граждани посочват имената, постоянния си адрес в общината, съответно в кметството или района, единния си граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи у нас - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него, и адреса на пребиваване в съответната община, кметство или район. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер (личен номер) и постоянен адрес (адрес на пребиваване) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
+      "**(2)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г., доп. - ДВ, бр. 17 от 2019 г.) Избирател, който подкрепя участието в изборите на независим кандидат за общински съветник или кмет, удостоверява това с подписа си пред член на инициативния комитет. Избирателите български граждани посочват имената, постоянния си адрес в общината, съответно в кметството или района, единния си граждански номер, а гражданите на друга държава - членка на Европейския съюз, имащи статут на постоянно или продължително пребиваващи у нас - имената, личния номер, номера на личната карта или паспорта, номера на удостоверението за пребиваване и датата на регистрация, посочена в него, и адреса на пребиваване в съответната община, кметство или район. Всеки избирател може да участва само в един списък. При полагане на подписа си в списъка избирателят удостоверява своята самоличност. Списъкът се предава и в структуриран електронен вид, като съдържа имената, единния граждански номер (личен номер) и постоянен адрес (адрес на пребиваване) на избирателите, положили саморъчен подпис, в последователността, в която са вписани в списъка.",
       "",
-      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
+      "**(3)** (Изм. - ДВ, бр. 17 от 2019 г.) Членът на инициативния комитет по ал. 2 обработва и предоставя личните данни при спазване изискванията за защита на личните данни и носи отговорност като администратор по смисъла на чл. 4, т. 7 от Регламент (ЕС) 2016/679.",
       "",
       "**(4)** (Изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Списъкът се предава на общинската избирателна комисия заедно с документите по чл. 414, ал. 1, т. 2, 3, 6 и 7 не по-късно от 32 дни преди изборния ден.",
       "",

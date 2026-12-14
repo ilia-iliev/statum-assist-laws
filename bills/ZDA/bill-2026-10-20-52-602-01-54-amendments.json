@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-14T10:33:22.127Z",
+    "validatedAt": "2026-12-14T14:47:28.729Z",
     "totalOperations": 68,
     "appliedOperations": 67,
     "skippedOperations": [
@@ -59,8 +59,8 @@
       "quotes": [
         "8"
       ],
-      "beforeHash": "1e7916c5c1acb2ea2c7220d95418100ccb10211acdaca69af23e07c819f65d46",
-      "afterHash": "9a1065074dda8600d0df19ab61951d30904d414ab7e460aa47e481b484e794e9",
+      "beforeHash": "ac752cfb83c1f09ec29000fd9dba9232a37dbae6d10a8a39d8e998314f5b2b49",
+      "afterHash": "cb5cadf4b11306419512fd25fb510262d229f9dc305eacf2238e89371a7ddac1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -105,8 +105,8 @@
       "quotes": [
         "(1) Държавна агенция „Разузнаване“ придобива, обработва, анализира, съхранява и предоставя разузнавателна информация, както и изготвя и предоставя оценки и прогнози при условията и по реда на този закон."
       ],
-      "beforeHash": "9a1065074dda8600d0df19ab61951d30904d414ab7e460aa47e481b484e794e9",
-      "afterHash": "90eb2a6e892564c0b76836e14a623e67d27ad3f035e00b90a4a45b3cd9607f29",
+      "beforeHash": "cb5cadf4b11306419512fd25fb510262d229f9dc305eacf2238e89371a7ddac1",
+      "afterHash": "ed3ab08b43702f0c2ae32af4fe62d96db1aa46d40cd7d3ec846d0e05929baa7a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -138,8 +138,8 @@
       "newText": "",
       "description": "Изменя чл. 8, т. 16",
       "quotes": [],
-      "beforeHash": "90eb2a6e892564c0b76836e14a623e67d27ad3f035e00b90a4a45b3cd9607f29",
-      "afterHash": "56eff67729ec94c2bedfe18e0fc2f7caa792d301fa866bf4dea9d9b78d937878",
+      "beforeHash": "ed3ab08b43702f0c2ae32af4fe62d96db1aa46d40cd7d3ec846d0e05929baa7a",
+      "afterHash": "ad3f8c3934c9ed359b66945972d98c01159cc98801ea42b5cbe766c12691a557",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -177,8 +177,8 @@
       "quotes": [
         "9. взаимодействие и обмен на информация с български и чуждестранни държавни органи, служби и лица, както и с международни организации;"
       ],
-      "beforeHash": "56eff67729ec94c2bedfe18e0fc2f7caa792d301fa866bf4dea9d9b78d937878",
-      "afterHash": "f56ffeac7a6bacc2ae831d26144e83948e20cc759110ddc6357166fab3d0a9d1",
+      "beforeHash": "ad3f8c3934c9ed359b66945972d98c01159cc98801ea42b5cbe766c12691a557",
+      "afterHash": "890177af49228d201ae1f56559e7feff7ba443b64024c484a79e27d63b2aeeb2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -219,8 +219,8 @@
       "quotes": [
         "международните отношения"
       ],
-      "beforeHash": "f56ffeac7a6bacc2ae831d26144e83948e20cc759110ddc6357166fab3d0a9d1",
-      "afterHash": "baa54b9f3cd222f1ae380505b0f8715191ac63ac45f0a9c6d8f8aaf2fff7df14",
+      "beforeHash": "890177af49228d201ae1f56559e7feff7ba443b64024c484a79e27d63b2aeeb2",
+      "afterHash": "36651f612f4bdbacc3a19a5246a861ed62fc46811a4a083938b65a4ee13c39fc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -249,8 +249,8 @@
       "quotes": [
         "(4) Председателят изпълнява пълномощията си и след изтичане на срока, за който е избран, до избирането на следващия председател."
       ],
-      "beforeHash": "baa54b9f3cd222f1ae380505b0f8715191ac63ac45f0a9c6d8f8aaf2fff7df14",
-      "afterHash": "8ea0f00b1d62a079b17624fad22ea4b06cdb55da0404eef10e85500995c74bbb",
+      "beforeHash": "36651f612f4bdbacc3a19a5246a861ed62fc46811a4a083938b65a4ee13c39fc",
+      "afterHash": "81bd67446f236bdfa75969156bd8f80091376985b6d90b4b2ba9744d462f07a5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -281,8 +281,8 @@
       "quotes": [
         "с изключение на случаите по т. 6"
       ],
-      "beforeHash": "8ea0f00b1d62a079b17624fad22ea4b06cdb55da0404eef10e85500995c74bbb",
-      "afterHash": "14fe4963365625b121232dfc94abcdbc38c0413ea36c77e0b3907466b30be6fe",
+      "beforeHash": "81bd67446f236bdfa75969156bd8f80091376985b6d90b4b2ba9744d462f07a5",
+      "afterHash": "c3479fdff0ac18b74f6874b4132a27363c4b38dbf73190eb8341f52c1337a187",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -326,8 +326,8 @@
       "quotes": [
         "държавен"
       ],
-      "beforeHash": "14fe4963365625b121232dfc94abcdbc38c0413ea36c77e0b3907466b30be6fe",
-      "afterHash": "92f8fec94dad27719b2b0538176e4991716d6f506fe3ae4c86e8d17d090f9465",
+      "beforeHash": "c3479fdff0ac18b74f6874b4132a27363c4b38dbf73190eb8341f52c1337a187",
+      "afterHash": "7c2589123246e124f0990dce8309087cddd26a986ff2d1b52ed0412399136e3d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -370,8 +370,8 @@
       "quotes": [
         "с образователно-квалификационна степен „магистър“ и думата „три"
       ],
-      "beforeHash": "92f8fec94dad27719b2b0538176e4991716d6f506fe3ae4c86e8d17d090f9465",
-      "afterHash": "447936aaf391d3d21cba9a4edd6b727db2b43070a7b2bd9e7c958324adc9235b",
+      "beforeHash": "7c2589123246e124f0990dce8309087cddd26a986ff2d1b52ed0412399136e3d",
+      "afterHash": "0bb34561656e1ff84c12e0ff208ae2ca3a9e2204bb6521328bfd989b3a42b5f3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -414,8 +414,8 @@
         "пет"
       ],
       "everywhere": true,
-      "beforeHash": "447936aaf391d3d21cba9a4edd6b727db2b43070a7b2bd9e7c958324adc9235b",
-      "afterHash": "b00f46d3602664143d931074b8305cc6b99814c5bddb93f060837933dd2ce69d",
+      "beforeHash": "0bb34561656e1ff84c12e0ff208ae2ca3a9e2204bb6521328bfd989b3a42b5f3",
+      "afterHash": "92a0116e3cfa56d65af35276daa1e9f6ec702ea096663fd4139f16e71fc22080",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -459,8 +459,8 @@
       "quotes": [
         "(4) Инспекторът се освобождава от длъжност:\n1. по мотивирано предложение на председателя на Агенцията до министър-председателя;\n2. по негово искане."
       ],
-      "beforeHash": "b00f46d3602664143d931074b8305cc6b99814c5bddb93f060837933dd2ce69d",
-      "afterHash": "2e8fefb1f222c2d64bbc0009107f28b07014e32b9c1de48ae80438940882c28f",
+      "beforeHash": "92a0116e3cfa56d65af35276daa1e9f6ec702ea096663fd4139f16e71fc22080",
+      "afterHash": "a2eb90ddf9c0e2804dff3f79e77fa8ebae90283227f8cb1ec047c3b6aaf6d47d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -506,8 +506,8 @@
       "quotes": [
         "за определен период от време"
       ],
-      "beforeHash": "2e8fefb1f222c2d64bbc0009107f28b07014e32b9c1de48ae80438940882c28f",
-      "afterHash": "a8c6718edfde4c9d7bcbb22c747ee2126c6f9f65b6a06ca7c03e8f9f21a3db51",
+      "beforeHash": "a2eb90ddf9c0e2804dff3f79e77fa8ebae90283227f8cb1ec047c3b6aaf6d47d",
+      "afterHash": "4802894f9f3c40aed8f8a384b29c597a4c950526419bf153d865c5d1dcf2efc8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -541,8 +541,8 @@
       "quotes": [
         "в противоречие с принципа „необходимост да се знае"
       ],
-      "beforeHash": "a8c6718edfde4c9d7bcbb22c747ee2126c6f9f65b6a06ca7c03e8f9f21a3db51",
-      "afterHash": "f8179dc356bf204dece7cd15ae115692ff5c8b29c056636e47e4100f201f58a2",
+      "beforeHash": "4802894f9f3c40aed8f8a384b29c597a4c950526419bf153d865c5d1dcf2efc8",
+      "afterHash": "2761e7b3cc6f7ec53ca1a8f8001087c7d0e38c9b213aed3f63788869bf9c3cb3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -573,8 +573,8 @@
       "quotes": [
         "Чл. 24. Организацията на дейността и видовете проверки на инспектора, както и условията и редът за извършването им се определят с акт на председателя на Агенцията."
       ],
-      "beforeHash": "f8179dc356bf204dece7cd15ae115692ff5c8b29c056636e47e4100f201f58a2",
-      "afterHash": "e51ea221c0e615b53c837f03bf035d8312d60217cd5c84d22bfda52febb737f6",
+      "beforeHash": "2761e7b3cc6f7ec53ca1a8f8001087c7d0e38c9b213aed3f63788869bf9c3cb3",
+      "afterHash": "9037f15d65d29c669b46627efd89a5795ed406f51559166af8eeea97be3566c7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -608,8 +608,8 @@
       "quotes": [
         "14. административно управление и контрол."
       ],
-      "beforeHash": "e51ea221c0e615b53c837f03bf035d8312d60217cd5c84d22bfda52febb737f6",
-      "afterHash": "58470863e586f81b8d3ab7caeb7f8e4c0880535d1c2897e2ec083fe7f60f28cf",
+      "beforeHash": "9037f15d65d29c669b46627efd89a5795ed406f51559166af8eeea97be3566c7",
+      "afterHash": "b57bff48132a897f16ef8f5891e108dfa83edc115791bc9a492979d26a36688d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -653,15 +653,15 @@
       "description": "Изменя чл. 27, ал. 2",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "58470863e586f81b8d3ab7caeb7f8e4c0880535d1c2897e2ec083fe7f60f28cf",
-      "afterHash": "f3e992f4133e9bd38780f97b656e65a80d52e3e00ce896f55949e5f3e20f1ca6",
+      "beforeHash": "b57bff48132a897f16ef8f5891e108dfa83edc115791bc9a492979d26a36688d",
+      "afterHash": "e8ca80439a4ae98ee72295f22d7af3b6f57a5822ea9a162fc1c68faff779638c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
           "**(1)** Списъкът на категориите информация, подлежаща на класификация като служебна тайна, се определя със заповед на председателя на Агенцията."
         ],
         "contextAfter": [
-          "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
+          "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
         ],
         "expandedContextBefore": [],
         "expandedContextAfter": [
@@ -694,12 +694,12 @@
       "quotes": [
         "(4) Условията и редът за съхранение и достъп до документите, сведенията и данните от оперативния отчет и оперативния архив се определят с акт на председателя на Агенцията."
       ],
-      "beforeHash": "f3e992f4133e9bd38780f97b656e65a80d52e3e00ce896f55949e5f3e20f1ca6",
-      "afterHash": "02d7df8e27cbc1aa6df6c90fa3fbef3e4aff1864f12ede7ca0c38fc0de270fa4",
+      "beforeHash": "e8ca80439a4ae98ee72295f22d7af3b6f57a5822ea9a162fc1c68faff779638c",
+      "afterHash": "c2dfc908535ba1fc4e5aabbc886313aca823c0284b67f6a505da0182d46c8ea0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
-          "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
+          "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
         ],
         "contextAfter": [
           "**(5)** (Нова - ДВ, бр. 51 от 2020 г.) Агенцията може да откаже предоставяне на информация за списъчния и състав, за свои служители на прикритие и за лица, които и сътрудничат или са и сътрудничили, за да се гарантира защитата на интересите, способите и средствата за придобиване на информация."
@@ -735,8 +735,8 @@
       "quotes": [
         "(2) Агенцията ползва информация от информационни фондове на Министерството на вътрешните работи, Държавна агенция „Национална сигурност“, Служба „Военно разузнаване“, Българската народна банка, Националната агенция за приходите и Националния осигурителен институт по начин, непозволяващ разкриване на интереса на Агенцията, и при спазване на принципа „необходимост да се знае“."
       ],
-      "beforeHash": "02d7df8e27cbc1aa6df6c90fa3fbef3e4aff1864f12ede7ca0c38fc0de270fa4",
-      "afterHash": "e0a3e5e28cc7cfa94e08df2ff296fb1b28cbd423875b8185e981c49c8c496485",
+      "beforeHash": "c2dfc908535ba1fc4e5aabbc886313aca823c0284b67f6a505da0182d46c8ea0",
+      "afterHash": "6f66453ab925ffdc6bdb3d5f68493fa9ddbf37840a44130f50951ae06c496105",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -773,8 +773,8 @@
       "quotes": [
         "актове, в които се регламентира отчетността и контролът на осъществения достъп"
       ],
-      "beforeHash": "e0a3e5e28cc7cfa94e08df2ff296fb1b28cbd423875b8185e981c49c8c496485",
-      "afterHash": "2ddb22566768d6a524c4b728409ccbbb6a08fb2bc37293220eace4826df755b6",
+      "beforeHash": "6f66453ab925ffdc6bdb3d5f68493fa9ddbf37840a44130f50951ae06c496105",
+      "afterHash": "1a32aa97d761cd08af8a4105ae45f9b1ea3c6eb4082244a1a610aa4838b41cd4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -809,8 +809,8 @@
       "quotes": [
         "Чл. 41. Председателят на Агенцията определя вида и модела на униформеното облекло, категориите служители, които го носят, реда за предоставянето и носенето му, служебните карти, символите, отличителните знаци, както и принадлежности, свързани с изпълнението на служебните задължения на служителите."
       ],
-      "beforeHash": "2ddb22566768d6a524c4b728409ccbbb6a08fb2bc37293220eace4826df755b6",
-      "afterHash": "645580bf4c719bf87c743235b7b98901c17a23994eee5d0c4b2c10e65379779e",
+      "beforeHash": "1a32aa97d761cd08af8a4105ae45f9b1ea3c6eb4082244a1a610aa4838b41cd4",
+      "afterHash": "0fdc8b3f62cbb40ce82114c4a795fd6c4e6b530ce9b4d46658c611b04ffd689c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -846,8 +846,8 @@
       "quotes": [
         "роднина по права линия без ограничения, по съребрена линия до четвърта степен включително, или по сватовство до четвърта степен включително"
       ],
-      "beforeHash": "645580bf4c719bf87c743235b7b98901c17a23994eee5d0c4b2c10e65379779e",
-      "afterHash": "1dcd2db2c99c18bc06d14da30193f8a8283d4abaeb7868ff001675bd79d58a19",
+      "beforeHash": "0fdc8b3f62cbb40ce82114c4a795fd6c4e6b530ce9b4d46658c611b04ffd689c",
+      "afterHash": "e195ef59610440ff117bb821bfd076224ce5bc5e438ba670789bd54c6eb3e4f7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -890,8 +890,8 @@
       "quotes": [
         "(6) За изпълнение на разузнавателни задачи с прикриващо правоотношение председателят на Агенцията може да назначава лица, които са в трудови или служебни правоотношения с друг работодател или орган по назначаване."
       ],
-      "beforeHash": "1dcd2db2c99c18bc06d14da30193f8a8283d4abaeb7868ff001675bd79d58a19",
-      "afterHash": "84cf7af1b0681cb147d673dd08c4edb349e58c7eaf38383313de3ee8aec71b87",
+      "beforeHash": "e195ef59610440ff117bb821bfd076224ce5bc5e438ba670789bd54c6eb3e4f7",
+      "afterHash": "fdb6f7cd31101c55a470ea07b5e9931db7897726aef97ddf8fe6ead4001d4921",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -934,8 +934,8 @@
       "quotes": [
         "(7) Председателят на Агенцията може да определи работно място на служител в друга държавна администрация след писмено съгласие на служителя и на ръководителя на администрацията за срок до четири години."
       ],
-      "beforeHash": "84cf7af1b0681cb147d673dd08c4edb349e58c7eaf38383313de3ee8aec71b87",
-      "afterHash": "81f181f018e791ddc1aa94f32c38b4d5c1e6c76f5c6017a2f8ffae89fbf0a972",
+      "beforeHash": "fdb6f7cd31101c55a470ea07b5e9931db7897726aef97ddf8fe6ead4001d4921",
+      "afterHash": "57de364fbdd92ee086df1d25fcf88317d276c0569c4a8bf8ce77df5d34312f6b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -980,8 +980,8 @@
       "quotes": [
         "за съответното направление на дейност"
       ],
-      "beforeHash": "81f181f018e791ddc1aa94f32c38b4d5c1e6c76f5c6017a2f8ffae89fbf0a972",
-      "afterHash": "fdb7c96435d874d60661624d90e69b24b4d8edd0d7963e5669d3e28f4a003081",
+      "beforeHash": "57de364fbdd92ee086df1d25fcf88317d276c0569c4a8bf8ce77df5d34312f6b",
+      "afterHash": "7a6d36013babe317c3d0860416a02388a93451367f6621684a14d613cb5717e2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1019,8 +1019,8 @@
       "quotes": [
         "За държавни служители"
       ],
-      "beforeHash": "fdb7c96435d874d60661624d90e69b24b4d8edd0d7963e5669d3e28f4a003081",
-      "afterHash": "e4198cbebf63ebca35d24d14acf89f184efebcc54257958bdc035f7954007c37",
+      "beforeHash": "7a6d36013babe317c3d0860416a02388a93451367f6621684a14d613cb5717e2",
+      "afterHash": "af01f281c8969c20d7e74d114e3434fd5acba5313cfede151c355fd4c9fca9f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1069,8 +1069,8 @@
       "quotes": [
         "държавни"
       ],
-      "beforeHash": "e4198cbebf63ebca35d24d14acf89f184efebcc54257958bdc035f7954007c37",
-      "afterHash": "b17030733f29fe8de7cf329576ce5ef59a57d69f814ac0be19d9c166dbadfd10",
+      "beforeHash": "af01f281c8969c20d7e74d114e3434fd5acba5313cfede151c355fd4c9fca9f4",
+      "afterHash": "e3d1d13dfb507d616853f904089a7fe2c09ae5ada6f2a3629b9abeaf26575bb3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1114,8 +1114,8 @@
       "newText": "",
       "description": "Отменя чл. 44, ал. 3",
       "quotes": [],
-      "beforeHash": "b17030733f29fe8de7cf329576ce5ef59a57d69f814ac0be19d9c166dbadfd10",
-      "afterHash": "3062e31053104111591b1cfade1177517b3c848822e72c9d45ff5a84694b0e4c",
+      "beforeHash": "e3d1d13dfb507d616853f904089a7fe2c09ae5ada6f2a3629b9abeaf26575bb3",
+      "afterHash": "9a2103fbf6a63b4244f89f08b7c08d3563503d6f5eab8320b303c22c98f519c3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1160,8 +1160,8 @@
       "quotes": [
         "(1) При встъпване в длъжност служителят подава декларации за липсата на несъвместимости по чл. 42, ал. 3 и за обстоятелствата по чл. 44, ал 1, т. 4 и 8 пред органа по назначаването. Образците на декларации и условията и редът за тяхното подаване се определят от председателя на Агенцията."
       ],
-      "beforeHash": "3062e31053104111591b1cfade1177517b3c848822e72c9d45ff5a84694b0e4c",
-      "afterHash": "99dab5e33917e5abd5c052f763700f4a32eb49f0385da9524786e2ea8202a203",
+      "beforeHash": "9a2103fbf6a63b4244f89f08b7c08d3563503d6f5eab8320b303c22c98f519c3",
+      "afterHash": "e6645c2c22035404cc50bebaa2cabfec042a83710a8c9495cf45adbb1cb51cf0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1201,8 +1201,8 @@
       "quotes": [
         "(2) Служителят подава декларациите за имущество и интереси при условията и по реда на Закона за противодействие на корупцията сред лица, заемащи публични длъжности."
       ],
-      "beforeHash": "99dab5e33917e5abd5c052f763700f4a32eb49f0385da9524786e2ea8202a203",
-      "afterHash": "b3e3f97834cc0f5bbc19f911f710bcaa567d1af0dedb64e4884d2c657c0bd2cb",
+      "beforeHash": "e6645c2c22035404cc50bebaa2cabfec042a83710a8c9495cf45adbb1cb51cf0",
+      "afterHash": "8ec8d2987396b222297833f128fb2ebb7b4c914407e7c6a6486be6fd8564ca26",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1243,8 +1243,8 @@
       "quotes": [
         "(3) При възникване на несъвместимост по чл. 42, ал. 3 служителят е длъжен в 7-дневен срок писмено да уведоми органа по назначаване."
       ],
-      "beforeHash": "b3e3f97834cc0f5bbc19f911f710bcaa567d1af0dedb64e4884d2c657c0bd2cb",
-      "afterHash": "891b42cecb07bab4d54eb43161c7e87e74ce59d13cbe9ba9817175fbe4ebe2ff",
+      "beforeHash": "8ec8d2987396b222297833f128fb2ebb7b4c914407e7c6a6486be6fd8564ca26",
+      "afterHash": "d5fca8b7d3c0ca69a19de99eb8820d85c47c73ddd66ba758b79b600b9ef314de",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1286,8 +1286,8 @@
       "quotes": [
         "(4) Агенцията води регистър на подадените декларации по Закона за противодействие на корупцията сред лица, заемащи публични длъжности, който не е публичен."
       ],
-      "beforeHash": "891b42cecb07bab4d54eb43161c7e87e74ce59d13cbe9ba9817175fbe4ebe2ff",
-      "afterHash": "ae806357de8ab1c867c2e79a7f142a95611f11db66872a8bcfc343f705ba3151",
+      "beforeHash": "d5fca8b7d3c0ca69a19de99eb8820d85c47c73ddd66ba758b79b600b9ef314de",
+      "afterHash": "7696145eb1e0a7b9a63087b6470689dbd559187a3279cda07442fe7d3a74c967",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1329,8 +1329,8 @@
       "quotes": [
         "служебната им дейност"
       ],
-      "beforeHash": "ae806357de8ab1c867c2e79a7f142a95611f11db66872a8bcfc343f705ba3151",
-      "afterHash": "91ca68cdeb40e91a0a5db55158c1e08d9b397a12e6af2553d43cb71ae37d798c",
+      "beforeHash": "7696145eb1e0a7b9a63087b6470689dbd559187a3279cda07442fe7d3a74c967",
+      "afterHash": "3d0b99094ad6c070d2a2582fccf95746b28fe55e48701a1df363255a0173afee",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1366,8 +1366,8 @@
       "newText": "",
       "description": "Изменя чл. 53, ал. 3",
       "quotes": [],
-      "beforeHash": "91ca68cdeb40e91a0a5db55158c1e08d9b397a12e6af2553d43cb71ae37d798c",
-      "afterHash": "64f7861104e87e304fb44197f039a0e299212d72b2e661c2e2842f8be25e2bb9",
+      "beforeHash": "3d0b99094ad6c070d2a2582fccf95746b28fe55e48701a1df363255a0173afee",
+      "afterHash": "1400343164d40ec97b208846c9beb58c239a32a52ab7239f41b78d40e7020852",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1404,8 +1404,8 @@
       "quotes": [
         "(1) Развитието в кариерата се осъществява чрез последователно преминаване в по-висок ранг и степен при условия и по ред, определени с правилника за прилагане на закона.\n(2) Назначаването на ръководна длъжност и присъждането на ранг „главен разузнавач“, както и освобождаването от такава длъжност и присъждането на един ранг, по-нисък от ранга „главен разузнавач“, може да се извършва без спазване на изискванията по ал. 1, при условия и по ред, определени с правилника за прилагане на закона."
       ],
-      "beforeHash": "64f7861104e87e304fb44197f039a0e299212d72b2e661c2e2842f8be25e2bb9",
-      "afterHash": "79c8e64c9b5ae9556357c60c5f8b7d6af446e73f450f726b5b8e30507b1815c1",
+      "beforeHash": "1400343164d40ec97b208846c9beb58c239a32a52ab7239f41b78d40e7020852",
+      "afterHash": "20953d42836361f6e629a55af7f90f5ddf5e71f8defb0b0ed4c5a6533d2d4f14",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1438,8 +1438,8 @@
       "quotes": [
         "размера"
       ],
-      "beforeHash": "79c8e64c9b5ae9556357c60c5f8b7d6af446e73f450f726b5b8e30507b1815c1",
-      "afterHash": "db907a87d92d72107711d860503336a870138bb774ff685917324be10e4247a4",
+      "beforeHash": "20953d42836361f6e629a55af7f90f5ddf5e71f8defb0b0ed4c5a6533d2d4f14",
+      "afterHash": "5b1cffefe129ce31d2a394b1b5f9731b3fc1ff2fb0af52bacd2310a298491267",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1474,8 +1474,8 @@
       "newText": "",
       "description": "Отменя чл. 60, ал. 5",
       "quotes": [],
-      "beforeHash": "db907a87d92d72107711d860503336a870138bb774ff685917324be10e4247a4",
-      "afterHash": "9ea64040688fc04f9c6389f2eaec5ef22cec1f137995f41fa89f0b2fe43487e9",
+      "beforeHash": "5b1cffefe129ce31d2a394b1b5f9731b3fc1ff2fb0af52bacd2310a298491267",
+      "afterHash": "46c3ede6f8632410bb356cb7a2bdc054b32d284b93f350fa31bf001aa27fefb0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1512,8 +1512,8 @@
       "newText": "",
       "description": "Отменя чл. 65, ал. 1, т. 5",
       "quotes": [],
-      "beforeHash": "9ea64040688fc04f9c6389f2eaec5ef22cec1f137995f41fa89f0b2fe43487e9",
-      "afterHash": "2552841cb6d31d827aed66974fdeb38dba5d04ad6ecc9c29bdafb55ef89084b9",
+      "beforeHash": "46c3ede6f8632410bb356cb7a2bdc054b32d284b93f350fa31bf001aa27fefb0",
+      "afterHash": "0466be976ee37c2e0a4fd01a64e8d5e5f6f34579be953bdda62fc52b3c8a311e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1551,8 +1551,8 @@
       "quotes": [
         "(3) Лицата, работещи по трудово правоотношение, получават и допълнителните възнаграждения по чл. 65, ал. 1, т. 2-4 и 6."
       ],
-      "beforeHash": "2552841cb6d31d827aed66974fdeb38dba5d04ad6ecc9c29bdafb55ef89084b9",
-      "afterHash": "60ea1ac85c4af0706772ac51f76b6e20cd913b4e65bff39628b339d8cb463388",
+      "beforeHash": "0466be976ee37c2e0a4fd01a64e8d5e5f6f34579be953bdda62fc52b3c8a311e",
+      "afterHash": "6d31a1ed4ed5f99b348825c510135f17acc6dc3970a2a08c9a76b04ddf624e61",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1592,8 +1592,8 @@
       "quotes": [
         "Условията и редът за предоставянето им се определят с акт на председателя на Агенцията."
       ],
-      "beforeHash": "60ea1ac85c4af0706772ac51f76b6e20cd913b4e65bff39628b339d8cb463388",
-      "afterHash": "d22542eab1f09d702572ca24874bdaae43ba5c36ae6492aac8d29c394635f8b2",
+      "beforeHash": "6d31a1ed4ed5f99b348825c510135f17acc6dc3970a2a08c9a76b04ddf624e61",
+      "afterHash": "fef0b609d7bccf4b8196c99e4e87b01b44fb7b682d33e4f4d6e1d6c8a6c69aba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1626,8 +1626,8 @@
       "quotes": [
         "Чл. 71. Трудът на председателя, на заместник-председателите и на държавните служители в Агенцията се зачита като първа категория."
       ],
-      "beforeHash": "d22542eab1f09d702572ca24874bdaae43ba5c36ae6492aac8d29c394635f8b2",
-      "afterHash": "2379d1900032a21bd9f65118682a7c45be2d1e30461605a8104cabe19ad58645",
+      "beforeHash": "fef0b609d7bccf4b8196c99e4e87b01b44fb7b682d33e4f4d6e1d6c8a6c69aba",
+      "afterHash": "b5b7c3ad0743bdd8a224dd1101428522bb67def81eb4d5a0a70854fb5a6b430f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1661,8 +1661,8 @@
       "quotes": [
         "пропорционално"
       ],
-      "beforeHash": "2379d1900032a21bd9f65118682a7c45be2d1e30461605a8104cabe19ad58645",
-      "afterHash": "a5a2254675d7bdae0a56b2c5950fe67a07b797943b31b370051eca56a7832425",
+      "beforeHash": "b5b7c3ad0743bdd8a224dd1101428522bb67def81eb4d5a0a70854fb5a6b430f",
+      "afterHash": "9635198a4897fb520566cfe6844120c9cb8524575264bd7b993962c445caab21",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1707,8 +1707,8 @@
       "quotes": [
         "(10) Официални празници и неприсъствени дни за служителите са дните, посочени в Кодекса на труда."
       ],
-      "beforeHash": "a5a2254675d7bdae0a56b2c5950fe67a07b797943b31b370051eca56a7832425",
-      "afterHash": "bf5d7b2471db4948df89409961402120d7ae46bf695a757e3ab5d776787bd61a",
+      "beforeHash": "9635198a4897fb520566cfe6844120c9cb8524575264bd7b993962c445caab21",
+      "afterHash": "d620c603d9283181a6129c15f8e1eafe8ccecce541df736e091265135c3bbfb4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1749,8 +1749,8 @@
       "newText": "",
       "description": "Отменя чл. 74, ал. 5",
       "quotes": [],
-      "beforeHash": "bf5d7b2471db4948df89409961402120d7ae46bf695a757e3ab5d776787bd61a",
-      "afterHash": "293d1386fc7ffaf13408ebea5f33889dfdefbf97376b66b4bde3e2cab751268d",
+      "beforeHash": "d620c603d9283181a6129c15f8e1eafe8ccecce541df736e091265135c3bbfb4",
+      "afterHash": "0136a5b6498dd78ec097cbe3448ec3ba77062e8cca1e7c797768a5ad5389289c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1789,8 +1789,8 @@
       "description": "Изменя чл. 75, ал. 1",
       "commaAfterGoes": true,
       "quotes": [],
-      "beforeHash": "293d1386fc7ffaf13408ebea5f33889dfdefbf97376b66b4bde3e2cab751268d",
-      "afterHash": "fa48445ecdd68bea40dae445039ae3c29c08a8ba3b3b713675bb3c02f185f78d",
+      "beforeHash": "0136a5b6498dd78ec097cbe3448ec3ba77062e8cca1e7c797768a5ad5389289c",
+      "afterHash": "f519b07de93ca0aee6c00acaa200a4d7ee728ca39eff3f9c9ec0da05e91d3cf9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1829,8 +1829,8 @@
       "quotes": [
         "(2) Председателят на Агенцията може по своя преценка едновременно да награди с отличие и с парична или предметна награда."
       ],
-      "beforeHash": "fa48445ecdd68bea40dae445039ae3c29c08a8ba3b3b713675bb3c02f185f78d",
-      "afterHash": "bb3be9b0337f6bb1c135e471fa15f87ccfc007efa784af58a0455fac9dbb5910",
+      "beforeHash": "f519b07de93ca0aee6c00acaa200a4d7ee728ca39eff3f9c9ec0da05e91d3cf9",
+      "afterHash": "866bd034f79301de80601e356f54537d2c39a1bf0efdff2720857248e26f8b0b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1867,8 +1867,8 @@
       "quotes": [
         "или превишаване"
       ],
-      "beforeHash": "bb3be9b0337f6bb1c135e471fa15f87ccfc007efa784af58a0455fac9dbb5910",
-      "afterHash": "ca98d54dbeb3abd36b6336400bd89c58fbead3e9dba4e863b517ed18af9b36d7",
+      "beforeHash": "866bd034f79301de80601e356f54537d2c39a1bf0efdff2720857248e26f8b0b",
+      "afterHash": "3d50c08b05b5ebe9de2812ea0dfefdfba225f3a908910ba68b592209bdf3aa0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1908,8 +1908,8 @@
       "newText": "",
       "description": "Отменя чл. 79, ал. 2, т. 5",
       "quotes": [],
-      "beforeHash": "ca98d54dbeb3abd36b6336400bd89c58fbead3e9dba4e863b517ed18af9b36d7",
-      "afterHash": "65b21787669728559439ae2398766728b42258877c376d219d0a81e618370670",
+      "beforeHash": "3d50c08b05b5ebe9de2812ea0dfefdfba225f3a908910ba68b592209bdf3aa0d",
+      "afterHash": "8cd2ce6c68673f7363ef3bfe7c1b427508195514ebaa87328c4d6e125d3b1fe6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1950,8 +1950,8 @@
       "quotes": [
         "злоупотреба със"
       ],
-      "beforeHash": "65b21787669728559439ae2398766728b42258877c376d219d0a81e618370670",
-      "afterHash": "c646556ce6e41860ff9501224af93d0b4a05bd92411d147dbd11f40046086ce9",
+      "beforeHash": "8cd2ce6c68673f7363ef3bfe7c1b427508195514ebaa87328c4d6e125d3b1fe6",
+      "afterHash": "f4a907de2e14f1e7507062d7748ae6aefa6aabd43fa4d86e50fe0c74453854c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1994,8 +1994,8 @@
       "quotes": [
         "(4) Когато дисциплинарното нарушение е установено с извършване на проверка в Агенцията, двумесечният срок по ал. 1 започва да тече от деня на запознаване на дисциплинарно-наказващия орган с резултатите от нея."
       ],
-      "beforeHash": "c646556ce6e41860ff9501224af93d0b4a05bd92411d147dbd11f40046086ce9",
-      "afterHash": "6938fa4116a00347d2e4f9bce6e9e871e9170edc4ef9bc2c6d32045cfc0be2a5",
+      "beforeHash": "f4a907de2e14f1e7507062d7748ae6aefa6aabd43fa4d86e50fe0c74453854c6",
+      "afterHash": "1574ef2b7b00a895ad68a874cc2df58f17e637792c66ed6d0c058ddf858f2926",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2023,8 +2023,8 @@
       "quotes": [
         "(5) При образувано дисциплинарно производство за нарушение по чл. 82, ал. 1 служебното правоотношение с държавния служител не може да бъде прекратено по негово искане до приключване на производството."
       ],
-      "beforeHash": "6938fa4116a00347d2e4f9bce6e9e871e9170edc4ef9bc2c6d32045cfc0be2a5",
-      "afterHash": "3717188728d6559495f3c2dba5c1463d033ee833d0317c057b6065f203b1fac1",
+      "beforeHash": "1574ef2b7b00a895ad68a874cc2df58f17e637792c66ed6d0c058ddf858f2926",
+      "afterHash": "a7dec08fdc6c5c4e9000565b48c5823028a842c28d46fdfce8f202f990e3be25",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2053,8 +2053,8 @@
       "quotes": [
         "3. недопускане за израстване в ранг или степен за срок от една до три години;"
       ],
-      "beforeHash": "3717188728d6559495f3c2dba5c1463d033ee833d0317c057b6065f203b1fac1",
-      "afterHash": "ae514849b0f318ef77e8de1fc3a7733cf71dcdb6c9bdda8a4b4416819d8b753c",
+      "beforeHash": "a7dec08fdc6c5c4e9000565b48c5823028a842c28d46fdfce8f202f990e3be25",
+      "afterHash": "5426802e7b941254ae9d7e9b4bf98755ddeb2b2a07c7fbb85acc51306c537a94",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2096,8 +2096,8 @@
       "quotes": [
         "4. понижаване в ранг или степен за срок от три месеца до една година;"
       ],
-      "beforeHash": "ae514849b0f318ef77e8de1fc3a7733cf71dcdb6c9bdda8a4b4416819d8b753c",
-      "afterHash": "eac09291723b8e57330ea54b8b5be1a989c2a8818b0fd06f953498f2d34b04d1",
+      "beforeHash": "5426802e7b941254ae9d7e9b4bf98755ddeb2b2a07c7fbb85acc51306c537a94",
+      "afterHash": "61dccd70dbb89927f8bdcd20c55a4e1acdcab8df29a18be6923ea040073016b8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2140,8 +2140,8 @@
       "quotes": [
         "с тежки последици"
       ],
-      "beforeHash": "eac09291723b8e57330ea54b8b5be1a989c2a8818b0fd06f953498f2d34b04d1",
-      "afterHash": "071adf5912a426f92e99f924e765d22a3e2d1d2102455e68a1eb8e302ecfe555",
+      "beforeHash": "61dccd70dbb89927f8bdcd20c55a4e1acdcab8df29a18be6923ea040073016b8",
+      "afterHash": "74f61a6679d34c96bb8671a20b48d8ae4a84a2c4a18be2dc66a97be8c1266d9c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2181,8 +2181,8 @@
       "quotes": [
         "7. извършване на нарушение, за което следва да се наложи наказание по чл. 81, ал. 1, т. 4 в срока на изтърпяване на наказание, наложено на същото основание;"
       ],
-      "beforeHash": "071adf5912a426f92e99f924e765d22a3e2d1d2102455e68a1eb8e302ecfe555",
-      "afterHash": "2271b26a6804af48785968e4dfebe61f8d8bb925b3725b5c1617264145bd8df0",
+      "beforeHash": "74f61a6679d34c96bb8671a20b48d8ae4a84a2c4a18be2dc66a97be8c1266d9c",
+      "afterHash": "dd01c7f98c7036f2b9b19a459e6bbbc7df7995258d6da379967ce6eef5d600b3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2222,8 +2222,8 @@
       "quotes": [
         "4. при настъпила медицинска негодност или психологическа непригодност за държавна служба в Агенцията, установени при условията на чл. 44, ал. 5 и 6;"
       ],
-      "beforeHash": "2271b26a6804af48785968e4dfebe61f8d8bb925b3725b5c1617264145bd8df0",
-      "afterHash": "9c9c13be6a65b89463a48a7f93951bb3b306324c5f01635d43610985266a7f92",
+      "beforeHash": "dd01c7f98c7036f2b9b19a459e6bbbc7df7995258d6da379967ce6eef5d600b3",
+      "afterHash": "43d48bcfe7bbd8ea120d9679c5a03daf35cfdf8164acc4f827b1e4c657b3317b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2267,8 +2267,8 @@
       "quotes": [
         "предложението може да бъде оттеглено преди приемането му;"
       ],
-      "beforeHash": "9c9c13be6a65b89463a48a7f93951bb3b306324c5f01635d43610985266a7f92",
-      "afterHash": "02efb7dbe2dd61bd25eb3556e80f24c702d2a118c6d9c66c6883b397206bb6d8",
+      "beforeHash": "43d48bcfe7bbd8ea120d9679c5a03daf35cfdf8164acc4f827b1e4c657b3317b",
+      "afterHash": "df330887de0e3b0d4edf31dd4eb5f404b9e4d2cb00f8654ebef3803f690eaf18",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2309,8 +2309,8 @@
       "quotes": [
         "служебната дейност"
       ],
-      "beforeHash": "02efb7dbe2dd61bd25eb3556e80f24c702d2a118c6d9c66c6883b397206bb6d8",
-      "afterHash": "0e891c61cff70826debe9172a6037b707217ed3fd15ce65a20b607986aea41a3",
+      "beforeHash": "df330887de0e3b0d4edf31dd4eb5f404b9e4d2cb00f8654ebef3803f690eaf18",
+      "afterHash": "f3963a8b9a7b57acd2af2d85508128100cf2d7f169d076eed69184ba4e2a2308",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2356,8 +2356,8 @@
       "newText": "",
       "description": "Изменя чл. 101, ал. 1, т. 12",
       "quotes": [],
-      "beforeHash": "0e891c61cff70826debe9172a6037b707217ed3fd15ce65a20b607986aea41a3",
-      "afterHash": "0fbd6806ecd98b82d0d4977c7dd1ed97d7933d52cfc35cac51c487fd1890bda1",
+      "beforeHash": "f3963a8b9a7b57acd2af2d85508128100cf2d7f169d076eed69184ba4e2a2308",
+      "afterHash": "8c8ac550465ad0d3682beb489c337589f9944a2b400b453072274f523b3f50fb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2406,8 +2406,8 @@
       "quotes": [
         "16. по здравословни причини - при невъзможност да изпълнява възложената му работа поради болест, довела до трайно намалена работоспособност, или по здравни противопоказания, като тези причини се установяват въз основа на влязло в сила решение на териториална експертна лекарска комисия или на Националната експертна лекарска комисия."
       ],
-      "beforeHash": "0fbd6806ecd98b82d0d4977c7dd1ed97d7933d52cfc35cac51c487fd1890bda1",
-      "afterHash": "7179108883a631d0ac58b4823c3c2520c8402725ba9024c2942f2a0c6f567151",
+      "beforeHash": "8c8ac550465ad0d3682beb489c337589f9944a2b400b453072274f523b3f50fb",
+      "afterHash": "2df1958f1b32e069b75dff55e920ac65f857168c26f8878a9e3067114bf6c3a6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2446,8 +2446,8 @@
       "quotes": [
         "(4) При последващо назначаване на служителя на държавна служба се присъжда ранг съобразно професионалния му опит и придобития стаж в Агенцията."
       ],
-      "beforeHash": "7179108883a631d0ac58b4823c3c2520c8402725ba9024c2942f2a0c6f567151",
-      "afterHash": "88c621e59c4356e4dd326860304fae4e5324ffcb159b7bcc475caa3a21f79d54",
+      "beforeHash": "2df1958f1b32e069b75dff55e920ac65f857168c26f8878a9e3067114bf6c3a6",
+      "afterHash": "aee7d38f96c8d15a6adfbffa352b1a2adfc2c1d81d5b03b61c3e30ac1fa4eec9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2487,8 +2487,8 @@
       "quotes": [
         "по чл. 101, ал. 1, т. 2, 3 и 7"
       ],
-      "beforeHash": "88c621e59c4356e4dd326860304fae4e5324ffcb159b7bcc475caa3a21f79d54",
-      "afterHash": "9e538cf43fbedbf678f0fe6454a50f8eab55c78b693e7b207c13551369423cfe",
+      "beforeHash": "aee7d38f96c8d15a6adfbffa352b1a2adfc2c1d81d5b03b61c3e30ac1fa4eec9",
+      "afterHash": "a29ff94158b5ae34c1949f55a3a205c2577f427321165efb9b72e7767cb6dc08",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2525,8 +2525,8 @@
       "quotes": [
         "Служителят може да прекрати служебното правоотношение преди изтичането на срока на предизвестието, като заплати обезщетение за неспазения срок на предизвестието."
       ],
-      "beforeHash": "9e538cf43fbedbf678f0fe6454a50f8eab55c78b693e7b207c13551369423cfe",
-      "afterHash": "37ee3f64c9f647f968f8d0bbfa2d6b4b639a956c6f3772fbb42d79fc71f26743",
+      "beforeHash": "a29ff94158b5ae34c1949f55a3a205c2577f427321165efb9b72e7767cb6dc08",
+      "afterHash": "79eb2b0d9affec23fee75b567f4648f2b82407f2667ae54434e05aeaac854dea",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2560,8 +2560,8 @@
       "description": "Изменя чл. 104, ал. 2",
       "sentence": 1,
       "quotes": [],
-      "beforeHash": "37ee3f64c9f647f968f8d0bbfa2d6b4b639a956c6f3772fbb42d79fc71f26743",
-      "afterHash": "d4b3bc392e21a22ae37784ee7252b299894a5c65c582473343e3adedf0ad6367",
+      "beforeHash": "79eb2b0d9affec23fee75b567f4648f2b82407f2667ae54434e05aeaac854dea",
+      "afterHash": "41658529bad782a4cd3ed6051df756ba5d76bcb41ecdd30bf6b716fd1225bf73",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2596,8 +2596,8 @@
       "quotes": [
         "чл. 101, ал. 1, т. 1 – 7, 9, 11, 12 и 16"
       ],
-      "beforeHash": "d4b3bc392e21a22ae37784ee7252b299894a5c65c582473343e3adedf0ad6367",
-      "afterHash": "6b0f8b26a8cb3befcf80803080700b76d2c69a4ca769f19195ce5150da9db829",
+      "beforeHash": "41658529bad782a4cd3ed6051df756ba5d76bcb41ecdd30bf6b716fd1225bf73",
+      "afterHash": "c2fecda6eea28dd08fda1fec02221fd2c9f2fcfb306c9be5981337dfe0acbc01",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3631,7 +3631,7 @@
             },
             {
               "type": "context",
-              "text": "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
+              "text": "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
             },
             {
               "type": "context",
@@ -3662,7 +3662,7 @@
         "",
         "**(2)** (Нова - ДВ, бр. 51 от 2020 г.) При изпълнение на дейности за нуждите на Агенцията, свързани с достъп до класифицирана информация - служебна тайна, могат да се прилагат допълнителни мерки за сигурност. Видът, условията и редът за прилагане на допълнителните мерки за сигурност се определят с правилника за прилагане на закона.",
         "",
-        "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
+        "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
         "",
         "**(4)** (Предишна ал. 3 - ДВ, бр. 51 от 2020 г.) Агенцията създава и поддържа собствен архив и специална картотека за съхраняване на документи, сведения и данни за чужди граждани. Документите, сведенията и данните, които се включват в архива и картотеката, както и редът за достъп до тях се определят със заповед на председателя на Агенцията.",
         "",
@@ -3675,7 +3675,7 @@
         "",
         "**(2)** (Нова - ДВ, бр. 51 от 2020 г.) При изпълнение на дейности за нуждите на Агенцията, свързани с достъп до класифицирана информация - служебна тайна, могат да се прилагат допълнителни мерки за сигурност.",
         "",
-        "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
+        "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
         "",
         "",
         "",
@@ -6525,7 +6525,7 @@
           },
           {
             "type": "context",
-            "text": "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
+            "text": "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията."
           },
           {
             "type": "context",
@@ -8518,7 +8518,7 @@
       "",
       "**(2)** (Нова - ДВ, бр. 51 от 2020 г.) При изпълнение на дейности за нуждите на Агенцията, свързани с достъп до класифицирана информация - служебна тайна, могат да се прилагат допълнителни мерки за сигурност. Видът, условията и редът за прилагане на допълнителните мерки за сигурност се определят с правилника за прилагане на закона.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
+      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
       "",
       "**(4)** (Предишна ал. 3 - ДВ, бр. 51 от 2020 г.) Агенцията създава и поддържа собствен архив и специална картотека за съхраняване на документи, сведения и данни за чужди граждани. Документите, сведенията и данните, които се включват в архива и картотеката, както и редът за достъп до тях се определят със заповед на председателя на Агенцията.",
       "",
@@ -8540,7 +8540,7 @@
       "",
       "**(4)** При заличаването на личните данни се вземат предвид естеството на обработваните лични данни, необходимостта от обработване до приключването на разследване или законова процедура, влизане в сила на присъда или съдебно решение, амнистия, реабилитация или изтичане на предвидената в закона давност.",
       "",
-      "**(5)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Администратор на лични данни е председателят на Агенцията, който възлага обработването на лични данни на определени от него длъжностни лица.",
+      "**(5)** (Изм. - ДВ, бр. 17 от 2019 г.) Администратор на лични данни е председателят на Агенцията, който възлага обработването на лични данни на определени от него длъжностни лица.",
       "",
       "**(6)** Редът за обработване на лични данни се определя с акт на председателя на Агенцията.",
       "",
@@ -10190,7 +10190,7 @@
       "",
       "**(2)** (Нова - ДВ, бр. 51 от 2020 г.) При изпълнение на дейности за нуждите на Агенцията, свързани с достъп до класифицирана информация - служебна тайна, могат да се прилагат допълнителни мерки за сигурност.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
+      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2019 г., предишна ал. 2 - ДВ, бр. 51 от 2020 г.) При осъществяване на правото на достъп до отнасящи се за лицето лични данни и по Закона за достъп до обществена информация Агенцията не предоставя данни за служители, лица, които и сътрудничат, както и за оперативно-разузнавателните дейности на Агенцията.",
       "",
       "",
       "",
@@ -10214,7 +10214,7 @@
       "",
       "**(4)** При заличаването на личните данни се вземат предвид естеството на обработваните лични данни, необходимостта от обработване до приключването на разследване или законова процедура, влизане в сила на присъда или съдебно решение, амнистия, реабилитация или изтичане на предвидената в закона давност.",
       "",
-      "**(5)** (Изм. - ДВ, бр. 17 от 2019 г., в сила от 01.03.2019 г.) Администратор на лични данни е председателят на Агенцията, който възлага обработването на лични данни на определени от него длъжностни лица.",
+      "**(5)** (Изм. - ДВ, бр. 17 от 2019 г.) Администратор на лични данни е председателят на Агенцията, който възлага обработването на лични данни на определени от него длъжностни лица.",
       "",
       "**(6)** Редът за обработване на лични данни се определя с акт на председателя на Агенцията.",
       "",
