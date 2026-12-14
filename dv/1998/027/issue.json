@@ -3,5 +3,18 @@
   "year": 1998,
   "publishedAt": "1998-03-10",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199802702",
+      "title": "Закон за изменение и допълнение на Закона за закрила на новите сортове растения и породи животни (ДВ, бр. 84 от 1996 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZNSRP"
+      ],
+      "textSha256": "531534cea40f719cb600887e99a27de54e3126600311135612803a8e8f84db0d",
+      "path": "materials/99199802702.md"
+    }
+  ]
 }

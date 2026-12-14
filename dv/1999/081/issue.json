@@ -3,5 +3,16 @@
   "year": 1999,
   "publishedAt": "1999-09-14",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199908101",
+      "title": "Закон за марките и географските означения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "70ff45a9d8297f57b8cde509081f0316b7bceb90b9e107008c28dfccd169c73e",
+      "path": "materials/99199908101.md"
+    }
+  ]
 }

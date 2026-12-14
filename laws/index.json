@@ -1550,6 +1550,16 @@
     "versionCount": 9
   },
   {
+    "code": "ZQSI",
+    "bgCode": "ЗЧСИ",
+    "title": "Закон за частните съдебни изпълнители",
+    "aliases": [
+      "Zakon Za Chastnite Sadebni Izpalniteli"
+    ],
+    "latestDate": "2020-12-18",
+    "versionCount": 1
+  },
+  {
     "code": "ZRASRB",
     "bgCode": "ЗРАСРБ",
     "title": "Закон за развитието на академичния състав в република България",
@@ -2030,6 +2040,16 @@
     ],
     "latestDate": "2025-11-07",
     "versionCount": 15
+  },
+  {
+    "code": "ZZNSRP",
+    "bgCode": "ЗЗНСРП",
+    "title": "Закон за закрила на новите сортове растения и породи животни",
+    "aliases": [
+      "Zakon Za Zakrila Na Novite Sortove Rasteniya I Porodi Zhivotni"
+    ],
+    "latestDate": "2026-03-06",
+    "versionCount": 1
   },
   {
     "code": "ZZO",

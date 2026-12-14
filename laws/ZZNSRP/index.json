@@ -1,0 +1,91 @@
+{
+  "law_code": "ZZNSRP",
+  "law_title": "Закон за закрила на новите сортове растения и породи животни",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1997-01-04",
+      "path": "versions/1997-01-04.md"
+    },
+    {
+      "date": "1998-03-13",
+      "path": "versions/1998-03-13.md",
+      "diff_from_prev": "diffs/1997-01-04_to_1998-03-13.diff"
+    },
+    {
+      "date": "1999-07-05",
+      "path": "versions/1999-07-05.md",
+      "diff_from_prev": "diffs/1998-03-13_to_1999-07-05.diff"
+    },
+    {
+      "date": "1999-12-14",
+      "path": "versions/1999-12-14.md",
+      "diff_from_prev": "diffs/1999-07-05_to_1999-12-14.diff"
+    },
+    {
+      "date": "2000-10-23",
+      "path": "versions/2000-10-23.md",
+      "diff_from_prev": "diffs/1999-12-14_to_2000-10-23.diff"
+    },
+    {
+      "date": "2004-04-07",
+      "path": "versions/2004-04-07.md",
+      "diff_from_prev": "diffs/2000-10-23_to_2004-04-07.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2004-04-07_to_2006-07-11.diff"
+    },
+    {
+      "date": "2007-03-01",
+      "path": "versions/2007-03-01.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2007-03-01.diff"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2007-03-01_to_2008-01-01.diff"
+    },
+    {
+      "date": "2008-04-07",
+      "path": "versions/2008-04-07.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2008-04-07.diff"
+    },
+    {
+      "date": "2010-04-09",
+      "path": "versions/2010-04-09.md",
+      "diff_from_prev": "diffs/2008-04-07_to_2010-04-09.diff"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "diff_from_prev": "diffs/2010-04-09_to_2017-07-18.diff"
+    },
+    {
+      "date": "2019-12-16",
+      "path": "versions/2019-12-16.md",
+      "diff_from_prev": "diffs/2017-07-18_to_2019-12-16.diff"
+    },
+    {
+      "date": "2020-10-30",
+      "path": "versions/2020-10-30.md",
+      "diff_from_prev": "diffs/2019-12-16_to_2020-10-30.diff"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2020-10-30_to_2023-01-01.diff"
+    },
+    {
+      "date": "2023-12-11",
+      "path": "versions/2023-12-11.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-12-11.diff"
+    },
+    {
+      "date": "2026-03-06",
+      "path": "versions/2026-03-06.md",
+      "diff_from_prev": "diffs/2023-12-11_to_2026-03-06.diff"
+    }
+  ]
+}

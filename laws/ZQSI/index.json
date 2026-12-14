@@ -1,0 +1,76 @@
+{
+  "law_code": "ZQSI",
+  "law_title": "Закон за частните съдебни изпълнители",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2005-09-01",
+      "path": "versions/2005-09-01.md"
+    },
+    {
+      "date": "2006-05-12",
+      "path": "versions/2006-05-12.md",
+      "diff_from_prev": "diffs/2005-09-01_to_2006-05-12.diff"
+    },
+    {
+      "date": "2007-04-16",
+      "path": "versions/2007-04-16.md",
+      "diff_from_prev": "diffs/2006-05-12_to_2007-04-16.diff"
+    },
+    {
+      "date": "2007-08-10",
+      "path": "versions/2007-08-10.md",
+      "diff_from_prev": "diffs/2007-04-16_to_2007-08-10.diff"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2007-08-10_to_2008-03-01.diff"
+    },
+    {
+      "date": "2008-08-08",
+      "path": "versions/2008-08-08.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2008-08-08.diff"
+    },
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md",
+      "diff_from_prev": "diffs/2008-08-08_to_2011-01-01.diff"
+    },
+    {
+      "date": "2012-01-01",
+      "path": "versions/2012-01-01.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2012-01-01.diff"
+    },
+    {
+      "date": "2012-07-02",
+      "path": "versions/2012-07-02.md",
+      "diff_from_prev": "diffs/2012-01-01_to_2012-07-02.diff"
+    },
+    {
+      "date": "2017-10-30",
+      "path": "versions/2017-10-30.md",
+      "diff_from_prev": "diffs/2012-07-02_to_2017-10-30.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-10-30_to_2018-01-01.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2019-01-01.diff"
+    },
+    {
+      "date": "2020-10-09",
+      "path": "versions/2020-10-09.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2020-10-09.diff"
+    },
+    {
+      "date": "2020-12-21",
+      "path": "versions/2020-12-21.md",
+      "diff_from_prev": "diffs/2020-10-09_to_2020-12-21.diff"
+    }
+  ]
+}
