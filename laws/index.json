@@ -147,6 +147,16 @@
     "versionCount": 2
   },
   {
+    "code": "ZBJRB",
+    "bgCode": "ЗБЖРБ",
+    "title": "Закон за българите, живеещи извън Република България",
+    "aliases": [
+      "Zakon Za Balgarite, Zhiveeshti Izvan Republika Balgariya"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 5
+  },
+  {
     "code": "ZBNZK",
     "bgCode": "ЗБНЗК",
     "title": "Закон за бюджета на националната здравноосигурителна каса за 2025 г.",
@@ -375,6 +385,16 @@
     ],
     "latestDate": "2023-12-11",
     "versionCount": 3
+  },
+  {
+    "code": "ZDP3",
+    "bgCode": "ЗДП",
+    "title": "Закон за държавния протокол",
+    "aliases": [
+      "Zakon Za Darzhavniya Protokol"
+    ],
+    "latestDate": "2015-11-01",
+    "versionCount": 4
   },
   {
     "code": "ZDPD",

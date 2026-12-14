@@ -1,0 +1,26 @@
+{
+  "law_code": "ZDP3",
+  "law_title": "Закон за държавния протокол",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2000-04-21",
+      "path": "versions/2000-04-21.md"
+    },
+    {
+      "date": "2009-05-12",
+      "path": "versions/2009-05-12.md",
+      "diff_from_prev": "diffs/2000-04-21_to_2009-05-12.diff"
+    },
+    {
+      "date": "2009-05-29",
+      "path": "versions/2009-05-29.md",
+      "diff_from_prev": "diffs/2009-05-12_to_2009-05-29.diff"
+    },
+    {
+      "date": "2015-11-01",
+      "path": "versions/2015-11-01.md",
+      "diff_from_prev": "diffs/2009-05-29_to_2015-11-01.diff"
+    }
+  ]
+}

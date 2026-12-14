@@ -1,0 +1,31 @@
+{
+  "law_code": "ZBJRB",
+  "law_title": "Закон за българите, живеещи извън Република България",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2000-04-14",
+      "path": "versions/2000-04-14.md"
+    },
+    {
+      "date": "2016-07-29",
+      "path": "versions/2016-07-29.md",
+      "diff_from_prev": "diffs/2000-04-14_to_2016-07-29.diff"
+    },
+    {
+      "date": "2021-03-15",
+      "path": "versions/2021-03-15.md",
+      "diff_from_prev": "diffs/2016-07-29_to_2021-03-15.diff"
+    },
+    {
+      "date": "2024-05-04",
+      "path": "versions/2024-05-04.md",
+      "diff_from_prev": "diffs/2021-03-15_to_2024-05-04.diff"
+    },
+    {
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2024-05-04_to_2026-06-19.diff"
+    }
+  ]
+}
