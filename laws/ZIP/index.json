@@ -4,13 +4,13 @@
   "aliases": [],
   "history": [
     {
-      "date": "2021-03-12",
-      "path": "versions/2021-03-12.md"
+      "date": "2021-03-15",
+      "path": "versions/2021-03-15.md"
     },
     {
       "date": "2023-10-13",
       "path": "versions/2023-10-13.md",
-      "diff_from_prev": "diffs/2021-03-12_to_2023-10-13.diff"
+      "diff_from_prev": "diffs/2021-03-15_to_2023-10-13.diff"
     },
     {
       "date": "2024-05-10",
@@ -18,9 +18,9 @@
       "diff_from_prev": "diffs/2023-10-13_to_2024-05-10.diff"
     },
     {
-      "date": "2026-06-16",
-      "path": "versions/2026-06-16.md",
-      "diff_from_prev": "diffs/2024-05-10_to_2026-06-16.diff"
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-19.diff"
     }
   ]
 }

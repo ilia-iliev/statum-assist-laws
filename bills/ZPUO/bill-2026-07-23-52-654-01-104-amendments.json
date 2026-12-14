@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-12T22:27:07.141Z",
+    "validatedAt": "2026-12-14T10:37:02.232Z",
     "totalOperations": 65,
     "appliedOperations": 65,
     "skippedOperations": []
@@ -51,8 +51,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "1619b5a64ab7b097d19c446b307f1cd5e3b98d4fb66fa2612f420a56468620b9",
-      "afterHash": "845b1aec7327a963e6f3ffb8a05b4edfce75fa9953e9a4b90a67dc8df0fcd2a8",
+      "beforeHash": "879af50508026199ef4137763cb75c6c30f81f3a515c70224a59124ad4e7f0e8",
+      "afterHash": "56217d63f36e1c8e83fabf6730e0a8d17a6e22cd373fd67b3316d52fbb137998",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -90,8 +90,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "845b1aec7327a963e6f3ffb8a05b4edfce75fa9953e9a4b90a67dc8df0fcd2a8",
-      "afterHash": "92d5f04ac94b6ef9649127603a75ea8722e2c0607c2dc359b69c6a30ff6a511d",
+      "beforeHash": "56217d63f36e1c8e83fabf6730e0a8d17a6e22cd373fd67b3316d52fbb137998",
+      "afterHash": "40842b9b58195c69d47350d5f9a59cf3d14a3f3924fed8413751fcf892c482ee",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -129,8 +129,8 @@
       "quotes": [
         "2"
       ],
-      "beforeHash": "92d5f04ac94b6ef9649127603a75ea8722e2c0607c2dc359b69c6a30ff6a511d",
-      "afterHash": "4d6cd821ade8f8b0e9b8861216591d2c74326924d4afac241a42675c1f3bb41b",
+      "beforeHash": "40842b9b58195c69d47350d5f9a59cf3d14a3f3924fed8413751fcf892c482ee",
+      "afterHash": "300d4413529a50d837661d4873a87227639d1d801cb19ec5d13e41d00d5d96ba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -168,8 +168,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "4d6cd821ade8f8b0e9b8861216591d2c74326924d4afac241a42675c1f3bb41b",
-      "afterHash": "cbf19c66f8639e9d75a832324d0c98e84f9273e49dd6e81b12d811485e500266",
+      "beforeHash": "300d4413529a50d837661d4873a87227639d1d801cb19ec5d13e41d00d5d96ba",
+      "afterHash": "284fab3ea48903c10edd9f48f9834c09f3429fa7b393ffa705e2e9b322d37598",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -212,8 +212,8 @@
       "quotes": [
         "7"
       ],
-      "beforeHash": "cbf19c66f8639e9d75a832324d0c98e84f9273e49dd6e81b12d811485e500266",
-      "afterHash": "9d28b3772286c61ceba2ab2c20d6d91fc2d587119933a4336d84fb4ceb16bf32",
+      "beforeHash": "284fab3ea48903c10edd9f48f9834c09f3429fa7b393ffa705e2e9b322d37598",
+      "afterHash": "9babab9e30c13b14a8f44eacb2d938b2a85831068c01bbc8914b507e2a6a6dcc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -260,8 +260,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "9d28b3772286c61ceba2ab2c20d6d91fc2d587119933a4336d84fb4ceb16bf32",
-      "afterHash": "e9c52ac844b4bb72bcbb7f49a5752d9dfea7c35ecfefa4c1fe3d327953115300",
+      "beforeHash": "9babab9e30c13b14a8f44eacb2d938b2a85831068c01bbc8914b507e2a6a6dcc",
+      "afterHash": "edb9038eb1268f1444c0bd80ff90186c14b07653901befc257b9594cecd77d04",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -306,8 +306,8 @@
       "renumberTo": "5",
       "derived": true,
       "quotes": [],
-      "beforeHash": "e9c52ac844b4bb72bcbb7f49a5752d9dfea7c35ecfefa4c1fe3d327953115300",
-      "afterHash": "c3fb2f26920c45ba9224fe31cdf8c9ae120cc16618d569db2e28c57352714c0a",
+      "beforeHash": "edb9038eb1268f1444c0bd80ff90186c14b07653901befc257b9594cecd77d04",
+      "afterHash": "657e90e36948f23040728e461b87fde6b5fff649370096057db68d00bed46546",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -352,8 +352,8 @@
       "renumberTo": "4",
       "derived": true,
       "quotes": [],
-      "beforeHash": "c3fb2f26920c45ba9224fe31cdf8c9ae120cc16618d569db2e28c57352714c0a",
-      "afterHash": "5507157ca3846d3a5be55abbca9355b2b682ff3818ea4eec03d67dbd3e4122c5",
+      "beforeHash": "657e90e36948f23040728e461b87fde6b5fff649370096057db68d00bed46546",
+      "afterHash": "f390f9b871420ffc4f5bf1fa6a711d44807b6f481502f3ed39f81c0fd425aac3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -400,8 +400,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "5507157ca3846d3a5be55abbca9355b2b682ff3818ea4eec03d67dbd3e4122c5",
-      "afterHash": "fab56f0b752ca49daba0f944bca486a772f00e9293a76aaf3e74de52c9d80940",
+      "beforeHash": "f390f9b871420ffc4f5bf1fa6a711d44807b6f481502f3ed39f81c0fd425aac3",
+      "afterHash": "0f4bb9f0ab7a0265466558c7609ed9e5178386742161139f8f0365a946326fa0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -445,8 +445,8 @@
       "quotes": [
         "7"
       ],
-      "beforeHash": "fab56f0b752ca49daba0f944bca486a772f00e9293a76aaf3e74de52c9d80940",
-      "afterHash": "61f243451e8e9ff630cbff69788a373b06dd5b094deb18857326aeb2f0c3d6dd",
+      "beforeHash": "0f4bb9f0ab7a0265466558c7609ed9e5178386742161139f8f0365a946326fa0",
+      "afterHash": "62b615e1dcef530c555bb511be54102c13226743232715c58ebbf95adb90eecb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -495,8 +495,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "61f243451e8e9ff630cbff69788a373b06dd5b094deb18857326aeb2f0c3d6dd",
-      "afterHash": "68c77f22b64b8018f6307d970ff7546f89c482cb28a388dad8e9a8a7ef4eb7d2",
+      "beforeHash": "62b615e1dcef530c555bb511be54102c13226743232715c58ebbf95adb90eecb",
+      "afterHash": "fa83265fca2ac76f4cfe9b2b5a97c11ce6a186c57189071129d6193faa605889",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -544,8 +544,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "68c77f22b64b8018f6307d970ff7546f89c482cb28a388dad8e9a8a7ef4eb7d2",
-      "afterHash": "351ac790174e4ac0114c0b7ed2b49b14dd102810b3eeea9e9fc1e7b9795ac0f0",
+      "beforeHash": "fa83265fca2ac76f4cfe9b2b5a97c11ce6a186c57189071129d6193faa605889",
+      "afterHash": "553d5b32ee74697850c7efe1b27a4211e6892328c52a290c3994f645da5fd131",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -582,8 +582,8 @@
       "quotes": [
         "Обучение, свързано с религиите, включително с елементи на конфесионално обучение, в системата на предучилищното и училищното образование се осъществява само при условията и по реда на този закон."
       ],
-      "beforeHash": "351ac790174e4ac0114c0b7ed2b49b14dd102810b3eeea9e9fc1e7b9795ac0f0",
-      "afterHash": "ca189fb42fc819f638e199ad36744ec596db219dd925a3bfe3935bb07e0c18ec",
+      "beforeHash": "553d5b32ee74697850c7efe1b27a4211e6892328c52a290c3994f645da5fd131",
+      "afterHash": "314d097dc2342ef8b1d76b07527b87d152f40566a9057bfea657866e0af4e512",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -619,8 +619,8 @@
       "quotes": [
         "4. езикова подкрепа на децата и учениците, които не владеят български език в достатъчна степен."
       ],
-      "beforeHash": "ca189fb42fc819f638e199ad36744ec596db219dd925a3bfe3935bb07e0c18ec",
-      "afterHash": "0e2d9ea4c480a70865c30494e750a314cb0035f733b3dc439c61def474398c51",
+      "beforeHash": "314d097dc2342ef8b1d76b07527b87d152f40566a9057bfea657866e0af4e512",
+      "afterHash": "8ec5822b6a6e665d22d0891231944ac4b0ff51d32b004867acf168ff51bf6dd2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -646,8 +646,8 @@
       "quotes": [
         "Чл. 16. (1) За децата и учениците, които не владеят български език в достатъчна степен за ефективно усвояване на компетентностите, заложени в държавните образователни стандарти за предучилищно образование и за общообразователна подготовка, включително за които българският език не е майчин, се предоставя езикова подкрепа според потребностите им.\n\n(2) Степента на владеене на български език се установява при условия и по ред, определени в държавния образователен стандарт за усвояването на българския книжовен език, чрез прилагане на утвърдени от министъра на образованието и науката стандартизирани инструменти.\n\n(3) Степента на владеене на български език се установява задължително:\n\n1. при постъпването на децата в предучилищно образование, както и в края му;\n\n2. при постъпването в първи клас на ученици, които не са били включени в предучилищно образование;\n\n3. при постъпването в системата на училищното образование на ученици, които са завършили клас, етап или степен в друга образователна система;\n\n4. при постъпване в системата на училищното образование на ученици с временна\nзакрила или търсещи или получили право на убежище или международна закрила, които\nне са завършили или не разполагат с документ за завършен клас, етап или степен в друга\nобразователна система.\n(4) Езикова подкрепа включва:\n1. обща подкрепа за личностно развитие чрез допълнителни модули или\nдопълнително обучение по български език, както и чрез консултации по български език;\n2. подготвителен езиков клас преди постъпването в първи клас\n(5) Видът на езиковата подкрепа по ал. 4 се определя от детската градина или\nучилището според потребностите на детето или ученика и степента на владеенето му на\nбългарски език.\n(6) Родителят е длъжен да осигури присъствието на детето си в определения по\nал. 5 вид езикова подкрепа.\n(7) Езиковата подкрепа по ал. 4, т. 2 се организира в дневна, индивидуална, или\nдистанционна форма на обучение.\n(9) Съдържанието на езиковата подкрепа по ал. 4, т. 2 се определя при условия и\nпо ред, определени в държавния образователен стандарт за усвояването на българския\nкнижовен език, а организацията - в държавния образователен стандарт за приобщаващо\nобразование – за езиковата подкрепа по ал. 4, т. 1, и в държавния образователен стандарт\nза организацията на дейностите в училищното образование – за езиковата подкрепа по\nал. 4, т. 2.\n(10) Децата и учениците, на които се предоставя езикова подкрепа, може да се\nвключват във всички форми на обща подкрепа за личностно развитие и в други\nорганизирани от институцията дейности в зависимост от степента, в която владеят\nбългарски език.\n(11) Езиковата подкрепа се финансира при условия и по ред, определени в\nдържавния образователен стандарт за финансирането на институциите."
       ],
-      "beforeHash": "0e2d9ea4c480a70865c30494e750a314cb0035f733b3dc439c61def474398c51",
-      "afterHash": "96add53f968f6b3fbc80fa6b517b727d05c8983f45d70cb4d5cc9f59b21af485",
+      "beforeHash": "8ec5822b6a6e665d22d0891231944ac4b0ff51d32b004867acf168ff51bf6dd2",
+      "afterHash": "ce3ec039b0f80553e429c5304bd71bc54826989b1395af36725254bc0ce49bf3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -680,8 +680,8 @@
       "quotes": [
         "при условията на чл. 16"
       ],
-      "beforeHash": "96add53f968f6b3fbc80fa6b517b727d05c8983f45d70cb4d5cc9f59b21af485",
-      "afterHash": "322e5072514a2c78f7c7d89c2f2b633669c184deb079d8037c6a955906141328",
+      "beforeHash": "ce3ec039b0f80553e429c5304bd71bc54826989b1395af36725254bc0ce49bf3",
+      "afterHash": "674f84899d3b04b6c683fad9b35308d0f015ff1b831e7dd29dbc128de9fe7e71",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -718,8 +718,8 @@
       "quotes": [
         "(3) В детските градини и училищата, в които се обучават деца и ученици с\nпредоставена временна закрила или търсещи или получили международна закрила в\n\nстраната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16."
       ],
-      "beforeHash": "322e5072514a2c78f7c7d89c2f2b633669c184deb079d8037c6a955906141328",
-      "afterHash": "6364951481c7ab844096207964f6842939a5fd89ed8fd79f42a4938820ec2e22",
+      "beforeHash": "674f84899d3b04b6c683fad9b35308d0f015ff1b831e7dd29dbc128de9fe7e71",
+      "afterHash": "3735ebdb86b91593213238f4f03c5a73b50a6e8ea820fa2277c31661e33d476c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -757,8 +757,8 @@
       "quotes": [
         "при осъществяването на езиковата подкрепа,"
       ],
-      "beforeHash": "6364951481c7ab844096207964f6842939a5fd89ed8fd79f42a4938820ec2e22",
-      "afterHash": "1bc74f9542cf934d3b6b4ea86ccc0ec21d10117f7d0b0c658a128baec32e9a86",
+      "beforeHash": "3735ebdb86b91593213238f4f03c5a73b50a6e8ea820fa2277c31661e33d476c",
+      "afterHash": "ecfe360e641c772262104a9ab48ddfde750928315dbea7be3d3a96bea99ed0cf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -787,8 +787,8 @@
       "quotes": [
         "(1) Овладяването на българския книжовен език от децата в предучилищното образование се проследява при провеждане на педагогическите ситуации в направление „Български език и литература“, както и в хода на предоставянето на обща подкрепа по чл. 16, ал. 4, т. 1."
       ],
-      "beforeHash": "1bc74f9542cf934d3b6b4ea86ccc0ec21d10117f7d0b0c658a128baec32e9a86",
-      "afterHash": "cc7b356c72585f69179ef46c50b326824b31b6aa25fc0601f8f28f77367730b0",
+      "beforeHash": "ecfe360e641c772262104a9ab48ddfde750928315dbea7be3d3a96bea99ed0cf",
+      "afterHash": "7735c70f3d4694e5882cb15e2b4d1458f35f45a910f4904fc2ed4c806a904e51",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -824,8 +824,8 @@
       "quotes": [
         "и е обект на проследяване в хода на езиковата подкрепа по чл. 16"
       ],
-      "beforeHash": "cc7b356c72585f69179ef46c50b326824b31b6aa25fc0601f8f28f77367730b0",
-      "afterHash": "fce565471f8250116e347cdac3d573e926663de926c9daf2251a2059e896f13e",
+      "beforeHash": "7735c70f3d4694e5882cb15e2b4d1458f35f45a910f4904fc2ed4c806a904e51",
+      "afterHash": "48971742c7f3a9dab3f4e4bb2cec363ae3426f47c62d89da9a2764fba5385966",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -860,8 +860,8 @@
       "quotes": [
         "(5) При условията и по реда на този закон всички училища, които осъществяват обучение в начален етап на основно образование, може да осигуряват подготовка по български език в подготвителен езиков клас."
       ],
-      "beforeHash": "fce565471f8250116e347cdac3d573e926663de926c9daf2251a2059e896f13e",
-      "afterHash": "d1c128199750da20be857380c6059b151b54b8840857ed81d6185b89a6df998b",
+      "beforeHash": "48971742c7f3a9dab3f4e4bb2cec363ae3426f47c62d89da9a2764fba5385966",
+      "afterHash": "d8bc482611fee1fac78908d4d1d3a85949136b1a1eff72295d98c6b8f86f350f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -892,8 +892,8 @@
       "quotes": [
         "както и учебният предмет Добродетели и религии"
       ],
-      "beforeHash": "d1c128199750da20be857380c6059b151b54b8840857ed81d6185b89a6df998b",
-      "afterHash": "f13b008013d291528fafd2545533fe2f4117eb96e7bed849ef98ca45c91dfd9d",
+      "beforeHash": "d8bc482611fee1fac78908d4d1d3a85949136b1a1eff72295d98c6b8f86f350f",
+      "afterHash": "92811adbb4021044f82b854c2ff94bb5ea9f0998e187192775b7e8e16e861b0b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -936,8 +936,8 @@
       "quotes": [
         "С изключение на учебния предмет Добродетели и религии, учебните програми"
       ],
-      "beforeHash": "f13b008013d291528fafd2545533fe2f4117eb96e7bed849ef98ca45c91dfd9d",
-      "afterHash": "24dad56e2f63ca4dae40b2a6bb37185c695aaf28260c5807ed7f205cf3f17091",
+      "beforeHash": "92811adbb4021044f82b854c2ff94bb5ea9f0998e187192775b7e8e16e861b0b",
+      "afterHash": "887f8884dd7e24eb5f80107e01187ba56d5c72ecc89b9df251a74959c2b5dc74",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -980,8 +980,8 @@
       "quotes": [
         "(8) Учебният предмет Добродетели и религии е насочен към ценностно формиране на личността и възпитание в добродетели и за изучаването му се разработват алтернативни учебни програми, предоставящи възможност за избор между учебно съдържание с елементи на конфесионално обучение и без елементи на конфесионално обучение. Изборът на учебна програма по учебния предмет Добродетели и религии се извършва при условията на чл. 12, ал. 2."
       ],
-      "beforeHash": "24dad56e2f63ca4dae40b2a6bb37185c695aaf28260c5807ed7f205cf3f17091",
-      "afterHash": "43c405b4a20d95b9a929627fa964b6879fd30afddf52e01a588bf6a3d0fa7379",
+      "beforeHash": "887f8884dd7e24eb5f80107e01187ba56d5c72ecc89b9df251a74959c2b5dc74",
+      "afterHash": "bbde1ef2eb3fd36ad347271cb68bdca79f7d941dc916bc42fe18d4a468ef86f1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1020,8 +1020,8 @@
       "quotes": [
         "(10) За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове."
       ],
-      "beforeHash": "43c405b4a20d95b9a929627fa964b6879fd30afddf52e01a588bf6a3d0fa7379",
-      "afterHash": "76c9d9a22b0b1976abcaa2756f4cd6dcd8b2edf9b809d94ce286225591819d9f",
+      "beforeHash": "bbde1ef2eb3fd36ad347271cb68bdca79f7d941dc916bc42fe18d4a468ef86f1",
+      "afterHash": "5eea9eb4fd40f71927dbcfa780e001572b83fc3844705289c441bb453d693837",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1049,8 +1049,8 @@
       "quotes": [
         "(2) В задължителните учебни часове в съответствие с държавния образователен стандарт за учебния план се включва и изучаването на учебния предмет Добродетели и религии."
       ],
-      "beforeHash": "76c9d9a22b0b1976abcaa2756f4cd6dcd8b2edf9b809d94ce286225591819d9f",
-      "afterHash": "336c0a02b77f2b54801409b8648a8bdfe4e386ecde1a123a7ccfbf9183e233a7",
+      "beforeHash": "5eea9eb4fd40f71927dbcfa780e001572b83fc3844705289c441bb453d693837",
+      "afterHash": "490ac5c84584befdd618f7743ec804f8718540472a868aaee62e70fc5f9bfe75",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1091,8 +1091,8 @@
       "quotes": [
         "(2) В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия."
       ],
-      "beforeHash": "336c0a02b77f2b54801409b8648a8bdfe4e386ecde1a123a7ccfbf9183e233a7",
-      "afterHash": "1ff21b38deeee58d1507fc323d8cb0d8a24c72c5c16d7e87bd06906cf3a889e6",
+      "beforeHash": "490ac5c84584befdd618f7743ec804f8718540472a868aaee62e70fc5f9bfe75",
+      "afterHash": "3798f2175e92771471d83c15287908efa5f8287d8cc1cbfd923292424e9a07af",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1127,8 +1127,8 @@
       "quotes": [
         "до един учебен час на класа"
       ],
-      "beforeHash": "1ff21b38deeee58d1507fc323d8cb0d8a24c72c5c16d7e87bd06906cf3a889e6",
-      "afterHash": "62c2ac14fd6650b26c153d24ca341f86a2dc1213f11619d40bcd1e35adf5e850",
+      "beforeHash": "3798f2175e92771471d83c15287908efa5f8287d8cc1cbfd923292424e9a07af",
+      "afterHash": "6f4763e552de70b21d697b4e9da4638264847edf7fa169b05600b7854dd85292",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1168,8 +1168,8 @@
       "quotes": [
         "с изключение на подготвителния езиков клас,"
       ],
-      "beforeHash": "62c2ac14fd6650b26c153d24ca341f86a2dc1213f11619d40bcd1e35adf5e850",
-      "afterHash": "0929af9d484e4095d555bc673e51555d919ae3c261b45625ea216c51b4931d2f",
+      "beforeHash": "6f4763e552de70b21d697b4e9da4638264847edf7fa169b05600b7854dd85292",
+      "afterHash": "82deebc3ea82f2f16920e20221d3dfbc3babde73069ac9a5b8d86473039c6b09",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1206,8 +1206,8 @@
       "quotes": [
         "Учениците, записани за обучение в подготвителен езиков клас, се организират в групи."
       ],
-      "beforeHash": "0929af9d484e4095d555bc673e51555d919ae3c261b45625ea216c51b4931d2f",
-      "afterHash": "fc9190ada7d5551a87521de97e6c51bc10e5a4e7a97c81e407514c7ab2fdd177",
+      "beforeHash": "82deebc3ea82f2f16920e20221d3dfbc3babde73069ac9a5b8d86473039c6b09",
+      "afterHash": "bb3f11d11eb71ea3e3b46f17d73f387b68704c782fff1c1069ab8f6333c33886",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1246,8 +1246,8 @@
       "quotes": [
         "(8) Индивидуално обучение може да се организира и за ученик, избрал обучение по учебна програма без елементи на конфесионално обучение на учебния предмет добродетели и религия, ако в училището няма достатъчен брой желаещи от класовете в съответния етап от степента на образование за сформиране на група."
       ],
-      "beforeHash": "fc9190ada7d5551a87521de97e6c51bc10e5a4e7a97c81e407514c7ab2fdd177",
-      "afterHash": "f4f97baf844ac78764d95a222dfe8eb9e98be68dc502e87ddeadb3192818d602",
+      "beforeHash": "bb3f11d11eb71ea3e3b46f17d73f387b68704c782fff1c1069ab8f6333c33886",
+      "afterHash": "abbe79adb51ba5b2242d0e556c9eee81ab9b93c8da9484958734d3d6753c135e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1276,8 +1276,8 @@
       "quotes": [
         "и групите"
       ],
-      "beforeHash": "f4f97baf844ac78764d95a222dfe8eb9e98be68dc502e87ddeadb3192818d602",
-      "afterHash": "603da0eb5d997b74bdd450a824e4d0712b8e527f7fc3d5b454b5b845b2d276a4",
+      "beforeHash": "abbe79adb51ba5b2242d0e556c9eee81ab9b93c8da9484958734d3d6753c135e",
+      "afterHash": "076bba0d8727a275a7a881e84884e5ca0d4e2bfbfc063a9121a4f0066da2cdb1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1311,8 +1311,8 @@
       "quotes": [
         "и групите"
       ],
-      "beforeHash": "603da0eb5d997b74bdd450a824e4d0712b8e527f7fc3d5b454b5b845b2d276a4",
-      "afterHash": "8c6ac28171f7b2cc3633e18fcd4add35a521e671ffdfaaae3ebfd17c0fd3a2a9",
+      "beforeHash": "076bba0d8727a275a7a881e84884e5ca0d4e2bfbfc063a9121a4f0066da2cdb1",
+      "afterHash": "5320bc2c29d1037bfc37daae9ad786c6040b4a0666c88e4e89a06e495b89efb3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1346,8 +1346,8 @@
       "quotes": [
         "7. ученик в подготвителен езиков клас"
       ],
-      "beforeHash": "8c6ac28171f7b2cc3633e18fcd4add35a521e671ffdfaaae3ebfd17c0fd3a2a9",
-      "afterHash": "0111254e4acf9a55ef2334c0f13445abeb2afeafea5a5128f9e53db0086e871a",
+      "beforeHash": "5320bc2c29d1037bfc37daae9ad786c6040b4a0666c88e4e89a06e495b89efb3",
+      "afterHash": "9636363ae446154c7668a769056fb514fb5c2efb744bcba7501550c1b5fbcec7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1390,8 +1390,8 @@
       "quotes": [
         "Обучението в подготвителния езиков клас се организира в групи"
       ],
-      "beforeHash": "0111254e4acf9a55ef2334c0f13445abeb2afeafea5a5128f9e53db0086e871a",
-      "afterHash": "1ba18572f15f298dfd1a416a49e830552143c3bb26ee222d15068e0027d7e67f",
+      "beforeHash": "9636363ae446154c7668a769056fb514fb5c2efb744bcba7501550c1b5fbcec7",
+      "afterHash": "f2bdddb01e447fe2e4e8eae0acbc801321d80336729c87e2fa3bc3c23836710e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1431,8 +1431,8 @@
       "quotes": [
         "6. учениците, които се обучават в подготвителен езиков клас, когато в училището няма достатъчен брой ученици за сформиране на група"
       ],
-      "beforeHash": "1ba18572f15f298dfd1a416a49e830552143c3bb26ee222d15068e0027d7e67f",
-      "afterHash": "4d76f95e25aaa9cb70e95fe48b03778ab02fd44879eae74803f07a9e1c4507f4",
+      "beforeHash": "f2bdddb01e447fe2e4e8eae0acbc801321d80336729c87e2fa3bc3c23836710e",
+      "afterHash": "57cb2c4f9e89306823f411ac21b6c1f4904c8ef8ed09348496547b921541e722",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1473,8 +1473,8 @@
       "quotes": [
         "Индивидуалната форма за учениците в подготвителен езиков клас включва\nиндивидуални часове, текуща обратна връзка и годишна оценка в съответствие с чл. 120,\nал. 9."
       ],
-      "beforeHash": "4d76f95e25aaa9cb70e95fe48b03778ab02fd44879eae74803f07a9e1c4507f4",
-      "afterHash": "4b849ab41c3863b40e425f83f233a70ca37c8f983987a7ec4a5f7da778b3f7c6",
+      "beforeHash": "57cb2c4f9e89306823f411ac21b6c1f4904c8ef8ed09348496547b921541e722",
+      "afterHash": "28c86cdc0ccdde00344110b6213318c3d3f985aeeffedd27df15144c1588f0c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1523,8 +1523,8 @@
       "quotes": [
         "а обучението в подготвения\nезиков клас – по учебната програма по чл. 76, ал. 10"
       ],
-      "beforeHash": "4b849ab41c3863b40e425f83f233a70ca37c8f983987a7ec4a5f7da778b3f7c6",
-      "afterHash": "3e942f3a44a567acb0e955d10c4eb5b73e8d65554f5ef7f8f81b4c29e1b9acc7",
+      "beforeHash": "28c86cdc0ccdde00344110b6213318c3d3f985aeeffedd27df15144c1588f0c4",
+      "afterHash": "adeccd84e438f8f917cccbced80b24d4fdda3be64b36edd03225279124ced77d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1570,8 +1570,8 @@
       "quotes": [
         "(2) По изключение дистанционна форма може да се организира и за обучение:\n1. в класовете от I до IV включително - когато ученикът е на лечение в чужбина\nза период над 30 дни;\n2. на ученици от подготвения езиков клас - когато в училището няма\nдостатъчен брой ученици за сформиране на група."
       ],
-      "beforeHash": "3e942f3a44a567acb0e955d10c4eb5b73e8d65554f5ef7f8f81b4c29e1b9acc7",
-      "afterHash": "392e64158a393ff1d0106e60f4d2ccc4bd4c6e048fd928bda322d6870906bdaf",
+      "beforeHash": "adeccd84e438f8f917cccbced80b24d4fdda3be64b36edd03225279124ced77d",
+      "afterHash": "2866e1bc18a72d714530a71a1b062cdfb290fc36e8589205e46ba5b47bbfe56b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1620,8 +1620,8 @@
       "quotes": [
         "а за учениците от подготвения\nезиков клас – по учебната програма по чл. 76, ал. 10"
       ],
-      "beforeHash": "392e64158a393ff1d0106e60f4d2ccc4bd4c6e048fd928bda322d6870906bdaf",
-      "afterHash": "a007409c79cb3aab13245a54ec63425a0d35eeb4fff84f533e8858bea9a9b022",
+      "beforeHash": "2866e1bc18a72d714530a71a1b062cdfb290fc36e8589205e46ba5b47bbfe56b",
+      "afterHash": "0e55fd5b7141da6d15d0972c23804a7a508bbfc286c88d7aac18baac4bc7077f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1667,8 +1667,8 @@
       "quotes": [
         "Дистанционната форма на обучение в подготвения езиков клас включва\nучебни часове, самоподготовка, текуща обратна връзка и определяне на годишна оценка\nпо чл. 120, ал. 9."
       ],
-      "beforeHash": "a007409c79cb3aab13245a54ec63425a0d35eeb4fff84f533e8858bea9a9b022",
-      "afterHash": "9c06cd30d524a8201f7bb776670598682b82d3b3e44566190f125f138ed9b966",
+      "beforeHash": "0e55fd5b7141da6d15d0972c23804a7a508bbfc286c88d7aac18baac4bc7077f",
+      "afterHash": "5a094955351041d5232d3e1d7ca60ac9605c38b8058162e0734465a090ae7019",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1709,8 +1709,8 @@
       "quotes": [
         "(5) За учениците в подготвения езиков клас, оценката е показател за степента,\nв която са постигнати очакваните резултати, заложени в учебната програма по чл. 76, ал.\n10."
       ],
-      "beforeHash": "9c06cd30d524a8201f7bb776670598682b82d3b3e44566190f125f138ed9b966",
-      "afterHash": "c66fbc771ed8770160278355c11b2d599f84e4a0fb77f33d69d0278d70550677",
+      "beforeHash": "5a094955351041d5232d3e1d7ca60ac9605c38b8058162e0734465a090ae7019",
+      "afterHash": "e52f96404eb9736b72af25fac1c5f3d31417f413e7eb32a96cb6cca845bef760",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1756,8 +1756,8 @@
       "quotes": [
         "по учебния предмет Добродетели и религии,"
       ],
-      "beforeHash": "c66fbc771ed8770160278355c11b2d599f84e4a0fb77f33d69d0278d70550677",
-      "afterHash": "a43e19d66f95c377c545dff9bf85f27f7c5c76bc25cba8714093c8c96ea14e3a",
+      "beforeHash": "e52f96404eb9736b72af25fac1c5f3d31417f413e7eb32a96cb6cca845bef760",
+      "afterHash": "5d23e2ac3f2ea7ddbb35479a72759508d8f49b3750c3daf714359e16b010b9d8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1803,8 +1803,8 @@
       "quotes": [
         "(9) На учениците от подготвения езиков клас се поставя само годишна оценка\nза владеенето на български език, която се изразява с качествен показател „владее езика в\nдостатъчна степен“ или „не владее езика в достатъчна степен“."
       ],
-      "beforeHash": "a43e19d66f95c377c545dff9bf85f27f7c5c76bc25cba8714093c8c96ea14e3a",
-      "afterHash": "0a7cda2cd4f71a3fb3f62cf4046daf404105682160977dae571166bef07fd97a",
+      "beforeHash": "5d23e2ac3f2ea7ddbb35479a72759508d8f49b3750c3daf714359e16b010b9d8",
+      "afterHash": "a799985402ef81c4b46d2ad83ac8f2d4c9a5273b0f9a1352610159a8cdfc0c88",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1832,8 +1832,8 @@
       "quotes": [
         "(3) С изключение на случаите по чл. 124, ал. 1, ученик в началния етап на основно\nобразование продължава обучението си в следващия клас независимо от годишните си\n\nоценки по изучаваните учебни предмети, а ученик в I клас – независимо от общата си\nгодишна оценка, ако се обучава в дневна, индивидуална, самостоятелна, дистанционна\nили комбинирана форма и неговата възраст е съответната за този клас или я надхвърля,\nно с не повече от три години."
       ],
-      "beforeHash": "0a7cda2cd4f71a3fb3f62cf4046daf404105682160977dae571166bef07fd97a",
-      "afterHash": "04976089af1533aa2ed478541dc146602a534749ad2183daa444287c8c03bac1",
+      "beforeHash": "a799985402ef81c4b46d2ad83ac8f2d4c9a5273b0f9a1352610159a8cdfc0c88",
+      "afterHash": "920de3f6db3d92598d1bd905d48ebf8b0808194b63d36f2164466f8dbc7a2bfd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1870,8 +1870,8 @@
       "quotes": [
         "(4) Ученик в подготвителния езиков клас продължава обучението си в първи клас\nнезависимо от годишната си оценка."
       ],
-      "beforeHash": "04976089af1533aa2ed478541dc146602a534749ad2183daa444287c8c03bac1",
-      "afterHash": "eeefaba70032b4a969503dd88bffd3526fd9f2cc5a9fec82e093a5722101e05b",
+      "beforeHash": "920de3f6db3d92598d1bd905d48ebf8b0808194b63d36f2164466f8dbc7a2bfd",
+      "afterHash": "9fd3ea3227e9a0bc7bf96837fc23be77cd72ecbd78a1189e6357b7da21426dfe",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1899,8 +1899,8 @@
       "quotes": [
         "(2) За учениците по ал. 1 от I клас, които не са постигнали очакваните резултати,\nзаложени в учебната програма по Български език и литература, се прилага\nинструментариум за диагностика на владеенето на български език, утвърден със заповед\nна министъра на образованието и науката. Инструментариумът се прилага от учител в\nначален етап на основната степен, който се определя със заповед на директора на\nучилището и не може да е учителят, който преподава на ученика по учебния предмет\nБългарски език и литература."
       ],
-      "beforeHash": "eeefaba70032b4a969503dd88bffd3526fd9f2cc5a9fec82e093a5722101e05b",
-      "afterHash": "87be27804c62dfc5c713c757c9b45097b3b00fc49a5b600e4a6d91abd8c0656f",
+      "beforeHash": "9fd3ea3227e9a0bc7bf96837fc23be77cd72ecbd78a1189e6357b7da21426dfe",
+      "afterHash": "edc13a88ff75d7341305721c21a7305e553fe2719d9992f3a39d8baeae247328",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1933,8 +1933,8 @@
       "quotes": [
         "(3) Ученикът по ал. 2 повтаря класа, когато резултатите от приложения\nИнструментариум показват, че той не владее български език в достатъчна степен за\nефективно усвояване на компетентностите, заложени в държавния образователен\nстандарт за общообразователна подготовка. В останалите случаи, ученикът продължава\nобучението си във II клас, като му се предоставя езикова подкрепа по чл. 16, ал. 4, т. 1."
       ],
-      "beforeHash": "87be27804c62dfc5c713c757c9b45097b3b00fc49a5b600e4a6d91abd8c0656f",
-      "afterHash": "9e30c02f2705ac080a3bc8865c2d20edb9e7f2ee1aabca8b94bcaadd81056771",
+      "beforeHash": "edc13a88ff75d7341305721c21a7305e553fe2719d9992f3a39d8baeae247328",
+      "afterHash": "f93163073c1e98bc1c817ae68aefc03ba7e49ca51f193fa64a98890afc2a734e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1963,8 +1963,8 @@
       "quotes": [
         "За учениците по ал. 1 и ал. 3, изр. първо, с изключение на тези, които са се\nобучавали в самостоятелна форма, както и за учениците от подготвителния клас,\nполучили годишна оценка „не владее езика в достатъчна степен“, задължително се\nорганизира допълнително обучение по време на лятната ваканция при условия и по ред,\nопределени със заповед на директора на училището."
       ],
-      "beforeHash": "9e30c02f2705ac080a3bc8865c2d20edb9e7f2ee1aabca8b94bcaadd81056771",
-      "afterHash": "268ccdc838b67b6f0338371a3feda6f8c061a749d857cde52732e4a5c49a71e7",
+      "beforeHash": "f93163073c1e98bc1c817ae68aefc03ba7e49ca51f193fa64a98890afc2a734e",
+      "afterHash": "f92a405f49fdb925efa7304373770db6b5b820c371853c0565023ac98bf09734",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1998,8 +1998,8 @@
       "quotes": [
         "(3) На ученик, преминал обучение в подготвителен езиков клас, се издава\nудостоверение за завършения клас, в което се вписва годишната оценка и се дават\nпрепоръки за езикова подкрепа през следващата учебна година."
       ],
-      "beforeHash": "268ccdc838b67b6f0338371a3feda6f8c061a749d857cde52732e4a5c49a71e7",
-      "afterHash": "c301cacc7104d24da26ec6b7f66418c3f381b625ecc332b7ace9c193818f5e63",
+      "beforeHash": "f92a405f49fdb925efa7304373770db6b5b820c371853c0565023ac98bf09734",
+      "afterHash": "e757d1822100162e4d6a8cfe4ad27db3189a50caf74427bbaa9e229eb285bfa5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2027,8 +2027,8 @@
       "quotes": [
         "както от подготвителния езиков клас,"
       ],
-      "beforeHash": "c301cacc7104d24da26ec6b7f66418c3f381b625ecc332b7ace9c193818f5e63",
-      "afterHash": "3a2585346dde34518c52344997d64c728c004b8da447742fb0ad9dff5f3430eb",
+      "beforeHash": "e757d1822100162e4d6a8cfe4ad27db3189a50caf74427bbaa9e229eb285bfa5",
+      "afterHash": "c09e7ca9d5b2e5209664cb18afb5e2706e53d07ab94f6470157e5fa319a7d3c8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2058,8 +2058,8 @@
       "quotes": [
         "3. обучение в подготвителния езиков клас"
       ],
-      "beforeHash": "3a2585346dde34518c52344997d64c728c004b8da447742fb0ad9dff5f3430eb",
-      "afterHash": "6f0edf8076076ecf11a2084aab3e5905df2d0e7f9731bac497a22ad5dbae1e55",
+      "beforeHash": "c09e7ca9d5b2e5209664cb18afb5e2706e53d07ab94f6470157e5fa319a7d3c8",
+      "afterHash": "d7159b8472ad931b16da299abfd4454927886a7503ccbbaff90f110d72ad785b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2100,8 +2100,8 @@
       "quotes": [
         "Добродетели и религии"
       ],
-      "beforeHash": "6f0edf8076076ecf11a2084aab3e5905df2d0e7f9731bac497a22ad5dbae1e55",
-      "afterHash": "a57039d5cb5b9870d034e53f421675b0d1bdc624229ee4f3d1b2a3660012f409",
+      "beforeHash": "d7159b8472ad931b16da299abfd4454927886a7503ccbbaff90f110d72ad785b",
+      "afterHash": "4f785f1ea9f085787158ebb927cc8f6588cf741bb99575f115c3f65f2d21bfb7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2131,8 +2131,8 @@
       "quotes": [
         "2. се обучава в подготвителен езиков клас независимо от формата на обучение или в I-XII клас в дневна, вечерна или комбинирана форма и не е посещавал училище по неуважителни причини за период, по-дълъг от два месеца;"
       ],
-      "beforeHash": "a57039d5cb5b9870d034e53f421675b0d1bdc624229ee4f3d1b2a3660012f409",
-      "afterHash": "6ba47cd7c6b5ae9aee27509e7841c85ba9f04e790edf858a9f887fd4950fb8e5",
+      "beforeHash": "4f785f1ea9f085787158ebb927cc8f6588cf741bb99575f115c3f65f2d21bfb7",
+      "afterHash": "26b006f7315764b78fcdc8a5f49520ee559c75e7dfa735a4ee486227d44fff99",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2173,8 +2173,8 @@
       "quotes": [
         "от 50 до 150 евро"
       ],
-      "beforeHash": "6ba47cd7c6b5ae9aee27509e7841c85ba9f04e790edf858a9f887fd4950fb8e5",
-      "afterHash": "709b79d537aa6503a3e6370fae89deae9c7542b3f015cdff159e57f4a7fbc0bc",
+      "beforeHash": "26b006f7315764b78fcdc8a5f49520ee559c75e7dfa735a4ee486227d44fff99",
+      "afterHash": "f04d15fd09c185914dbf886575069896e1184219213b5a0cf9d6e542c96c02b0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2215,8 +2215,8 @@
       "quotes": [
         "(2) С глоба в размер от 50 до 150 евро се наказват родители, които не осигуряват присъствието на децата си в поне 70 на сто от:\n1. педагогическите ситуации, предвидени за възрастовата група – за децата, подлежащи на задължително предучилищно образование, записани в целодневна, полудневна или почасова форма на организация в детска градина или училище;\n2. сбора на задължителните и избираемите учебни часове от училищния учебен план – за децата, подлежащи на задължително училищно образование, записани в дневна, вечерна, дистанционна или комбинирана форма на обучение в училище;\n3. учебните часове, предвидени в учебната програма за обучение в подготвителния езиков клас или в допълнителното обучение по чл. 124, ал. 4."
       ],
-      "beforeHash": "709b79d537aa6503a3e6370fae89deae9c7542b3f015cdff159e57f4a7fbc0bc",
-      "afterHash": "c9c79d6a2c74f61aafe1b001f9f8c4957bceacec9604bfa78cfab99a71b1cd3b",
+      "beforeHash": "f04d15fd09c185914dbf886575069896e1184219213b5a0cf9d6e542c96c02b0",
+      "afterHash": "65411fe245ce06ad93042c02723b28da0106fbd0f98b58541c16e05dc673b9d8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2256,8 +2256,8 @@
       "newText": "",
       "description": "Отменя чл. 347, ал. 3",
       "quotes": [],
-      "beforeHash": "c9c79d6a2c74f61aafe1b001f9f8c4957bceacec9604bfa78cfab99a71b1cd3b",
-      "afterHash": "97cb737d641f3d1c5737bd216acb152c15f3696ce48a2ef21eb03910c7e6df38",
+      "beforeHash": "65411fe245ce06ad93042c02723b28da0106fbd0f98b58541c16e05dc673b9d8",
+      "afterHash": "9771aa9f03563a9b7059685c075816e014fb9e8dd8cc5a4993b8f90dd39554b2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2297,8 +2297,8 @@
       "quotes": [
         "от 100 до 500 евро"
       ],
-      "beforeHash": "97cb737d641f3d1c5737bd216acb152c15f3696ce48a2ef21eb03910c7e6df38",
-      "afterHash": "6fbaea76ebb48e898e2daef32cf6656e29c2889e097ea4430d42bc5afdaad17f",
+      "beforeHash": "9771aa9f03563a9b7059685c075816e014fb9e8dd8cc5a4993b8f90dd39554b2",
+      "afterHash": "3047cd59b82f972c1281e5c6b6ac5eae3343a0d444d34ec41fcd03f2a4bf15b4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2341,8 +2341,8 @@
       "quotes": [
         "от 5000 до 10 000 евро"
       ],
-      "beforeHash": "6fbaea76ebb48e898e2daef32cf6656e29c2889e097ea4430d42bc5afdaad17f",
-      "afterHash": "eb589c4f1f11872bf1ec5831fd35858a8b36eb63163f383391575bfbd131b2bb",
+      "beforeHash": "3047cd59b82f972c1281e5c6b6ac5eae3343a0d444d34ec41fcd03f2a4bf15b4",
+      "afterHash": "82377243b81111fd5a42be790847b0394de3850e78397eb82f23100987568ce9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2380,8 +2380,8 @@
       "quotes": [
         "от 1000 до 5000 евро"
       ],
-      "beforeHash": "eb589c4f1f11872bf1ec5831fd35858a8b36eb63163f383391575bfbd131b2bb",
-      "afterHash": "bf0a576ace852591be8626edb46776a52fdda4d4557e018483f3ec4903de859b",
+      "beforeHash": "82377243b81111fd5a42be790847b0394de3850e78397eb82f23100987568ce9",
+      "afterHash": "e81643e66822d5f326267c8655df21b17f03df53b9dd9cb0ec482a7398bf26c1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2416,8 +2416,8 @@
       "quotes": [
         "от 5000 до 10 000 евро"
       ],
-      "beforeHash": "bf0a576ace852591be8626edb46776a52fdda4d4557e018483f3ec4903de859b",
-      "afterHash": "24d0da370f5c87b77101d3c99b649e59a2f0125942efe74c9d185c799bad18f4",
+      "beforeHash": "e81643e66822d5f326267c8655df21b17f03df53b9dd9cb0ec482a7398bf26c1",
+      "afterHash": "728c551e6813bbcd3168b95e751f896dafb0f74f0f0674ba2d01a67d4755caf4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2450,8 +2450,8 @@
       "quotes": [
         "от 1000 до 5000 евро"
       ],
-      "beforeHash": "24d0da370f5c87b77101d3c99b649e59a2f0125942efe74c9d185c799bad18f4",
-      "afterHash": "b426c915161ad139c4626a7849f9a807ef005d608deda8ce1f431ace7b301a6f",
+      "beforeHash": "728c551e6813bbcd3168b95e751f896dafb0f74f0f0674ba2d01a67d4755caf4",
+      "afterHash": "4da57027b32776f6cec6fbad36af1d9bd6e9508fd6b21174febe6aca811f86a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2484,8 +2484,8 @@
       "quotes": [
         "13а „Конфесионално обучение“ е обучение за основните положения на религиите на признатото източноправославно вероизповедание, като и на регистрираните вероизповедания по Закона за вероизповеданията с повече от 8 на сто на самоопределилите се към съответното вероизповедание лица спрямо общия брой на\n\nпреброените лица при последното преброяване на населението по данни на Националния\nстатистически институт."
       ],
-      "beforeHash": "b426c915161ad139c4626a7849f9a807ef005d608deda8ce1f431ace7b301a6f",
-      "afterHash": "7bac53bb5b9d122f4929be7bd6c0d206bcae0cc78c6d665bdd7d157c21c3a4cf",
+      "beforeHash": "4da57027b32776f6cec6fbad36af1d9bd6e9508fd6b21174febe6aca811f86a7",
+      "afterHash": "1eae7e2d3e5f0133d92b1f23cf841ad434a461bf0e8ba55f6ce99e19ff945f0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2511,8 +2511,8 @@
       "quotes": [
         "Предоставянето на езикова подкрепа под формата на подготвителен езиков\nклас започва от учебната 2027-2028 година."
       ],
-      "beforeHash": "7bac53bb5b9d122f4929be7bd6c0d206bcae0cc78c6d665bdd7d157c21c3a4cf",
-      "afterHash": "7476a04fdf622ff1abff978cd6dc702a59820ac13ea2daa12c324f553e7cb4ab",
+      "beforeHash": "1eae7e2d3e5f0133d92b1f23cf841ad434a461bf0e8ba55f6ce99e19ff945f0d",
+      "afterHash": "5901c243c43902476bb1614419f616d267be0affe683a115434f3ea93cffd5ec",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2538,8 +2538,8 @@
       "quotes": [
         "Обучението по учебния предмет Добродетели и религии в училищата започва\nот учебната 2028-2029 година за учениците, които постъпват в I клас, като през\nследващите години се въвежда последователно в съответствие с държавния\nобразователен стандарт за учебния план."
       ],
-      "beforeHash": "7476a04fdf622ff1abff978cd6dc702a59820ac13ea2daa12c324f553e7cb4ab",
-      "afterHash": "58db13f534db0062b4f4dab55c16c1c938d3208bb444eb02f9b469fb845a0429",
+      "beforeHash": "5901c243c43902476bb1614419f616d267be0affe683a115434f3ea93cffd5ec",
+      "afterHash": "bcc04ad748ad1af1719c0d63fe588b14c5d28f94641162ec8e708362e7f3edaa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2674,7 +2674,7 @@
             },
             {
               "type": "delete",
-              "text": "**(8)** Учебните предмети по ал. 5 се изучават по учебни програми, утвърдени от директора на училището. Учебните програми определят и броя учебни часове за изучаването им."
+              "text": "**(8)** Учебните предмети по ал. 5 се изучават по учебни програми, утвърдени от директора на училището. Учебните програми определят и броя учебни часове за изучаването им"
             },
             {
               "type": "add",
@@ -2690,7 +2690,11 @@
             },
             {
               "type": "add",
-              "text": "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове."
+              "text": "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове"
+            },
+            {
+              "type": "context",
+              "text": "."
             }
           ]
         }
@@ -2734,7 +2738,8 @@
         "",
         "**(9)** Учебните предмети по ал. 5 се изучават по учебни програми, утвърдени от директора на училището. Учебните програми определят и броя учебни часове за изучаването им.",
         "",
-        "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове."
+        "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -2832,7 +2837,8 @@
         "",
         "2. (нова - ДВ, бр. 17 от 2020 г.) училищата по изкуствата;",
         "",
-        "3. (нова - ДВ, бр. 17 от 2020 г.) спортните училища."
+        "3. (нова - ДВ, бр. 17 от 2020 г.) спортните училища.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -2854,7 +2860,8 @@
         "",
         "2. (нова - ДВ, бр. 17 от 2020 г.) училищата по изкуствата;",
         "",
-        "3. (нова - ДВ, бр. 17 от 2020 г.) спортните училища."
+        "3. (нова - ДВ, бр. 17 от 2020 г.) спортните училища.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3070,7 +3077,8 @@
         "",
         "3. (нова - ДВ, бр. 69 от 2024 г.) извършване на пропаганда, популяризиране или подстрекаване по какъвто и да е начин, пряко или косвено, на идеи и възгледи, свързани с нетрадиционна сексуална ориентация и/или определяне на полова идентичност, различна от биологичната.",
         "",
-        "**(3)** (Нова - ДВ, бр. 34 от 2022 г.) В системата на предучилищното и училищното образование идеологии, доктрини и системи от възгледи и идеи се изучават за постигане на целите по чл. 5, за формиране на национално самочувствие, патриотичен дух и родолюбие у децата и учениците и при спазване на държавните образователни стандарти и на учебните програми."
+        "**(3)** (Нова - ДВ, бр. 34 от 2022 г.) В системата на предучилищното и училищното образование идеологии, доктрини и системи от възгледи и идеи се изучават за постигане на целите по чл. 5, за формиране на национално самочувствие, патриотичен дух и родолюбие у децата и учениците и при спазване на държавните образователни стандарти и на учебните програми.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -3086,7 +3094,8 @@
         "",
         "3. (нова - ДВ, бр. 69 от 2024 г.) извършване на пропаганда, популяризиране или подстрекаване по какъвто и да е начин, пряко или косвено, на идеи и възгледи, свързани с нетрадиционна сексуална ориентация и/или определяне на полова идентичност, различна от биологичната.",
         "",
-        "**(3)** (Нова - ДВ, бр. 34 от 2022 г.) В системата на предучилищното и училищното образование идеологии, доктрини и системи от възгледи и идеи се изучават за постигане на целите по чл. 5, за формиране на национално самочувствие, патриотичен дух и родолюбие у децата и учениците и при спазване на държавните образователни стандарти и на учебните програми."
+        "**(3)** (Нова - ДВ, бр. 34 от 2022 г.) В системата на предучилищното и училищното образование идеологии, доктрини и системи от възгледи и идеи се изучават за постигане на целите по чл. 5, за формиране на национално самочувствие, патриотичен дух и родолюбие у децата и учениците и при спазване на държавните образователни стандарти и на учебните програми.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3135,7 +3144,8 @@
         "",
         "3. процеса на общуване в системата на предучилищното и училищното образование.",
         "",
-        "4. езикова подкрепа на децата и учениците, които не владеят български език в достатъчна степен."
+        "4. езикова подкрепа на децата и учениците, които не владеят български език в достатъчна степен.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3256,7 +3266,8 @@
         "",
         "(10) Децата и учениците, на които се предоставя езикова подкрепа, може да се включват във всички форми на обща подкрепа за личностно развитие и в други организирани от институцията дейности в зависимост от степента, в която владеят български език.",
         "",
-        "(11) Езиковата подкрепа се финансира при условия и по ред, определени в държавния образователен стандарт за финансирането на институциите."
+        "(11) Езиковата подкрепа се финансира при условия и по ред, определени в държавния образователен стандарт за финансирането на институциите.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3317,7 +3328,8 @@
         "",
         "",
         "",
-        "**(3)** В детските градини и училищата, в които се обучават деца и ученици с предоставена временна закрила или търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16."
+        "**(3)** В детските градини и училищата, в които се обучават деца и ученици с предоставена временна закрила или търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3430,7 +3442,8 @@
         "",
         "**(4)** Гимназиите осигуряват и профилирана и/или професионална подготовка.",
         "",
-        "**(5)** При условията и по реда на този закон всички училища, които осъществяват обучение в начален етап на основно образование, може да осигуряват подготовка по български език в подготвителен езиков клас."
+        "**(5)** При условията и по реда на този закон всички училища, които осъществяват обучение в начален етап на основно образование, може да осигуряват подготовка по български език в подготвителен езиков клас.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3475,7 +3488,8 @@
         "",
         "",
         "",
-        "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия."
+        "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -3676,7 +3690,8 @@
         "",
         "**(7)** При условията на този закон за ученик от паралелка може да се организира и индивидуално обучение по отделен учебен предмет или модул.",
         "",
-        "**(8)** Индивидуално обучение може да се организира и за ученик, избрал обучение по учебна програма без елементи на конфесионално обучение на учебния предмет добродетели и религия, ако в училището няма достатъчен брой желаещи от класовете в съответния етап от степента на образование за сформиране на група."
+        "**(8)** Индивидуално обучение може да се организира и за ученик, избрал обучение по учебна програма без елементи на конфесионално обучение на учебния предмет добродетели и религия, ако в училището няма достатъчен брой желаещи от класовете в съответния етап от степента на образование за сформиране на група.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -4199,7 +4214,8 @@
         "",
         "**(8)** Когато се установи, че учениците по ал. 7 са постигнали изискванията на учебната програма по учебен предмет от училищния учебен план, се поставя оценка с количествен показател и по този учебен предмет и обучението по индивидуална учебна програма се преустановява.",
         "",
-        "**(9)** На учениците от подготвения езиков клас се поставя само годишна оценка за владеенето на български език, която се изразява с качествен показател „владее езика в достатъчна степен“ или „не владее езика в достатъчна степен“."
+        "**(9)** На учениците от подготвения езиков клас се поставя само годишна оценка за владеенето на български език, която се изразява с качествен показател „владее езика в достатъчна степен“ или „не владее езика в достатъчна степен“.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -4254,7 +4270,8 @@
         "",
         "**(3)** С изключение на случаите по чл. 124, ал. 1, ученик в началния етап на основно образование продължава обучението си в следващия клас независимо от годишните си оценки по изучаваните учебни предмети, а ученик в I клас – независимо от общата си годишна оценка, ако се обучава в дневна, индивидуална, самостоятелна, дистанционна или комбинирана форма и неговата възраст е съответната за този клас или я надхвърля, но с не повече от три години.",
         "",
-        "**(4)** Ученик в подготвителния езиков клас продължава обучението си в първи клас независимо от годишната си оценка."
+        "**(4)** Ученик в подготвителния езиков клас продължава обучението си в първи клас независимо от годишната си оценка.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -4295,7 +4312,8 @@
         "",
         "**(2)** Извън случаите по ал. 1 завършено обучение в определен клас се удостоверява с ученическа книжка.",
         "",
-        "**(3)** На ученик, преминал обучение в подготвителен езиков клас, се издава удостоверение за завършения клас, в което се вписва годишната оценка и се дават препоръки за езикова подкрепа през следващата учебна година."
+        "**(3)** На ученик, преминал обучение в подготвителен езиков клас, се издава удостоверение за завършения клас, в което се вписва годишната оценка и се дават препоръки за езикова подкрепа през следващата учебна година.",
+        ""
       ],
       "lawCode": "ZPUO"
     },
@@ -5709,7 +5727,7 @@
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
         "",
-        "(обн. - ДВ, бр. 82 от 2020 г., в сила от 18.09.2020 г.)",
+        "(обн. - ДВ, бр. 82 от 2020 г., в сила от 21.09.2020 г.)",
         "",
         "## § 15.",
         "",
@@ -5733,7 +5751,7 @@
         "",
         "Заключителна разпоредба към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
         "",
-        "(обн. - ДВ, бр. 11 от 2023 г., в сила от 02.02.2023 г.)",
+        "(обн. - ДВ, бр. 11 от 2023 г., в сила от 05.02.2023 г.)",
         "",
         "## § 12.",
         "",
@@ -6324,7 +6342,7 @@
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
         "",
-        "(обн. - ДВ, бр. 82 от 2020 г., в сила от 18.09.2020 г.)",
+        "(обн. - ДВ, бр. 82 от 2020 г., в сила от 21.09.2020 г.)",
         "",
         "## § 15.",
         "",
@@ -6348,7 +6366,7 @@
         "",
         "Заключителна разпоредба към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
         "",
-        "(обн. - ДВ, бр. 11 от 2023 г., в сила от 02.02.2023 г.)",
+        "(обн. - ДВ, бр. 11 от 2023 г., в сила от 05.02.2023 г.)",
         "",
         "## § 12.",
         "",
@@ -6457,11 +6475,15 @@
           },
           {
             "type": "delete",
-            "text": "**(3)** В детските градини и училищата, в които се обучават деца и ученици, търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, се осигурява при необходимост допълнително обучение по български език при условия и по ред, определени в държавния образователен стандарт за усвояването на българския книжовен език и в държавния образователен стандарт за финансирането на институциите."
+            "text": "**(3)** В детските градини и училищата, в които се обучават деца и ученици, търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, се осигурява при необходимост допълнително обучение по български език при условия и по ред, определени в държавния образователен стандарт за усвояването на българския книжовен език и в държавния образователен стандарт за финансирането на институциите"
           },
           {
             "type": "add",
             "text": "4. езикова подкрепа на децата и учениците, които не владеят български език в достатъчна степен."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "add",
@@ -6597,6 +6619,10 @@
           },
           {
             "type": "add",
+            "text": ""
+          },
+          {
+            "type": "add",
             "text": "## Член 17."
           },
           {
@@ -6629,7 +6655,11 @@
           },
           {
             "type": "add",
-            "text": "**(3)** В детските градини и училищата, в които се обучават деца и ученици с предоставена временна закрила или търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16."
+            "text": "**(3)** В детските градини и училищата, в които се обучават деца и ученици с предоставена временна закрила или търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -6638,10 +6668,6 @@
           {
             "type": "context",
             "text": "## Член 18."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -6772,6 +6798,10 @@
             "text": "**(5)** При условията и по реда на този закон всички училища, които осъществяват обучение в начален етап на основно образование, може да осигуряват подготовка по български език в подготвителен езиков клас."
           },
           {
+            "type": "add",
+            "text": ""
+          },
+          {
             "type": "context",
             "text": "## Член 48."
           },
@@ -6841,7 +6871,7 @@
           },
           {
             "type": "delete",
-            "text": "**(8)** Учебните предмети по ал. 5 се изучават по учебни програми, утвърдени от директора на училището. Учебните програми определят и броя учебни часове за изучаването им."
+            "text": "**(8)** Учебните предмети по ал. 5 се изучават по учебни програми, утвърдени от директора на училището. Учебните програми определят и броя учебни часове за изучаването им"
           },
           {
             "type": "add",
@@ -6869,7 +6899,11 @@
           },
           {
             "type": "add",
-            "text": "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове."
+            "text": "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -6878,10 +6912,6 @@
           {
             "type": "context",
             "text": "## Член 77."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -7009,7 +7039,7 @@
           },
           {
             "type": "delete",
-            "text": "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3, 4 и 5."
+            "text": "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3, 4 и 5"
           },
           {
             "type": "add",
@@ -7021,7 +7051,11 @@
           },
           {
             "type": "add",
-            "text": "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия."
+            "text": "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -7030,10 +7064,6 @@
           {
             "type": "context",
             "text": "## Член 90."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -7174,6 +7204,10 @@
           {
             "type": "add",
             "text": "**(8)** Индивидуално обучение може да се организира и за ученик, избрал обучение по учебна програма без елементи на конфесионално обучение на учебния предмет добродетели и религия, ако в училището няма достатъчен брой желаещи от класовете в съответния етап от степента на образование за сформиране на група."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "add",
@@ -7540,6 +7574,10 @@
             "text": "**(9)** На учениците от подготвения езиков клас се поставя само годишна оценка за владеенето на български език, която се изразява с качествен показател „владее езика в достатъчна степен“ или „не владее езика в достатъчна степен“."
           },
           {
+            "type": "add",
+            "text": ""
+          },
+          {
             "type": "context",
             "text": "## Член 121."
           },
@@ -7569,7 +7607,7 @@
           },
           {
             "type": "delete",
-            "text": "**(3)** Ученик в началния етап на основно образование продължава обучението си в следващия клас независимо от годишните си оценки по изучаваните учебни предмети, ако се обучава в дневна, индивидуална, самостоятелна, дистанционна или комбинирана форма и неговата възраст е съответната за този клас или я надхвърля, но с не повече от три години."
+            "text": "**(3)** Ученик в началния етап на основно образование продължава обучението си в следващия клас независимо от годишните си оценки по изучаваните учебни предмети, ако се обучава в дневна, индивидуална, самостоятелна, дистанционна или комбинирана форма и неговата възраст е съответната за този клас или я надхвърля, но с не повече от три години"
           },
           {
             "type": "add",
@@ -7589,7 +7627,11 @@
           },
           {
             "type": "add",
-            "text": "**(4)** Ученик в подготвителния езиков клас продължава обучението си в първи клас независимо от годишната си оценка."
+            "text": "**(4)** Ученик в подготвителния езиков клас продължава обучението си в първи клас независимо от годишната си оценка"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -7598,10 +7640,6 @@
           {
             "type": "context",
             "text": "## Член 123."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -7674,6 +7712,10 @@
           {
             "type": "add",
             "text": "**(3)** На ученик, преминал обучение в подготвителен езиков клас, се издава удостоверение за завършения клас, в което се вписва годишната оценка и се дават препоръки за езикова подкрепа през следващата учебна година."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "context",
@@ -8380,6 +8422,7 @@
       "3. (нова - ДВ, бр. 69 от 2024 г.) извършване на пропаганда, популяризиране или подстрекаване по какъвто и да е начин, пряко или косвено, на идеи и възгледи, свързани с нетрадиционна сексуална ориентация и/или определяне на полова идентичност, различна от биологичната.",
       "",
       "**(3)** (Нова - ДВ, бр. 34 от 2022 г.) В системата на предучилищното и училищното образование идеологии, доктрини и системи от възгледи и идеи се изучават за постигане на целите по чл. 5, за формиране на национално самочувствие, патриотичен дух и родолюбие у децата и учениците и при спазване на държавните образователни стандарти и на учебните програми.",
+      "",
       "## Член 12.",
       "",
       "**(1)** Всеки гражданин упражнява правото си на образование съобразно своите предпочитания и възможности в детска градина или в училище по негов избор, доколкото в този закон и в подзаконовите актове по прилагането му не е предвидено друго.",
@@ -8581,6 +8624,7 @@
       "**(4)** (Нова - ДВ, бр. 17 от 2020 г.) При условията и по реда на този закон и на Закона за висшето образование в споразумението по ал. 3 може да се предвиди обучението по някои или по всички учебни предмети и/или модули за придобиване на профилираната, професионалната или специализираната училищна подготовка да се извършва от лица, заемащи академични длъжности във висшето училище, които работят в съответната на учебния предмет или модул научна област. Те преподават в училището в рамките на установеното работно време по трудовото им правоотношение с висшето училище, без да бъдат назначавани на учителска длъжност.",
       "",
       "**(5)** (Нова - ДВ, бр. 34 от 2022 г.) Принципът на автономията не може да се нарушава чрез осъществяване на политическа и партийна дейност в детските градини, училищата и центровете за подкрепа за личностно развитие.",
+      "",
       "## Член 29.",
       "",
       "**(1)** Институциите в системата на предучилищното и училищното образование са юридически лица.",
@@ -8964,6 +9008,7 @@
       "**(2)** (Нова - ДВ, бр. 82 от 2020 г.) Задължителното предучилищно образование, освен от детските градини, може да се осъществява и от училищата, които могат да осигурят условия за това, при условията и по реда на държавния образователен стандарт за предучилищното образование и на държавния образователен стандарт за физическата среда и информационното и библиотечното осигуряване на детските градини, училищата и центровете за подкрепа за личностно развитие, а за децата на 4-годишна възраст - само когато в населеното място няма детска градина.",
       "",
       "**(3)** (Нова - ДВ, бр. 82 от 2020 г.) По решение на кмета на общината задължителното предучилищно образование се осъществява само от детски градини.",
+      "",
       "## Раздел II. Постъпване и преместване в детската градина",
       "",
       "## Член 57.",
@@ -9315,6 +9360,7 @@
       "2. (нова - ДВ, бр. 17 от 2020 г.) училищата по изкуствата;",
       "",
       "3. (нова - ДВ, бр. 17 от 2020 г.) спортните училища.",
+      "",
       "## Член 89.",
       "",
       "**(1)** В избираемите учебни часове се осъществява обучение за придобиване на разширената подготовка, профилираната подготовка и/или отрасловата, специфичната и разширената професионална подготовка, както и на специализираната подготовка.",
@@ -9368,6 +9414,7 @@
       "**(4)** Училищният учебен план се приема от педагогическия съвет и се утвърждава със заповед на директора, като не може да се променя през учебната година.",
       "",
       "**(5)** (Нова - ДВ, бр. 17 от 2020 г.) Училищният учебен план на училището със споразумение по чл. 28, ал. 3 се съгласува с висшето училище и се приема и утвърждава по реда на ал. 4.",
+      "",
       "## Член 95.",
       "",
       "**(1)** Въз основа на училищния учебен план се разработва индивидуален учебен план за учениците в индивидуална форма на обучение, както и при необходимост за:",
@@ -9505,6 +9552,7 @@
       "**(5)** Неучебни са и дните, в които образователният процес в училището е временно преустановен по задължително предписание на компетентен орган, определен с нормативен акт.",
       "",
       "**(6)** (Нова - ДВ, бр. 82 от 2020 г.) Когато поради извънредни обстоятелства присъственият образователен процес в училището е преустановен, както и в случаите по ал. 1, 3 и 5, дните са учебни, ако са създадени условия за обучение на учениците от разстояние в електронна среда при условията и по реда на чл. 115а, ал. 1, 4 и 5.",
+      "",
       "## Раздел VI. Форми на обучение",
       "",
       "## Член 106.",
@@ -10509,6 +10557,7 @@
       "**(4)** (Нова - ДВ, бр. 82 от 2020 г.) Подкрепата за личностно развитие може да се осъществява от разстояние в електронна среда и в случаите по чл. 115а, ал. 3, при условията на чл. 12, ал. 2 и след заповед на директора на институцията.",
       "",
       "**(5)** (Нова - ДВ, бр. 82 от 2020 г.) Подкрепата за личностно развитие от разстояние в електронна среда се извършва от педагогическите специалисти в рамките на уговорената продължителност на работното им време.",
+      "",
       "## Член 178.",
       "",
       "**(1)** Общата подкрепа за личностно развитие включва:",
@@ -10764,6 +10813,7 @@
       "**(5)** Областният управител утвърждава стратегията по ал. 1 след съгласуване с областните съвети за развитие и с регионалното управление на образованието.",
       "",
       "**(6)** (Нова - ДВ, бр. 11 от 2023 г.) Областната стратегия по ал. 1 се публикува на интернет страницата на съответната областна администрация.",
+      "",
       "## Член 197.",
       "",
       "**(1)** Въз основа на областната стратегия по чл. 196 се приема общинска стратегия за личностно развитие на децата и учениците.",
@@ -10773,6 +10823,7 @@
       "**(3)** За изпълнение на стратегията по ал. 1 ежегодно до 30 април общинският съвет приема годишен план на дейностите за подкрепа за личностно развитие. Годишният план се приема по предложение на кмета на общината след съгласуване със съответното регионално управление на образованието.",
       "",
       "**(4)** (Нова - ДВ, бр. 11 от 2023 г.) Общинската стратегия по ал. 1 и годишният план по ал. 3 се публикуват на интернет страницата на съответната общинска администрация.",
+      "",
       "## Член 198.",
       "",
       "**(1)** Кметът на общината след решение на общинския съвет може да възложи дейности за подкрепа за личностно развитие по чл. 49, ал. 1, т. 2, 3, 4, 5 и 6 на център за подкрепа за личностно развитие от друга община, ако в общината няма център за подкрепа за личностно развитие, който да може да ги осъществи.",
@@ -11086,6 +11137,7 @@
       "**(6)** При прекратяване на трудовото правоотношение с педагогически специалисти, които през последните 10 години от трудовия си стаж са заемали длъжност на педагогически специалист в държавна или общинска институция на бюджетна издръжка от системата на предучилищното и училищното образование, се изплаща по-голям размер на обезщетението по чл. 222, ал. 3 от Кодекса на труда - в размер на 10 брутни работни заплати.",
       "",
       "**(7)** (Нова - ДВ, бр. 34 от 2022 г.) Разпоредбата на ал. 2, т. 5 се прилага и за лицата, заемащи всички останали длъжности в институциите от системата на предучилищното и училищното образование.",
+      "",
       "## Член 220.",
       "",
       "**(1)** Освен в случаите, определени в този закон, педагогически специалист не може да извършва срещу заплащане обучение или подкрепа по смисъла на чл. 178, ал. 1, т. 2 - 7 и 14 и чл. 187, ал. 1, т. 2 и 4 на деца и ученици, с които работи в детската градина или в училището, ако това заплащане е от името и за сметка на децата и учениците, включително със средства от училищното настоятелство.",
@@ -11469,6 +11521,7 @@
       "**(3)** Началникът на регионално управление на образованието не може да извършва срещу заплащане обучение или подкрепа по смисъла на чл. 178, ал. 1, т. 2 - 7 и 14 и чл. 187, ал. 1, т. 2 и 4 на деца и ученици.",
       "",
       "**(4)** (Нова - ДВ, бр. 34 от 2022 г.) Началникът на регионално управление на образованието при изпълнение на своите функции съгласно действащото законодателство не може да осъществява политическа и партийна дейност и е длъжен да е политически неутрален. Началникът на регионално управление на образованието не може да използва служебното си положение за оказване на политическо или партийно въздействие върху институциите и участниците в образователния процес и да използва служебни ресурси за политически или партийни цели.",
+      "",
       "## Член 255.",
       "",
       "**(1)** В регионалните управления на образованието се назначават служители по трудово и по служебно правоотношение.",
@@ -11480,6 +11533,7 @@
       "**(4)** Служител в регионално управление на образованието не може да извършва срещу заплащане обучение или подкрепа по смисъла на чл. 178, ал. 1, т. 2 - 7 и 14 и чл. 187, ал. 1, т. 2 и 4 на деца и ученици.",
       "",
       "**(5)** (Нова - ДВ, бр. 34 от 2022 г.) Служител в регионално управление на образованието при изпълнение на своите функции съгласно действащото законодателство не може да осъществява политическа и партийна дейност и е длъжен да е политически неутрален. Служителят не може да използва служебното си положение за оказване на политическо или партийно въздействие върху институциите и участниците в образователния процес и да използва служебни ресурси за политически или партийни цели.",
+      "",
       "## Член 256.",
       "",
       "**(1)** Органите на местното самоуправление осигуряват и контролират:",
@@ -11641,6 +11695,7 @@
       "**(5)** (Нова - ДВ, бр. 11 от 2023 г.) Стратегията за развитие на центъра за подкрепа за личностно развитие се разработва по стратегически цели и специфични за институцията цели, обхващащи най-малко насоките по ал. 4, т. 1, 4, 6, 7 и 8.",
       "",
       "**(6)** (Нова - ДВ, бр. 11 от 2023 г.) Задачите за постигане на целите по ал. 4 се планират в стратегията по години, като резултатите се отчитат в края на всяка учебна година.",
+      "",
       "## Член 264.",
       "",
       "**(1)** (Изм. - ДВ, бр. 24 от 2019 г., в сила от 01.07.2020 г.) Когато е налице възлагане по реда на чл. 198, ал. 1, министърът на образованието и науката и началниците на регионалните управления на образованието упражняват контрол и върху дейността на изпълнителите по чл. 198, ал. 1 и на доставчиците на социални услуги, лицензирани по реда на Закона за социалните услуги.",
@@ -11974,6 +12029,7 @@
       "4. (предишна т. 4 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) дължимите към бюджета на училището средства, непреведени от финансиращия орган към края на предходната година.",
       "",
       "**(25)** (Нова - ДВ, бр. 17 от 2020 г.) Училищата със споразумение по чл. 28, ал. 3 превеждат на висшите училища средства за частта от трудовите възнаграждения на лицата, заемащи академична длъжност, които осъществяват обучение в училището.",
+      "",
       "## Член 283.",
       "",
       "**(1)** Средствата за подпомагане на равния достъп и за подкрепа за личностно развитие включват:",
@@ -12037,6 +12093,7 @@
       "**(14)** (Нова - ДВ, бр. 82 от 2020 г., в сила от 01.01.2021 г.) Средствата по ал. 12 се изплащат на родителя в размер на действително извършените разходи за отглеждане и обучение за всеки месец, но не повече от размера по ал. 13. Средствата се изплащат до приемането на детето в държавна или общинска детска градина или училище.",
       "",
       "**(15)** (Нова - ДВ, бр. 82 от 2020 г., в сила от 01.01.2021 г.) Условията и редът за предоставяне и изплащане на средствата по ал. 12 се определят с наредба на Министерския съвет.",
+      "",
       "## Член 284.",
       "",
       "**(1)** Средствата за развитие на детските градини, училищата и центровете за подкрепа за личностно развитие включват:",
@@ -12274,6 +12331,7 @@
       "**(1)** (Предишен текст на чл. 304 - ДВ, бр. 82 от 2020 г.) Придобитите безвъзмездно от държавните и общинските училища, детски градини и центрове за подкрепа за личностно развитие недвижими имоти и движими вещи, както имотите и вещите, собствеността върху които им е възстановена, са собственост на училището, детската градина или центъра.",
       "",
       "**(2)** (Нова - ДВ, бр. 82 от 2020 г.) При закриване на държавно или общинско училище, детска градина или център за подкрепа за личностно развитие имотите и вещите по ал. 1 преминават в собственост на училището, детската градина или центъра за подкрепа за личностно развитие, определени за правоприемник на имуществото по чл. 322, ал. 1, т. 4.",
+      "",
       "## Член 305.",
       "",
       "**(1)** Имотите или части от тях и вещите, освободени в резултат на закриване или преобразуване на държавни и общински училища, детски градини и центрове за подкрепа за личностно развитие, се използват за образователни, здравни, социални или хуманитарни дейности по реда на Закона за държавната собственост, Закона за общинската собственост и подзаконовите актове по прилагането им.",
@@ -12313,6 +12371,7 @@
       "**(3)** Съветът на настоятелите избира измежду членовете си председател.",
       "",
       "**(4)** (Нова - ДВ, бр. 82 от 2020 г.) Директорът и заместник-директорите на училището, детската градина или центъра за подкрепа за личностно развитие не може да бъдат членове на органите за управление на настоятелството, докато заемат съответната длъжност, но може да участват в заседанията им със съвещателен глас.",
+      "",
       "## Член 309.",
       "",
       "**(1)** (Предишен текст на чл. 309, изм. и доп. - ДВ, бр. 82 от 2020 г.) Основна цел на настоятелствата е подпомагане, подкрепа и съдействие за развитие на детската градина, училището или центъра за подкрепа за личностно развитие.",
@@ -13679,7 +13738,7 @@
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
       "",
-      "(обн. - ДВ, бр. 82 от 2020 г., в сила от 18.09.2020 г.)",
+      "(обн. - ДВ, бр. 82 от 2020 г., в сила от 21.09.2020 г.)",
       "",
       "## § 15.",
       "",
@@ -13703,7 +13762,7 @@
       "",
       "Заключителна разпоредба към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
       "",
-      "(обн. - ДВ, бр. 11 от 2023 г., в сила от 02.02.2023 г.)",
+      "(обн. - ДВ, бр. 11 от 2023 г., в сила от 05.02.2023 г.)",
       "",
       "## § 12.",
       "",
@@ -13892,6 +13951,7 @@
       "3. (нова - ДВ, бр. 69 от 2024 г.) извършване на пропаганда, популяризиране или подстрекаване по какъвто и да е начин, пряко или косвено, на идеи и възгледи, свързани с нетрадиционна сексуална ориентация и/или определяне на полова идентичност, различна от биологичната.",
       "",
       "**(3)** (Нова - ДВ, бр. 34 от 2022 г.) В системата на предучилищното и училищното образование идеологии, доктрини и системи от възгледи и идеи се изучават за постигане на целите по чл. 5, за формиране на национално самочувствие, патриотичен дух и родолюбие у децата и учениците и при спазване на държавните образователни стандарти и на учебните програми.",
+      "",
       "## Член 12.",
       "",
       "**(1)** Всеки гражданин упражнява правото си на образование съобразно своите предпочитания и възможности в детска градина или в училище по негов избор, доколкото в този закон и в подзаконовите актове по прилагането му не е предвидено друго.",
@@ -13933,6 +13993,7 @@
       "3. процеса на общуване в системата на предучилищното и училищното образование.",
       "",
       "4. езикова подкрепа на децата и учениците, които не владеят български език в достатъчна степен.",
+      "",
       "## Член 16.",
       "",
       "(1) За децата и учениците, които не владеят български език в достатъчна степен за ефективно усвояване на компетентностите, заложени в държавните образователни стандарти за предучилищно образование и за общообразователна подготовка, включително за които българският език не е майчин, се предоставя езикова подкрепа според потребностите им.",
@@ -13966,6 +14027,7 @@
       "(10) Децата и учениците, на които се предоставя езикова подкрепа, може да се включват във всички форми на обща подкрепа за личностно развитие и в други организирани от институцията дейности в зависимост от степента, в която владеят български език.",
       "",
       "(11) Езиковата подкрепа се финансира при условия и по ред, определени в държавния образователен стандарт за финансирането на институциите.",
+      "",
       "## Член 17.",
       "",
       "**(1)** На пребиваващите в страната деца и ученици в задължителна предучилищна и училищна възраст, независимо от тяхното гражданството, се осигурява безплатно обучение по български език при условията на чл. 16.",
@@ -13975,6 +14037,7 @@
       "",
       "",
       "**(3)** В детските градини и училищата, в които се обучават деца и ученици с предоставена временна закрила или търсещи или получили международна закрила в страната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16.",
+      "",
       "## Член 18.",
       "",
       "Усвояването на българския книжовен език се изразява във:",
@@ -14126,6 +14189,7 @@
       "**(4)** (Нова - ДВ, бр. 17 от 2020 г.) При условията и по реда на този закон и на Закона за висшето образование в споразумението по ал. 3 може да се предвиди обучението по някои или по всички учебни предмети и/или модули за придобиване на профилираната, професионалната или специализираната училищна подготовка да се извършва от лица, заемащи академични длъжности във висшето училище, които работят в съответната на учебния предмет или модул научна област. Те преподават в училището в рамките на установеното работно време по трудовото им правоотношение с висшето училище, без да бъдат назначавани на учителска длъжност.",
       "",
       "**(5)** (Нова - ДВ, бр. 34 от 2022 г.) Принципът на автономията не може да се нарушава чрез осъществяване на политическа и партийна дейност в детските градини, училищата и центровете за подкрепа за личностно развитие.",
+      "",
       "## Член 29.",
       "",
       "**(1)** Институциите в системата на предучилищното и училищното образование са юридически лица.",
@@ -14367,6 +14431,7 @@
       "**(4)** Гимназиите осигуряват и профилирана и/или професионална подготовка.",
       "",
       "**(5)** При условията и по реда на този закон всички училища, които осъществяват обучение в начален етап на основно образование, може да осигуряват подготовка по български език в подготвителен езиков клас.",
+      "",
       "## Член 48.",
       "",
       "**(1)** Спортните училища осигуряват общообразователна подготовка и специализирана подготовка в областта на спорта, а в средната степен на образование - и професионална подготовка в професионално направление \"Спорт\".",
@@ -14510,6 +14575,7 @@
       "**(2)** (Нова - ДВ, бр. 82 от 2020 г.) Задължителното предучилищно образование, освен от детските градини, може да се осъществява и от училищата, които могат да осигурят условия за това, при условията и по реда на държавния образователен стандарт за предучилищното образование и на държавния образователен стандарт за физическата среда и информационното и библиотечното осигуряване на детските градини, училищата и центровете за подкрепа за личностно развитие, а за децата на 4-годишна възраст - само когато в населеното място няма детска градина.",
       "",
       "**(3)** (Нова - ДВ, бр. 82 от 2020 г.) По решение на кмета на общината задължителното предучилищно образование се осъществява само от детски градини.",
+      "",
       "## Раздел II. Постъпване и преместване в детската градина",
       "",
       "## Член 57.",
@@ -14687,6 +14753,7 @@
       "**(9)** Учебните предмети по ал. 5 се изучават по учебни програми, утвърдени от директора на училището. Учебните програми определят и броя учебни часове за изучаването им.",
       "",
       "**(10)** За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове.",
+      "",
       "## Член 77.",
       "",
       "**(1)** Общообразователната подготовка обхваща следните групи ключови компетентности:",
@@ -14866,6 +14933,7 @@
       "2. (нова - ДВ, бр. 17 от 2020 г.) училищата по изкуствата;",
       "",
       "3. (нова - ДВ, бр. 17 от 2020 г.) спортните училища.",
+      "",
       "## Член 89.",
       "",
       "**(1)** В избираемите учебни часове се осъществява обучение за придобиване на разширената подготовка, профилираната подготовка и/или отрасловата, специфичната и разширената професионална подготовка, както и на специализираната подготовка.",
@@ -14873,6 +14941,7 @@
       "",
       "",
       "**(2)** В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия.",
+      "",
       "## Член 90.",
       "",
       "Във факултативните учебни часове се осъществява обучение за придобиване на допълнителната подготовка.",
@@ -14920,6 +14989,7 @@
       "**(4)** Училищният учебен план се приема от педагогическия съвет и се утвърждава със заповед на директора, като не може да се променя през учебната година.",
       "",
       "**(5)** (Нова - ДВ, бр. 17 от 2020 г.) Училищният учебен план на училището със споразумение по чл. 28, ал. 3 се съгласува с висшето училище и се приема и утвърждава по реда на ал. 4.",
+      "",
       "## Член 95.",
       "",
       "**(1)** Въз основа на училищния учебен план се разработва индивидуален учебен план за учениците в индивидуална форма на обучение, както и при необходимост за:",
@@ -14979,6 +15049,7 @@
       "**(7)** При условията на този закон за ученик от паралелка може да се организира и индивидуално обучение по отделен учебен предмет или модул.",
       "",
       "**(8)** Индивидуално обучение може да се организира и за ученик, избрал обучение по учебна програма без елементи на конфесионално обучение на учебния предмет добродетели и религия, ако в училището няма достатъчен брой желаещи от класовете в съответния етап от степента на образование за сформиране на група.",
+      "",
       "## Член 100.",
       "",
       "**(1)** Условията и редът за определяне на броя на паралелките и групите в училището, броя на учениците в тях, деленето на паралелките на групи, както и за организиране на индивидуално обучение на ученик от паралелка се определят с държавния образователен стандарт за финансирането на институциите и в съответствие с държавния образователен стандарт за физическата среда и информационното и библиотечното осигуряване на детските градини, училищата и центровете за подкрепа за личностно развитие.",
@@ -15058,6 +15129,7 @@
       "**(5)** Неучебни са и дните, в които образователният процес в училището е временно преустановен по задължително предписание на компетентен орган, определен с нормативен акт.",
       "",
       "**(6)** (Нова - ДВ, бр. 82 от 2020 г.) Когато поради извънредни обстоятелства присъственият образователен процес в училището е преустановен, както и в случаите по ал. 1, 3 и 5, дните са учебни, ако са създадени условия за обучение на учениците от разстояние в електронна среда при условията и по реда на чл. 115а, ал. 1, 4 и 5.",
+      "",
       "## Раздел VI. Форми на обучение",
       "",
       "## Член 106.",
@@ -15383,6 +15455,7 @@
       "**(8)** Когато се установи, че учениците по ал. 7 са постигнали изискванията на учебната програма по учебен предмет от училищния учебен план, се поставя оценка с количествен показател и по този учебен предмет и обучението по индивидуална учебна програма се преустановява.",
       "",
       "**(9)** На учениците от подготвения езиков клас се поставя само годишна оценка за владеенето на български език, която се изразява с качествен показател „владее езика в достатъчна степен“ или „не владее езика в достатъчна степен“.",
+      "",
       "## Член 121.",
       "",
       "Основните компоненти на оценяването, видовете и формите на оценяване, както и организацията, условията и редът за извършването му се определят с държавния образователен стандарт за оценяването на резултатите от обучението на учениците.",
@@ -15400,6 +15473,7 @@
       "**(3)** С изключение на случаите по чл. 124, ал. 1, ученик в началния етап на основно образование продължава обучението си в следващия клас независимо от годишните си оценки по изучаваните учебни предмети, а ученик в I клас – независимо от общата си годишна оценка, ако се обучава в дневна, индивидуална, самостоятелна, дистанционна или комбинирана форма и неговата възраст е съответната за този клас или я надхвърля, но с не повече от три години.",
       "",
       "**(4)** Ученик в подготвителния езиков клас продължава обучението си в първи клас независимо от годишната си оценка.",
+      "",
       "## Член 123.",
       "",
       "**(1)** Ученик, който има годишна оценка \"слаб (2)\" по учебен предмет или модул, полага изпит за промяна на оценката по учебния предмет или модул при условия и по ред, определени с държавния образователен стандарт за оценяването на резултатите от обучението на учениците.",
@@ -15439,6 +15513,7 @@
       "**(2)** Извън случаите по ал. 1 завършено обучение в определен клас се удостоверява с ученическа книжка.",
       "",
       "**(3)** На ученик, преминал обучение в подготвителен езиков клас, се издава удостоверение за завършения клас, в което се вписва годишната оценка и се дават препоръки за езикова подкрепа през следващата учебна година.",
+      "",
       "## Член 129.",
       "",
       "**(1)** Учениците, завършили обучението си в IV клас, получават удостоверение за завършен начален етап на основно образование.",
@@ -16087,6 +16162,7 @@
       "**(4)** (Нова - ДВ, бр. 82 от 2020 г.) Подкрепата за личностно развитие може да се осъществява от разстояние в електронна среда и в случаите по чл. 115а, ал. 3, при условията на чл. 12, ал. 2 и след заповед на директора на институцията.",
       "",
       "**(5)** (Нова - ДВ, бр. 82 от 2020 г.) Подкрепата за личностно развитие от разстояние в електронна среда се извършва от педагогическите специалисти в рамките на уговорената продължителност на работното им време.",
+      "",
       "## Член 178.",
       "",
       "**(1)** Общата подкрепа за личностно развитие включва:",
@@ -16342,6 +16418,7 @@
       "**(5)** Областният управител утвърждава стратегията по ал. 1 след съгласуване с областните съвети за развитие и с регионалното управление на образованието.",
       "",
       "**(6)** (Нова - ДВ, бр. 11 от 2023 г.) Областната стратегия по ал. 1 се публикува на интернет страницата на съответната областна администрация.",
+      "",
       "## Член 197.",
       "",
       "**(1)** Въз основа на областната стратегия по чл. 196 се приема общинска стратегия за личностно развитие на децата и учениците.",
@@ -16351,6 +16428,7 @@
       "**(3)** За изпълнение на стратегията по ал. 1 ежегодно до 30 април общинският съвет приема годишен план на дейностите за подкрепа за личностно развитие. Годишният план се приема по предложение на кмета на общината след съгласуване със съответното регионално управление на образованието.",
       "",
       "**(4)** (Нова - ДВ, бр. 11 от 2023 г.) Общинската стратегия по ал. 1 и годишният план по ал. 3 се публикуват на интернет страницата на съответната общинска администрация.",
+      "",
       "## Член 198.",
       "",
       "**(1)** Кметът на общината след решение на общинския съвет може да възложи дейности за подкрепа за личностно развитие по чл. 49, ал. 1, т. 2, 3, 4, 5 и 6 на център за подкрепа за личностно развитие от друга община, ако в общината няма център за подкрепа за личностно развитие, който да може да ги осъществи.",
@@ -16664,6 +16742,7 @@
       "**(6)** При прекратяване на трудовото правоотношение с педагогически специалисти, които през последните 10 години от трудовия си стаж са заемали длъжност на педагогически специалист в държавна или общинска институция на бюджетна издръжка от системата на предучилищното и училищното образование, се изплаща по-голям размер на обезщетението по чл. 222, ал. 3 от Кодекса на труда - в размер на 10 брутни работни заплати.",
       "",
       "**(7)** (Нова - ДВ, бр. 34 от 2022 г.) Разпоредбата на ал. 2, т. 5 се прилага и за лицата, заемащи всички останали длъжности в институциите от системата на предучилищното и училищното образование.",
+      "",
       "## Член 220.",
       "",
       "**(1)** Освен в случаите, определени в този закон, педагогически специалист не може да извършва срещу заплащане обучение или подкрепа по смисъла на чл. 178, ал. 1, т. 2 - 7 и 14 и чл. 187, ал. 1, т. 2 и 4 на деца и ученици, с които работи в детската градина или в училището, ако това заплащане е от името и за сметка на децата и учениците, включително със средства от училищното настоятелство.",
@@ -17047,6 +17126,7 @@
       "**(3)** Началникът на регионално управление на образованието не може да извършва срещу заплащане обучение или подкрепа по смисъла на чл. 178, ал. 1, т. 2 - 7 и 14 и чл. 187, ал. 1, т. 2 и 4 на деца и ученици.",
       "",
       "**(4)** (Нова - ДВ, бр. 34 от 2022 г.) Началникът на регионално управление на образованието при изпълнение на своите функции съгласно действащото законодателство не може да осъществява политическа и партийна дейност и е длъжен да е политически неутрален. Началникът на регионално управление на образованието не може да използва служебното си положение за оказване на политическо или партийно въздействие върху институциите и участниците в образователния процес и да използва служебни ресурси за политически или партийни цели.",
+      "",
       "## Член 255.",
       "",
       "**(1)** В регионалните управления на образованието се назначават служители по трудово и по служебно правоотношение.",
@@ -17058,6 +17138,7 @@
       "**(4)** Служител в регионално управление на образованието не може да извършва срещу заплащане обучение или подкрепа по смисъла на чл. 178, ал. 1, т. 2 - 7 и 14 и чл. 187, ал. 1, т. 2 и 4 на деца и ученици.",
       "",
       "**(5)** (Нова - ДВ, бр. 34 от 2022 г.) Служител в регионално управление на образованието при изпълнение на своите функции съгласно действащото законодателство не може да осъществява политическа и партийна дейност и е длъжен да е политически неутрален. Служителят не може да използва служебното си положение за оказване на политическо или партийно въздействие върху институциите и участниците в образователния процес и да използва служебни ресурси за политически или партийни цели.",
+      "",
       "## Член 256.",
       "",
       "**(1)** Органите на местното самоуправление осигуряват и контролират:",
@@ -17219,6 +17300,7 @@
       "**(5)** (Нова - ДВ, бр. 11 от 2023 г.) Стратегията за развитие на центъра за подкрепа за личностно развитие се разработва по стратегически цели и специфични за институцията цели, обхващащи най-малко насоките по ал. 4, т. 1, 4, 6, 7 и 8.",
       "",
       "**(6)** (Нова - ДВ, бр. 11 от 2023 г.) Задачите за постигане на целите по ал. 4 се планират в стратегията по години, като резултатите се отчитат в края на всяка учебна година.",
+      "",
       "## Член 264.",
       "",
       "**(1)** (Изм. - ДВ, бр. 24 от 2019 г., в сила от 01.07.2020 г.) Когато е налице възлагане по реда на чл. 198, ал. 1, министърът на образованието и науката и началниците на регионалните управления на образованието упражняват контрол и върху дейността на изпълнителите по чл. 198, ал. 1 и на доставчиците на социални услуги, лицензирани по реда на Закона за социалните услуги.",
@@ -17552,6 +17634,7 @@
       "4. (предишна т. 4 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) дължимите към бюджета на училището средства, непреведени от финансиращия орган към края на предходната година.",
       "",
       "**(25)** (Нова - ДВ, бр. 17 от 2020 г.) Училищата със споразумение по чл. 28, ал. 3 превеждат на висшите училища средства за частта от трудовите възнаграждения на лицата, заемащи академична длъжност, които осъществяват обучение в училището.",
+      "",
       "## Член 283.",
       "",
       "**(1)** Средствата за подпомагане на равния достъп и за подкрепа за личностно развитие включват:",
@@ -17615,6 +17698,7 @@
       "**(14)** (Нова - ДВ, бр. 82 от 2020 г., в сила от 01.01.2021 г.) Средствата по ал. 12 се изплащат на родителя в размер на действително извършените разходи за отглеждане и обучение за всеки месец, но не повече от размера по ал. 13. Средствата се изплащат до приемането на детето в държавна или общинска детска градина или училище.",
       "",
       "**(15)** (Нова - ДВ, бр. 82 от 2020 г., в сила от 01.01.2021 г.) Условията и редът за предоставяне и изплащане на средствата по ал. 12 се определят с наредба на Министерския съвет.",
+      "",
       "## Член 284.",
       "",
       "**(1)** Средствата за развитие на детските градини, училищата и центровете за подкрепа за личностно развитие включват:",
@@ -17852,6 +17936,7 @@
       "**(1)** (Предишен текст на чл. 304 - ДВ, бр. 82 от 2020 г.) Придобитите безвъзмездно от държавните и общинските училища, детски градини и центрове за подкрепа за личностно развитие недвижими имоти и движими вещи, както имотите и вещите, собствеността върху които им е възстановена, са собственост на училището, детската градина или центъра.",
       "",
       "**(2)** (Нова - ДВ, бр. 82 от 2020 г.) При закриване на държавно или общинско училище, детска градина или център за подкрепа за личностно развитие имотите и вещите по ал. 1 преминават в собственост на училището, детската градина или центъра за подкрепа за личностно развитие, определени за правоприемник на имуществото по чл. 322, ал. 1, т. 4.",
+      "",
       "## Член 305.",
       "",
       "**(1)** Имотите или части от тях и вещите, освободени в резултат на закриване или преобразуване на държавни и общински училища, детски градини и центрове за подкрепа за личностно развитие, се използват за образователни, здравни, социални или хуманитарни дейности по реда на Закона за държавната собственост, Закона за общинската собственост и подзаконовите актове по прилагането им.",
@@ -17891,6 +17976,7 @@
       "**(3)** Съветът на настоятелите избира измежду членовете си председател.",
       "",
       "**(4)** (Нова - ДВ, бр. 82 от 2020 г.) Директорът и заместник-директорите на училището, детската градина или центъра за подкрепа за личностно развитие не може да бъдат членове на органите за управление на настоятелството, докато заемат съответната длъжност, но може да участват в заседанията им със съвещателен глас.",
+      "",
       "## Член 309.",
       "",
       "**(1)** (Предишен текст на чл. 309, изм. и доп. - ДВ, бр. 82 от 2020 г.) Основна цел на настоятелствата е подпомагане, подкрепа и съдействие за развитие на детската градина, училището или центъра за подкрепа за личностно развитие.",
@@ -19267,7 +19353,7 @@
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
       "",
-      "(обн. - ДВ, бр. 82 от 2020 г., в сила от 18.09.2020 г.)",
+      "(обн. - ДВ, бр. 82 от 2020 г., в сила от 21.09.2020 г.)",
       "",
       "## § 15.",
       "",
@@ -19291,7 +19377,7 @@
       "",
       "Заключителна разпоредба към Закона за изменение и допълнение на Закона за предучилищното и училищното образование",
       "",
-      "(обн. - ДВ, бр. 11 от 2023 г., в сила от 02.02.2023 г.)",
+      "(обн. - ДВ, бр. 11 от 2023 г., в сила от 05.02.2023 г.)",
       "",
       "## § 12.",
       "",

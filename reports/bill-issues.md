@@ -1,15 +1,11 @@
 # What the stored bills could not do
 
-84 items in 31 bills.
+56 items in 24 bills.
 
 | Kind | Items |
 |---|---|
-| Words or places the law does not have (slips of the bill) | 40 |
+| Words or places the law does not have (slips of the bill) | 38 |
 | Already in the law | 10 |
-| Ambiguous: the words stand more than once | 1 |
-| Renumbering the bill does not spell out | 3 |
-| Change the bill does not spell out | 17 |
-| Clauses no operation reads | 5 |
 | Laws that are not tracked | 6 |
 | §§ of new acts (no law named; expected) | 2 |
 
@@ -55,8 +51,6 @@
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 4 | Заменя „100 000 000 лв.“ с „50 000 000 евро“ в чл. 21, ал. 4, т. 2 | Заменя „100 000 000 лв.“ с „50 000 000 евро“ в чл. 21, ал. 4, т. 2: expected exactly one normalized target match for "100 000 000 лв.", found 0 |
 | ZS3 | [52-602-01-61](https://www.parliament.bg/bg/bills/ID/167625) | § 21 | Заменя „100 000 до 10 000 000 лв.“ с „51 100 до 5 112 900 евро“ в чл. 68а, ал. 1 | Заменя „100 000 до 10 000 000 лв.“ с „51 100 до 5 112 900 евро“ в чл. 68а, ал. 1: expected exactly one normalized target match for "100 000 до 10 000 000 лв.", found 0 |
 | ZUO | [52-654-01-8](https://www.parliament.bg/bg/bills/ID/166945) | § 4 | Заменя „разрешение“ с „регистрация“ в чл. 81, ал. 1 | Заменя „разрешение“ с „регистрация“ в чл. 81, ал. 1: expected exactly one normalized target match for "разрешение", found 0 |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 5а | Промяна на граматическото число на длъжността в чл. 19, ал. 5а: expected exactly one normalized target match for "двамата подуправители", found 0 |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а | Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а: expected exactly one normalized target match for "двамата подуправители", found 0 |
 
 ## Already in the law
 
@@ -72,52 +66,6 @@
 | ZPUO | [52-654-01-125](https://www.parliament.bg/bg/bills/ID/167530) | § 4 | Създава чл. 228 | Article 228 already exists |
 | ZPUO | [52-654-01-136](https://www.parliament.bg/bg/bills/ID/167550) | § 4 | Създава чл. 88, ал. 2 | Paragraph 2 already exists in Article 88 |
 | ZTRRUL | [52-654-01-74](https://www.parliament.bg/bg/bills/ID/167146) | § 4 | Създава чл. 6, ал. 4 | Paragraph 4 already exists in Article 6 |
-
-## Ambiguous: the words stand more than once
-
-| Law | Bill | § | What | Why |
-|---|---|---|---|---|
-| IK | [52-654-01-78](https://www.parliament.bg/bg/bills/ID/167171) | § 34 | Заменя „избирателна кутия“ с „избирателна кутия.“ в чл. 237, ал. 2 | Заменя „избирателна кутия“ с „избирателна кутия.“ в чл. 237, ал. 2: expected exactly one normalized target match for "избирателна кутия", found 2 |
-
-## Renumbering the bill does not spell out
-
-| Law | Bill | § | What | Why |
-|---|---|---|---|---|
-| IK | [52-654-01-78](https://www.parliament.bg/bg/bills/ID/167171) | § 58 | Преномерира останалите точки на чл. 335, ал. 1 (след отмяна на 2) | Преномерира останалите точки на чл. 335, ал. 1 (след отмяна на 2): invalid/no-op renumbering |
-| IK | [52-654-01-78](https://www.parliament.bg/bg/bills/ID/167171) | § 24 | се преномерират | incomplete-coverage |
-| IK | [52-654-01-78](https://www.parliament.bg/bg/bills/ID/167171) | § 27 | се преномерират | incomplete-coverage |
-
-## Change the bill does not spell out
-
-| Law | Bill | § | What | Why |
-|---|---|---|---|---|
-| IK | [52-654-01-45](https://www.parliament.bg/bg/bills/ID/167017) | § 20 | Изменя чл. 280, ал. 1 | Изменя чл. 280, ал. 1: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| IK | [52-654-01-45](https://www.parliament.bg/bg/bills/ID/167017) | § 27 | Изменя чл. 333, ал. 1 | Изменя чл. 333, ал. 1: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| IK | [52-654-01-78](https://www.parliament.bg/bg/bills/ID/167171) | § 49 | Изменя чл. 287, ал. 7 | Изменя чл. 287, ал. 7: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| IK | [52-654-01-79](https://www.parliament.bg/bg/bills/ID/167173) | § 37 | Изменя чл. 278, ал. 6 | Изменя чл. 278, ал. 6: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| IK | [52-654-01-80](https://www.parliament.bg/bg/bills/ID/167174) | § 38 | Изменя чл. 439, ал. 1 | Изменя чл. 439, ал. 1: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 47 | Изменя чл. 126б, ал. 8 | Изменя чл. 126б, ал. 8: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 47 | Изменя чл. 126б, ал. 9 | Изменя чл. 126б, ал. 9: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| ZDDS | [52-602-01-60](https://www.parliament.bg/bg/bills/ID/167624) | § 53 | Изменя чл. 152, ал. 4 | Изменя чл. 152, ал. 4: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| ZDP | [52-654-01-54](https://www.parliament.bg/bg/bills/ID/167055) | § 8 | Изменя чл. 150 | Изменя чл. 150: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| ZDP | [52-654-01-54](https://www.parliament.bg/bg/bills/ID/167055) | § 9 | Изменя чл. 167, ал. 2, т. 1 | Изменя чл. 167, ал. 2, т. 1: target not found and the source does not say the whole provision is replaced; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 6, ал. 3, т. 2 | Промяна на граматическото число на длъжността в чл. 6, ал. 3, т. 2: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 5 | Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 5: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 6 | Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 6: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 4 | Промяна на граматическото число на длъжността в чл. 19, ал. 4: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 6: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 8 | Промяна на граматическото число на длъжността в чл. 19, ал. 8: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-| ZZO | [52-654-01-73](https://www.parliament.bg/bg/bills/ID/167144) | § 6 | Промяна на граматическото число на длъжността в чл. 19, ал. 9 | Промяна на граматическото число на длъжността в чл. 19, ал. 9: the new wording is neither quoted from the bill nor in the law; refusing to guess |
-
-## Clauses no operation reads
-
-| Law | Bill | § | What | Why |
-|---|---|---|---|---|
-| NK2 | [52-654-01-81](https://www.parliament.bg/bg/bills/ID/167175) | § 1 | Създават се | incomplete-coverage |
-| ZSV | [52-654-01-37](https://www.parliament.bg/bg/bills/ID/167002) | § 8 | ZDS2 | incomplete-coverage |
-| ZSV | [52-653-123-6](https://www.parliament.bg/bg/bills/ID/167011) | § 23 | ZDS2 | incomplete-coverage |
-| ZZK | [52-654-01-38](https://www.parliament.bg/bg/bills/ID/167003) | § 1 | Добавя „Съвместно господстващо положение и прекомерно високи цени“ в края на § 1 | unsupported-operation |
-| ZZK | [52-654-01-38](https://www.parliament.bg/bg/bills/ID/167003) | § 1 | се създава | incomplete-coverage |
 
 ## Laws that are not tracked
 

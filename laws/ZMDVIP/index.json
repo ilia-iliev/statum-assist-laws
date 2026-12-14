@@ -33,14 +33,14 @@
       "diff_from_prev": "diffs/2020-05-14_to_2020-07-01.diff"
     },
     {
-      "date": "2020-07-07",
-      "path": "versions/2020-07-07.md",
-      "diff_from_prev": "diffs/2020-07-01_to_2020-07-07.diff"
+      "date": "2020-07-10",
+      "path": "versions/2020-07-10.md",
+      "diff_from_prev": "diffs/2020-07-01_to_2020-07-10.diff"
     },
     {
       "date": "2020-07-18",
       "path": "versions/2020-07-18.md",
-      "diff_from_prev": "diffs/2020-07-07_to_2020-07-18.diff"
+      "diff_from_prev": "diffs/2020-07-10_to_2020-07-18.diff"
     },
     {
       "date": "2020-08-11",
@@ -58,9 +58,14 @@
       "diff_from_prev": "diffs/2020-10-27_to_2020-11-17.diff"
     },
     {
+      "date": "2020-11-20",
+      "path": "versions/2020-11-20.md",
+      "diff_from_prev": "diffs/2020-11-17_to_2020-11-20.diff"
+    },
+    {
       "date": "2020-11-30",
       "path": "versions/2020-11-30.md",
-      "diff_from_prev": "diffs/2020-11-17_to_2020-11-30.diff"
+      "diff_from_prev": "diffs/2020-11-20_to_2020-11-30.diff"
     },
     {
       "date": "2020-12-11",

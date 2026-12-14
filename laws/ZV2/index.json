@@ -4,18 +4,18 @@
   "aliases": [],
   "history": [
     {
-      "date": "2002-12-29",
-      "path": "versions/2002-12-29.md"
+      "date": "2003-01-01",
+      "path": "versions/2003-01-01.md"
     },
     {
-      "date": "2006-04-21",
-      "path": "versions/2006-04-21.md",
-      "diff_from_prev": "diffs/2002-12-29_to_2006-04-21.diff"
+      "date": "2006-04-24",
+      "path": "versions/2006-04-24.md",
+      "diff_from_prev": "diffs/2003-01-01_to_2006-04-24.diff"
     },
     {
       "date": "2008-03-01",
       "path": "versions/2008-03-01.md",
-      "diff_from_prev": "diffs/2006-04-21_to_2008-03-01.diff"
+      "diff_from_prev": "diffs/2006-04-24_to_2008-03-01.diff"
     },
     {
       "date": "2009-09-15",
@@ -28,14 +28,14 @@
       "diff_from_prev": "diffs/2009-09-15_to_2013-08-02.diff"
     },
     {
-      "date": "2015-08-11",
-      "path": "versions/2015-08-11.md",
-      "diff_from_prev": "diffs/2013-08-02_to_2015-08-11.diff"
+      "date": "2015-08-14",
+      "path": "versions/2015-08-14.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2015-08-14.diff"
     },
     {
       "date": "2016-08-01",
       "path": "versions/2016-08-01.md",
-      "diff_from_prev": "diffs/2015-08-11_to_2016-08-01.diff"
+      "diff_from_prev": "diffs/2015-08-14_to_2016-08-01.diff"
     },
     {
       "date": "2019-01-01",
@@ -43,19 +43,19 @@
       "diff_from_prev": "diffs/2016-08-01_to_2019-01-01.diff"
     },
     {
-      "date": "2019-04-08",
-      "path": "versions/2019-04-08.md",
-      "diff_from_prev": "diffs/2019-01-01_to_2019-04-08.diff"
+      "date": "2019-04-11",
+      "path": "versions/2019-04-11.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-04-11.diff"
     },
     {
-      "date": "2019-04-23",
-      "path": "versions/2019-04-23.md",
-      "diff_from_prev": "diffs/2019-04-08_to_2019-04-23.diff"
+      "date": "2019-04-26",
+      "path": "versions/2019-04-26.md",
+      "diff_from_prev": "diffs/2019-04-11_to_2019-04-26.diff"
     },
     {
       "date": "2020-03-24",
       "path": "versions/2020-03-24.md",
-      "diff_from_prev": "diffs/2019-04-23_to_2020-03-24.diff"
+      "diff_from_prev": "diffs/2019-04-26_to_2020-03-24.diff"
     },
     {
       "date": "2022-03-04",

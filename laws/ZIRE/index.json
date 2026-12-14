@@ -4,18 +4,18 @@
   "aliases": [],
   "history": [
     {
-      "date": "2020-09-18",
-      "path": "versions/2020-09-18.md"
+      "date": "2020-09-21",
+      "path": "versions/2020-09-21.md"
     },
     {
       "date": "2024-05-10",
       "path": "versions/2024-05-10.md",
-      "diff_from_prev": "diffs/2020-09-18_to_2024-05-10.diff"
+      "diff_from_prev": "diffs/2020-09-21_to_2024-05-10.diff"
     },
     {
-      "date": "2026-06-16",
-      "path": "versions/2026-06-16.md",
-      "diff_from_prev": "diffs/2024-05-10_to_2026-06-16.diff"
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-19.diff"
     }
   ]
 }

@@ -16,11 +16,11 @@
     "identity": {
       "signature": "exact"
     },
-    "baseLawVersion": "2026-07-24"
+    "baseLawVersion": "2026-07-27"
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-12T22:27:44.540Z",
+    "validatedAt": "2026-12-14T10:37:26.883Z",
     "totalOperations": 111,
     "appliedOperations": 96,
     "skippedOperations": [
@@ -151,8 +151,8 @@
       "newText": "",
       "description": "Отменя чл. 48, ал. 10",
       "quotes": [],
-      "beforeHash": "924edaaad5344857980bdfc8abc881d80c4aec5c8470edeb5a898272078aaf23",
-      "afterHash": "035bb54ea9bd594be2aa8392cf32240786efe8466e94e6a709081242f06d4131",
+      "beforeHash": "f1655c73ffa71547c5eaf7cb60dbef35239fcdbc23089c07b426f12175beb49d",
+      "afterHash": "db5941682895f4fd05239a96a5cfab845c450983b2d4fc99745b35b68ae86bd0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -197,8 +197,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "035bb54ea9bd594be2aa8392cf32240786efe8466e94e6a709081242f06d4131",
-      "afterHash": "8796420ecfea42d5376b4de52f6b04fa789530beb5388ed39128401ebacf2140",
+      "beforeHash": "db5941682895f4fd05239a96a5cfab845c450983b2d4fc99745b35b68ae86bd0",
+      "afterHash": "40a741d05c312ac43ae16df64f8278d3fb229c334ec9f86274bc86e0d116a23c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -233,8 +233,8 @@
       "quotes": [
         "10"
       ],
-      "beforeHash": "8796420ecfea42d5376b4de52f6b04fa789530beb5388ed39128401ebacf2140",
-      "afterHash": "0dce190be21bea3c4b78b1be9629f38ff5ba001af132cc672907d67b20674f4d",
+      "beforeHash": "40a741d05c312ac43ae16df64f8278d3fb229c334ec9f86274bc86e0d116a23c",
+      "afterHash": "1bed4cd96d0ff8d7a3c972aa3c768e84cf4ae7de956a583d75d75617376f426f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -284,8 +284,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "0dce190be21bea3c4b78b1be9629f38ff5ba001af132cc672907d67b20674f4d",
-      "afterHash": "1fc04585cde13348cbcc16505a3d9ca95bceddb35114e47ba6fbd84ed245bd62",
+      "beforeHash": "1bed4cd96d0ff8d7a3c972aa3c768e84cf4ae7de956a583d75d75617376f426f",
+      "afterHash": "c7e349196df58d1c8ca373c3a6010bd5a867506f084af2e028dbe3092a6f87f7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -335,8 +335,8 @@
       "quotes": [
         "13"
       ],
-      "beforeHash": "1fc04585cde13348cbcc16505a3d9ca95bceddb35114e47ba6fbd84ed245bd62",
-      "afterHash": "d148a5523d96e7e52c8e89ced5102ffd7b18dbcf541656b1ef70b00a1ffa5d94",
+      "beforeHash": "c7e349196df58d1c8ca373c3a6010bd5a867506f084af2e028dbe3092a6f87f7",
+      "afterHash": "65dadb37455f54d09de0b49538cd6419a9aa8a159318a1e528cb752826e2014c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -378,8 +378,8 @@
       "quotes": [
         "12"
       ],
-      "beforeHash": "d148a5523d96e7e52c8e89ced5102ffd7b18dbcf541656b1ef70b00a1ffa5d94",
-      "afterHash": "8ac101bb372334d9452be312b28d0c6553d23e8c58aa57d4e5761238551cdcff",
+      "beforeHash": "65dadb37455f54d09de0b49538cd6419a9aa8a159318a1e528cb752826e2014c",
+      "afterHash": "6bd37e8577ec32bdde8caf403112b3afd4e5a05dc73a210ff289fa8922d71e55",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -423,8 +423,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "8ac101bb372334d9452be312b28d0c6553d23e8c58aa57d4e5761238551cdcff",
-      "afterHash": "746cc7bb9843e0d152ade8efe834ea7b99c9b3881f28f304b0f40d5d9e93c488",
+      "beforeHash": "6bd37e8577ec32bdde8caf403112b3afd4e5a05dc73a210ff289fa8922d71e55",
+      "afterHash": "d9c15bebaa88c1081271a39c18d8937cc77af1a0e98b97def4d61f672ffe36c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -469,8 +469,8 @@
       "quotes": [
         "и клоновете на чуждестранните юридически лица с нестопанска цел"
       ],
-      "beforeHash": "746cc7bb9843e0d152ade8efe834ea7b99c9b3881f28f304b0f40d5d9e93c488",
-      "afterHash": "d18d2540f026202b4a871978ac701328285448a458d0475a37f8112db677822d",
+      "beforeHash": "d9c15bebaa88c1081271a39c18d8937cc77af1a0e98b97def4d61f672ffe36c4",
+      "afterHash": "087c3168ff5484494edcefc472631039efe32f68f4012b1fb9130ced128519a0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -498,8 +498,8 @@
       "quotes": [
         "50 000 евро"
       ],
-      "beforeHash": "d18d2540f026202b4a871978ac701328285448a458d0475a37f8112db677822d",
-      "afterHash": "870a7ab8d0fd8281c3d0efde44269f5bbe5a4fb9af85b88387811a959b120444",
+      "beforeHash": "087c3168ff5484494edcefc472631039efe32f68f4012b1fb9130ced128519a0",
+      "afterHash": "a1ad1d2c550fada5d9bcb70bad861a6d4e2f2e2569620d6dcaf3724f05311a19",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -537,8 +537,8 @@
       "quotes": [
         "130 000 евро"
       ],
-      "beforeHash": "870a7ab8d0fd8281c3d0efde44269f5bbe5a4fb9af85b88387811a959b120444",
-      "afterHash": "0ff3131dd93e6b8dbfaf209401aa7f8d975e6d0c7901983fad08f453a0a1a890",
+      "beforeHash": "a1ad1d2c550fada5d9bcb70bad861a6d4e2f2e2569620d6dcaf3724f05311a19",
+      "afterHash": "357c5f7ae02575a5cdb19ca8a9117c2e234c9be6d70c460370bdda40f165edc6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -575,8 +575,8 @@
       "quotes": [
         "130 000 евро"
       ],
-      "beforeHash": "0ff3131dd93e6b8dbfaf209401aa7f8d975e6d0c7901983fad08f453a0a1a890",
-      "afterHash": "469af2be951583b3e6695780710db3b045ba97cb4f2d7d1ca1b30af79a3e559b",
+      "beforeHash": "357c5f7ae02575a5cdb19ca8a9117c2e234c9be6d70c460370bdda40f165edc6",
+      "afterHash": "308b3f845caff089f3cb35f565f2d823fcbb1e4582276f57decd8facdb50a4d0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -620,8 +620,8 @@
       "quotes": [
         "2 050 000 евро"
       ],
-      "beforeHash": "469af2be951583b3e6695780710db3b045ba97cb4f2d7d1ca1b30af79a3e559b",
-      "afterHash": "27f0dc97251cab5d80ba3de2e3aa0cf60b9204e4d42774d842a123f11475b5bf",
+      "beforeHash": "308b3f845caff089f3cb35f565f2d823fcbb1e4582276f57decd8facdb50a4d0",
+      "afterHash": "6a1056d9de7ec04d0d6dcbaa7d57aaa824e8f735e027d54847071ba27e4822ce",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -668,8 +668,8 @@
       "quotes": [
         "4 100 000 евро"
       ],
-      "beforeHash": "27f0dc97251cab5d80ba3de2e3aa0cf60b9204e4d42774d842a123f11475b5bf",
-      "afterHash": "10bc28d195f1fb93711f1fa8725bbebb2b62f5524cad6a1fefcee375b4defd6b",
+      "beforeHash": "6a1056d9de7ec04d0d6dcbaa7d57aaa824e8f735e027d54847071ba27e4822ce",
+      "afterHash": "3cbe92d52fb88f8d9da442782c5a7aae04626753a97f5bfd58860b1585cae84d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -715,8 +715,8 @@
       "quotes": [
         "510 000 евро"
       ],
-      "beforeHash": "10bc28d195f1fb93711f1fa8725bbebb2b62f5524cad6a1fefcee375b4defd6b",
-      "afterHash": "55e4f7c5c0a7e32718d10513f18e7278648465db6d9af8e6e72e798f385c65f0",
+      "beforeHash": "3cbe92d52fb88f8d9da442782c5a7aae04626753a97f5bfd58860b1585cae84d",
+      "afterHash": "6f6b43986d661ad286fc26e315a18bef32bbb52c3807783d8fbccf417cdf7c52",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -765,8 +765,8 @@
       "quotes": [
         "1 020 000 евро"
       ],
-      "beforeHash": "55e4f7c5c0a7e32718d10513f18e7278648465db6d9af8e6e72e798f385c65f0",
-      "afterHash": "d3f3c138967b50011e942b15e08696e4ab9abedbdd4a948441dd17ee89ad547c",
+      "beforeHash": "6f6b43986d661ad286fc26e315a18bef32bbb52c3807783d8fbccf417cdf7c52",
+      "afterHash": "cbf29e09d86f98482cb2c5a82295314b43dffefe8d219a2b453aa857c235a1c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -815,8 +815,8 @@
       "quotes": [
         "510 000 евро"
       ],
-      "beforeHash": "d3f3c138967b50011e942b15e08696e4ab9abedbdd4a948441dd17ee89ad547c",
-      "afterHash": "dce75e447fe85c6683e368d4ba999e31730fb622b464762686cec833213d5d77",
+      "beforeHash": "cbf29e09d86f98482cb2c5a82295314b43dffefe8d219a2b453aa857c235a1c4",
+      "afterHash": "366de278f83f7dceed15fb1e08424a02917d2fe0f075625e88abcc193be3dedd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -865,8 +865,8 @@
         "ограничена сигурност по устойчивостта"
       ],
       "everywhere": true,
-      "beforeHash": "dce75e447fe85c6683e368d4ba999e31730fb622b464762686cec833213d5d77",
-      "afterHash": "d49991f488d3d5cbf4b6deb3bb7e3ea224d38136b724a918915bbc383e8f2ea6",
+      "beforeHash": "366de278f83f7dceed15fb1e08424a02917d2fe0f075625e88abcc193be3dedd",
+      "afterHash": "85b08881d1271a8751d6cea3a70fccb30628149498f3af981254ba3f8d42dcf7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -900,8 +900,8 @@
       "quotes": [
         "(2) Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти."
       ],
-      "beforeHash": "d49991f488d3d5cbf4b6deb3bb7e3ea224d38136b724a918915bbc383e8f2ea6",
-      "afterHash": "1aa87f92b939cb83b18e7d93b7306272cf20076b3556c6a8053a40551c05ffaa",
+      "beforeHash": "85b08881d1271a8751d6cea3a70fccb30628149498f3af981254ba3f8d42dcf7",
+      "afterHash": "8e529155569538dcd9d9fa634b4e8dc2595b7744f805aa8f81b3169ea22c5ccc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -930,8 +930,8 @@
       "quotes": [
         "одиторско заключение"
       ],
-      "beforeHash": "1aa87f92b939cb83b18e7d93b7306272cf20076b3556c6a8053a40551c05ffaa",
-      "afterHash": "1764e615c84bb35b556ed7896939e7becece356555068fbeab3c40fd166b26f2",
+      "beforeHash": "8e529155569538dcd9d9fa634b4e8dc2595b7744f805aa8f81b3169ea22c5ccc",
+      "afterHash": "3d94ecbeab11c1be301fc771db17c161bc733cc7e1ffe7110fc4a414f8812e10",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -976,8 +976,8 @@
       "quotes": [
         "сигурност"
       ],
-      "beforeHash": "1764e615c84bb35b556ed7896939e7becece356555068fbeab3c40fd166b26f2",
-      "afterHash": "69d9f6fe6e1f6d765125ce33f344f6e84a890543a25d324ef0cf23ea5ca4842a",
+      "beforeHash": "3d94ecbeab11c1be301fc771db17c161bc733cc7e1ffe7110fc4a414f8812e10",
+      "afterHash": "84837dcae0ae3404f6e6f447dfb3ce86a31e53cea2fd1a59fa0eac03dcf642cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1017,8 +1017,8 @@
       "quotes": [
         "Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период"
       ],
-      "beforeHash": "69d9f6fe6e1f6d765125ce33f344f6e84a890543a25d324ef0cf23ea5ca4842a",
-      "afterHash": "ad03ecba8cb3ba606f7cf59c07d5d99ce0e325a3630c422d644147575cb03869",
+      "beforeHash": "84837dcae0ae3404f6e6f447dfb3ce86a31e53cea2fd1a59fa0eac03dcf642cd",
+      "afterHash": "11c3f08eea9cdb6db60d6bb3fdb0a976fb4600de84151966524e49001532eaed",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1059,8 +1059,8 @@
       "quotes": [
         "Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период"
       ],
-      "beforeHash": "ad03ecba8cb3ba606f7cf59c07d5d99ce0e325a3630c422d644147575cb03869",
-      "afterHash": "01f079e5fb9ddf3613b906434167f7ea3ed7e5c5a1f230fb7d1c565996a5758a",
+      "beforeHash": "11c3f08eea9cdb6db60d6bb3fdb0a976fb4600de84151966524e49001532eaed",
+      "afterHash": "aea474d57a9fe656ef766ae9a741531ed6b1b764d7f9d8531316c509c1f1e93d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1100,8 +1100,8 @@
       "newText": "",
       "description": "Отменя чл. 41, ал. 2, т. 1",
       "quotes": [],
-      "beforeHash": "01f079e5fb9ddf3613b906434167f7ea3ed7e5c5a1f230fb7d1c565996a5758a",
-      "afterHash": "ea3941bfbb91ac837ec00fd44cb3c8e86f72c8b8daad2c1d43f396358b1ec544",
+      "beforeHash": "aea474d57a9fe656ef766ae9a741531ed6b1b764d7f9d8531316c509c1f1e93d",
+      "afterHash": "9d6db28d11ae8ffb0b7510019d723da94356434bf0ea5d0564d6640c33ae59d0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1141,8 +1141,8 @@
       "quotes": [
         "Отчитащите се предприятия по чл. 41, ал. 1"
       ],
-      "beforeHash": "ea3941bfbb91ac837ec00fd44cb3c8e86f72c8b8daad2c1d43f396358b1ec544",
-      "afterHash": "e129c23e8ad98e49023f89295efb744acd4060203bc026c38e7ad40467addde3",
+      "beforeHash": "9d6db28d11ae8ffb0b7510019d723da94356434bf0ea5d0564d6640c33ae59d0",
+      "afterHash": "3fa5735bfe6ef1afbc70956d6d67ed1649eff61da5df419ce358e95e91c60e9c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1191,8 +1191,8 @@
       "quotes": [
         "отчитащото се предприятие"
       ],
-      "beforeHash": "e129c23e8ad98e49023f89295efb744acd4060203bc026c38e7ad40467addde3",
-      "afterHash": "c662b76776a3b59fa692ac0296dfe7f7137117b24167054e2ecc2da11e837d2d",
+      "beforeHash": "3fa5735bfe6ef1afbc70956d6d67ed1649eff61da5df419ce358e95e91c60e9c",
+      "afterHash": "f4a22b5ffe690def186241103a5ac025cbf75231be845fe5df8c6d5417b1f91d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1241,8 +1241,8 @@
       "quotes": [
         "(7) Отчитащото се предприятие може да не включи в отчета си за устойчивостта следното:\n1. по изключение, информация, чието оповестяване би нанесло сериозна вреда на търговската позиция на предприятието, когато са изпълнени едновременно следните условия:\nа) подобен пропуск не пречи на обективното и балансирано разбиране за развитието, резултатите от дейността и състоянието на предприятието или на свързаните с него основни рискове или основни въздействия;\nб) предприятието не може да представи информацията на обобщена основа или по друг начин, който би му позволил да постигне целите на отчитането по устойчивостта, без това да нанесе сериозна вреда на търговската позиция на предприятието.\n2. информация, съответстваща на интелектуален капитал, интелектуална собственост, ноу-хау, технологична информация или резултати от иновации, когато тази информация е търговска тайна съгласно определението в чл. 3 от Закона за защита на търговската тайна;\n3. класифицирана информация съгласно определението в чл. 2, т. 7 от Регламент (ЕС) 2023/2418 на Европейския парламент и на Съвета от 18 октомври 2023 година за създаване на Инструмент за укрепване на европейската отбранителна промишленост чрез съвместни поръчки (ОВ, L 2023/2418 от 26 октомври 2023 г.);\n4. друга информация, която се ползва от защита от неразрешен достъп или разкриване с оглед на задължения, предвидени в други правни актове на Европейския съюз или в българското законодателство, или за да се гарантира неприкосновеността на личния живот или сигурността на физическо лице, или сигурността на юридическо лице."
       ],
-      "beforeHash": "c662b76776a3b59fa692ac0296dfe7f7137117b24167054e2ecc2da11e837d2d",
-      "afterHash": "24a2f917001300e95ee61341b45027f660ee3701818dfff296c4f4f5779166b7",
+      "beforeHash": "f4a22b5ffe690def186241103a5ac025cbf75231be845fe5df8c6d5417b1f91d",
+      "afterHash": "b0868ca699169aa94a9621e77b52d8a706c4740fad15c2a1b24ab94cb770502d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1291,8 +1291,8 @@
       "quotes": [
         "(8) Отчитащо се предприятие прилага ал. 7 само ако за информацията, която не е включена в отчета за устойчивостта, са изпълнени едновременно и следните условия:\n1. предприятието е оповестило факта, че информация по съответната точка от 1 до 4 на ал. 7 не е включена в отчета за устойчивостта;\n2. предприятието оценява към края на всеки отчетен период дали са налице основанията информацията да не бъде включвана в отчета за устойчивостта."
       ],
-      "beforeHash": "24a2f917001300e95ee61341b45027f660ee3701818dfff296c4f4f5779166b7",
-      "afterHash": "e4d52a548f4f3efb127b839cc96af2533fd34ec67d864d9ae8360520dcf300b9",
+      "beforeHash": "b0868ca699169aa94a9621e77b52d8a706c4740fad15c2a1b24ab94cb770502d",
+      "afterHash": "cf11a12987bded760930155d44f79ad9232a2ff5a6f98dc4d5a2cfd00affbd21",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1339,8 +1339,8 @@
       "quotes": [
         "(9) Информацията по ал. 1 - 8 се оповестява в съответствие с изискванията на Европейските стандарти за отчитане на устойчивостта."
       ],
-      "beforeHash": "e4d52a548f4f3efb127b839cc96af2533fd34ec67d864d9ae8360520dcf300b9",
-      "afterHash": "20bbfadc27cecf50f2233cbc9c843907ac70d705e1f334c363f3634a44168c9d",
+      "beforeHash": "cf11a12987bded760930155d44f79ad9232a2ff5a6f98dc4d5a2cfd00affbd21",
+      "afterHash": "76c0c5826afb529cd2e5ade673ecc4fe7ff317f88d36a58b97030d1554923678",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1387,8 +1387,8 @@
       "newText": "",
       "description": "Отменя чл. 48, ал. 11",
       "quotes": [],
-      "beforeHash": "20bbfadc27cecf50f2233cbc9c843907ac70d705e1f334c363f3634a44168c9d",
-      "afterHash": "1f70c01c7fdeb93edc60f02162f297810652811ec2507330c73322910fa83dc4",
+      "beforeHash": "76c0c5826afb529cd2e5ade673ecc4fe7ff317f88d36a58b97030d1554923678",
+      "afterHash": "caaa8d7c00743699e0016324deb58cf46393f21e30b48e7376047116ff6d456d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1426,8 +1426,8 @@
       "newText": "",
       "description": "Отменя чл. 48, ал. 12",
       "quotes": [],
-      "beforeHash": "1f70c01c7fdeb93edc60f02162f297810652811ec2507330c73322910fa83dc4",
-      "afterHash": "55467e52ea6e1a8a51ca4260aa89b3d1297fa0b42dccb3c6a28da7b300707eba",
+      "beforeHash": "caaa8d7c00743699e0016324deb58cf46393f21e30b48e7376047116ff6d456d",
+      "afterHash": "531c88288c9558cb201dd44c7ed846732ac9be5e550e9a14ceffaf68b967bf9f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1463,8 +1463,8 @@
       "quotes": [
         "по чл. 48"
       ],
-      "beforeHash": "55467e52ea6e1a8a51ca4260aa89b3d1297fa0b42dccb3c6a28da7b300707eba",
-      "afterHash": "300734ac017c1916ac9407fe72d33ff90949901e8080e4d3b2d0b233d8ff524b",
+      "beforeHash": "531c88288c9558cb201dd44c7ed846732ac9be5e550e9a14ceffaf68b967bf9f",
+      "afterHash": "36ac45037c6e4db410e3707ecee4f9b00a612fb9091381774e665c0bbd07106b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1499,8 +1499,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "300734ac017c1916ac9407fe72d33ff90949901e8080e4d3b2d0b233d8ff524b",
-      "afterHash": "42744d966fd520bdfb4d72f0295d62de416f8c002043928da7e9a32f618f68f6",
+      "beforeHash": "36ac45037c6e4db410e3707ecee4f9b00a612fb9091381774e665c0bbd07106b",
+      "afterHash": "e2e1eacdd47bc13c848b97d16f4cd46e5ceebc534174432482c097cba4987cd0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1547,8 +1547,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 1, т. 2, буква „в“",
       "quotes": [],
-      "beforeHash": "42744d966fd520bdfb4d72f0295d62de416f8c002043928da7e9a32f618f68f6",
-      "afterHash": "f18cb1a98e7cc9f0f0238805f0a242fd0c9ce00ea5c91105baebb461c591e637",
+      "beforeHash": "e2e1eacdd47bc13c848b97d16f4cd46e5ceebc534174432482c097cba4987cd0",
+      "afterHash": "9f50b0b318a5f8bf589fb355d28f8dc4b7e051476e31611627444e8107ff2400",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1598,8 +1598,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "f18cb1a98e7cc9f0f0238805f0a242fd0c9ce00ea5c91105baebb461c591e637",
-      "afterHash": "d601ef69603799ed1c419227327d7378026859b851ce9ab085d80c8da08f5186",
+      "beforeHash": "9f50b0b318a5f8bf589fb355d28f8dc4b7e051476e31611627444e8107ff2400",
+      "afterHash": "e073637755bdff54606d12658c9789d51c084f423b6cf283bfd324ed1f923ef4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1648,8 +1648,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 2, т. 2, буква „в“",
       "quotes": [],
-      "beforeHash": "d601ef69603799ed1c419227327d7378026859b851ce9ab085d80c8da08f5186",
-      "afterHash": "21ccfffefff9d5acd414c0ce51db8b9da925365985a3c6d046e58f0607f60b55",
+      "beforeHash": "e073637755bdff54606d12658c9789d51c084f423b6cf283bfd324ed1f923ef4",
+      "afterHash": "fde98b58ab4ae57b3d9f2d2c042b271bde69443fd3f8df4c288633fa838a29dc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1698,8 +1698,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "21ccfffefff9d5acd414c0ce51db8b9da925365985a3c6d046e58f0607f60b55",
-      "afterHash": "f6666ef614e8a87efc0d9d178a907865101021c24979fd09fca558cfa4723a67",
+      "beforeHash": "fde98b58ab4ae57b3d9f2d2c042b271bde69443fd3f8df4c288633fa838a29dc",
+      "afterHash": "bb4465f473ca390e3e1d9ef2066163a0e71748eb8768059c0da3ad8a4e75c568",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1747,8 +1747,8 @@
       "quotes": [
         "заключение"
       ],
-      "beforeHash": "f6666ef614e8a87efc0d9d178a907865101021c24979fd09fca558cfa4723a67",
-      "afterHash": "b589e8db12618e4dd7e17182d06581087ad53f5737223d3a0ce1b22d367bbfab",
+      "beforeHash": "bb4465f473ca390e3e1d9ef2066163a0e71748eb8768059c0da3ad8a4e75c568",
+      "afterHash": "af9b5f069eca82f7bbba575ec4569a980845bee697d6370899e6a6631e39f29f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1797,8 +1797,8 @@
       "quotes": [
         "Когато са изпълнени условията на ал. 1 - 4, освобождаването се прилага и"
       ],
-      "beforeHash": "b589e8db12618e4dd7e17182d06581087ad53f5737223d3a0ce1b22d367bbfab",
-      "afterHash": "13def3a4e4adafcbd3adde83fbd0be83a5637f38cd0aa831d72abf19d5849ab5",
+      "beforeHash": "af9b5f069eca82f7bbba575ec4569a980845bee697d6370899e6a6631e39f29f",
+      "afterHash": "c5c24187d30c99951a5430c1cc76a403d30a3bc5db5b86c0e8320e1a8e2641e7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1840,8 +1840,8 @@
       "quotes": [
         "Предприятието майка на група, която към 31 декември на отчетния период надвишава на консолидирана основа едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период"
       ],
-      "beforeHash": "13def3a4e4adafcbd3adde83fbd0be83a5637f38cd0aa831d72abf19d5849ab5",
-      "afterHash": "8e15bbf4fc86822fa094311ae90ef1b47a0048df90a5e89b7e27b049d14c5d08",
+      "beforeHash": "c5c24187d30c99951a5430c1cc76a403d30a3bc5db5b86c0e8320e1a8e2641e7",
+      "afterHash": "ad0c05eed7059fab6e2ed1109ff787b6643f7c7bbb8dddd25bf79f1a73b48ab8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1882,8 +1882,8 @@
       "quotes": [
         "Отчитащото се предприятие по ал. 1"
       ],
-      "beforeHash": "8e15bbf4fc86822fa094311ae90ef1b47a0048df90a5e89b7e27b049d14c5d08",
-      "afterHash": "46c37813965ec51ddf648b66a2aa408a900cb9246553fbef1766864531a57c75",
+      "beforeHash": "ad0c05eed7059fab6e2ed1109ff787b6643f7c7bbb8dddd25bf79f1a73b48ab8",
+      "afterHash": "5714aa3d4f8338d6c188adb8b7aec218c340d73bb96401e2c53e089db910e534",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1932,8 +1932,8 @@
       "quotes": [
         "(7) Отчитащото се предприятие по ал. 1 може да не включи в консолидирания отчет за устойчивостта следното:\n1. по изключение, информация, чието оповестяване би нанесло сериозна вреда на търговската позиция на групата, когато са изпълнени едновременно следните условия:\nа) подобен пропуск не пречи на обективното и балансирано разбиране за развитието, резултатите от дейността и състоянието на групата или на свързаните с нея основни рискове или основни въздействия;\nб) отчитащото се предприятие не може да представи информацията на обобщена основа или по друг начин, който би му позволил да постигне целите на отчитането на устойчивостта, без това да нанесе сериозна вреда на търговската позиция на групата;\n2. информация, съответстваща на интелектуален капитал, интелектуална собственост, ноу-хау, технологична информация или резултати от иновации, когато тази информация е търговска тайна съгласно определението в чл. 3 от Закона за защита на търговската тайна;\n3. класифицирана информация съгласно определението в чл. 2, т. 7 от Регламент (ЕС) 2023/2418 на Европейския парламент и на Съвета от 18 октомври 2023 година за създаване на Инструмент за укрепване на европейската отбранителна промишленост чрез съвместни поръчки (ОВ, L 2023/2418 от 26 октомври 2023 г.);\n4. друга информация, която се ползва от защита от неразрешен достъп или разкриване с оглед на задължения, предвидени в други правни актове на Европейския съюз или в българското законодателство, или за да се гарантира неприкосновеността на личния живот или сигурността на физическо лице, или сигурността на юридическо лице."
       ],
-      "beforeHash": "46c37813965ec51ddf648b66a2aa408a900cb9246553fbef1766864531a57c75",
-      "afterHash": "05b95bd6197195712528985a8fbd350c09e253f50a23f3dc8ac3cf5295ae26ff",
+      "beforeHash": "5714aa3d4f8338d6c188adb8b7aec218c340d73bb96401e2c53e089db910e534",
+      "afterHash": "6520f458dfd14a7d9be286467ae847566ee826a94336825c8f813dbd32018d2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1979,8 +1979,8 @@
       "quotes": [
         "(8) Отчитащо се предприятие по ал. 1 прилага ал. 7 само ако за информацията, която не е включена в отчета за устойчивостта, са изпълнени едновременно и следните условия:\n1. в консолидирания отчет за устойчивостта отчитащото се предприятие е оповестило факта, че информация по съответната точка от 1 до 4 на ал. 7 не е включена;\n2. отчитащото се предприятие оценява към края на всеки отчетен период дали са налице основанията информацията да не бъде включвана в консолидирания отчет за устойчивостта."
       ],
-      "beforeHash": "05b95bd6197195712528985a8fbd350c09e253f50a23f3dc8ac3cf5295ae26ff",
-      "afterHash": "565ba5768f542642f473f577234f60f1cf86d46108841b606130de4c1c0a46d3",
+      "beforeHash": "6520f458dfd14a7d9be286467ae847566ee826a94336825c8f813dbd32018d2a",
+      "afterHash": "83caede9a259f54d17223ba5eb3db47eefe0697c3e1a99cc89272b89ec72e49c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2023,8 +2023,8 @@
       "quotes": [
         "отчитащото се предприятие"
       ],
-      "beforeHash": "565ba5768f542642f473f577234f60f1cf86d46108841b606130de4c1c0a46d3",
-      "afterHash": "fe1ad66043f9748dfb84aa7c9ef97bd62cb0cc00a9381894fe89d65c4d7326ab",
+      "beforeHash": "83caede9a259f54d17223ba5eb3db47eefe0697c3e1a99cc89272b89ec72e49c",
+      "afterHash": "8d387f5891ffe6cff1ee6e48417e7a206941733d964744b0363a7b159c99218a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2067,8 +2067,8 @@
       "quotes": [
         "(10) Когато през отчетния период в групата е извършено придобиване или сливане на предприятия, както и при напускане на групата на дъщерни предприятия, отчитащото се предприятие може да не включи в консолидирания отчет за устойчивостта за този период информация, свързана с предприятията, предмет на придобиването/сливането, или напусналите групата дъщерни предприятия."
       ],
-      "beforeHash": "fe1ad66043f9748dfb84aa7c9ef97bd62cb0cc00a9381894fe89d65c4d7326ab",
-      "afterHash": "7c3a311f1a4120641878059a3ebd8550926ace7b43e30e0bf0d9f7c9c2dbd41d",
+      "beforeHash": "8d387f5891ffe6cff1ee6e48417e7a206941733d964744b0363a7b159c99218a",
+      "afterHash": "278c9aff5b1ba8d0b00e70915195b50e8d320c1b118ea2ea22bb61fc8d992f30",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2107,8 +2107,8 @@
       "quotes": [
         "(11) Когато отчитащото се предприятие е приложило ал. 10, то посочва това обстоятелство в консолидирания отчет за устойчивостта и включва информация относно всяко значително събитие, което е засегнало предприятието, предмет на придобиването/сливането, или напусналото групата дъщерно предприятие през отчетния период, и което оказва влияние върху въздействията на групата върху въпросите по устойчивостта, или свързаните с тях рискове или възможности."
       ],
-      "beforeHash": "7c3a311f1a4120641878059a3ebd8550926ace7b43e30e0bf0d9f7c9c2dbd41d",
-      "afterHash": "d0a15ec46a0c63533d280a0f44edead223cd82ba6f5fa43d9f2c2e187e96bc88",
+      "beforeHash": "278c9aff5b1ba8d0b00e70915195b50e8d320c1b118ea2ea22bb61fc8d992f30",
+      "afterHash": "50b45f7db911747e73e821d609171ecf160cd8bc11b37c4210f0c7916e57a6ea",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2136,8 +2136,8 @@
       "quotes": [
         "по ал. 1-8"
       ],
-      "beforeHash": "d0a15ec46a0c63533d280a0f44edead223cd82ba6f5fa43d9f2c2e187e96bc88",
-      "afterHash": "48015925b6cf9024bf2c973e8574ac938ed1356b84223226085e8d3cfdef9c95",
+      "beforeHash": "50b45f7db911747e73e821d609171ecf160cd8bc11b37c4210f0c7916e57a6ea",
+      "afterHash": "e6ad673de831a913dfe8094e5c1b511e729c58f50971c42e1d48cfdde01040f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2177,8 +2177,8 @@
       "quotes": [
         "отчитащото се предприятие"
       ],
-      "beforeHash": "48015925b6cf9024bf2c973e8574ac938ed1356b84223226085e8d3cfdef9c95",
-      "afterHash": "d5b445f8620777c59af641d1ece75ae132124203e593093f1d4f6465e45d46f1",
+      "beforeHash": "e6ad673de831a913dfe8094e5c1b511e729c58f50971c42e1d48cfdde01040f4",
+      "afterHash": "5dac36e472237fcaa9f024771c700f8fea2c0846df2b04863a6a0e7433bbc5e5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2218,8 +2218,8 @@
       "quotes": [
         "(14) Предприятие майка, което е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, може да не включва в своя консолидиран доклад за дейността консолидиран отчет за устойчивостта с информация за въздействието на групата върху въпросите по устойчивостта, както и информация за начина, по който въпросите по устойчивостта засягат развитието, резултатите и състоянието на групата."
       ],
-      "beforeHash": "d5b445f8620777c59af641d1ece75ae132124203e593093f1d4f6465e45d46f1",
-      "afterHash": "f241da1922b86c7fda5a24f6922a4609ff8cd7adfbea2ef950ff5a0e4d2f2829",
+      "beforeHash": "5dac36e472237fcaa9f024771c700f8fea2c0846df2b04863a6a0e7433bbc5e5",
+      "afterHash": "bbc3ba036ed9610aa0aa68de033ec1203799129e0c0fc20534830907de4dafa4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2246,8 +2246,8 @@
       "quotes": [
         "Чл. 51а. (1) Отчитащо се предприятие по чл. 41, ал. 1 или по чл. 51, ал. 1 изпълнява изискванията за отчитане на информация за веригата на стойност по чл. 48, ал. 5 или съответно чл. 51, ал. 5, като използва информация, получена пряко от предприятията в неговата верига на стойност, или оценки за тази информация, ако е целесъобразно.\n(2) Отчитащо се предприятие за целите на отчитането на устойчивостта може да поиска информация от защитено предприятие, което участва в неговата верига на стойността, при условията на ал. 3-7.\n(3) Отчитащото се предприятие може да установи дали предприятие от неговата верига на стойност е защитено предприятие въз основа на писмена декларация от това предприятие, без да извършва проверка на съдържащата се в декларацията информация.\n(4) Отчитащото се предприятие не може да се позове на декларацията по ал. 3, когато знае или разумно може да се очаква да знае, че декларацията от предприятието от неговата верига на стойност е с явно невярно съдържание.\n(5) Защитено предприятие може да откаже предоставянето на информация, превишаваща обхвата на доброволните стандарти.\n(6) Когато отчитащо се предприятие иска, пряко или непряко, информация от защитени предприятия за целите на отчитането на устойчивостта и част от или цялата такава информация превишава информацията, посочена в доброволните стандарти, отчитащото се предприятие задължително информира защитените предприятия относно:\n1. информацията, която превишава обхвата на информацията, посочена в доброволните стандарти;\n2. правото по ал. 5 на защитените предприятия да откажат предоставяне на информацията, която превишава информацията, посочена в доброволните стандарти.\n(7) Договори и други съглашения между отчитащо се и защитено предприятие не могат да съдържат задължения за защитеното предприятие да предоставя на отчитащото се предприятие с цел изпълнение на изискванията за отчитане на устойчивостта информация, превишаваща обхвата на доброволните стандарти. Всяка договорна клауза, която противоречи на предходното изречение, не е обвързваща, като това не засяга останалите клаузи на договора.\n(8) Отчитащо се предприятие, което е отчело необходимата информация за неговата верига на стойност, без да е включило информация от защитени предприятия, която превишава обхвата на доброволните стандарти, се счита, че е изпълнило задължението за отчитане на информацията за веригата на стойност по чл. 48, ал. 5 или чл. 51, ал. 5.\n(9) Алинеи 5 - 8:\n1. не засягат искания за информация за цели, различни от отчитането на устойчивостта, включително искания, свързани с провеждането на процес по комплексна проверка;\n2. не създават задължения за предприятията във веригата на стойността да предоставят информация за целите на отчитането на устойчивостта."
       ],
-      "beforeHash": "f241da1922b86c7fda5a24f6922a4609ff8cd7adfbea2ef950ff5a0e4d2f2829",
-      "afterHash": "9f7df981860161a4783a789147c481c1b0d203da33b376653b121cc4f4a91976",
+      "beforeHash": "bbc3ba036ed9610aa0aa68de033ec1203799129e0c0fc20534830907de4dafa4",
+      "afterHash": "d8720103f475bdbf46a8a5e46dc188a225beacceff7d0b21c506f0045e8067d3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2273,8 +2273,8 @@
       "quotes": [
         "ал. 1 - 12"
       ],
-      "beforeHash": "9f7df981860161a4783a789147c481c1b0d203da33b376653b121cc4f4a91976",
-      "afterHash": "52aa35bbf8c3356af36c734f351990b3d158543acb3246429c67347b2b7663bd",
+      "beforeHash": "d8720103f475bdbf46a8a5e46dc188a225beacceff7d0b21c506f0045e8067d3",
+      "afterHash": "2e4c0176c965edfe33813c58b264bbc76c4c3da742a6045d4c73f2a40e88d823",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2309,8 +2309,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "52aa35bbf8c3356af36c734f351990b3d158543acb3246429c67347b2b7663bd",
-      "afterHash": "c5a98367a5eeffd26697eb8336a615cd81c644b9a3aadf0a48fd61c6447621d2",
+      "beforeHash": "2e4c0176c965edfe33813c58b264bbc76c4c3da742a6045d4c73f2a40e88d823",
+      "afterHash": "71694979a6a05a626cb25ee38c8bc3592f6f91f28ff3577ce6b0e66530da2cc7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2360,8 +2360,8 @@
       "quotes": [
         "ал. 1 - 9 и ал. 12"
       ],
-      "beforeHash": "c5a98367a5eeffd26697eb8336a615cd81c644b9a3aadf0a48fd61c6447621d2",
-      "afterHash": "1b2cc1e0aad43fad2ecb38e18d3cd0facc85ffa688fa665615f466a05947516d",
+      "beforeHash": "71694979a6a05a626cb25ee38c8bc3592f6f91f28ff3577ce6b0e66530da2cc7",
+      "afterHash": "0fba204dcc6613a6a914105960df0f85a2f45af126d5144d8831e8330809e999",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2412,8 +2412,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "1b2cc1e0aad43fad2ecb38e18d3cd0facc85ffa688fa665615f466a05947516d",
-      "afterHash": "05e0e6748623861da87fd980f117cae73e25ee58945d17065033a5a802e2274c",
+      "beforeHash": "0fba204dcc6613a6a914105960df0f85a2f45af126d5144d8831e8330809e999",
+      "afterHash": "8b7ed3c612e4cdd48bf422dc1af7d98dd05fba60eb7fdb4a5ec17bcba10d432f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2464,8 +2464,8 @@
       "quotes": [
         "ал. 1 - 9 и ал. 12"
       ],
-      "beforeHash": "05e0e6748623861da87fd980f117cae73e25ee58945d17065033a5a802e2274c",
-      "afterHash": "eae056c61e6acd7d362a858e44100a62fb48e0192d2f3f9f5c24e88cc779d2e2",
+      "beforeHash": "8b7ed3c612e4cdd48bf422dc1af7d98dd05fba60eb7fdb4a5ec17bcba10d432f",
+      "afterHash": "d787c65940970dd3dd471313e1676c8b649fa9740d064f5583d8b3220e2ce86d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2514,8 +2514,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "eae056c61e6acd7d362a858e44100a62fb48e0192d2f3f9f5c24e88cc779d2e2",
-      "afterHash": "ec98585d27de36699fc8ba94615699bee4e9db8da61c84c063f7d7efa305a12f",
+      "beforeHash": "d787c65940970dd3dd471313e1676c8b649fa9740d064f5583d8b3220e2ce86d",
+      "afterHash": "f9fb12418f3b0fb43741b41e0de22d21ee5ac262e0979d2f438d9fa1ad421178",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2563,8 +2563,8 @@
       "quotes": [
         "заключение"
       ],
-      "beforeHash": "ec98585d27de36699fc8ba94615699bee4e9db8da61c84c063f7d7efa305a12f",
-      "afterHash": "5565cb8b5da15f958c5be78a0976fa88c492123e2db1337c0e0dd95aa74682bc",
+      "beforeHash": "f9fb12418f3b0fb43741b41e0de22d21ee5ac262e0979d2f438d9fa1ad421178",
+      "afterHash": "355ae860edcf1415b01f8a3de93ab45e53c850dafa34e21644f1561bb2296924",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2613,8 +2613,8 @@
       "quotes": [
         "Когато са изпълнени условията на ал. 1- 4, освобождаването се прилага и"
       ],
-      "beforeHash": "5565cb8b5da15f958c5be78a0976fa88c492123e2db1337c0e0dd95aa74682bc",
-      "afterHash": "2cb2f51e08eab987ba24ec6e6d402a6275af55eb03a5c3eceaf8db7040b39b22",
+      "beforeHash": "355ae860edcf1415b01f8a3de93ab45e53c850dafa34e21644f1561bb2296924",
+      "afterHash": "8af033ce7bda19d75711ba8dca2b455e99095d5e7fae5e0053803bde7b54e8a0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2655,8 +2655,8 @@
       "quotes": [
         "(1) Дъщерни предприятия на крайно предприятие майка, регулирано от законодателството на трета държава, публикуват консолидирания отчет за устойчивостта на предприятието от трета държава, ако към 31 декември на предходния отчетен период нетните приходи от продажби на дъщерното предприятие надвишават 200 000 000 евро съгласно неговия индивидуален годишен финансов отчет."
       ],
-      "beforeHash": "2cb2f51e08eab987ba24ec6e6d402a6275af55eb03a5c3eceaf8db7040b39b22",
-      "afterHash": "b2e3dce265b2c3baf89ec4222eb9e4a9be63bb8ff696c39187699c156054be23",
+      "beforeHash": "8af033ce7bda19d75711ba8dca2b455e99095d5e7fae5e0053803bde7b54e8a0",
+      "afterHash": "aece7514be66a2120c69f73f362508ca0f621f16c8f0e17e794bc159609fb7ef",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2699,8 +2699,8 @@
       "quotes": [
         "450 000 000 евро за всеки от последните два поредни годишни отчетни периода на крайното предприятие майка от трета държава"
       ],
-      "beforeHash": "b2e3dce265b2c3baf89ec4222eb9e4a9be63bb8ff696c39187699c156054be23",
-      "afterHash": "103bd6c77fcec7b557672bfc2a5a7075ca6222e8179eb3f8f82339604b01c727",
+      "beforeHash": "aece7514be66a2120c69f73f362508ca0f621f16c8f0e17e794bc159609fb7ef",
+      "afterHash": "b2d04fb39585329214492706e612a8ee3dad8852f86e474a9fbb9e5dcdd66167",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2745,8 +2745,8 @@
       "quotes": [
         "по чл. 51, ал. 2, т. 1, букви „в“ - „д“, т. 2 - 6 и, когато е приложимо, по чл. 51, ал. 2, т. 8"
       ],
-      "beforeHash": "103bd6c77fcec7b557672bfc2a5a7075ca6222e8179eb3f8f82339604b01c727",
-      "afterHash": "46751631fe320c0f7accc9120674f33a04fd7517b557d395532780a923c0b325",
+      "beforeHash": "b2d04fb39585329214492706e612a8ee3dad8852f86e474a9fbb9e5dcdd66167",
+      "afterHash": "febf101cbd2a1bab887252d6c10204b1f5b60e082ed53467aa507273d1c3de2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2793,8 +2793,8 @@
       "quotes": [
         "450 000 000 евро за всеки от последните два поредни годишни отчетни периода на предприятието от трета държава"
       ],
-      "beforeHash": "46751631fe320c0f7accc9120674f33a04fd7517b557d395532780a923c0b325",
-      "afterHash": "a955bdfeae00fe5cec5e51570e40e65002298e378ebde79be2e590c76d48f045",
+      "beforeHash": "febf101cbd2a1bab887252d6c10204b1f5b60e082ed53467aa507273d1c3de2a",
+      "afterHash": "d2589cda8a4c9ad30bac849592b37d5971e19771e4864aee9e7e2902d4b2c318",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2845,8 +2845,8 @@
       "quotes": [
         "200 000 000"
       ],
-      "beforeHash": "a955bdfeae00fe5cec5e51570e40e65002298e378ebde79be2e590c76d48f045",
-      "afterHash": "ca4070d23bc66923adfd4b2a8f2ea0e39e867356eded1f3c9f07cff1ff47c616",
+      "beforeHash": "d2589cda8a4c9ad30bac849592b37d5971e19771e4864aee9e7e2902d4b2c318",
+      "afterHash": "72e39f4bce39edaaf05d31b1507e9ce8877aee44f4c7904300a926d0ee8ec09a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2895,8 +2895,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "ca4070d23bc66923adfd4b2a8f2ea0e39e867356eded1f3c9f07cff1ff47c616",
-      "afterHash": "5af34eb8a307d35b3b1350e20fb86eab2c95a63d889b7e308d6a5c1c9857f2d1",
+      "beforeHash": "72e39f4bce39edaaf05d31b1507e9ce8877aee44f4c7904300a926d0ee8ec09a",
+      "afterHash": "0482d07f50099dd63007940e2048e1b13dfc2a55a8a69ef062e736a82846d913",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2939,8 +2939,8 @@
       "quotes": [
         "заключение"
       ],
-      "beforeHash": "5af34eb8a307d35b3b1350e20fb86eab2c95a63d889b7e308d6a5c1c9857f2d1",
-      "afterHash": "bd47784253745d8cdf7acf12e27c5c04a017ecd3a11d6c7d258beaae5fe279fe",
+      "beforeHash": "0482d07f50099dd63007940e2048e1b13dfc2a55a8a69ef062e736a82846d913",
+      "afterHash": "4201c038221cb4495be32d1321764220a8ddf58d738b087a5ae278ed64823f3e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2983,8 +2983,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "bd47784253745d8cdf7acf12e27c5c04a017ecd3a11d6c7d258beaae5fe279fe",
-      "afterHash": "3986cfaefcfa776f0469bdcbcbd7b8ba9a7e1240912513aa09ccc262f5b71557",
+      "beforeHash": "4201c038221cb4495be32d1321764220a8ddf58d738b087a5ae278ed64823f3e",
+      "afterHash": "9d28b91e13e1cfc0514a44683492818c9f815a3282d73926b43006774be66850",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3025,8 +3025,8 @@
       "quotes": [
         "(11) Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава."
       ],
-      "beforeHash": "3986cfaefcfa776f0469bdcbcbd7b8ba9a7e1240912513aa09ccc262f5b71557",
-      "afterHash": "9ae3f4e6e61e47bcb1e8b33ae691d9f7e856d8bf360ce74f66286671aa9056d7",
+      "beforeHash": "9d28b91e13e1cfc0514a44683492818c9f815a3282d73926b43006774be66850",
+      "afterHash": "78d2ebd558c6011c9efefc9bbe7b4b1f650bbf5380713fc456480954f9e04279",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3054,8 +3054,8 @@
       "quotes": [
         "3 700 до 11 150 евро"
       ],
-      "beforeHash": "9ae3f4e6e61e47bcb1e8b33ae691d9f7e856d8bf360ce74f66286671aa9056d7",
-      "afterHash": "5f18ee52e5bca2842e2e1b015c909b62c0a075bf070db516daccc745d3a12066",
+      "beforeHash": "78d2ebd558c6011c9efefc9bbe7b4b1f650bbf5380713fc456480954f9e04279",
+      "afterHash": "86cef0c831209e77a44fbcc8becc2acc14aec360d1ed28ff9ff6e0ca2986c1e6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3090,8 +3090,8 @@
       "quotes": [
         "7 450 до 14 900 евро"
       ],
-      "beforeHash": "5f18ee52e5bca2842e2e1b015c909b62c0a075bf070db516daccc745d3a12066",
-      "afterHash": "c18f2dc4dc1a2d4e996cac4e1a4c8e53983625a8e8cf7503848874385ccc5b58",
+      "beforeHash": "86cef0c831209e77a44fbcc8becc2acc14aec360d1ed28ff9ff6e0ca2986c1e6",
+      "afterHash": "294d2b53598365825c34922c120d76672366d7d8fc08a9ed22d2b6699c06be08",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3126,8 +3126,8 @@
       "quotes": [
         "10 200 до 102 250 евро"
       ],
-      "beforeHash": "c18f2dc4dc1a2d4e996cac4e1a4c8e53983625a8e8cf7503848874385ccc5b58",
-      "afterHash": "48d3337ef241a183cd7418a727b2ebd79599342175f7a9cb81c40580a27b5f9b",
+      "beforeHash": "294d2b53598365825c34922c120d76672366d7d8fc08a9ed22d2b6699c06be08",
+      "afterHash": "cece33f795a8b55ae6ce906271224fe182dc05a8d046c17a44bf950936fbbc8f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3165,8 +3165,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "48d3337ef241a183cd7418a727b2ebd79599342175f7a9cb81c40580a27b5f9b",
-      "afterHash": "16faea67711e0c9630fc86cf49d368f981f77b6b52f71f935b8e6f42fb5ef6c8",
+      "beforeHash": "cece33f795a8b55ae6ce906271224fe182dc05a8d046c17a44bf950936fbbc8f",
+      "afterHash": "234494f4aed14fc8af75fb5c67709aa0a4a1ecb29f43c7e3adbff96f945e30d0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3202,8 +3202,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "16faea67711e0c9630fc86cf49d368f981f77b6b52f71f935b8e6f42fb5ef6c8",
-      "afterHash": "16c7c260ee4d36440ba391709f0ade92f326c943b7659c52e0bd42857119ab5e",
+      "beforeHash": "234494f4aed14fc8af75fb5c67709aa0a4a1ecb29f43c7e3adbff96f945e30d0",
+      "afterHash": "ab72dd175f6621085fef3f1313444b93eab2ed2727fe88e1249288fa9230118d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3239,8 +3239,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "16c7c260ee4d36440ba391709f0ade92f326c943b7659c52e0bd42857119ab5e",
-      "afterHash": "2d5875183b879dc0d40341fa493c8cc5d61a7ecd8367041e479b9ccd442b5bc4",
+      "beforeHash": "ab72dd175f6621085fef3f1313444b93eab2ed2727fe88e1249288fa9230118d",
+      "afterHash": "ff24615e45f9ca3d9b78e1f2605a9e83ee7ab26a2a95e75ae025c007f2ebb5cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3276,8 +3276,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "2d5875183b879dc0d40341fa493c8cc5d61a7ecd8367041e479b9ccd442b5bc4",
-      "afterHash": "f4514dff84ae351ad272e9eb00b2c961161b05bddf2c611418bb5f0ecc7ac881",
+      "beforeHash": "ff24615e45f9ca3d9b78e1f2605a9e83ee7ab26a2a95e75ae025c007f2ebb5cc",
+      "afterHash": "3011607db104c08bfdce216c52b4cdcc8ce28ec58ea2b347161d324946f19e28",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3314,8 +3314,8 @@
       "description": "Изменя чл. 72, ал. 2",
       "commaAfterGoes": true,
       "quotes": [],
-      "beforeHash": "f4514dff84ae351ad272e9eb00b2c961161b05bddf2c611418bb5f0ecc7ac881",
-      "afterHash": "cce88dbd994f4396da172e08c7507bfb55edd1fb0b1788990178d79154cb8e6b",
+      "beforeHash": "3011607db104c08bfdce216c52b4cdcc8ce28ec58ea2b347161d324946f19e28",
+      "afterHash": "0528ea7925bdeb883148f8e3ca107954fc713a4ca57362e62263377748f4519c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3354,8 +3354,8 @@
       "quotes": [
         "500 до 1 500 евро"
       ],
-      "beforeHash": "cce88dbd994f4396da172e08c7507bfb55edd1fb0b1788990178d79154cb8e6b",
-      "afterHash": "0ec4a4bd5a7a6f8cf67e387541b21cdb0131c3f14fa26f062ba54ea35ce1c34f",
+      "beforeHash": "0528ea7925bdeb883148f8e3ca107954fc713a4ca57362e62263377748f4519c",
+      "afterHash": "6caabcc629087b1b82632297de63204f28608f432ff1acfbd8054e7b07380086",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3394,8 +3394,8 @@
       "quotes": [
         "1 000 до 7 650 евро"
       ],
-      "beforeHash": "0ec4a4bd5a7a6f8cf67e387541b21cdb0131c3f14fa26f062ba54ea35ce1c34f",
-      "afterHash": "767483d544a24f17b5e286a16cb7d1d3f355cecb31340a76bd5d35436641ea95",
+      "beforeHash": "6caabcc629087b1b82632297de63204f28608f432ff1acfbd8054e7b07380086",
+      "afterHash": "1250dd68713bac3c4892c9d2dcb92022ac8a96b7cfa8866b88f29b9f0a12705f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3434,8 +3434,8 @@
       "quotes": [
         "250 до 1 500 евро"
       ],
-      "beforeHash": "767483d544a24f17b5e286a16cb7d1d3f355cecb31340a76bd5d35436641ea95",
-      "afterHash": "93ca04607f9b512f749a8f8863722cca6680b44bd0412dd0f3dc9048f8abbd1d",
+      "beforeHash": "1250dd68713bac3c4892c9d2dcb92022ac8a96b7cfa8866b88f29b9f0a12705f",
+      "afterHash": "6d5a2f355981066e3fd489b8c43a06b896740ece098ab5356cdbc50f1528eb44",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3474,8 +3474,8 @@
       "quotes": [
         "1 000 до 2 550 евро"
       ],
-      "beforeHash": "93ca04607f9b512f749a8f8863722cca6680b44bd0412dd0f3dc9048f8abbd1d",
-      "afterHash": "ed77608d8bc8dec5b34ad74baa1b2ef3e413f988015ba137369ab20442378a66",
+      "beforeHash": "6d5a2f355981066e3fd489b8c43a06b896740ece098ab5356cdbc50f1528eb44",
+      "afterHash": "e5093c792e2cd1bba52b2a26843a9d976a84a9d9392dd6d9026b717c18e62c11",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3514,8 +3514,8 @@
       "quotes": [
         "500 до 1 500 евро"
       ],
-      "beforeHash": "ed77608d8bc8dec5b34ad74baa1b2ef3e413f988015ba137369ab20442378a66",
-      "afterHash": "62ec260e3ca07d6342ed6ad2fa73a2d29efaef310810b1710cba44ddfe4ae7bc",
+      "beforeHash": "e5093c792e2cd1bba52b2a26843a9d976a84a9d9392dd6d9026b717c18e62c11",
+      "afterHash": "f83750e4af96b39d2e213c5477fbb07263bdf381d0f861e27b01182415aa34ed",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3550,8 +3550,8 @@
       "quotes": [
         "1 000 до 7 650 евро"
       ],
-      "beforeHash": "62ec260e3ca07d6342ed6ad2fa73a2d29efaef310810b1710cba44ddfe4ae7bc",
-      "afterHash": "d5a6ae714eb638ae5143f7e1dde545deda70e925b918e6f997a85b6df985e9f4",
+      "beforeHash": "f83750e4af96b39d2e213c5477fbb07263bdf381d0f861e27b01182415aa34ed",
+      "afterHash": "e2d04d6f521f9aaa7414eb5d6a90a51072e536027f5b38596169834a99d25724",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3586,8 +3586,8 @@
       "quotes": [
         "(1) Който е задължен и не публикува финансов отчет, доклад за дейността с отчет за устойчивостта, отчет за устойчивостта по чл. 52б, одиторски доклад или доклад за изразяване на сигурност върху отчета за устойчивостта в сроковете по чл. 38 или при публикуването им не спази изискуемия формат, ред и начин на маркиране, се наказва с глоба в размер от 100 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 0,1 до 0,5 на сто от нетните приходи от продажби за отчетния период, за който се отнася непубликуваният документ, но не по-малко от 100 евро."
       ],
-      "beforeHash": "d5a6ae714eb638ae5143f7e1dde545deda70e925b918e6f997a85b6df985e9f4",
-      "afterHash": "69f149107589304c68f66a6def5cf58bccd90849e65433f924b8d422878cc599",
+      "beforeHash": "e2d04d6f521f9aaa7414eb5d6a90a51072e536027f5b38596169834a99d25724",
+      "afterHash": "f63bbc332240d8c6ea80ade480e17be4499db75c9171ac11df7fe185d5f0e298",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3622,8 +3622,8 @@
       "quotes": [
         "250 до 2 550 евро"
       ],
-      "beforeHash": "69f149107589304c68f66a6def5cf58bccd90849e65433f924b8d422878cc599",
-      "afterHash": "643a4c647e835f2d27504d5a0fb9fde2d8679ce075578261f050c581ba0a1b1d",
+      "beforeHash": "f63bbc332240d8c6ea80ade480e17be4499db75c9171ac11df7fe185d5f0e298",
+      "afterHash": "2899566ad07a2f8dc2acfae49d896c022b2465418c96befa012685e16cae7bff",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3658,8 +3658,8 @@
       "quotes": [
         "1 000 до 5 100 евро"
       ],
-      "beforeHash": "643a4c647e835f2d27504d5a0fb9fde2d8679ce075578261f050c581ba0a1b1d",
-      "afterHash": "76f3e7742f46dd3876fadbe4db833c60f5a9316994836c8b747c8ff50f459adc",
+      "beforeHash": "2899566ad07a2f8dc2acfae49d896c022b2465418c96befa012685e16cae7bff",
+      "afterHash": "bbc28f360ee0d7446ab53890107581297d28946554e38b797080ae55b4424f4f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3694,8 +3694,8 @@
       "quotes": [
         "250 до 2 550 евро"
       ],
-      "beforeHash": "76f3e7742f46dd3876fadbe4db833c60f5a9316994836c8b747c8ff50f459adc",
-      "afterHash": "3c5cc6d1c07d8cd1e9dd7d1ec920bd46a7e81727dbc5233135be0b9f0ef8991e",
+      "beforeHash": "bbc28f360ee0d7446ab53890107581297d28946554e38b797080ae55b4424f4f",
+      "afterHash": "760686dcdc0bbab7dbd8cb59c9d49e7b3d69d7daf0a15ba140e021d267ee67e6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3732,8 +3732,8 @@
       "quotes": [
         "1 000 до 5 100 евро"
       ],
-      "beforeHash": "3c5cc6d1c07d8cd1e9dd7d1ec920bd46a7e81727dbc5233135be0b9f0ef8991e",
-      "afterHash": "1839ddea4b0cbc0ae4f37f341b12b482d1734c5f660bb75ac39c5d00ef0a7c4b",
+      "beforeHash": "760686dcdc0bbab7dbd8cb59c9d49e7b3d69d7daf0a15ba140e021d267ee67e6",
+      "afterHash": "34c3ad5fa9ab50e26c094ba5b3f1de788c013beab280b1e50c70559cce03b2b7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3770,8 +3770,8 @@
       "quotes": [
         "250 до 2 550 евро"
       ],
-      "beforeHash": "1839ddea4b0cbc0ae4f37f341b12b482d1734c5f660bb75ac39c5d00ef0a7c4b",
-      "afterHash": "710de6bdf6c0b8aff7f42046f2a08256ceb2c2efb734dc4313caa67c271739f0",
+      "beforeHash": "34c3ad5fa9ab50e26c094ba5b3f1de788c013beab280b1e50c70559cce03b2b7",
+      "afterHash": "5c7dc8289db0235556c6d0d761b473b6dce88fb363f95c38cd978084309cba79",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3809,8 +3809,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "710de6bdf6c0b8aff7f42046f2a08256ceb2c2efb734dc4313caa67c271739f0",
-      "afterHash": "0e77c8d326120c41d8bda0a6762f8f767f994c3cfec591a78e2c54da1624ea2a",
+      "beforeHash": "5c7dc8289db0235556c6d0d761b473b6dce88fb363f95c38cd978084309cba79",
+      "afterHash": "3cbecfa1ee2848ba9f39378d7a148674ff473849b07c77a42f9f99330dd792be",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3845,8 +3845,8 @@
       "quotes": [
         "в) за предприятията, регулирани от законодателството на трета държава, по чл. 52б - приходите, определени от или по смисъла на рамката за финансово отчитане, на базата на която се съставят финансовите отчети на предприятието."
       ],
-      "beforeHash": "0e77c8d326120c41d8bda0a6762f8f767f994c3cfec591a78e2c54da1624ea2a",
-      "afterHash": "b51383415c60610979b073695c55538beb4d17551b618a486bc73dbe0ec2077d",
+      "beforeHash": "3cbecfa1ee2848ba9f39378d7a148674ff473849b07c77a42f9f99330dd792be",
+      "afterHash": "1142ac354d4eac8babbbacade8e850089eab3d191fbfbebe69502a3f4ec20cc5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3886,8 +3886,8 @@
       "quotes": [
         "11а. „Средна численост на персонала за отчетния период“ е средносписъчният брой на персонала на предприятието, изчислен за отчетния период по реда на чл. 4в от Закона за малките и средните предприятия."
       ],
-      "beforeHash": "b51383415c60610979b073695c55538beb4d17551b618a486bc73dbe0ec2077d",
-      "afterHash": "6f4ff6d7bf03ca6deaa800036fc4190d9d97e6629b591caf57940c3546db33ff",
+      "beforeHash": "1142ac354d4eac8babbbacade8e850089eab3d191fbfbebe69502a3f4ec20cc5",
+      "afterHash": "2a2f17cd0eee996aa8af6cdb85c6979cf363ccfd4208e95889512971a61fa55e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3914,8 +3914,8 @@
       "quotes": [
         "39. „Доброволни стандарти“ за целите на чл. 37а и на глава седма, раздели III и IV, са стандартите, чието използване е доброволно, приети съгласно чл. 29ва от Директива 2013/34/ЕС с Делегиран регламент (ЕС) 2026/1560 на Комисията от 3 юли 2026 година за допълнение на Директива 2013/34/ЕС на Европейския парламент и на Съвета чрез установяване на доброволни стандарти за отчитането във връзка с устойчивостта за предприятията, защитени от тавана на веригата на стойността."
       ],
-      "beforeHash": "6f4ff6d7bf03ca6deaa800036fc4190d9d97e6629b591caf57940c3546db33ff",
-      "afterHash": "289da20112a38e7671e6f3962588daad10eed5d01667c58ef6a237d2325d8c82",
+      "beforeHash": "2a2f17cd0eee996aa8af6cdb85c6979cf363ccfd4208e95889512971a61fa55e",
+      "afterHash": "ed1ea72fa0bf72ecfd9d8d5a3ea5a1f19b50a99d8caf25cf8e921f36fb9d1c67",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3955,8 +3955,8 @@
       "quotes": [
         "42. „Отчитащо се предприятие“ за целите на чл. 37а и на глава седма, раздели III и IV, е всяко предприятие по чл. 41, ал. 1 или предприятие майка по чл. 51, ал. 1, което е задължено да изготвя отчет/консолидиран отчет за устойчивостта."
       ],
-      "beforeHash": "289da20112a38e7671e6f3962588daad10eed5d01667c58ef6a237d2325d8c82",
-      "afterHash": "29fe875594c4d881364953f504165f6ea8899d10eabbb3fade2e404204b7b248",
+      "beforeHash": "ed1ea72fa0bf72ecfd9d8d5a3ea5a1f19b50a99d8caf25cf8e921f36fb9d1c67",
+      "afterHash": "683220c74ed503ee3036b7adcfacc491c003a28e31bdf35985c79400eabc60c4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3984,8 +3984,8 @@
       "quotes": [
         "43. „Защитено предприятие“ за целите на чл. 37а и на глава седма, раздели III и IV, е предприятие, различно от отчитащо се предприятие, което едновременно:\nа) към края на предходния отчетен период не надвишава 1000 души средна численост на персонала; и\nб) е част от веригата на стойността на отчитащо се предприятие.\nДъщерните предприятия не са защитени предприятия по отношение на предприятието майка. Дъщерните предприятия на предприятие майка, което е защитено предприятие, не са защитени предприятия, освен ако самите те не отговарят на критериите по букви „а“ и „б“."
       ],
-      "beforeHash": "29fe875594c4d881364953f504165f6ea8899d10eabbb3fade2e404204b7b248",
-      "afterHash": "9cd4035b510d7a78f2e5dcaeab1a9ed2793a8c4a7a54de13e03f295fe8823fdf",
+      "beforeHash": "683220c74ed503ee3036b7adcfacc491c003a28e31bdf35985c79400eabc60c4",
+      "afterHash": "ad94e401df2a452fc64bb75dde10d7ea0a78c40f25fbeca6b0c8018b1f67fba3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4013,8 +4013,8 @@
       "quotes": [
         "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие."
       ],
-      "beforeHash": "9cd4035b510d7a78f2e5dcaeab1a9ed2793a8c4a7a54de13e03f295fe8823fdf",
-      "afterHash": "b10709d9809c7d35d3085d3c395042c0e1200e50e25ac0e60eb5308a196860b3",
+      "beforeHash": "ad94e401df2a452fc64bb75dde10d7ea0a78c40f25fbeca6b0c8018b1f67fba3",
+      "afterHash": "fd7cf6bb3dab947a967b9f7d90af9e1015c793e352887232de45e8ff32996985",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4042,8 +4042,8 @@
       "quotes": [
         "8. Директива (ЕС) 2026/470 на Европейския парламент и на Съвета от 24 февруари 2026 година за изменение на директиви 2006/43/ЕО, 2013/34/ЕС, (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на някои изисквания за отчитане на предприятията във връзка с устойчивостта и някои изисквания за дължима грижа на дружествата във връзка с устойчивостта (ОВ, L 2026/470, 26 февруари 2026 г.)."
       ],
-      "beforeHash": "b10709d9809c7d35d3085d3c395042c0e1200e50e25ac0e60eb5308a196860b3",
-      "afterHash": "a1d280c4de40c48b9a2b7cc7b309a294a2935aeb2b5573c00c624a633216da5f",
+      "beforeHash": "fd7cf6bb3dab947a967b9f7d90af9e1015c793e352887232de45e8ff32996985",
+      "afterHash": "b167371329f2d16d08b84fab68c216f2b5f76e1d0f567af41cab7e016f7bdfbc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4069,8 +4069,8 @@
       "quotes": [
         "(1) При определяне на категорията си за 2026 г. предприятията и групите предприятия използват критериите на изменените чл. 19 и чл. 21.\n(2) Промяна в категорията се извършва по реда на чл. 20 и чл. 22."
       ],
-      "beforeHash": "a1d280c4de40c48b9a2b7cc7b309a294a2935aeb2b5573c00c624a633216da5f",
-      "afterHash": "e6c5f7adb61943e91a4a81a1a7c2a92b8e9c12229328df628013be2bd0ad4150",
+      "beforeHash": "b167371329f2d16d08b84fab68c216f2b5f76e1d0f567af41cab7e016f7bdfbc",
+      "afterHash": "866995dc3c396953280879f4fed56a982bd99fcd5ff019f3d6589e8c8f81fefe",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4096,8 +4096,8 @@
       "quotes": [
         "Първият отчетен период, за който отчитащите се предприятия прилагат изискването по чл. 41, ал. 3 и чл. 44, ал. 2 да маркират своите отчети за устойчивостта, е периодът, през който са влезли в сила правила относно маркирането чрез Делегиран регламент (ЕС) 2019/815."
       ],
-      "beforeHash": "e6c5f7adb61943e91a4a81a1a7c2a92b8e9c12229328df628013be2bd0ad4150",
-      "afterHash": "c63efb4619e9ac14d6a837e758ca3301a299f96bcbc24f1a5284462f13b99795",
+      "beforeHash": "866995dc3c396953280879f4fed56a982bd99fcd5ff019f3d6589e8c8f81fefe",
+      "afterHash": "54684256545f7d20f1fb7481eb2dab67a71a8349f840b590bb96270d863c4c44",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4247,6 +4247,10 @@
             {
               "type": "add",
               "text": "**(10)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на предприятието информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи."
+            },
+            {
+              "type": "context",
+              "text": ""
             }
           ]
         }
@@ -4317,7 +4321,8 @@
         "",
         "**(11)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията по ал. 10 оповестяват информацията в съответствие с изискванията на Европейските стандарти за отчитане на устойчивостта за малките и средните предприятия.",
         "",
-        "**(12)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Малките и средните предприятия, различни от тези по чл. 41, могат да отчитат устойчивостта, като прилагат избран от тях стандарт за отчитане на устойчивостта, приет с делегиран акт на Европейската комисия. В този случай те не са задължени да предоставят на трети страни информация, превишаваща обхвата на прилагания от тях стандарт."
+        "**(12)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Малките и средните предприятия, различни от тези по чл. 41, могат да отчитат устойчивостта, като прилагат избран от тях стандарт за отчитане на устойчивостта, приет с делегиран акт на Европейската комисия. В този случай те не са задължени да предоставят на трети страни информация, превишаваща обхвата на прилагания от тях стандарт.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -4413,7 +4418,7 @@
             },
             {
               "type": "delete",
-              "text": "(Доп. - ДВ, бр. 79 от 2024 г.) Годишните и консолидираните доклади за дейността на предприятията и предприятията майки, задължени да изготвят и публикуват отчет за устойчивостта, подлежат на задължителен ангажимент за изразяване на сигурност по устойчивостта съгласно изискванията на Закона за независимия финансов одит и изразяването на сигурност по устойчивостта."
+              "text": "(Доп. - ДВ, бр. 79 от 2024 г.) Годишните и консолидираните доклади за дейността на предприятията и предприятията майки, задължени да изготвят и публикуват отчет за устойчивостта, подлежат на задължителен ангажимент за изразяване на сигурност по устойчивостта съгласно изискванията на Закона за независимия финансов одит и изразяването на сигурност по устойчивостта"
             },
             {
               "type": "add",
@@ -4425,7 +4430,11 @@
             },
             {
               "type": "add",
-              "text": "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти."
+              "text": "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти"
+            },
+            {
+              "type": "context",
+              "text": "."
             }
           ]
         }
@@ -4443,7 +4452,8 @@
         "",
         "(Доп. - ДВ, бр. 79 от 2024 г.) Годишните и консолидираните доклади за дейността на предприятията и предприятията майки, задължени да изготвят и публикуват отчет за устойчивостта, подлежат на задължителен ангажимент за изразяване на ограничена сигурност по устойчивостта съгласно изискванията на Закона за независимия финансов одит и изразяването на ограничена сигурност по устойчивостта.",
         "",
-        "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти."
+        "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -4673,7 +4683,8 @@
         "",
         "**(9)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Информацията по ал. 1 - 7 се оповестява в съответствие с изискванията на Европейските стандарти за отчитане на устойчивостта.",
         "",
-        "**(10)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на предприятието майка информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи."
+        "**(10)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на предприятието майка информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -4755,7 +4766,8 @@
         "",
         "**(13)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на отчитащото се предприятие информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи.",
         "",
-        "**(14)** Предприятие майка, което е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, може да не включва в своя консолидиран доклад за дейността консолидиран отчет за устойчивостта с информация за въздействието на групата върху въпросите по устойчивостта, както и информация за начина, по който въпросите по устойчивостта засягат развитието, резултатите и състоянието на групата."
+        "**(14)** Предприятие майка, което е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, може да не включва в своя консолидиран доклад за дейността консолидиран отчет за устойчивостта с информация за въздействието на групата върху въпросите по устойчивостта, както и информация за начина, по който въпросите по устойчивостта засягат развитието, резултатите и състоянието на групата.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5205,7 +5217,8 @@
         "",
         "6. (нова - ДВ, бр. 26 от 2020 г., в сила от 01.01.2021 г.) предоставен ли е доклад за изпълнение на политиката за възнагражденията към годишния финансов отчет и дали докладът отговаря на изискванията, определени в наредбата по чл. 116в, ал. 1 от Закона за публичното предлагане на ценни книжа.",
         "",
-        "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон."
+        "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5263,7 +5276,8 @@
         "",
         "6. (нова - ДВ, бр. 26 от 2020 г., в сила от 01.01.2021 г.) предоставен ли е доклад за изпълнение на политиката за възнагражденията към годишния финансов отчет и дали докладът отговаря на изискванията, определени в наредбата по чл. 116в, ал. 1 от Закона за публичното предлагане на ценни книжа.",
         "",
-        "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон."
+        "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5390,7 +5404,8 @@
         "",
         "**(15)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) В двумесечен срок от получаване на списъците по ал. 13 Националната агенция за приходите предприема необходимите мерки за извършването на проверки и установяване на нарушения по ал. 1 - 12.",
         "",
-        "**(16)** (Нова - ДВ, бр. 25 от 2026 г.) С публикуването по ал. 1 от предприятията по чл. 41, 51 и 52б се осигурява и достъп до годишния, съответно до консолидирания финансов отчет, одиторския доклад, доклада за изразяване на увереност по отношение на отчитането на устойчивостта, както и докладите по глава седма, раздели I - VI чрез европейската единна точка за достъп."
+        "**(16)** (Нова - ДВ, бр. 25 от 2026 г.) С публикуването по ал. 1 от предприятията по чл. 41, 51 и 52б се осигурява и достъп до годишния, съответно до консолидирания финансов отчет, одиторския доклад, доклада за изразяване на увереност по отношение на отчитането на устойчивостта, както и докладите по глава седма, раздели I - VI чрез европейската единна точка за достъп.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5451,7 +5466,8 @@
         "",
         "**(15)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) В двумесечен срок от получаване на списъците по ал. 13 Националната агенция за приходите предприема необходимите мерки за извършването на проверки и установяване на нарушения по ал. 1 - 12.",
         "",
-        "**(16)** (Нова - ДВ, бр. 25 от 2026 г.) С публикуването по ал. 1 от предприятията по чл. 41, 51 и 52б се осигурява и достъп до годишния, съответно до консолидирания финансов отчет, одиторския доклад, доклада за изразяване на сигурност по отношение на отчитането на устойчивостта, както и докладите по глава седма, раздели I - VI чрез европейската единна точка за достъп."
+        "**(16)** (Нова - ДВ, бр. 25 от 2026 г.) С публикуването по ал. 1 от предприятията по чл. 41, 51 и 52б се осигурява и достъп до годишния, съответно до консолидирания финансов отчет, одиторския доклад, доклада за изразяване на сигурност по отношение на отчитането на устойчивостта, както и докладите по глава седма, раздели I - VI чрез европейската единна точка за достъп.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5507,7 +5523,8 @@
         "",
         "б) експозицията на предприятието по отношение на ценовия, кредитния и ликвидния риск и риска на паричния поток.",
         "",
-        "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Големите предприятия, както и малките и средните предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби, с изключение на микропредприятията, включват в доклада за дейността и информация за основните нематериални ресурси и обяснение относно начина, по който бизнес моделът на предприятието зависи от тях, както и начина, по който тези ресурси са източник за създаване на стойност за предприятието."
+        "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Големите предприятия, както и малките и средните предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби, с изключение на микропредприятията, включват в доклада за дейността и информация за основните нематериални ресурси и обяснение относно начина, по който бизнес моделът на предприятието зависи от тях, както и начина, по който тези ресурси са източник за създаване на стойност за предприятието.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5533,7 +5550,8 @@
         "",
         "б) експозицията на предприятието по отношение на ценовия, кредитния и ликвидния риск и риска на паричния поток.",
         "",
-        "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период, включват в доклада за дейността и информация за основните нематериални ресурси и обяснение относно начина, по който бизнес моделът на предприятието зависи от тях, както и начина, по който тези ресурси са източник за създаване на стойност за предприятието."
+        "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период, включват в доклада за дейността и информация за основните нематериални ресурси и обяснение относно начина, по който бизнес моделът на предприятието зависи от тях, както и начина, по който тези ресурси са източник за създаване на стойност за предприятието.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5601,7 +5619,8 @@
         "",
         "5. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) предприятията в производство по несъстоятелност или в ликвидация, както и предприятия, които не са осъществявали дейност през отчетния период и са декларирали това обстоятелство по реда на чл. 38, ал. 9.",
         "",
-        "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Годишният доклад за дейността на предприятията по ал. 1 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815 на Комисията от 17 декември 2018 г. за допълнение на Директива 2004/109/ЕО на Европейския парламент и на Съвета чрез регулаторни технически стандарти за определянето на единния електронен формат за отчитане (ОВ, L 143/1 от 25 май 2019 г.), наричан по-нататък \"Делегиран регламент (ЕС) 2019/815\", като по реда и начина на същия регламент се маркира отчетът за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852 на Европейския парламент и на Съвета от 18 юни 2020 г. за създаване на рамка за улесняване на устойчивите инвестиции и за изменение на Регламент (ЕС) 2019/2088 (ОВ, L 198/13 от 22 юни 2020 г.), наричан по-нататък \"Регламент (ЕС) 2020/852\", в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815."
+        "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Годишният доклад за дейността на предприятията по ал. 1 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815 на Комисията от 17 декември 2018 г. за допълнение на Директива 2004/109/ЕО на Европейския парламент и на Съвета чрез регулаторни технически стандарти за определянето на единния електронен формат за отчитане (ОВ, L 143/1 от 25 май 2019 г.), наричан по-нататък \"Делегиран регламент (ЕС) 2019/815\", като по реда и начина на същия регламент се маркира отчетът за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852 на Европейския парламент и на Съвета от 18 юни 2020 г. за създаване на рамка за улесняване на устойчивите инвестиции и за изменение на Регламент (ЕС) 2019/2088 (ОВ, L 198/13 от 22 юни 2020 г.), наричан по-нататък \"Регламент (ЕС) 2020/852\", в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5618,7 +5637,8 @@
         "",
         "5. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) предприятията в производство по несъстоятелност или в ликвидация, както и предприятия, които не са осъществявали дейност през отчетния период и са декларирали това обстоятелство по реда на чл. 38, ал. 9.",
         "",
-        "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Годишният доклад за дейността на предприятията по ал. 1 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815 на Комисията от 17 декември 2018 г. за допълнение на Директива 2004/109/ЕО на Европейския парламент и на Съвета чрез регулаторни технически стандарти за определянето на единния електронен формат за отчитане (ОВ, L 143/1 от 25 май 2019 г.), наричан по-нататък \"Делегиран регламент (ЕС) 2019/815\", като по реда и начина на същия регламент се маркира отчетът за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852 на Европейския парламент и на Съвета от 18 юни 2020 г. за създаване на рамка за улесняване на устойчивите инвестиции и за изменение на Регламент (ЕС) 2019/2088 (ОВ, L 198/13 от 22 юни 2020 г.), наричан по-нататък \"Регламент (ЕС) 2020/852\", в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815."
+        "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Годишният доклад за дейността на предприятията по ал. 1 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815 на Комисията от 17 декември 2018 г. за допълнение на Директива 2004/109/ЕО на Европейския парламент и на Съвета чрез регулаторни технически стандарти за определянето на единния електронен формат за отчитане (ОВ, L 143/1 от 25 май 2019 г.), наричан по-нататък \"Делегиран регламент (ЕС) 2019/815\", като по реда и начина на същия регламент се маркира отчетът за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852 на Европейския парламент и на Съвета от 18 юни 2020 г. за създаване на рамка за улесняване на устойчивите инвестиции и за изменение на Регламент (ЕС) 2019/2088 (ОВ, L 198/13 от 22 юни 2020 г.), наричан по-нататък \"Регламент (ЕС) 2020/852\", в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5644,11 +5664,13 @@
       ],
       "originalLines": [
         "",
-        "(Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които спазват изискванията по чл. 48, ал. 1 - 9 и ал. 11 и 12, се счита, че са изпълнили изискването на чл. 39, ал. 1, т. 2."
+        "(Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които спазват изискванията по чл. 48, ал. 1 - 9 и ал. 11 и 12, се счита, че са изпълнили изискването на чл. 39, ал. 1, т. 2.",
+        ""
       ],
       "modifiedLines": [
         "",
-        "(Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които спазват изискванията по чл. 48, се счита, че са изпълнили изискването на чл. 39, ал. 1, т. 2."
+        "(Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които спазват изискванията по чл. 48, се счита, че са изпълнили изискването на чл. 39, ал. 1, т. 2.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5814,7 +5836,8 @@
         "",
         "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) За целите на ал. 1 и 2 застрахователите с право на достъп до единния пазар на Европейския съюз, които въз основа на финансова връзка, посочена в чл. 233, ал. 2 от Кодекса за застраховането, са част от група и подлежат на групов надзор в съответствие с чл. 234, ал. 1, т. 1 - 3 от същия кодекс, се третират като дъщерни предприятия на предприятието майка на тази група.",
         "",
-        "**(5)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Освобождаването по ал. 1 - 4 не се прилага за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби."
+        "**(5)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Освобождаването по ал. 1 - 4 не се прилага за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5850,7 +5873,8 @@
         "",
         "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) За целите на ал. 1 и 2 застрахователите с право на достъп до единния пазар на Европейския съюз, които въз основа на финансова връзка, посочена в чл. 233, ал. 2 от Кодекса за застраховането, са част от група и подлежат на групов надзор в съответствие с чл. 234, ал. 1, т. 1 - 3 от същия кодекс, се третират като дъщерни предприятия на предприятието майка на тази група.",
         "",
-        "**(5)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Когато са изпълнени условията на ал. 1 - 4, освобождаването се прилага и за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби."
+        "**(5)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Когато са изпълнени условията на ал. 1 - 4, освобождаването се прилага и за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -5968,11 +5992,13 @@
       ],
       "originalLines": [
         "",
-        "(Изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятия майки, които спазват изискванията по чл. 51, ал. 1 - 9, се счита, че са изпълнили изискванията по чл. 39, ал. 1, т. 1 - 3 и ал. 2 и чл. 48."
+        "(Изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятия майки, които спазват изискванията по чл. 51, ал. 1 - 9, се счита, че са изпълнили изискванията по чл. 39, ал. 1, т. 1 - 3 и ал. 2 и чл. 48.",
+        ""
       ],
       "modifiedLines": [
         "",
-        "(Изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятия майки, които спазват изискванията по чл. 51, ал. 1 - 12, се счита, че са изпълнили изискванията по чл. 39, ал. 1, т. 1 - 3 и ал. 2 и чл. 48."
+        "(Изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятия майки, които спазват изискванията по чл. 51, ал. 1 - 12, се счита, че са изпълнили изискванията по чл. 39, ал. 1, т. 1 - 3 и ал. 2 и чл. 48.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -6291,7 +6317,7 @@
             },
             {
               "type": "delete",
-              "text": "**(10)** Когато мнението за изразяване на сигурност по ал. 9 не е предоставено от предприятието от трета държава, дъщерното предприятие по ал. 1 или клонът по ал. 4 публикува декларация, в която посочва това обстоятелство."
+              "text": "**(10)** Когато мнението за изразяване на сигурност по ал. 9 не е предоставено от предприятието от трета държава, дъщерното предприятие по ал. 1 или клонът по ал. 4 публикува декларация, в която посочва това обстоятелство"
             },
             {
               "type": "add",
@@ -6303,7 +6329,11 @@
             },
             {
               "type": "add",
-              "text": "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава."
+              "text": "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава"
+            },
+            {
+              "type": "context",
+              "text": "."
             }
           ]
         }
@@ -6371,7 +6401,8 @@
         "",
         "**(10)** Когато одиторското заключение за изразяване на сигурност по ал. 9 не е предоставено от предприятието от трета държава, дъщерното предприятие по ал. 1 или клонът по ал. 4 публикува декларация, в която посочва това обстоятелство.",
         "",
-        "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава."
+        "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -6960,11 +6991,11 @@
             },
             {
               "type": "context",
-              "text": ""
+              "text": "12. (отм. - ДВ, бр. 97 от 2017 г., в сила от 01.01.2018 г.)"
             },
             {
               "type": "context",
-              "text": "12. (отм. - ДВ, бр. 97 от 2017 г., в сила от 01.01.2018 г.)"
+              "text": ""
             }
           ]
         },
@@ -6987,23 +7018,23 @@
               "text": "39. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от малките и средните предприятия\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 29в от Директива 2013/34/ЕС."
             },
             {
-              "type": "delete",
-              "text": "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС."
-            },
-            {
-              "type": "delete",
-              "text": "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО"
-            },
-            {
               "type": "add",
               "text": "39. „Доброволни стандарти“ за целите на чл. 37а и на глава седма, раздели III и IV, са стандартите, чието използване е доброволно, приети съгласно чл. 29ва от Директива 2013/34/ЕС с Делегиран регламент (ЕС) 2026/1560 на Комисията от 3 юли 2026 година за допълнение на Директива 2013/34/ЕС на Европейския парламент и на Съвета чрез установяване на доброволни стандарти за отчитането във връзка с устойчивостта за предприятията, защитени от тавана на веригата на стойността."
             },
             {
-              "type": "add",
+              "type": "context",
+              "text": ""
+            },
+            {
+              "type": "context",
               "text": "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС."
             },
             {
-              "type": "add",
+              "type": "context",
+              "text": ""
+            },
+            {
+              "type": "context",
               "text": "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО."
             },
             {
@@ -7024,11 +7055,7 @@
             },
             {
               "type": "add",
-              "text": "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие"
-            },
-            {
-              "type": "context",
-              "text": "."
+              "text": "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие."
             }
           ]
         }
@@ -7163,7 +7190,8 @@
         "",
         "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС.",
         "",
-        "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО."
+        "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -7312,7 +7340,8 @@
         "",
         "б) е част от веригата на стойността на отчитащо се предприятие. Дъщерните предприятия не са защитени предприятия по отношение на предприятието майка. Дъщерните предприятия на предприятие майка, което е защитено предприятие, не са защитени предприятия, освен ако самите те не отговарят на критериите по букви „а“ и „б“.",
         "",
-        "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие."
+        "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие.",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -7357,7 +7386,8 @@
         "6. (нова - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2023/2864 на Европейския парламент и на Съвета от 13 декември 2023 г. за изменение на някои директиви във връзка със създаването и функционирането на европейската единна точка за достъп (ОВ, L 2023/2864 от 20 декември 2023 г.).",
         "",
         "",
-        "7. (нова - ДВ, бр. 115 от 2025 г., в сила от 01.01.2026 г., предишна т. 6 - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2025/794 на Европейския парламент и на Съвета от 14 април 2025 година за изменение на директиви (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на датите, от които държавите членки трябва да прилагат някои изисквания за отчитане и за дължима грижа на дружествата във връзка с устойчивостта (OB, L 2025/794 от 16 април 2025 г.)."
+        "7. (нова - ДВ, бр. 115 от 2025 г., в сила от 01.01.2026 г., предишна т. 6 - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2025/794 на Европейския парламент и на Съвета от 14 април 2025 година за изменение на директиви (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на датите, от които държавите членки трябва да прилагат някои изисквания за отчитане и за дължима грижа на дружествата във връзка с устойчивостта (OB, L 2025/794 от 16 април 2025 г.).",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -7378,7 +7408,8 @@
         "",
         "7. (нова - ДВ, бр. 115 от 2025 г., в сила от 01.01.2026 г., предишна т. 6 - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2025/794 на Европейския парламент и на Съвета от 14 април 2025 година за изменение на директиви (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на датите, от които държавите членки трябва да прилагат някои изисквания за отчитане и за дължима грижа на дружествата във връзка с устойчивостта (OB, L 2025/794 от 16 април 2025 г.).",
         "",
-        "8. Директива (ЕС) 2026/470 на Европейския парламент и на Съвета от 24 февруари 2026 година за изменение на директиви 2006/43/ЕО, 2013/34/ЕС, (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на някои изисквания за отчитане на предприятията във връзка с устойчивостта и някои изисквания за дължима грижа на дружествата във връзка с устойчивостта (ОВ, L 2026/470, 26 февруари 2026 г.)."
+        "8. Директива (ЕС) 2026/470 на Европейския парламент и на Съвета от 24 февруари 2026 година за изменение на директиви 2006/43/ЕО, 2013/34/ЕС, (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на някои изисквания за отчитане на предприятията във връзка с устойчивостта и някои изисквания за дължима грижа на дружествата във връзка с устойчивостта (ОВ, L 2026/470, 26 февруари 2026 г.).",
+        ""
       ],
       "lawCode": "ZS3"
     },
@@ -8188,7 +8219,7 @@
         "lines": [
           {
             "type": "context",
-            "text": "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон."
+            "text": ""
           },
           {
             "type": "context",
@@ -8208,7 +8239,7 @@
           },
           {
             "type": "delete",
-            "text": "(Доп. - ДВ, бр. 79 от 2024 г.) Годишните и консолидираните доклади за дейността на предприятията и предприятията майки, задължени да изготвят и публикуват отчет за устойчивостта, подлежат на задължителен ангажимент за изразяване на сигурност по устойчивостта съгласно изискванията на Закона за независимия финансов одит и изразяването на сигурност по устойчивостта."
+            "text": "(Доп. - ДВ, бр. 79 от 2024 г.) Годишните и консолидираните доклади за дейността на предприятията и предприятията майки, задължени да изготвят и публикуват отчет за устойчивостта, подлежат на задължителен ангажимент за изразяване на сигурност по устойчивостта съгласно изискванията на Закона за независимия финансов одит и изразяването на сигурност по устойчивостта"
           },
           {
             "type": "add",
@@ -8228,7 +8259,11 @@
           },
           {
             "type": "add",
-            "text": "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти."
+            "text": "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -8237,10 +8272,6 @@
           {
             "type": "context",
             "text": "## Глава шеста.ПУБЛИЧНОСТ НА ФИНАНСОВИТЕ ОТЧЕТИ"
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -8308,11 +8339,11 @@
           },
           {
             "type": "context",
-            "text": "## Глава седма.ГОДИШНИ ДОКЛАДИ"
+            "text": ""
           },
           {
             "type": "context",
-            "text": ""
+            "text": "## Глава седма.ГОДИШНИ ДОКЛАДИ"
           }
         ]
       },
@@ -8344,11 +8375,11 @@
           },
           {
             "type": "context",
-            "text": "## Член 40."
+            "text": ""
           },
           {
             "type": "context",
-            "text": ""
+            "text": "## Член 40."
           }
         ]
       },
@@ -8540,6 +8571,10 @@
           },
           {
             "type": "delete",
+            "text": ""
+          },
+          {
+            "type": "delete",
             "text": "## Член 49."
           },
           {
@@ -8720,11 +8755,11 @@
           },
           {
             "type": "context",
-            "text": "## Член 50."
+            "text": ""
           },
           {
             "type": "context",
-            "text": ""
+            "text": "## Член 50."
           }
         ]
       },
@@ -8868,6 +8903,10 @@
           },
           {
             "type": "delete",
+            "text": ""
+          },
+          {
+            "type": "delete",
             "text": "## Раздел IV. Консолидиран отчет за устойчивостта"
           },
           {
@@ -8889,6 +8928,10 @@
           {
             "type": "add",
             "text": "Когато са изпълнени условията на ал. 1 - 4, освобождаването се прилага и за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "add",
@@ -9001,6 +9044,10 @@
           {
             "type": "delete",
             "text": "**(10)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на предприятието майка информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи."
+          },
+          {
+            "type": "delete",
+            "text": ""
           },
           {
             "type": "delete",
@@ -9148,6 +9195,10 @@
           },
           {
             "type": "add",
+            "text": ""
+          },
+          {
+            "type": "add",
             "text": "## Член 51а."
           },
           {
@@ -9276,11 +9327,11 @@
           },
           {
             "type": "context",
-            "text": "## Член 52а."
+            "text": ""
           },
           {
             "type": "context",
-            "text": ""
+            "text": "## Член 52а."
           }
         ]
       },
@@ -9632,7 +9683,7 @@
           },
           {
             "type": "delete",
-            "text": "**(10)** Когато мнението за изразяване на сигурност по ал. 9 не е предоставено от предприятието от трета държава, дъщерното предприятие по ал. 1 или клонът по ал. 4 публикува декларация, в която посочва това обстоятелство."
+            "text": "**(10)** Когато мнението за изразяване на сигурност по ал. 9 не е предоставено от предприятието от трета държава, дъщерното предприятие по ал. 1 или клонът по ал. 4 публикува декларация, в която посочва това обстоятелство"
           },
           {
             "type": "add",
@@ -9652,7 +9703,11 @@
           },
           {
             "type": "add",
-            "text": "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава."
+            "text": "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -9661,10 +9716,6 @@
           {
             "type": "context",
             "text": "## Член 52в."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -10345,7 +10396,11 @@
           {
             "type": "context",
             "text": "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС."
-          },
+          }
+        ]
+      },
+      {
+        "lines": [
           {
             "type": "context",
             "text": ""
@@ -10355,11 +10410,7 @@
             "text": "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО."
           },
           {
-            "type": "add",
-            "text": ""
-          },
-          {
-            "type": "add",
+            "type": "context",
             "text": ""
           },
           {
@@ -10399,7 +10450,7 @@
             "text": "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие."
           },
           {
-            "type": "context",
+            "type": "add",
             "text": ""
           },
           {
@@ -10409,6 +10460,10 @@
           {
             "type": "context",
             "text": ""
+          },
+          {
+            "type": "context",
+            "text": "Този закон въвежда изискванията на:"
           }
         ]
       },
@@ -10420,18 +10475,10 @@
           },
           {
             "type": "context",
-            "text": ""
-          },
-          {
-            "type": "context",
             "text": "7. (нова - ДВ, бр. 115 от 2025 г., в сила от 01.01.2026 г., предишна т. 6 - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2025/794 на Европейския парламент и на Съвета от 14 април 2025 година за изменение на директиви (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на датите, от които държавите членки трябва да прилагат някои изисквания за отчитане и за дължима грижа на дружествата във връзка с устойчивостта (OB, L 2025/794 от 16 април 2025 г.)."
           },
           {
-            "type": "add",
-            "text": ""
-          },
-          {
-            "type": "add",
+            "type": "context",
             "text": ""
           },
           {
@@ -10439,7 +10486,7 @@
             "text": "8. Директива (ЕС) 2026/470 на Европейския парламент и на Съвета от 24 февруари 2026 година за изменение на директиви 2006/43/ЕО, 2013/34/ЕС, (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на някои изисквания за отчитане на предприятията във връзка с устойчивостта и някои изисквания за дължима грижа на дружествата във връзка с устойчивостта (ОВ, L 2026/470, 26 февруари 2026 г.)."
           },
           {
-            "type": "context",
+            "type": "add",
             "text": ""
           },
           {
@@ -10449,6 +10496,10 @@
           {
             "type": "context",
             "text": ""
+          },
+          {
+            "type": "context",
+            "text": "Микропредприятията, извън облекченията за тях по този закон, се третират като малки предприятия."
           }
         ]
       },
@@ -10733,6 +10784,7 @@
       "",
       "",
       "**(2)** (Доп. - ДВ, бр. 105 от 2023 г., в сила от 01.01.2024 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят и членовете на управителния и надзорния орган на предприятието отговарят за съставянето и публикуването на годишните финансови отчети, консолидираните финансови отчети и годишните доклади по глава седма, както и за извършване на независим финансов одит и на ангажимент за изразяване на сигурност по устойчивостта от регистрирани одитори в съответствие с изискванията на този закон и съобразно правомощията им по Търговския закон.",
+      "",
       "## Раздел VI. Съставители на финансови отчети",
       "",
       "## Член 17.",
@@ -10882,6 +10934,7 @@
       "3. средна численост на персонала за отчетния период - 250 души.",
       "",
       "**(5)** (Нова - ДВ, бр. 97 от 2016 г., в сила от 01.01.2017 г.) Категориите на групите предприятия могат да се определят и на основа на сбора на стойностите на показателите съгласно индивидуалните годишни финансови отчети на предприятията от групата, съставени към 31 декември на текущия отчетен период. В този случай при определяне на категорията на групата праговете на показателите за балансова стойност на активите и нетни приходи от продажби по ал. 2, 3 и 4 се увеличават с 20 на сто.",
+      "",
       "## Член 22.",
       "",
       "**(1)** Промяна в категорията по чл. 21 се извършва, когато за последните два отчетни периода група престане да отговаря на два от трите показателя за съответната категория. Категорията се променя от началото на следващия отчетен период.",
@@ -10927,6 +10980,7 @@
       "**(4)** (Изм. и доп. - ДВ, бр. 79 от 2024 г.) В случаите, когато финансовите отчети подлежат на независим финансов одит, подписите на лицата, извършили независимия финансов одит на финансовия отчет, се поставят съгласно изискванията на Закона за независимия финансов одит и изразяването на сигурност по устойчивостта.",
       "",
       "**(5)** (Нова - ДВ, бр. 105 от 2020 г., в сила от 01.01.2021 г.) При съставяне на годишните финансови отчети подписите по ал. 2 и 4 може да бъдат електронни подписи по смисъла на чл. 13 от Закона за електронния документ и електронните удостоверителни услуги.",
+      "",
       "## Член 26.",
       "",
       "**(1)** Позициите, които се представят във финансовите отчети, се признават и оценяват в съответствие със следните принципи:",
@@ -11040,41 +11094,42 @@
       "",
       "**(1)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г.) Предприятията съставят финансовите си отчети на базата на Националните счетоводни стандарти.",
       "",
-      "**(2)** (Нова - ДВ, бр. 37 от 2019 г.) Финансовите си отчети на базата на Международните счетоводни стандарти съставят следните предприятия:",
+      "**(2)** (Нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Финансовите си отчети на базата на Международните счетоводни стандарти съставят следните предприятия:",
       "",
-      "1. (нова - ДВ, бр. 37 от 2019 г.) кредитни и финансови институции по смисъла на Закона за кредитните институции;",
+      "1. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) кредитни и финансови институции по смисъла на Закона за кредитните институции;",
       "",
-      "2. (нова - ДВ, бр. 37 от 2019 г.) доставчици на платежни услуги по смисъла на Закона за платежните услуги и платежните системи;",
+      "2. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) доставчици на платежни услуги по смисъла на Закона за платежните услуги и платежните системи;",
       "",
-      "3. (нова - ДВ, бр. 37 от 2019 г.) застрахователи и презастрахователи, както и застрахователни холдинги и финансови холдинги със смесена дейност, начело на група, по смисъла на Кодекса за застраховането;",
+      "3. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) застрахователи и презастрахователи, както и застрахователни холдинги и финансови холдинги със смесена дейност, начело на група, по смисъла на Кодекса за застраховането;",
       "",
-      "4. (нова - ДВ, бр. 37 от 2019 г., доп. - ДВ, бр. 19 от 2021 г.) пенсионноосигурителни дружества и управляваните от тях фондове за допълнително пенсионно осигуряване и фондове за извършване на плащания по смисъла на Кодекса за социалното осигуряване;",
+      "4. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 19 от 2021 г.) пенсионноосигурителни дружества и управляваните от тях фондове за допълнително пенсионно осигуряване и фондове за извършване на плащания по смисъла на Кодекса за социалното осигуряване;",
       "",
-      "5. (нова - ДВ, бр. 37 от 2019 г.) инвестиционни посредници по смисъла на Закона за пазарите на финансови инструменти;",
+      "5. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) инвестиционни посредници по смисъла на Закона за пазарите на финансови инструменти;",
       "",
-      "6. (нова - ДВ, бр. 37 от 2019 г.) управляващи дружества и колективни инвестиционни схеми по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
+      "6. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) управляващи дружества и колективни инвестиционни схеми по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
       "",
-      "7. (нова - ДВ, бр. 37 от 2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) лица, управляващи алтернативни инвестиционни фондове и предприятия за колективно инвестиране по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
+      "7. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) лица, управляващи алтернативни инвестиционни фондове и предприятия за колективно инвестиране по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
       "",
-      "8. (нова - ДВ, бр. 37 от 2019 г.) национални инвестиционни фондове по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
+      "8. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) национални инвестиционни фондове по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
       "",
-      "9. (нова - ДВ, бр. 37 от 2019 г.) предприятия, чиито прехвърлими ценни книжа са допуснати до търговия на регулиран пазар в държава - членка на Европейския съюз;",
+      "9. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) предприятия, чиито прехвърлими ценни книжа са допуснати до търговия на регулиран пазар в държава - членка на Европейския съюз;",
       "",
-      "10. (нова - ДВ, бр. 37 от 2019 г.) пазарни оператори по смисъла на Закона за пазарите на финансови инструменти;",
+      "10. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) пазарни оператори по смисъла на Закона за пазарите на финансови инструменти;",
       "",
-      "11. (нова - ДВ, бр. 37 от 2019 г.) централни депозитари на ценни книжа по смисъла на Регламент (ЕС) № 909/2014 на Европейския парламент и на Съвета от 23 юли 2014 г. за подобряване на сетълмента на ценни книжа в Европейския съюз и за централните депозитари на ценни книжа, както и за изменение на директиви 98/26/ЕО и 2014/65/ЕС и Регламент (ЕС) № 236/2012 (ОВ, L 257/1 от 28 август 2014 г.).",
+      "11. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) централни депозитари на ценни книжа по смисъла на Регламент (ЕС) № 909/2014 на Европейския парламент и на Съвета от 23 юли 2014 г. за подобряване на сетълмента на ценни книжа в Европейския съюз и за централните депозитари на ценни книжа, както и за изменение на директиви 98/26/ЕО и 2014/65/ЕС и Регламент (ЕС) № 236/2012 (ОВ, L 257/1 от 28 август 2014 г.).",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 2 - ДВ, бр. 37 от 2019 г.) Консолидираните финансови отчети на предприятията, чиито прехвърлими ценни книжа са допуснати за търговия на регулирания пазар в държава - членка на Европейския съюз, се съставят на базата на Международните счетоводни стандарти.",
+      "**(3)** (Изм. и доп. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 2 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните финансови отчети на предприятията, чиито прехвърлими ценни книжа са допуснати за търговия на регулирания пазар в държава - членка на Европейския съюз, се съставят на базата на Международните счетоводни стандарти.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 3 - ДВ, бр. 37 от 2019 г.) Предприятията по ал. 1 могат да изберат да съставят годишните си финансови отчети на базата на Международните счетоводни стандарти.",
+      "**(4)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 3 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Предприятията по ал. 1 могат да изберат да съставят годишните си финансови отчети на базата на Международните счетоводни стандарти.",
       "",
       "",
       "",
-      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
+      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
       "",
-      "**(6)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 5 - ДВ, бр. 37 от 2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) По реда на този закон не се допуска промяна на счетоводната база (приложимите счетоводни стандарти) повече от веднъж, освен когато това се изисква от закон.",
+      "**(6)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 5 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) По реда на този закон не се допуска промяна на счетоводната база (приложимите счетоводни стандарти) повече от веднъж, освен когато това се изисква от закон.",
       "",
-      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
+      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
+      "",
       "## Член 35.",
       "",
       "**(1)** Годишните финансови отчети на предприятията в производство по ликвидация или в несъстоятелност се съставят на базата на национален счетоводен стандарт.",
@@ -11146,6 +11201,7 @@
       "6. (нова - ДВ, бр. 26 от 2020 г., в сила от 01.01.2021 г.) предоставен ли е доклад за изпълнение на политиката за възнагражденията към годишния финансов отчет и дали докладът отговаря на изискванията, определени в наредбата по чл. 116в, ал. 1 от Закона за публичното предлагане на ценни книжа.",
       "",
       "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон.",
+      "",
       "## Член 37а.",
       "",
       "(Нов - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.)",
@@ -11214,6 +11270,7 @@
       "**(15)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) В двумесечен срок от получаване на списъците по ал. 13 Националната агенция за приходите предприема необходимите мерки за извършването на проверки и установяване на нарушения по ал. 1 - 12.",
       "",
       "**(16)** (Нова - ДВ, бр. 25 от 2026 г.) С публикуването по ал. 1 от предприятията по чл. 41, 51 и 52б се осигурява и достъп до годишния, съответно до консолидирания финансов отчет, одиторския доклад, доклада за изразяване на увереност по отношение на отчитането на устойчивостта, както и докладите по глава седма, раздели I - VI чрез европейската единна точка за достъп.",
+      "",
       "## Глава седма.ГОДИШНИ ДОКЛАДИ",
       "",
       "## Раздел I. Годишен доклад за дейността",
@@ -11243,6 +11300,7 @@
       "б) експозицията на предприятието по отношение на ценовия, кредитния и ликвидния риск и риска на паричния поток.",
       "",
       "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Големите предприятия, както и малките и средните предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби, с изключение на микропредприятията, включват в доклада за дейността и информация за основните нематериални ресурси и обяснение относно начина, по който бизнес моделът на предприятието зависи от тях, както и начина, по който тези ресурси са източник за създаване на стойност за предприятието.",
+      "",
       "## Член 40.",
       "",
       "**(1)** Предприятията от обществен интерес по § 1, т. 22, букви \"а\", \"б\" и \"в\" от допълнителните разпоредби включват в своя доклад за дейността декларация за корпоративно управление съгласно Закона за публичното предлагане на ценни книжа.",
@@ -11270,6 +11328,7 @@
       "5. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) предприятията в производство по несъстоятелност или в ликвидация, както и предприятия, които не са осъществявали дейност през отчетния период и са декларирали това обстоятелство по реда на чл. 38, ал. 9.",
       "",
       "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Годишният доклад за дейността на предприятията по ал. 1 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815 на Комисията от 17 декември 2018 г. за допълнение на Директива 2004/109/ЕО на Европейския парламент и на Съвета чрез регулаторни технически стандарти за определянето на единния електронен формат за отчитане (ОВ, L 143/1 от 25 май 2019 г.), наричан по-нататък \"Делегиран регламент (ЕС) 2019/815\", като по реда и начина на същия регламент се маркира отчетът за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852 на Европейския парламент и на Съвета от 18 юни 2020 г. за създаване на рамка за улесняване на устойчивите инвестиции и за изменение на Регламент (ЕС) 2019/2088 (ОВ, L 198/13 от 22 юни 2020 г.), наричан по-нататък \"Регламент (ЕС) 2020/852\", в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815.",
+      "",
       "## Член 42.",
       "",
       "**(1)** Микро- и малките предприятия, които не подлежат на задължителен независим финансов одит, могат да не изготвят доклад за дейността, при условие че информацията относно придобиването на собствените им акции, изисквана от чл. 187д от Търговския закон, е оповестена в приложението към годишния финансов отчет или в бележка под линия към съставения счетоводен баланс.",
@@ -11287,6 +11346,7 @@
       "**(1)** (Предишен текст на чл. 44 - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятие майка, задължено да съставя консолидиран финансов отчет по реда на чл. 31, изготвя консолидиран доклад за дейността.",
       "",
       "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Консолидираният доклад за дейността на предприятията майки по чл. 51 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815, като по реда и начина на същия регламент се маркира консолидираният отчет за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852, в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815.",
+      "",
       "## Член 45.",
       "",
       "Консолидираният доклад за дейността съдържа информацията, изисквана по чл. 39 - 41 при отчитане на съществените корекции в резултат на специфичните характеристики на консолидирания доклад за дейността, като информацията се представя по начин, улесняващ преценката на състоянието на консолидираните предприятия като цяло.",
@@ -11372,9 +11432,11 @@
       "**(11)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията по ал. 10 оповестяват информацията в съответствие с изискванията на Европейските стандарти за отчитане на устойчивостта за малките и средните предприятия.",
       "",
       "**(12)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Малките и средните предприятия, различни от тези по чл. 41, могат да отчитат устойчивостта, като прилагат избран от тях стандарт за отчитане на устойчивостта, приет с делегиран акт на Европейската комисия. В този случай те не са задължени да предоставят на трети страни информация, превишаваща обхвата на прилагания от тях стандарт.",
+      "",
       "## Член 49.",
       "",
       "(Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които спазват изискванията по чл. 48, ал. 1 - 9 и ал. 11 и 12, се счита, че са изпълнили изискването на чл. 39, ал. 1, т. 2.",
+      "",
       "## Член 50.",
       "",
       "**(1)** (Предишен текст на чл. 50, изм. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Дъщерно предприятие се освобождава от задължението за изготвяне на отчет за устойчивостта по чл. 48, когато са изпълнени следните условия:",
@@ -11410,6 +11472,7 @@
       "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) За целите на ал. 1 и 2 застрахователите с право на достъп до единния пазар на Европейския съюз, които въз основа на финансова връзка, посочена в чл. 233, ал. 2 от Кодекса за застраховането, са част от група и подлежат на групов надзор в съответствие с чл. 234, ал. 1, т. 1 - 3 от същия кодекс, се третират като дъщерни предприятия на предприятието майка на тази група.",
       "",
       "**(5)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Освобождаването по ал. 1 - 4 не се прилага за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби.",
+      "",
       "## Раздел IV. Консолидиран отчет за устойчивостта",
       "",
       "## Член 51.",
@@ -11467,9 +11530,11 @@
       "**(9)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Информацията по ал. 1 - 7 се оповестява в съответствие с изискванията на Европейските стандарти за отчитане на устойчивостта.",
       "",
       "**(10)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на предприятието майка информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи.",
+      "",
       "## Член 52.",
       "",
       "(Изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятия майки, които спазват изискванията по чл. 51, ал. 1 - 9, се счита, че са изпълнили изискванията по чл. 39, ал. 1, т. 1 - 3 и ал. 2 и чл. 48.",
+      "",
       "## Член 52а.",
       "",
       "(Нов - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.)",
@@ -11757,6 +11822,7 @@
       "",
       "",
       "**(3)** (Изм. и доп. - ДВ, бр. 26 от 2025 г., в сила от 01.01.2025 г.) Алинея 2 не се прилага, когато декларацията е публикувана в машинно четим електронен формат на интернет страницата на централен, търговски или дружествен регистър, създаден и администриран от друга държава членка, достъпна e безплатно за всяко трето лице, установено в Европейския съюз, и предприятията по чл. 62б посочат на интернет страницата си информация относно освобождаването от публикуване на декларацията и препратка към интернет страницата на съответния регистър, където тя е публикувана.",
+      "",
       "## Глава осма.БЮДЖЕТНИ ПРЕДПРИЯТИЯ",
       "",
       "## Член 63.",
@@ -12006,6 +12072,7 @@
       "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС.",
       "",
       "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО.",
+      "",
       "## § 2.",
       "",
       "Този закон въвежда изискванията на:",
@@ -12024,6 +12091,7 @@
       "",
       "",
       "7. (нова - ДВ, бр. 115 от 2025 г., в сила от 01.01.2026 г., предишна т. 6 - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2025/794 на Европейския парламент и на Съвета от 14 април 2025 година за изменение на директиви (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на датите, от които държавите членки трябва да прилагат някои изисквания за отчитане и за дължима грижа на дружествата във връзка с устойчивостта (OB, L 2025/794 от 16 април 2025 г.).",
+      "",
       "## § 3.",
       "",
       "Микропредприятията, извън облекченията за тях по този закон, се третират като малки предприятия.",
@@ -12033,6 +12101,7 @@
       "**(1)** (Изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., предишен текст на § 4 - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията от обществен интерес за целите на този закон се третират като големи предприятия, независимо от балансовата стойност на активите, нетните приходи от продажби и средната численост на персонала.",
       "",
       "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Алинея 1 не се прилага за целите на отчитането на устойчивостта.",
+      "",
       "## § 5.",
       "",
       "(Отм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.)",
@@ -12516,6 +12585,7 @@
       "",
       "",
       "**(2)** (Доп. - ДВ, бр. 105 от 2023 г., в сила от 01.01.2024 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят и членовете на управителния и надзорния орган на предприятието отговарят за съставянето и публикуването на годишните финансови отчети, консолидираните финансови отчети и годишните доклади по глава седма, както и за извършване на независим финансов одит и на ангажимент за изразяване на сигурност по устойчивостта от регистрирани одитори в съответствие с изискванията на този закон и съобразно правомощията им по Търговския закон.",
+      "",
       "## Раздел VI. Съставители на финансови отчети",
       "",
       "## Член 17.",
@@ -12665,6 +12735,7 @@
       "3. средна численост на персонала за отчетния период - 250 души.",
       "",
       "**(5)** (Нова - ДВ, бр. 97 от 2016 г., в сила от 01.01.2017 г.) Категориите на групите предприятия могат да се определят и на основа на сбора на стойностите на показателите съгласно индивидуалните годишни финансови отчети на предприятията от групата, съставени към 31 декември на текущия отчетен период. В този случай при определяне на категорията на групата праговете на показателите за балансова стойност на активите и нетни приходи от продажби по ал. 2, 3 и 4 се увеличават с 20 на сто.",
+      "",
       "## Член 22.",
       "",
       "**(1)** Промяна в категорията по чл. 21 се извършва, когато за последните два отчетни периода група престане да отговаря на два от трите показателя за съответната категория. Категорията се променя от началото на следващия отчетен период.",
@@ -12710,6 +12781,7 @@
       "**(4)** (Изм. и доп. - ДВ, бр. 79 от 2024 г.) В случаите, когато финансовите отчети подлежат на независим финансов одит, подписите на лицата, извършили независимия финансов одит на финансовия отчет, се поставят съгласно изискванията на Закона за независимия финансов одит и изразяването на сигурност по устойчивостта.",
       "",
       "**(5)** (Нова - ДВ, бр. 105 от 2020 г., в сила от 01.01.2021 г.) При съставяне на годишните финансови отчети подписите по ал. 2 и 4 може да бъдат електронни подписи по смисъла на чл. 13 от Закона за електронния документ и електронните удостоверителни услуги.",
+      "",
       "## Член 26.",
       "",
       "**(1)** Позициите, които се представят във финансовите отчети, се признават и оценяват в съответствие със следните принципи:",
@@ -12823,41 +12895,42 @@
       "",
       "**(1)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г.) Предприятията съставят финансовите си отчети на базата на Националните счетоводни стандарти.",
       "",
-      "**(2)** (Нова - ДВ, бр. 37 от 2019 г.) Финансовите си отчети на базата на Международните счетоводни стандарти съставят следните предприятия:",
+      "**(2)** (Нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Финансовите си отчети на базата на Международните счетоводни стандарти съставят следните предприятия:",
       "",
-      "1. (нова - ДВ, бр. 37 от 2019 г.) кредитни и финансови институции по смисъла на Закона за кредитните институции;",
+      "1. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) кредитни и финансови институции по смисъла на Закона за кредитните институции;",
       "",
-      "2. (нова - ДВ, бр. 37 от 2019 г.) доставчици на платежни услуги по смисъла на Закона за платежните услуги и платежните системи;",
+      "2. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) доставчици на платежни услуги по смисъла на Закона за платежните услуги и платежните системи;",
       "",
-      "3. (нова - ДВ, бр. 37 от 2019 г.) застрахователи и презастрахователи, както и застрахователни холдинги и финансови холдинги със смесена дейност, начело на група, по смисъла на Кодекса за застраховането;",
+      "3. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) застрахователи и презастрахователи, както и застрахователни холдинги и финансови холдинги със смесена дейност, начело на група, по смисъла на Кодекса за застраховането;",
       "",
-      "4. (нова - ДВ, бр. 37 от 2019 г., доп. - ДВ, бр. 19 от 2021 г.) пенсионноосигурителни дружества и управляваните от тях фондове за допълнително пенсионно осигуряване и фондове за извършване на плащания по смисъла на Кодекса за социалното осигуряване;",
+      "4. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 19 от 2021 г.) пенсионноосигурителни дружества и управляваните от тях фондове за допълнително пенсионно осигуряване и фондове за извършване на плащания по смисъла на Кодекса за социалното осигуряване;",
       "",
-      "5. (нова - ДВ, бр. 37 от 2019 г.) инвестиционни посредници по смисъла на Закона за пазарите на финансови инструменти;",
+      "5. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) инвестиционни посредници по смисъла на Закона за пазарите на финансови инструменти;",
       "",
-      "6. (нова - ДВ, бр. 37 от 2019 г.) управляващи дружества и колективни инвестиционни схеми по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
+      "6. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) управляващи дружества и колективни инвестиционни схеми по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
       "",
-      "7. (нова - ДВ, бр. 37 от 2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) лица, управляващи алтернативни инвестиционни фондове и предприятия за колективно инвестиране по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
+      "7. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) лица, управляващи алтернативни инвестиционни фондове и предприятия за колективно инвестиране по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
       "",
-      "8. (нова - ДВ, бр. 37 от 2019 г.) национални инвестиционни фондове по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
+      "8. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) национални инвестиционни фондове по смисъла на Закона за дейността на колективните инвестиционни схеми и на други предприятия за колективно инвестиране;",
       "",
-      "9. (нова - ДВ, бр. 37 от 2019 г.) предприятия, чиито прехвърлими ценни книжа са допуснати до търговия на регулиран пазар в държава - членка на Европейския съюз;",
+      "9. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) предприятия, чиито прехвърлими ценни книжа са допуснати до търговия на регулиран пазар в държава - членка на Европейския съюз;",
       "",
-      "10. (нова - ДВ, бр. 37 от 2019 г.) пазарни оператори по смисъла на Закона за пазарите на финансови инструменти;",
+      "10. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) пазарни оператори по смисъла на Закона за пазарите на финансови инструменти;",
       "",
-      "11. (нова - ДВ, бр. 37 от 2019 г.) централни депозитари на ценни книжа по смисъла на Регламент (ЕС) № 909/2014 на Европейския парламент и на Съвета от 23 юли 2014 г. за подобряване на сетълмента на ценни книжа в Европейския съюз и за централните депозитари на ценни книжа, както и за изменение на директиви 98/26/ЕО и 2014/65/ЕС и Регламент (ЕС) № 236/2012 (ОВ, L 257/1 от 28 август 2014 г.).",
+      "11. (нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) централни депозитари на ценни книжа по смисъла на Регламент (ЕС) № 909/2014 на Европейския парламент и на Съвета от 23 юли 2014 г. за подобряване на сетълмента на ценни книжа в Европейския съюз и за централните депозитари на ценни книжа, както и за изменение на директиви 98/26/ЕО и 2014/65/ЕС и Регламент (ЕС) № 236/2012 (ОВ, L 257/1 от 28 август 2014 г.).",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 2 - ДВ, бр. 37 от 2019 г.) Консолидираните финансови отчети на предприятията, чиито прехвърлими ценни книжа са допуснати за търговия на регулирания пазар в държава - членка на Европейския съюз, се съставят на базата на Международните счетоводни стандарти.",
+      "**(3)** (Изм. и доп. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 2 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните финансови отчети на предприятията, чиито прехвърлими ценни книжа са допуснати за търговия на регулирания пазар в държава - членка на Европейския съюз, се съставят на базата на Международните счетоводни стандарти.",
       "",
-      "**(4)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 3 - ДВ, бр. 37 от 2019 г.) Предприятията по ал. 1 могат да изберат да съставят годишните си финансови отчети на базата на Международните счетоводни стандарти.",
+      "**(4)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 3 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Предприятията по ал. 1 могат да изберат да съставят годишните си финансови отчети на базата на Международните счетоводни стандарти.",
       "",
       "",
       "",
-      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
+      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
       "",
-      "**(6)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 5 - ДВ, бр. 37 от 2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) По реда на този закон не се допуска промяна на счетоводната база (приложимите счетоводни стандарти) повече от веднъж, освен когато това се изисква от закон.",
+      "**(6)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 5 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) По реда на този закон не се допуска промяна на счетоводната база (приложимите счетоводни стандарти) повече от веднъж, освен когато това се изисква от закон.",
       "",
-      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
+      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
+      "",
       "## Член 35.",
       "",
       "**(1)** Годишните финансови отчети на предприятията в производство по ликвидация или в несъстоятелност се съставят на базата на национален счетоводен стандарт.",
@@ -12929,6 +13002,7 @@
       "6. (нова - ДВ, бр. 26 от 2020 г., в сила от 01.01.2021 г.) предоставен ли е доклад за изпълнение на политиката за възнагражденията към годишния финансов отчет и дали докладът отговаря на изискванията, определени в наредбата по чл. 116в, ал. 1 от Закона за публичното предлагане на ценни книжа.",
       "",
       "7. (нова - ДВ, бр. 105 от 2023 г., в сила от 01.01.2025 г.) има ли предприятието задължение за публикуване на декларация с информация за подоходния/корпоративния данък съгласно чл. 62в през отчетния период, предхождащ този, за който е изготвен одитираният финансов отчет, и дали е публикувана в съответствие с изискванията на този закон.",
+      "",
       "## Член 37а.",
       "",
       "**(1)** (Нов - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.)",
@@ -12936,6 +13010,7 @@
       "(Доп. - ДВ, бр. 79 от 2024 г.) Годишните и консолидираните доклади за дейността на предприятията и предприятията майки, задължени да изготвят и публикуват отчет за устойчивостта, подлежат на задължителен ангажимент за изразяване на ограничена сигурност по устойчивостта съгласно изискванията на Закона за независимия финансов одит и изразяването на ограничена сигурност по устойчивостта.",
       "",
       "**(2)** Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти.",
+      "",
       "## Глава шеста.ПУБЛИЧНОСТ НА ФИНАНСОВИТЕ ОТЧЕТИ",
       "",
       "## Член 38.",
@@ -12998,6 +13073,7 @@
       "**(15)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) В двумесечен срок от получаване на списъците по ал. 13 Националната агенция за приходите предприема необходимите мерки за извършването на проверки и установяване на нарушения по ал. 1 - 12.",
       "",
       "**(16)** (Нова - ДВ, бр. 25 от 2026 г.) С публикуването по ал. 1 от предприятията по чл. 41, 51 и 52б се осигурява и достъп до годишния, съответно до консолидирания финансов отчет, одиторския доклад, доклада за изразяване на сигурност по отношение на отчитането на устойчивостта, както и докладите по глава седма, раздели I - VI чрез европейската единна точка за достъп.",
+      "",
       "## Глава седма.ГОДИШНИ ДОКЛАДИ",
       "",
       "## Раздел I. Годишен доклад за дейността",
@@ -13027,6 +13103,7 @@
       "б) експозицията на предприятието по отношение на ценовия, кредитния и ликвидния риск и риска на паричния поток.",
       "",
       "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период, включват в доклада за дейността и информация за основните нематериални ресурси и обяснение относно начина, по който бизнес моделът на предприятието зависи от тях, както и начина, по който тези ресурси са източник за създаване на стойност за предприятието.",
+      "",
       "## Член 40.",
       "",
       "**(1)** Предприятията от обществен интерес по § 1, т. 22, букви \"а\", \"б\" и \"в\" от допълнителните разпоредби включват в своя доклад за дейността декларация за корпоративно управление съгласно Закона за публичното предлагане на ценни книжа.",
@@ -13053,6 +13130,7 @@
       "5. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) предприятията в производство по несъстоятелност или в ликвидация, както и предприятия, които не са осъществявали дейност през отчетния период и са декларирали това обстоятелство по реда на чл. 38, ал. 9.",
       "",
       "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Годишният доклад за дейността на предприятията по ал. 1 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815 на Комисията от 17 декември 2018 г. за допълнение на Директива 2004/109/ЕО на Европейския парламент и на Съвета чрез регулаторни технически стандарти за определянето на единния електронен формат за отчитане (ОВ, L 143/1 от 25 май 2019 г.), наричан по-нататък \"Делегиран регламент (ЕС) 2019/815\", като по реда и начина на същия регламент се маркира отчетът за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852 на Европейския парламент и на Съвета от 18 юни 2020 г. за създаване на рамка за улесняване на устойчивите инвестиции и за изменение на Регламент (ЕС) 2019/2088 (ОВ, L 198/13 от 22 юни 2020 г.), наричан по-нататък \"Регламент (ЕС) 2020/852\", в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815.",
+      "",
       "## Член 42.",
       "",
       "**(1)** Микро- и малките предприятия, които не подлежат на задължителен независим финансов одит, могат да не изготвят доклад за дейността, при условие че информацията относно придобиването на собствените им акции, изисквана от чл. 187д от Търговския закон, е оповестена в приложението към годишния финансов отчет или в бележка под линия към съставения счетоводен баланс.",
@@ -13070,6 +13148,7 @@
       "**(1)** (Предишен текст на чл. 44 - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятие майка, задължено да съставя консолидиран финансов отчет по реда на чл. 31, изготвя консолидиран доклад за дейността.",
       "",
       "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Консолидираният доклад за дейността на предприятията майки по чл. 51 се изготвя и публикува в единен електронен формат за отчитане, определен в чл. 3 от Делегиран регламент (ЕС) 2019/815, като по реда и начина на същия регламент се маркира консолидираният отчет за устойчивостта, включително информацията, предвидена за оповестяване по чл. 8 от Регламент (ЕС) 2020/852, в съответствие с единния електронен формат за отчитане, определен в Делегиран регламент (ЕС) 2019/815.",
+      "",
       "## Член 45.",
       "",
       "Консолидираният доклад за дейността съдържа информацията, изисквана по чл. 39 - 41 при отчитане на съществените корекции в резултат на специфичните характеристики на консолидирания доклад за дейността, като информацията се представя по начин, улесняващ преценката на състоянието на консолидираните предприятия като цяло.",
@@ -13167,6 +13246,7 @@
       "## Член 49.",
       "",
       "(Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията, които спазват изискванията по чл. 48, се счита, че са изпълнили изискването на чл. 39, ал. 1, т. 2.",
+      "",
       "## Член 50.",
       "",
       "**(1)** (Предишен текст на чл. 50, изм. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Дъщерно предприятие се освобождава от задължението за изготвяне на отчет за устойчивостта по чл. 48, когато са изпълнени следните условия:",
@@ -13202,6 +13282,7 @@
       "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) За целите на ал. 1 и 2 застрахователите с право на достъп до единния пазар на Европейския съюз, които въз основа на финансова връзка, посочена в чл. 233, ал. 2 от Кодекса за застраховането, са част от група и подлежат на групов надзор в съответствие с чл. 234, ал. 1, т. 1 - 3 от същия кодекс, се третират като дъщерни предприятия на предприятието майка на тази група.",
       "",
       "**(5)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Когато са изпълнени условията на ал. 1 - 4, освобождаването се прилага и за големите предприятия, които са предприятия от обществен интерес съгласно § 1, т. 22, буква \"а\" от допълнителните разпоредби.",
+      "",
       "## Раздел IV. Консолидиран отчет за устойчивостта",
       "",
       "## Член 51.",
@@ -13285,6 +13366,7 @@
       "**(13)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Ръководителят на отчитащото се предприятие информира представителите на работниците на подходящото равнище и обсъжда с тях съответната информация и средствата за получаване и проверка на информацията за устойчивостта. Становището на представителите на работниците се съобщава, когато е приложимо, на управителните или надзорните органи.",
       "",
       "**(14)** Предприятие майка, което е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, може да не включва в своя консолидиран доклад за дейността консолидиран отчет за устойчивостта с информация за въздействието на групата върху въпросите по устойчивостта, както и информация за начина, по който въпросите по устойчивостта засягат развитието, резултатите и състоянието на групата.",
+      "",
       "## Член 51а.",
       "",
       "(1) Отчитащо се предприятие по чл. 41, ал. 1 или по чл. 51, ал. 1 изпълнява изискванията за отчитане на информация за веригата на стойност по чл. 48, ал. 5 или съответно чл. 51, ал. 5, като използва информация, получена пряко от предприятията в неговата верига на стойност, или оценки за тази информация, ако е целесъобразно.",
@@ -13316,6 +13398,7 @@
       "## Член 52.",
       "",
       "(Изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г., изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятия майки, които спазват изискванията по чл. 51, ал. 1 - 12, се счита, че са изпълнили изискванията по чл. 39, ал. 1, т. 1 - 3 и ал. 2 и чл. 48.",
+      "",
       "## Член 52а.",
       "",
       "(Нов - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.)",
@@ -13389,6 +13472,7 @@
       "**(10)** Когато одиторското заключение за изразяване на сигурност по ал. 9 не е предоставено от предприятието от трета държава, дъщерното предприятие по ал. 1 или клонът по ал. 4 публикува декларация, в която посочва това обстоятелство.",
       "",
       "**(11)** Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава.",
+      "",
       "## Член 52в.",
       "",
       "(Нов - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.)",
@@ -13606,6 +13690,7 @@
       "",
       "",
       "**(3)** (Изм. и доп. - ДВ, бр. 26 от 2025 г., в сила от 01.01.2025 г.) Алинея 2 не се прилага, когато декларацията е публикувана в машинно четим електронен формат на интернет страницата на централен, търговски или дружествен регистър, създаден и администриран от друга държава членка, достъпна e безплатно за всяко трето лице, установено в Европейския съюз, и предприятията по чл. 62б посочат на интернет страницата си информация относно освобождаването от публикуване на декларацията и препратка към интернет страницата на съответния регистър, където тя е публикувана.",
+      "",
       "## Глава осма.БЮДЖЕТНИ ПРЕДПРИЯТИЯ",
       "",
       "## Член 63.",
@@ -13874,6 +13959,7 @@
       "б) е част от веригата на стойността на отчитащо се предприятие. Дъщерните предприятия не са защитени предприятия по отношение на предприятието майка. Дъщерните предприятия на предприятие майка, което е защитено предприятие, не са защитени предприятия, освен ако самите те не отговарят на критериите по букви „а“ и „б“.",
       "",
       "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие.",
+      "",
       "## § 2.",
       "",
       "Този закон въвежда изискванията на:",
@@ -13894,6 +13980,7 @@
       "7. (нова - ДВ, бр. 115 от 2025 г., в сила от 01.01.2026 г., предишна т. 6 - ДВ, бр. 25 от 2026 г.) Директива (ЕС) 2025/794 на Европейския парламент и на Съвета от 14 април 2025 година за изменение на директиви (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на датите, от които държавите членки трябва да прилагат някои изисквания за отчитане и за дължима грижа на дружествата във връзка с устойчивостта (OB, L 2025/794 от 16 април 2025 г.).",
       "",
       "8. Директива (ЕС) 2026/470 на Европейския парламент и на Съвета от 24 февруари 2026 година за изменение на директиви 2006/43/ЕО, 2013/34/ЕС, (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на някои изисквания за отчитане на предприятията във връзка с устойчивостта и някои изисквания за дължима грижа на дружествата във връзка с устойчивостта (ОВ, L 2026/470, 26 февруари 2026 г.).",
+      "",
       "## § 3.",
       "",
       "Микропредприятията, извън облекченията за тях по този закон, се третират като малки предприятия.",
@@ -13903,6 +13990,7 @@
       "**(1)** (Изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., предишен текст на § 4 - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Предприятията от обществен интерес за целите на този закон се третират като големи предприятия, независимо от балансовата стойност на активите, нетните приходи от продажби и средната численост на персонала.",
       "",
       "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Алинея 1 не се прилага за целите на отчитането на устойчивостта.",
+      "",
       "## § 5.",
       "",
       "(Отм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.)",

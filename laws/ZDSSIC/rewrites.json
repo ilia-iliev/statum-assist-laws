@@ -62,5 +62,45 @@
   {
     "date": "2026-08-07",
     "reason": "Notes rewritten: a note on the text of an article with no number was glued to the words (\"(Изм. - ДВ, бр. …)Текст\"), and every later act put a note of its own before it. Only those lines are rewritten, as the current build writes them: the note before a space, the notes of later acts in the same brackets. The words of the law and the Gazette references of each note are unchanged."
+  },
+  {
+    "date": "2021-03-12",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2022-07-01",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2022-07-08",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2024-08-20",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2025-06-20",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2025-08-15",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2026-01-01",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2026-03-10",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2026-07-24",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
+  },
+  {
+    "date": "2026-08-07",
+    "reason": "Rebuilt with the rule of the Constitution (art. 5, para. 5): an act that names no day of its entry into force is in force three days after it is published, not on the day of publication; and with a blank line before each heading that follows a provision replaced whole."
   }
 ]

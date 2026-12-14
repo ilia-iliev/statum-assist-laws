@@ -18,14 +18,14 @@
       "diff_from_prev": "diffs/2024-05-10_to_2026-02-03.diff"
     },
     {
-      "date": "2026-06-16",
-      "path": "versions/2026-06-16.md",
-      "diff_from_prev": "diffs/2026-02-03_to_2026-06-16.diff"
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2026-02-03_to_2026-06-19.diff"
     },
     {
       "date": "2026-09-24",
       "path": "versions/2026-09-24.md",
-      "diff_from_prev": "diffs/2026-06-16_to_2026-09-24.diff"
+      "diff_from_prev": "diffs/2026-06-19_to_2026-09-24.diff"
     }
   ]
 }

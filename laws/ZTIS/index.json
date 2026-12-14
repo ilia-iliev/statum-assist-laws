@@ -13,19 +13,19 @@
       "diff_from_prev": "diffs/1999-12-14_to_2007-03-01.diff"
     },
     {
-      "date": "2019-12-13",
-      "path": "versions/2019-12-13.md",
-      "diff_from_prev": "diffs/2007-03-01_to_2019-12-13.diff"
+      "date": "2019-12-16",
+      "path": "versions/2019-12-16.md",
+      "diff_from_prev": "diffs/2007-03-01_to_2019-12-16.diff"
     },
     {
-      "date": "2020-10-27",
-      "path": "versions/2020-10-27.md",
-      "diff_from_prev": "diffs/2019-12-13_to_2020-10-27.diff"
+      "date": "2020-10-30",
+      "path": "versions/2020-10-30.md",
+      "diff_from_prev": "diffs/2019-12-16_to_2020-10-30.diff"
     },
     {
       "date": "2026-03-06",
       "path": "versions/2026-03-06.md",
-      "diff_from_prev": "diffs/2020-10-27_to_2026-03-06.diff"
+      "diff_from_prev": "diffs/2020-10-30_to_2026-03-06.diff"
     }
   ]
 }

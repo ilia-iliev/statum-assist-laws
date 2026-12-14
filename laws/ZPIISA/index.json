@@ -8,9 +8,9 @@
       "path": "versions/2020-01-01.md"
     },
     {
-      "date": "2022-07-19",
-      "path": "versions/2022-07-19.md",
-      "diff_from_prev": "diffs/2020-01-01_to_2022-07-19.diff"
+      "date": "2022-07-22",
+      "path": "versions/2022-07-22.md",
+      "diff_from_prev": "diffs/2020-01-01_to_2022-07-22.diff"
     }
   ]
 }

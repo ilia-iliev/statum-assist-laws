@@ -4,13 +4,13 @@
   "aliases": [],
   "history": [
     {
-      "date": "2002-10-01",
-      "path": "versions/2002-10-01.md"
+      "date": "2002-10-04",
+      "path": "versions/2002-10-04.md"
     },
     {
       "date": "2005-06-01",
       "path": "versions/2005-06-01.md",
-      "diff_from_prev": "diffs/2002-10-01_to_2005-06-01.diff"
+      "diff_from_prev": "diffs/2002-10-04_to_2005-06-01.diff"
     },
     {
       "date": "2007-11-01",
@@ -33,39 +33,39 @@
       "diff_from_prev": "diffs/2011-06-30_to_2012-01-01.diff"
     },
     {
-      "date": "2012-12-28",
-      "path": "versions/2012-12-28.md",
-      "diff_from_prev": "diffs/2012-01-01_to_2012-12-28.diff"
+      "date": "2012-12-31",
+      "path": "versions/2012-12-31.md",
+      "diff_from_prev": "diffs/2012-01-01_to_2012-12-31.diff"
     },
     {
       "date": "2014-01-01",
       "path": "versions/2014-01-01.md",
-      "diff_from_prev": "diffs/2012-12-28_to_2014-01-01.diff"
+      "diff_from_prev": "diffs/2012-12-31_to_2014-01-01.diff"
     },
     {
-      "date": "2015-07-03",
-      "path": "versions/2015-07-03.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2015-07-03.diff"
+      "date": "2015-07-06",
+      "path": "versions/2015-07-06.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2015-07-06.diff"
     },
     {
-      "date": "2016-06-07",
-      "path": "versions/2016-06-07.md",
-      "diff_from_prev": "diffs/2015-07-03_to_2016-06-07.diff"
+      "date": "2016-06-10",
+      "path": "versions/2016-06-10.md",
+      "diff_from_prev": "diffs/2015-07-06_to_2016-06-10.diff"
     },
     {
       "date": "2017-01-01",
       "path": "versions/2017-01-01.md",
-      "diff_from_prev": "diffs/2016-06-07_to_2017-01-01.diff"
+      "diff_from_prev": "diffs/2016-06-10_to_2017-01-01.diff"
     },
     {
-      "date": "2017-11-14",
-      "path": "versions/2017-11-14.md",
-      "diff_from_prev": "diffs/2017-01-01_to_2017-11-14.diff"
+      "date": "2017-11-17",
+      "path": "versions/2017-11-17.md",
+      "diff_from_prev": "diffs/2017-01-01_to_2017-11-17.diff"
     },
     {
       "date": "2018-03-06",
       "path": "versions/2018-03-06.md",
-      "diff_from_prev": "diffs/2017-11-14_to_2018-03-06.diff"
+      "diff_from_prev": "diffs/2017-11-17_to_2018-03-06.diff"
     },
     {
       "date": "2019-03-01",
@@ -73,33 +73,28 @@
       "diff_from_prev": "diffs/2018-03-06_to_2019-03-01.diff"
     },
     {
-      "date": "2022-07-01",
-      "path": "versions/2022-07-01.md",
-      "diff_from_prev": "diffs/2019-03-01_to_2022-07-01.diff"
+      "date": "2022-07-04",
+      "path": "versions/2022-07-04.md",
+      "diff_from_prev": "diffs/2019-03-01_to_2022-07-04.diff"
     },
     {
       "date": "2026-01-01",
       "path": "versions/2026-01-01.md",
-      "diff_from_prev": "diffs/2022-07-01_to_2026-01-01.diff"
+      "diff_from_prev": "diffs/2022-07-04_to_2026-01-01.diff"
     },
     {
-      "date": "2026-02-10",
-      "path": "versions/2026-02-10.md",
-      "diff_from_prev": "diffs/2026-01-01_to_2026-02-10.diff"
+      "date": "2026-02-13",
+      "path": "versions/2026-02-13.md",
+      "diff_from_prev": "diffs/2026-01-01_to_2026-02-13.diff"
     },
     {
       "date": "2026-06-05",
       "path": "versions/2026-06-05.md",
-      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
     },
     {
       "date": "2026-07-07",
       "path": "versions/2026-07-07.md",
-      "amendment_id": "167019",
-      "state_gazette": "ДВ, бр. 167019",
-      "state_gazette_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=244524",
-      "bill_url": "https://www.parliament.bg/bg/bills/ID/167019",
-      "bill_hash": "2026-05-26-52-654-01-47",
       "diff_from_prev": "diffs/2026-06-05_to_2026-07-07.diff"
     },
     {

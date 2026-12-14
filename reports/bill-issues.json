@@ -1,63 +1,15 @@
 {
   "counts": {
-    "not-in-law": 40,
+    "not-in-law": 38,
     "already-there": 10,
-    "ambiguous": 1,
-    "unclear-renumbering": 3,
-    "unclear-change": 17,
-    "unread": 5,
+    "ambiguous": 0,
+    "unclear-renumbering": 0,
+    "unclear-change": 0,
+    "unread": 0,
     "untracked-law": 6,
     "new-act": 2
   },
   "items": [
-    {
-      "law": "IK",
-      "bill": "2026-05-22-52-654-01-45",
-      "signature": "52-654-01-45",
-      "submitted": "2026-05-22",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167017",
-      "section": "§ 20",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 280, ал. 1",
-      "reason": "Изменя чл. 280, ал. 1: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-05-22-52-654-01-45",
-      "signature": "52-654-01-45",
-      "submitted": "2026-05-22",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167017",
-      "section": "§ 27",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 333, ал. 1",
-      "reason": "Изменя чл. 333, ал. 1: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-07-06-52-654-01-78",
-      "signature": "52-654-01-78",
-      "submitted": "2026-07-06",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167171",
-      "section": "§ 49",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 287, ал. 7",
-      "reason": "Изменя чл. 287, ал. 7: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-07-06-52-654-01-78",
-      "signature": "52-654-01-78",
-      "submitted": "2026-07-06",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167171",
-      "section": "§ 58",
-      "kind": "unclear-renumbering",
-      "description": "Преномерира останалите точки на чл. 335, ал. 1 (след отмяна на 2)",
-      "reason": "Преномерира останалите точки на чл. 335, ал. 1 (след отмяна на 2): invalid/no-op renumbering"
-    },
     {
       "law": "IK",
       "bill": "2026-07-06-52-654-01-78",
@@ -69,18 +21,6 @@
       "kind": "not-in-law",
       "description": "Заменя „паравани за гласуване“ с „машината за гласуване“ в чл. 226",
       "reason": "Заменя „паравани за гласуване“ с „машината за гласуване“ в чл. 226: expected exactly one normalized target match for \"паравани за гласуване\", found 0"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-07-06-52-654-01-78",
-      "signature": "52-654-01-78",
-      "submitted": "2026-07-06",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167171",
-      "section": "§ 34",
-      "kind": "ambiguous",
-      "description": "Заменя „избирателна кутия“ с „избирателна кутия.“ в чл. 237, ал. 2",
-      "reason": "Заменя „избирателна кутия“ с „избирателна кутия.“ в чл. 237, ал. 2: expected exactly one normalized target match for \"избирателна кутия\", found 2"
     },
     {
       "law": "IK",
@@ -105,42 +45,6 @@
       "kind": "not-in-law",
       "description": "Изменя чл. 280, ал. 2",
       "reason": "Изменя чл. 280, ал. 2: expected exactly one normalized target match for \"по т.1 -4\", found 0"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-07-06-52-654-01-78",
-      "signature": "52-654-01-78",
-      "submitted": "2026-07-06",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167171",
-      "section": "§ 24",
-      "kind": "unclear-renumbering",
-      "description": "се преномерират",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-07-06-52-654-01-78",
-      "signature": "52-654-01-78",
-      "submitted": "2026-07-06",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167171",
-      "section": "§ 27",
-      "kind": "unclear-renumbering",
-      "description": "се преномерират",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "IK",
-      "bill": "2026-07-07-52-654-01-79",
-      "signature": "52-654-01-79",
-      "submitted": "2026-07-07",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167173",
-      "section": "§ 37",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 278, ал. 6",
-      "reason": "Изменя чл. 278, ал. 6: target not found and the source does not say the whole provision is replaced; refusing to guess"
     },
     {
       "law": "IK",
@@ -204,18 +108,6 @@
     },
     {
       "law": "IK",
-      "bill": "2026-07-07-52-654-01-80",
-      "signature": "52-654-01-80",
-      "submitted": "2026-07-07",
-      "title": "Законопроект за изменение и допълнение на Изборния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167174",
-      "section": "§ 38",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 439, ал. 1",
-      "reason": "Изменя чл. 439, ал. 1: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "IK",
       "bill": "2026-07-16-52-653-02-6",
       "signature": "52-653-02-6",
       "submitted": "2026-07-16",
@@ -251,18 +143,6 @@
       "reason": "Изменя чл. 617, ал. 4: expected exactly one normalized target match for \"застрахователни\", found 0"
     },
     {
-      "law": "NK2",
-      "bill": "2026-07-08-52-654-01-81",
-      "signature": "52-654-01-81",
-      "submitted": "2026-07-08",
-      "title": "Законопроект за изменение и допълнение на Наказателно-процесуалния кодекс",
-      "url": "https://www.parliament.bg/bg/bills/ID/167175",
-      "section": "§ 1",
-      "kind": "unread",
-      "description": "Създават се",
-      "reason": "incomplete-coverage"
-    },
-    {
       "law": "ZDA",
       "bill": "2026-10-20-52-602-01-54",
       "signature": "52-602-01-54",
@@ -281,46 +161,10 @@
       "submitted": "2026-11-05",
       "title": "Законопроект за изменение и допълнение на Закона за данък върху добавената стойност",
       "url": "https://www.parliament.bg/bg/bills/ID/167624",
-      "section": "§ 47",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 126б, ал. 8",
-      "reason": "Изменя чл. 126б, ал. 8: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "ZDDS",
-      "bill": "2026-11-05-52-602-01-60",
-      "signature": "52-602-01-60",
-      "submitted": "2026-11-05",
-      "title": "Законопроект за изменение и допълнение на Закона за данък върху добавената стойност",
-      "url": "https://www.parliament.bg/bg/bills/ID/167624",
-      "section": "§ 47",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 126б, ал. 9",
-      "reason": "Изменя чл. 126б, ал. 9: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "ZDDS",
-      "bill": "2026-11-05-52-602-01-60",
-      "signature": "52-602-01-60",
-      "submitted": "2026-11-05",
-      "title": "Законопроект за изменение и допълнение на Закона за данък върху добавената стойност",
-      "url": "https://www.parliament.bg/bg/bills/ID/167624",
       "section": "§ 49",
       "kind": "not-in-law",
       "description": "Заменя „лицето има право да се регистрира по този закон“ с „лицето има право да се регистрира по чл. 100, ал. 1“ в чл. 132а, ал. 1",
       "reason": "Заменя „лицето има право да се регистрира по този закон“ с „лицето има право да се регистрира по чл. 100, ал. 1“ в чл. 132а, ал. 1: word-level target not found; refusing to replace the whole provision"
-    },
-    {
-      "law": "ZDDS",
-      "bill": "2026-11-05-52-602-01-60",
-      "signature": "52-602-01-60",
-      "submitted": "2026-11-05",
-      "title": "Законопроект за изменение и допълнение на Закона за данък върху добавената стойност",
-      "url": "https://www.parliament.bg/bg/bills/ID/167624",
-      "section": "§ 53",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 152, ал. 4",
-      "reason": "Изменя чл. 152, ал. 4: target not found and the source does not say the whole provision is replaced; refusing to guess"
     },
     {
       "law": "ZDDS",
@@ -357,30 +201,6 @@
       "kind": "untracked-law",
       "description": "Закона за изменение и допълнение на Закона за независимия финансов одит",
       "reason": "untracked-law"
-    },
-    {
-      "law": "ZDP",
-      "bill": "2026-06-04-52-654-01-54",
-      "signature": "52-654-01-54",
-      "submitted": "2026-06-04",
-      "title": "Законопроект за изменение и допълнение на Закона за движението по пътищата",
-      "url": "https://www.parliament.bg/bg/bills/ID/167055",
-      "section": "§ 8",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 150",
-      "reason": "Изменя чл. 150: target not found and the source does not say the whole provision is replaced; refusing to guess"
-    },
-    {
-      "law": "ZDP",
-      "bill": "2026-06-04-52-654-01-54",
-      "signature": "52-654-01-54",
-      "submitted": "2026-06-04",
-      "title": "Законопроект за изменение и допълнение на Закона за движението по пътищата",
-      "url": "https://www.parliament.bg/bg/bills/ID/167055",
-      "section": "§ 9",
-      "kind": "unclear-change",
-      "description": "Изменя чл. 167, ал. 2, т. 1",
-      "reason": "Изменя чл. 167, ал. 2, т. 1: target not found and the source does not say the whole provision is replaced; refusing to guess"
     },
     {
       "law": "ZDP",
@@ -815,30 +635,6 @@
       "reason": "untracked-law"
     },
     {
-      "law": "ZSV",
-      "bill": "2026-05-11-52-654-01-37",
-      "signature": "52-654-01-37",
-      "submitted": "2026-05-11",
-      "title": "Законопроект за изменение и допълнение на Закона за съдебната власт",
-      "url": "https://www.parliament.bg/bg/bills/ID/167002",
-      "section": "§ 8",
-      "kind": "unread",
-      "description": "ZDS2",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "ZSV",
-      "bill": "2026-05-14-52-653-123-6",
-      "signature": "52-653-123-6",
-      "submitted": "2026-05-14",
-      "title": "Общ законопроект за изменение и допълнение на Закона за съдебната власт",
-      "url": "https://www.parliament.bg/bg/bills/ID/167011",
-      "section": "§ 23",
-      "kind": "unread",
-      "description": "ZDS2",
-      "reason": "incomplete-coverage"
-    },
-    {
       "law": "ZUO",
       "bill": "2026-04-30-52-654-01-8",
       "signature": "52-654-01-8",
@@ -849,138 +645,6 @@
       "kind": "not-in-law",
       "description": "Заменя „разрешение“ с „регистрация“ в чл. 81, ал. 1",
       "reason": "Заменя „разрешение“ с „регистрация“ в чл. 81, ал. 1: expected exactly one normalized target match for \"разрешение\", found 0"
-    },
-    {
-      "law": "ZZK",
-      "bill": "2026-05-11-52-654-01-38",
-      "signature": "52-654-01-38",
-      "submitted": "2026-05-11",
-      "title": "Законопроект за изменение и допълнение на Закона за защита на конкуренцията",
-      "url": "https://www.parliament.bg/bg/bills/ID/167003",
-      "section": "§ 1",
-      "kind": "unread",
-      "description": "Добавя „Съвместно господстващо положение и прекомерно високи цени“ в края на § 1",
-      "reason": "unsupported-operation"
-    },
-    {
-      "law": "ZZK",
-      "bill": "2026-05-11-52-654-01-38",
-      "signature": "52-654-01-38",
-      "submitted": "2026-05-11",
-      "title": "Законопроект за изменение и допълнение на Закона за защита на конкуренцията",
-      "url": "https://www.parliament.bg/bg/bills/ID/167003",
-      "section": "§ 1",
-      "kind": "unread",
-      "description": "се създава",
-      "reason": "incomplete-coverage"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 6, ал. 3, т. 2",
-      "reason": "Промяна на граматическото число на длъжността в чл. 6, ал. 3, т. 2: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 5",
-      "reason": "Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 5: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 6",
-      "reason": "Промяна на граматическото число на длъжността в чл. 15, ал. 1, т. 6: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 4",
-      "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 4: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 6",
-      "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 6: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 8",
-      "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 8: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "unclear-change",
-      "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 9",
-      "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 9: the new wording is neither quoted from the bill nor in the law; refusing to guess"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "not-in-law",
-      "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 5а",
-      "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 5а: expected exactly one normalized target match for \"двамата подуправители\", found 0"
-    },
-    {
-      "law": "ZZO",
-      "bill": "2026-06-25-52-654-01-73",
-      "signature": "52-654-01-73",
-      "submitted": "2026-06-25",
-      "title": "Законопроект за изменение и допълнение на Закона за здравното осигуряване",
-      "url": "https://www.parliament.bg/bg/bills/ID/167144",
-      "section": "§ 6",
-      "kind": "not-in-law",
-      "description": "Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а",
-      "reason": "Промяна на граматическото число на длъжността в чл. 19, ал. 7, т. 10а: expected exactly one normalized target match for \"двамата подуправители\", found 0"
     },
     {
       "law": "ZTRRUL",

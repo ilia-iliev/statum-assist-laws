@@ -4,13 +4,13 @@
   "aliases": [],
   "history": [
     {
-      "date": "2019-10-08",
-      "path": "versions/2019-10-08.md"
+      "date": "2019-10-11",
+      "path": "versions/2019-10-11.md"
     },
     {
       "date": "2020-01-01",
       "path": "versions/2020-01-01.md",
-      "diff_from_prev": "diffs/2019-10-08_to_2020-01-01.diff"
+      "diff_from_prev": "diffs/2019-10-11_to_2020-01-01.diff"
     },
     {
       "date": "2020-10-02",
@@ -28,9 +28,14 @@
       "diff_from_prev": "diffs/2020-11-10_to_2021-02-09.diff"
     },
     {
+      "date": "2021-02-12",
+      "path": "versions/2021-02-12.md",
+      "diff_from_prev": "diffs/2021-02-09_to_2021-02-12.diff"
+    },
+    {
       "date": "2023-10-06",
       "path": "versions/2023-10-06.md",
-      "diff_from_prev": "diffs/2021-02-09_to_2023-10-06.diff"
+      "diff_from_prev": "diffs/2021-02-12_to_2023-10-06.diff"
     },
     {
       "date": "2024-08-27",
@@ -38,24 +43,24 @@
       "diff_from_prev": "diffs/2023-10-06_to_2024-08-27.diff"
     },
     {
-      "date": "2024-09-17",
-      "path": "versions/2024-09-17.md",
-      "diff_from_prev": "diffs/2024-08-27_to_2024-09-17.diff"
+      "date": "2024-09-20",
+      "path": "versions/2024-09-20.md",
+      "diff_from_prev": "diffs/2024-08-27_to_2024-09-20.diff"
     },
     {
-      "date": "2025-12-09",
-      "path": "versions/2025-12-09.md",
-      "diff_from_prev": "diffs/2024-09-17_to_2025-12-09.diff"
+      "date": "2025-12-12",
+      "path": "versions/2025-12-12.md",
+      "diff_from_prev": "diffs/2024-09-20_to_2025-12-12.diff"
     },
     {
-      "date": "2026-02-10",
-      "path": "versions/2026-02-10.md",
-      "diff_from_prev": "diffs/2025-12-09_to_2026-02-10.diff"
+      "date": "2026-02-13",
+      "path": "versions/2026-02-13.md",
+      "diff_from_prev": "diffs/2025-12-12_to_2026-02-13.diff"
     },
     {
       "date": "2026-06-05",
       "path": "versions/2026-06-05.md",
-      "diff_from_prev": "diffs/2026-02-10_to_2026-06-05.diff"
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
     },
     {
       "date": "2026-07-31",

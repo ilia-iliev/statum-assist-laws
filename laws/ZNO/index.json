@@ -8,19 +8,19 @@
       "path": "versions/2008-12-14.md"
     },
     {
-      "date": "2010-06-29",
-      "path": "versions/2010-06-29.md",
-      "diff_from_prev": "diffs/2008-12-14_to_2010-06-29.diff"
+      "date": "2010-07-02",
+      "path": "versions/2010-07-02.md",
+      "diff_from_prev": "diffs/2008-12-14_to_2010-07-02.diff"
     },
     {
-      "date": "2010-08-10",
-      "path": "versions/2010-08-10.md",
-      "diff_from_prev": "diffs/2010-06-29_to_2010-08-10.diff"
+      "date": "2010-08-13",
+      "path": "versions/2010-08-13.md",
+      "diff_from_prev": "diffs/2010-07-02_to_2010-08-13.diff"
     },
     {
       "date": "2011-04-10",
       "path": "versions/2011-04-10.md",
-      "diff_from_prev": "diffs/2010-08-10_to_2011-04-10.diff"
+      "diff_from_prev": "diffs/2010-08-13_to_2011-04-10.diff"
     }
   ]
 }

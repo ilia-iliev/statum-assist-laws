@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-12T22:26:45.194Z",
+    "validatedAt": "2026-12-14T10:36:43.791Z",
     "totalOperations": 100,
     "appliedOperations": 100,
     "skippedOperations": []
@@ -51,8 +51,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "04b5af372006b8fe40e4373c2a06397f6620be82c31b9ffa67e09b827c7292ce",
-      "afterHash": "8872b611435f0910a67f49c24fa9136bb91c352d0816460519502ef1f83e7d9e",
+      "beforeHash": "2618dae6622dc93d4c53c0fcace9709ab92f5cb7dd33b160d56935997844b84c",
+      "afterHash": "5875f29cbe2062d2aa774066c7f9d984909878787071b1d954099506424aa951",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -86,8 +86,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "8872b611435f0910a67f49c24fa9136bb91c352d0816460519502ef1f83e7d9e",
-      "afterHash": "8584b7c7e1b1489a7ce6342d43a56b9b1b6c3bd4c5ba24d0dbc6160eb83ca62c",
+      "beforeHash": "5875f29cbe2062d2aa774066c7f9d984909878787071b1d954099506424aa951",
+      "afterHash": "6a38edd4d596f4b94d7b9bac1b9014e496ec2dcc12bbac345f72ac2039c5e64a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -127,8 +127,8 @@
       "quotes": [
         "5"
       ],
-      "beforeHash": "8584b7c7e1b1489a7ce6342d43a56b9b1b6c3bd4c5ba24d0dbc6160eb83ca62c",
-      "afterHash": "6d6751ec534db1792e097e6791cc0ec6606e3744f6b9091216e0ba6f295bf7b5",
+      "beforeHash": "6a38edd4d596f4b94d7b9bac1b9014e496ec2dcc12bbac345f72ac2039c5e64a",
+      "afterHash": "7823b1cb24c763c7b9b11341b5826954d468f5feca05d62543bf3e2b632c66dd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -168,8 +168,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "6d6751ec534db1792e097e6791cc0ec6606e3744f6b9091216e0ba6f295bf7b5",
-      "afterHash": "a03818227223b66751312a7cec4abd6ea4d955efa4d2b6a6982b46a273ab5d09",
+      "beforeHash": "7823b1cb24c763c7b9b11341b5826954d468f5feca05d62543bf3e2b632c66dd",
+      "afterHash": "d8ca25b04ebf43ec93b575a2bf6fb511ecb45625ca1a98253c27f5c3693fe0e6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -209,8 +209,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "a03818227223b66751312a7cec4abd6ea4d955efa4d2b6a6982b46a273ab5d09",
-      "afterHash": "573922160574da4c7f249d40af9cc9e3d6eea7039bd4e221c255a78c2a9e26b1",
+      "beforeHash": "d8ca25b04ebf43ec93b575a2bf6fb511ecb45625ca1a98253c27f5c3693fe0e6",
+      "afterHash": "54bcf1dc1cd3d9dc2fbb1ca7b996d71080abd99fecf54a49cd8f629a545a3c5a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -250,8 +250,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "573922160574da4c7f249d40af9cc9e3d6eea7039bd4e221c255a78c2a9e26b1",
-      "afterHash": "f149d4af1653f6d9ef4f4d79f633a3f0943aaa39678cfb1ddc4df109059b9099",
+      "beforeHash": "54bcf1dc1cd3d9dc2fbb1ca7b996d71080abd99fecf54a49cd8f629a545a3c5a",
+      "afterHash": "14f13a27527d54e9468bd659ab0d33fc2ab960907b3161fb816f0399e5a730b9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -297,8 +297,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "f149d4af1653f6d9ef4f4d79f633a3f0943aaa39678cfb1ddc4df109059b9099",
-      "afterHash": "f99891d384457d0fe5dfeed4c17af8c04cb9730e095422e184a42fb47cdd8c1c",
+      "beforeHash": "14f13a27527d54e9468bd659ab0d33fc2ab960907b3161fb816f0399e5a730b9",
+      "afterHash": "4997bf9e53eebf4a875ca1c0f0aaa5aacef4dcbc820d08b6a05ff848292844c3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -335,8 +335,8 @@
       "quotes": [
         "на лица – бюджетни и небюджетни организации, за извършване на икономическа дейност"
       ],
-      "beforeHash": "f99891d384457d0fe5dfeed4c17af8c04cb9730e095422e184a42fb47cdd8c1c",
-      "afterHash": "138299506c35115d8e190886ca7d305f73a5b9744a4bcb196d37e2a110df4468",
+      "beforeHash": "4997bf9e53eebf4a875ca1c0f0aaa5aacef4dcbc820d08b6a05ff848292844c3",
+      "afterHash": "7cafa9473dabff92bfb22d4eef65fa155f4b5b5c56b1c78fce54e28fe5839e5b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -377,8 +377,8 @@
       "newText": "",
       "description": "Изменя чл. 21, ал. 3",
       "quotes": [],
-      "beforeHash": "138299506c35115d8e190886ca7d305f73a5b9744a4bcb196d37e2a110df4468",
-      "afterHash": "03bab69e19970c263dd5fc7b1cf004a00ba7367a0b6abd7fe8be093b95d55422",
+      "beforeHash": "7cafa9473dabff92bfb22d4eef65fa155f4b5b5c56b1c78fce54e28fe5839e5b",
+      "afterHash": "d260aad3e1574943d87e87f91aa5fbd23b17f1408d8ee6b664263c02af4b4347",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -423,8 +423,8 @@
       "quotes": [
         "приложимите за общините"
       ],
-      "beforeHash": "03bab69e19970c263dd5fc7b1cf004a00ba7367a0b6abd7fe8be093b95d55422",
-      "afterHash": "3992cb58b2009d661833597c189ab3f4455ecb9c22ec0cb4e2d59f42d5103955",
+      "beforeHash": "d260aad3e1574943d87e87f91aa5fbd23b17f1408d8ee6b664263c02af4b4347",
+      "afterHash": "56207d918b265a169b98dfe39418f22e0dff7ea1463fb8eaf7d2f01f19cc6461",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -466,8 +466,8 @@
       "quotes": [
         "и се съобразяват с останалите фискални правила по този закон"
       ],
-      "beforeHash": "3992cb58b2009d661833597c189ab3f4455ecb9c22ec0cb4e2d59f42d5103955",
-      "afterHash": "0592e2dbe1c7d15fb4914d4fd4caecc6493a9033fe9838da5d4ba7f6c2c2cdc0",
+      "beforeHash": "56207d918b265a169b98dfe39418f22e0dff7ea1463fb8eaf7d2f01f19cc6461",
+      "afterHash": "d3556293c77e57b4eb1d92245dd9ac73111cae6cf9c3568d2426bfebfdf9a768",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -502,8 +502,8 @@
       "newText": "",
       "description": "Отменя чл. 23",
       "quotes": [],
-      "beforeHash": "0592e2dbe1c7d15fb4914d4fd4caecc6493a9033fe9838da5d4ba7f6c2c2cdc0",
-      "afterHash": "e37c140349f0d37dea9d6ccf5f6afed84d772c327b9f266985f57b5b35810ec5",
+      "beforeHash": "d3556293c77e57b4eb1d92245dd9ac73111cae6cf9c3568d2426bfebfdf9a768",
+      "afterHash": "6f46c507fb72083c64bddc634d4bce0c6bdcc340d39cfbed9556ab6659762091",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -536,8 +536,8 @@
       "newText": "",
       "description": "Отменя чл. 24",
       "quotes": [],
-      "beforeHash": "e37c140349f0d37dea9d6ccf5f6afed84d772c327b9f266985f57b5b35810ec5",
-      "afterHash": "f8ab3d0b1d44e3c7381264607f9458e99a529827b0142b2d373df9eadcba324c",
+      "beforeHash": "6f46c507fb72083c64bddc634d4bce0c6bdcc340d39cfbed9556ab6659762091",
+      "afterHash": "3e70f7a68cf50c47811022421307622dfd3fea9d368e70f5f6216382a6806e9b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -572,8 +572,8 @@
       "quotes": [
         "в Европейския съюз"
       ],
-      "beforeHash": "f8ab3d0b1d44e3c7381264607f9458e99a529827b0142b2d373df9eadcba324c",
-      "afterHash": "e0d6b7083fe707fcc46fbb262045adc2d805b6abbd1a280bf200765b558c9f4d",
+      "beforeHash": "3e70f7a68cf50c47811022421307622dfd3fea9d368e70f5f6216382a6806e9b",
+      "afterHash": "86522db5ae3f3a1bfa0b2157d33a23b228a07bafe2eef051f3291a6ae0c3ca54",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -612,8 +612,8 @@
       "quotes": [
         "активиране от Съвета на Европейския съюз на клаузи за дерогации по чл. 25 и/или чл. 26 от Регламент (ЕС) 2024/1263 на Европейския парламент и на Съвета от 29 април 2024 г. за ефективна координация на икономическите политики и за многостранно бюджетно наблюдение и за отмяна на Регламент (ЕО) № 1466/97 на Съвета (Регламент (ЕС) 2024/1263) (ОВ, L 2024/1263 от 30 април 2024 г.) или на други дерогации, изключения или отклонения, предвидени в актове на Европейския съюз, в рамките на предвидените в тях ограничения и за периода на тяхното действие"
       ],
-      "beforeHash": "e0d6b7083fe707fcc46fbb262045adc2d805b6abbd1a280bf200765b558c9f4d",
-      "afterHash": "6dba36d09afa8c9053c168905e2815ec74a04aeef55e152b6b996ebaed68e2cb",
+      "beforeHash": "86522db5ae3f3a1bfa0b2157d33a23b228a07bafe2eef051f3291a6ae0c3ca54",
+      "afterHash": "af01b67cfcd6124f86aeaa17af127dd828a7f8193af16bb9bc3b7ae7f83c9198",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -650,8 +650,8 @@
       "quotes": [
         "Чл. 26. (1) Планът за нетните разходи, съдържащ се в националния средносрочен фискално-структурен план, следва да е в съответствие с изискванията на Регламент (ЕС) 2024/1263.\n(2) Ако в момента на изготвяне на националния средносрочен фискално-структурен план за Република България е активирана процедура при прекомерен дефицит съгласно Регламент (ЕС) 2024/1264 на Съвета от 29 април 2024 година за изменение на Регламент (ЕО) № 1467/97 за ускоряване и изясняване на прилагането на процедурата при прекомерен дефицит (ОВ, L 2024/1264 от 30 април 2024 г.), планът за нетните разходи трябва да е в съответствие с препоръката на Съвета с оглед на прекратяването на съществуващия прекомерен дефицит.\n(3) Изменението на приходите и разходите на сектор „Държавно управление“ се осъществява по начин, който гарантира изпълнение на одобрения от Съвета на Европейския съюз план за нетните разходи за Република България.\n(4) По-висок ръст на нетните разходи спрямо одобрения от Съвета на Европейския съюз план за нетните разходи за Република България се допуска при активиране от Съвета на Европейския съюз на клаузи за дерогации по чл. 25 и/или чл. 26 от Регламент (ЕС) 2024/1263 или други дерогации, изключения или отклонения, предвидени в актове на Европейския съюз, в рамките на предвидените в тях ограничения и за периода на тяхното действие.\n(5) В случай на очаквано превишение на годишния ръст на нетните разходи над одобрения от Съвета на Европейския съюз план за нетните разходи за Република България, извън случаите по ал. 4, със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за коригиране на превишението в рамките на периода на националния средносрочен фискално-структурен план.\n(6) В случай на очаквано превишение на годишния ръст на нетните разходи над допустимите ограничения, предвидени в дерогациите, изключенията или отклоненията по ал. 4, със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за коригиране на превишението в рамките на действието на активираните дерогации, изключения или отклонения.\n(7) Мерки, водещи до трайно намаляване на бюджетните приходи, се компенсират с мерки за трайно намаляване на разходите.\n(8) Преизпълнението на приходите за текущата бюджетна година не може да служи като източник за допълнителни разходи освен в случаите по ал. 9 - 11.\n(9) Алинея 8 не се прилага за преизпълнението на приходите от застрахователни обезщетения и от помощи и дарения.\n(10) Алинея 8 не се прилага за бюджетите на Народното събрание, на съдебната власт и за бюджетите на общините, както и за бюджетите на бюджетните организации по чл. 22, ал. 5.\n(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите."
       ],
-      "beforeHash": "6dba36d09afa8c9053c168905e2815ec74a04aeef55e152b6b996ebaed68e2cb",
-      "afterHash": "576e964ac4c9aec3c8c62191af0e493df626ac69f5f7c35d87f59a32dc9f97fb",
+      "beforeHash": "af01b67cfcd6124f86aeaa17af127dd828a7f8193af16bb9bc3b7ae7f83c9198",
+      "afterHash": "9f146c81f5daf69023d49987c80956df087e85ab3225472852d6fc2196ecb44d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -691,8 +691,8 @@
       "quotes": [
         "активиране от Съвета на Европейския съюз на клаузи за дерогации по чл. 25 и/или чл. 26 от Регламент (ЕС) 2024/1263 или други дерогации, изключения или отклонения, предвидени в актове на Европейския съюз за периода на тяхното действие"
       ],
-      "beforeHash": "576e964ac4c9aec3c8c62191af0e493df626ac69f5f7c35d87f59a32dc9f97fb",
-      "afterHash": "18dd3d371bd1da843e58a3954a9c6170671c9c832e6bef89d45df979f9fedc79",
+      "beforeHash": "9f146c81f5daf69023d49987c80956df087e85ab3225472852d6fc2196ecb44d",
+      "afterHash": "fbea8c9385de1a23407682442f2bb03cb6af4765f6ac17d1a3c83523580c10fd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -733,8 +733,8 @@
       "quotes": [
         "(2) Превишение на размера по ал. 1 се допуска при активиране от Съвета на Европейския съюз на клаузи за дерогации по чл. 25 и/или чл. 26 от Регламент (ЕС) 2024/1263 или други дерогации, изключения или отклонения, предвидени в актове на Европейския съюз за периода на тяхното действие."
       ],
-      "beforeHash": "18dd3d371bd1da843e58a3954a9c6170671c9c832e6bef89d45df979f9fedc79",
-      "afterHash": "3a6c827bed3b69cd28b0ccbc5b0cd24662a61d170653e0463e822903042a6815",
+      "beforeHash": "fbea8c9385de1a23407682442f2bb03cb6af4765f6ac17d1a3c83523580c10fd",
+      "afterHash": "f990a16458b242bbff981fbd5316edf8b95e4d7c659468deb07e8f8eb1bf107b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -769,8 +769,8 @@
       "quotes": [
         "извън случаите по ал. 2"
       ],
-      "beforeHash": "3a6c827bed3b69cd28b0ccbc5b0cd24662a61d170653e0463e822903042a6815",
-      "afterHash": "331a6e50b96ea8c1e1d730165ec11a9661dad22c7c5a794c18aaa76b47fadefc",
+      "beforeHash": "f990a16458b242bbff981fbd5316edf8b95e4d7c659468deb07e8f8eb1bf107b",
+      "afterHash": "99b0b36132de4ed612e0c7b7b45b5bea41f5e9358743c65a7913ee8fc169a4f3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -797,8 +797,8 @@
       "newText": "",
       "description": "Изменя чл. 28, ал. 3",
       "quotes": [],
-      "beforeHash": "331a6e50b96ea8c1e1d730165ec11a9661dad22c7c5a794c18aaa76b47fadefc",
-      "afterHash": "97606ffdaaebb2607f3f89d88ed482df847ddd46f27d834ed7383206eaff0e54",
+      "beforeHash": "99b0b36132de4ed612e0c7b7b45b5bea41f5e9358743c65a7913ee8fc169a4f3",
+      "afterHash": "948f5c2136ffe56610ebd2e2bcee64d65a0a6faf4b9cfc4874ee833d9263f348",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -831,8 +831,8 @@
       "quotes": [
         "(2) В случай на превишение на дълга по ал. 1 се предвиждат мерки за средногодишното му намаление в съответствие с чл. 7 от Регламент (ЕС) 2024/1263."
       ],
-      "beforeHash": "97606ffdaaebb2607f3f89d88ed482df847ddd46f27d834ed7383206eaff0e54",
-      "afterHash": "20b27a971d332ecb2aaaf42413144788a80b81015495249eeb53f911fa6f1e2d",
+      "beforeHash": "948f5c2136ffe56610ebd2e2bcee64d65a0a6faf4b9cfc4874ee833d9263f348",
+      "afterHash": "06c06a79f522ef69a7827cf32559001ffe5d63a80f96d243f28726290ad78a4a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -869,8 +869,8 @@
       "quotes": [
         "Чл. 36. (1) Министерството на финансите публикува тримесечни данни за консолидирания дълг на сектор „Държавно управление“, включително по подсектори, преди края на следващото тримесечие или след публикуването на съответните данни от Европейската комисия (Евростат).\n(2) Министерството на финансите до края на текущата година публикува годишни данни за предходната година за гаранциите на сектор „Държавно управление“, включително по подсектори.\n(3) Министерството на финансите публикува ежемесечна и годишна информация за държавния и държавногарантирания дълг."
       ],
-      "beforeHash": "20b27a971d332ecb2aaaf42413144788a80b81015495249eeb53f911fa6f1e2d",
-      "afterHash": "af94f23de9298eec89609ff601a3d681c2ec05096be416c79038220044fa87df",
+      "beforeHash": "06c06a79f522ef69a7827cf32559001ffe5d63a80f96d243f28726290ad78a4a",
+      "afterHash": "eacab425387ef479618d6da66fcd5e087ead95d0026c7230ff1dcd2be2cd4d0a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -906,8 +906,8 @@
       "quotes": [
         "Европейския съюз"
       ],
-      "beforeHash": "af94f23de9298eec89609ff601a3d681c2ec05096be416c79038220044fa87df",
-      "afterHash": "7a1cd9d2620b8e550c8447b4565ab8790359ffe6e147c2fe6473886f333cd5d4",
+      "beforeHash": "eacab425387ef479618d6da66fcd5e087ead95d0026c7230ff1dcd2be2cd4d0a",
+      "afterHash": "45fd09c9bbabe06d861bde408ffe9c7cf55a9abbd663034e7664cf5cefc38aaf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -942,8 +942,8 @@
       "quotes": [
         "лихви за забавено предоставяне на собствени ресурси, дължими отрицателни лихви по сметката на Европейската комисия, открита в Българската народна банка, и други корекции във връзка с вноската по ал. 1"
       ],
-      "beforeHash": "7a1cd9d2620b8e550c8447b4565ab8790359ffe6e147c2fe6473886f333cd5d4",
-      "afterHash": "bf3ce9b49c553c407312cfa27602f19ec6e86156cca995857e63c2972c4b1b7a",
+      "beforeHash": "45fd09c9bbabe06d861bde408ffe9c7cf55a9abbd663034e7664cf5cefc38aaf",
+      "afterHash": "6b3701e9ee08caef0ac579bf1c3b0d5aca2b473b282b7b7b47bbbbc4ef8a0a31",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -978,8 +978,8 @@
       "quotes": [
         "Европейския съюз"
       ],
-      "beforeHash": "bf3ce9b49c553c407312cfa27602f19ec6e86156cca995857e63c2972c4b1b7a",
-      "afterHash": "2c23281b2a5d104b852956f2d7d25b7dcd2be312b1c2ef2741372c3ee025f533",
+      "beforeHash": "6b3701e9ee08caef0ac579bf1c3b0d5aca2b473b282b7b7b47bbbbc4ef8a0a31",
+      "afterHash": "856a24cc09d3fbda2671c8195e6697fab9e63dbeaa58a71f12c219569e0da1c0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1014,8 +1014,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "2c23281b2a5d104b852956f2d7d25b7dcd2be312b1c2ef2741372c3ee025f533",
-      "afterHash": "7c77222652ea02b152e1c2f4a9e4f2fa53c381f03a3272ee5cbe75aafa325b15",
+      "beforeHash": "856a24cc09d3fbda2671c8195e6697fab9e63dbeaa58a71f12c219569e0da1c0",
+      "afterHash": "e9dd6902ac018697e8cd119d8ae5d13c92770dcc1aa2bdaad90b53ea16012960",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1048,8 +1048,8 @@
       "quotes": [
         "Чл. 68. (1) Министърът на финансите изготвя пролетна и есенна макроикономическа прогноза. Прогнозите трябва да се базират на последна актуална статистическа информация, като сроковете за изготвянето им се съобразяват със сроковете за разработването на проектите на средносрочната бюджетна прогноза, на държавния бюджет и актуализираната средносрочна бюджетна прогноза и документите, изготвяни в съответствие с Регламент (ЕС) 2024/1263 и Регламент (ЕС) 473/2013 на Европейския парламент и на Съвета от 21 май 2013 г. относно общите разпоредби за мониторинг и оценка на проектите за бюджетни планове и за гарантиране на коригирането на прекомерния дефицит на държавите членки в еврозоната (Регламент (ЕС) 473/2013), (ОВ, L 140 от 27 май 2013 г.).\n(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози."
       ],
-      "beforeHash": "7c77222652ea02b152e1c2f4a9e4f2fa53c381f03a3272ee5cbe75aafa325b15",
-      "afterHash": "0072d67cd21f9391fa1f432ba9989ae9d8af2f5ad942f65056f6e74b59d582c0",
+      "beforeHash": "e9dd6902ac018697e8cd119d8ae5d13c92770dcc1aa2bdaad90b53ea16012960",
+      "afterHash": "a12da6f790f14e06e9665f51ff4372871701928d449a41759fd9627a2241f570",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1083,8 +1083,8 @@
       "quotes": [
         "30 април"
       ],
-      "beforeHash": "0072d67cd21f9391fa1f432ba9989ae9d8af2f5ad942f65056f6e74b59d582c0",
-      "afterHash": "9fa6331ab1e86abb43c09838fbf3fe34299b14e7312f6f3030050f9b8d22ef05",
+      "beforeHash": "a12da6f790f14e06e9665f51ff4372871701928d449a41759fd9627a2241f570",
+      "afterHash": "0afdf4c1fad15a311d065a3cb0ffb0181ca7044b2483e414abfff97e34d9201a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1125,8 +1125,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "9fa6331ab1e86abb43c09838fbf3fe34299b14e7312f6f3030050f9b8d22ef05",
-      "afterHash": "b2887b46790adfc9f451cae8c40d999df1199329ce436171136b5241960ca6b9",
+      "beforeHash": "0afdf4c1fad15a311d065a3cb0ffb0181ca7044b2483e414abfff97e34d9201a",
+      "afterHash": "39e9375ffb56977fc5560694dfa5e70569234035ff74e76335afddbfc725f8c9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1168,8 +1168,8 @@
       "quotes": [
         "3. оценка на начините, по които предвижданите политики е вероятно да се отразят на средносрочната и дългосрочната устойчивост на публичните финанси и устойчивия и приобщаващ растеж, като се има предвид прякото им средносрочно и дългосрочно въздействие върху сектор „Държавно управление“; доколкото е възможно, в оценката се вземат предвид макрофискални рискове от изменението на климата и неговото въздействие върху околната среда и разпределението на публичните финанси при разработването на политиките;"
       ],
-      "beforeHash": "b2887b46790adfc9f451cae8c40d999df1199329ce436171136b5241960ca6b9",
-      "afterHash": "463e5ed7ed4888dfeaf0898367a1cedac377a43dbdcdeee33ccc94fe2281a015",
+      "beforeHash": "39e9375ffb56977fc5560694dfa5e70569234035ff74e76335afddbfc725f8c9",
+      "afterHash": "39a0a1e4629424f91ad59420f45dda414f4ff19d0f1325193862ed69dc086590",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1213,8 +1213,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "463e5ed7ed4888dfeaf0898367a1cedac377a43dbdcdeee33ccc94fe2281a015",
-      "afterHash": "5ccb8828698ff288c73455b78441823b414c4fc52be56c1e1e789d5457060b8b",
+      "beforeHash": "39a0a1e4629424f91ad59420f45dda414f4ff19d0f1325193862ed69dc086590",
+      "afterHash": "1bab503ab516c7390a5c59fe6849f4ce0728d62f2e88a72d234d427b169d92c8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1262,8 +1262,8 @@
       "quotes": [
         "като причините за всяко отклонение се обясняват надлежно"
       ],
-      "beforeHash": "5ccb8828698ff288c73455b78441823b414c4fc52be56c1e1e789d5457060b8b",
-      "afterHash": "8ae2ab46bfd3dd85b81761f4f6f6f37de80555dfdddf8622655d2c3f218655e6",
+      "beforeHash": "1bab503ab516c7390a5c59fe6849f4ce0728d62f2e88a72d234d427b169d92c8",
+      "afterHash": "27a543c3688dc580742c46440f6b1acb97db0d65cfc5a0b59fad741e65b869b3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1306,8 +1306,8 @@
       "quotes": [
         "При избиране на нов Министерски съвет средносрочната бюджетна прогноза може да бъде актуализирана, за да бъдат отразени новите приоритети на политиките, като се посочват разликите между предходната и новата средносрочна бюджетна прогноза."
       ],
-      "beforeHash": "8ae2ab46bfd3dd85b81761f4f6f6f37de80555dfdddf8622655d2c3f218655e6",
-      "afterHash": "8881a91f875d7aee052ac707ece6c0e36e2287d051eefcdfa4747e5f5eb4c5e9",
+      "beforeHash": "27a543c3688dc580742c46440f6b1acb97db0d65cfc5a0b59fad741e65b869b3",
+      "afterHash": "b98b757d2a7dfbc1011db9c9a6ca99d36ffbfba9f81cd236d2ac940d0927d257",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1347,8 +1347,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "8881a91f875d7aee052ac707ece6c0e36e2287d051eefcdfa4747e5f5eb4c5e9",
-      "afterHash": "d59cc1496c2e5a38e2813ce5c38f5993b154ffdcb5f0cf5e1fdd3f73c17301bd",
+      "beforeHash": "b98b757d2a7dfbc1011db9c9a6ca99d36ffbfba9f81cd236d2ac940d0927d257",
+      "afterHash": "ac47555224ca725df950f4c1adcad3035e516215ea4acb0e8f1e49335eb29dd8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1388,8 +1388,8 @@
         "четири"
       ],
       "everywhere": true,
-      "beforeHash": "d59cc1496c2e5a38e2813ce5c38f5993b154ffdcb5f0cf5e1fdd3f73c17301bd",
-      "afterHash": "77cd4052c211167ebb96982bfe05c7441ede46146228afbf18af7b761e25ce3a",
+      "beforeHash": "ac47555224ca725df950f4c1adcad3035e516215ea4acb0e8f1e49335eb29dd8",
+      "afterHash": "212aceccb0453469e230b075fdd5468179fca9d8094484e17cff8d83a6cce7d5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1429,8 +1429,8 @@
       "quotes": [
         "б) описание на планираните политики, включително инвестиции и реформи, с финансово въздействие върху сектор „Държавно управление“ и устойчивия и приобщаващ растеж, прогноза за основни разходни и приходни показатели за следващите четири години в рамките на тези политики, включително информация как се постигат корекциите към националните бюджетни цели в средносрочен план в сравнение с бюджетния сценарий при непроменени политики на правителството;"
       ],
-      "beforeHash": "77cd4052c211167ebb96982bfe05c7441ede46146228afbf18af7b761e25ce3a",
-      "afterHash": "be8c208dac161464bb85a064d2bc780a874b34b329aab2346f6fc6ebd4806c03",
+      "beforeHash": "212aceccb0453469e230b075fdd5468179fca9d8094484e17cff8d83a6cce7d5",
+      "afterHash": "e5d1e68972bc4a0712a221a270cae1131c4795ba9afdd339e8265b036eb629f9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1471,8 +1471,8 @@
       "quotes": [
         "както и доколкото е възможно, информация за условните задължения, свързани с бедствия и климата, като се взема предвид, доколкото е възможно, информацията за фискалните разходи, възникнали вследствие на бедствия и сътресения, свързани с климата;"
       ],
-      "beforeHash": "be8c208dac161464bb85a064d2bc780a874b34b329aab2346f6fc6ebd4806c03",
-      "afterHash": "02f7fbd9a3bedb164d6cbb81f6239e566564aacf9e4bc0dcac4c1d3241a6726a",
+      "beforeHash": "e5d1e68972bc4a0712a221a270cae1131c4795ba9afdd339e8265b036eb629f9",
+      "afterHash": "559b06e5aa476707c027a4c7723b6092e6942621667fc4832527f5e3a56d1853",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1499,8 +1499,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "02f7fbd9a3bedb164d6cbb81f6239e566564aacf9e4bc0dcac4c1d3241a6726a",
-      "afterHash": "0f54f216d2dcb6f8abdb698b0eb9756eb0dd509ac10016e44c890e6ccf3f72e5",
+      "beforeHash": "559b06e5aa476707c027a4c7723b6092e6942621667fc4832527f5e3a56d1853",
+      "afterHash": "4679199d852c5c63288761f85953adc9a97d3e3e8f38b1bc1b08db053696c866",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1538,8 +1538,8 @@
       "newText": "",
       "description": "Отменя чл. 75, ал. 2",
       "quotes": [],
-      "beforeHash": "0f54f216d2dcb6f8abdb698b0eb9756eb0dd509ac10016e44c890e6ccf3f72e5",
-      "afterHash": "7401314d12b3ea0208d0db4715d6a8978abf4674294b096b14f135f4090dcfe9",
+      "beforeHash": "4679199d852c5c63288761f85953adc9a97d3e3e8f38b1bc1b08db053696c866",
+      "afterHash": "ae74b3e6f72ca010357aa329e23a5d6fe6c15270b26714d95636520e8422d59c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1573,8 +1573,8 @@
       "newText": "",
       "description": "Отменя чл. 75, ал. 3",
       "quotes": [],
-      "beforeHash": "7401314d12b3ea0208d0db4715d6a8978abf4674294b096b14f135f4090dcfe9",
-      "afterHash": "a5f41ceeaf10fb82a87e2405f71c614c26b6b5573cba3481d83a873740bc5112",
+      "beforeHash": "ae74b3e6f72ca010357aa329e23a5d6fe6c15270b26714d95636520e8422d59c",
+      "afterHash": "978417cb9c2d1acef909d812ddef95f73b32113b65773b00761c63666d811058",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1608,8 +1608,8 @@
       "newText": "",
       "description": "Изменя чл. 75, ал. 4",
       "quotes": [],
-      "beforeHash": "a5f41ceeaf10fb82a87e2405f71c614c26b6b5573cba3481d83a873740bc5112",
-      "afterHash": "7074e954ed763f335f02fcd7e6e2ff0b6faceeee395125a68481c8dd51f5db25",
+      "beforeHash": "978417cb9c2d1acef909d812ddef95f73b32113b65773b00761c63666d811058",
+      "afterHash": "8e094b915ed4011a15db348d1bbce2c955d28fd565012be31a7f5c848826e483",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1645,8 +1645,8 @@
       "quotes": [
         "Чл. 76. (1) Министърът на финансите при взаимодействие с първостепенните разпоредители с бюджет и заинтересовани институции разработва нов или преработен национален средносрочен фискално-структурен план, както и годишен доклад за напредъка по неговото изпълнение съгласно изискванията на Регламент (ЕС) 2024/1263, които се одобряват от Министерския съвет и се представят на Народното събрание.\n(2) Годишният доклад за напредъка по изпълнението на националния средносрочен фискално-структурен план и средносрочната бюджетна прогноза се разработват с еднакви макроикономически и фискални данни, прогнози и допускания, включително по отношение на ограниченията за растежа на нетните разходи и приоритетни публични инвестиции и реформи.\n(3) При разработването на средносрочната бюджетна прогноза се осигурява съответствие на параметрите, допусканията и референтните стойности на фискалните правила за годините от периода на националния средносрочен фискално-структурен план, като за останалите години стойностите са индикативни.\n(4) Одобрените документи по ал. 1 се публикуват на интернет страницата на Министерството на финансите след представянето им на Съвета на Европейския съюз и на Европейската комисия."
       ],
-      "beforeHash": "7074e954ed763f335f02fcd7e6e2ff0b6faceeee395125a68481c8dd51f5db25",
-      "afterHash": "a9e61f49a69eb1fa771ca5aad26054834e21c9fe46a33f9f7db67f17b11dad80",
+      "beforeHash": "8e094b915ed4011a15db348d1bbce2c955d28fd565012be31a7f5c848826e483",
+      "afterHash": "e97824c48d3eb12805ceb8f8fac7e89c4fb1ecfdbac66c821159be0eb9d0ad35",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1677,8 +1677,8 @@
       "quotes": [
         "15 октомври"
       ],
-      "beforeHash": "a9e61f49a69eb1fa771ca5aad26054834e21c9fe46a33f9f7db67f17b11dad80",
-      "afterHash": "82ad8edd418c716950f98d237981c3cd64a519a0a6975664d1df21f3dc657328",
+      "beforeHash": "e97824c48d3eb12805ceb8f8fac7e89c4fb1ecfdbac66c821159be0eb9d0ad35",
+      "afterHash": "51dd3aead0e25d9672135bc7b40b13c90c9da5ca910f142aa9a2e24e3b1ec6e9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1713,8 +1713,8 @@
       "quotes": [
         "2. целите на фискалната и бюджетната политика от последната средносрочна бюджетна прогноза, като при различия причините за всяко отклонение се обясняват надлежно;"
       ],
-      "beforeHash": "82ad8edd418c716950f98d237981c3cd64a519a0a6975664d1df21f3dc657328",
-      "afterHash": "fe5a032da60abd8fe78cd918d3f7171c7913e51865f3039fb0db171190525266",
+      "beforeHash": "51dd3aead0e25d9672135bc7b40b13c90c9da5ca910f142aa9a2e24e3b1ec6e9",
+      "afterHash": "cd12533e72fae19b171ef457e724277928e1acf1eb7145271d5561554d42d806",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1743,8 +1743,8 @@
       "quotes": [
         "три"
       ],
-      "beforeHash": "fe5a032da60abd8fe78cd918d3f7171c7913e51865f3039fb0db171190525266",
-      "afterHash": "666935a47971cf164bb54dc576ba2b6955a6715444089b55cafbfba9c0797bfb",
+      "beforeHash": "cd12533e72fae19b171ef457e724277928e1acf1eb7145271d5561554d42d806",
+      "afterHash": "5ecc38b98da1f42c20f8751381f16f0dfd06d3f3c36be0164991465c0a9b10fd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1782,8 +1782,8 @@
       "quotes": [
         "(2) В съответствие с изискванията на Регламент (ЕС) 473/2013 министърът на финансите разработва проект на бюджетен план за предстоящата година на базата на сценариите, целите, оценките и прогнозите, използвани при разработването на проекта на държавния бюджет и проекта на актуализираната средносрочна бюджетна прогноза по ал. 1."
       ],
-      "beforeHash": "666935a47971cf164bb54dc576ba2b6955a6715444089b55cafbfba9c0797bfb",
-      "afterHash": "520be0356a6aee51bc793f9708d0346b8f6f68e1f78d8c491760d8da0b99c4e5",
+      "beforeHash": "5ecc38b98da1f42c20f8751381f16f0dfd06d3f3c36be0164991465c0a9b10fd",
+      "afterHash": "d408ea328c73e1667db2e5c6e7ce0b49933704b055da9e81b79aa45dc12bc7e7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1811,8 +1811,8 @@
       "quotes": [
         "(3) Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж."
       ],
-      "beforeHash": "520be0356a6aee51bc793f9708d0346b8f6f68e1f78d8c491760d8da0b99c4e5",
-      "afterHash": "0baff152b670503f0bae24de58879c677ae76af66390ab118018e2fafe9c6023",
+      "beforeHash": "d408ea328c73e1667db2e5c6e7ce0b49933704b055da9e81b79aa45dc12bc7e7",
+      "afterHash": "d2f6067c752455fb6535dbb81a9457605a993191a98674c4646a5ac1f9743da9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1841,8 +1841,8 @@
       "quotes": [
         "5. проекта на бюджетен план за предстоящата година;"
       ],
-      "beforeHash": "0baff152b670503f0bae24de58879c677ae76af66390ab118018e2fafe9c6023",
-      "afterHash": "d8e4c2ffc6b2de78031b0d49c9092f6ee5f932db2af0d0acfcf13185af61b5bc",
+      "beforeHash": "d2f6067c752455fb6535dbb81a9457605a993191a98674c4646a5ac1f9743da9",
+      "afterHash": "04cc0fb9303d82494299652bd83d69740623b905e8a0a6168fc46690eed023e1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1881,8 +1881,8 @@
       "quotes": [
         "(3) Министерският съвет одобрява законопроекта за държавния бюджет, актуализираната средносрочна бюджетна прогноза и проекта на бюджетен план за предстоящата година, разработени при еднакви параметри, и приема становището по ал. 1, т. 3."
       ],
-      "beforeHash": "d8e4c2ffc6b2de78031b0d49c9092f6ee5f932db2af0d0acfcf13185af61b5bc",
-      "afterHash": "5fac709511a858b2470f5ddcff3d44355faca889302ca7fff2128691527568bd",
+      "beforeHash": "04cc0fb9303d82494299652bd83d69740623b905e8a0a6168fc46690eed023e1",
+      "afterHash": "17048f79322462e90d6f879c2ef4a21a57300c160eb14cb4e77d9f3d9897f0dc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1929,8 +1929,8 @@
       "quotes": [
         "(4) В срок до 15 октомври Министерският съвет:\n1. внася в Народното събрание одобрения законопроект за държавния бюджет заедно с актуализираната средносрочна бюджетна прогноза, представляваща мотивите към него, приетото становище по ал. 1, т. 3 и програмните формати на бюджети на първостепенните разпоредители с бюджет по държавния бюджет, които съответстват на параметрите на законопроекта за държавния бюджет и на актуализираната средносрочна бюджетна прогноза;\n2. в съответствие с чл. 6, параграф 1 от Регламент (ЕС) 473/2013 организира предаването на Европейската комисия и на Еврогрупата на проекта на бюджетен план за предстоящата година."
       ],
-      "beforeHash": "5fac709511a858b2470f5ddcff3d44355faca889302ca7fff2128691527568bd",
-      "afterHash": "77ec63f08988a9eb5896d3a7c4ee3bc3db87583c514ec2fa3dcc7c42c672699e",
+      "beforeHash": "17048f79322462e90d6f879c2ef4a21a57300c160eb14cb4e77d9f3d9897f0dc",
+      "afterHash": "0778b60f0fb12924c25ce57a89c9cbb189adab26c7522a8647215ee2fca964d9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1977,8 +1977,8 @@
       "quotes": [
         "и в стратегията по чл. 77а"
       ],
-      "beforeHash": "77ec63f08988a9eb5896d3a7c4ee3bc3db87583c514ec2fa3dcc7c42c672699e",
-      "afterHash": "b03b4eafa0d4d268b5b48a88d0e920471b5b58acacf81c9fd81cbbc087f526a7",
+      "beforeHash": "0778b60f0fb12924c25ce57a89c9cbb189adab26c7522a8647215ee2fca964d9",
+      "afterHash": "9a2680931b2d9398631441d37983d6560829b14709a600910854d95f6ce95129",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2015,8 +2015,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "b03b4eafa0d4d268b5b48a88d0e920471b5b58acacf81c9fd81cbbc087f526a7",
-      "afterHash": "c74ece0543b4210fba48d591d259ca0c27dd019618c19dcd0a50e6b940632835",
+      "beforeHash": "9a2680931b2d9398631441d37983d6560829b14709a600910854d95f6ce95129",
+      "afterHash": "26a11b15304e6816884a33a1932b42088cf30216ee6f120ca05604c136afa971",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2048,8 +2048,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "c74ece0543b4210fba48d591d259ca0c27dd019618c19dcd0a50e6b940632835",
-      "afterHash": "fc8f6c5f5e9df0a43ca0be89ff8d22e59a918046642c69f39c328a12885dec20",
+      "beforeHash": "26a11b15304e6816884a33a1932b42088cf30216ee6f120ca05604c136afa971",
+      "afterHash": "38825d58d0316944e3cab58d5f5dcf888bd5c66305f1e1069242260c551129ef",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2089,8 +2089,8 @@
       "quotes": [
         "Чл. 86а. (1) Със закона за държавния бюджет се определят и национално финансирани публични инвестиции. Видът и обхватът на инвестициите, условията, критериите и редът за тяхното оценяване и приоритизиране се определят от Министерския съвет с наредба.\n(2) Алинея 1 не се прилага за бюджетите на Народното събрание и на съдебната власт."
       ],
-      "beforeHash": "fc8f6c5f5e9df0a43ca0be89ff8d22e59a918046642c69f39c328a12885dec20",
-      "afterHash": "50811c9a94e0d1d9f2439fe038b4d2d3a85d631eb85ac68711f3c7a14c2692fe",
+      "beforeHash": "38825d58d0316944e3cab58d5f5dcf888bd5c66305f1e1069242260c551129ef",
+      "afterHash": "a3c7235d76737c6c6bd18f5d44d718327a2aa9381901707faf0f32d177222f6d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2120,8 +2120,8 @@
       "quotes": [
         "При възникване на ангажименти за разходи, свързани с поемането на държавен дълг, същите се разплащат съгласно договорните условия."
       ],
-      "beforeHash": "50811c9a94e0d1d9f2439fe038b4d2d3a85d631eb85ac68711f3c7a14c2692fe",
-      "afterHash": "3a8409e0e0fe361a20a0e3f3a6c5ad2448d8123973006146f10ca482c7de1c93",
+      "beforeHash": "a3c7235d76737c6c6bd18f5d44d718327a2aa9381901707faf0f32d177222f6d",
+      "afterHash": "48a3bb7e6e597d955d53f3cf6b2e753505bbe2f7b318234ae2c56951c65c614c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2159,8 +2159,8 @@
       "quotes": [
         "включително чрез емитиране на дълг на международните пазари"
       ],
-      "beforeHash": "3a8409e0e0fe361a20a0e3f3a6c5ad2448d8123973006146f10ca482c7de1c93",
-      "afterHash": "31524af449dbe2c528cd71b517e56c16649162a2b87d6e50e55c8b476c9ff49e",
+      "beforeHash": "48a3bb7e6e597d955d53f3cf6b2e753505bbe2f7b318234ae2c56951c65c614c",
+      "afterHash": "4d16874e37a82d865260329aa9b19403176558058e457d4da55333819f47a84f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2197,8 +2197,8 @@
       "quotes": [
         "и разходи за обслужване на държавния дълг"
       ],
-      "beforeHash": "31524af449dbe2c528cd71b517e56c16649162a2b87d6e50e55c8b476c9ff49e",
-      "afterHash": "87bf07097ae47f26138084147c423122cefc89b6cbb39078e3aa43c7af543088",
+      "beforeHash": "4d16874e37a82d865260329aa9b19403176558058e457d4da55333819f47a84f",
+      "afterHash": "75ef663eefe186f1e133961ab0ac71a5494fd312be5ac5fbbd60fc765e926f96",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2236,8 +2236,8 @@
       "description": "Изменя чл. 87, ал. 3",
       "derived": true,
       "quotes": [],
-      "beforeHash": "87bf07097ae47f26138084147c423122cefc89b6cbb39078e3aa43c7af543088",
-      "afterHash": "38f4381f0bdb20aeb8502958ddc068a0716eddce8cee2ae6c04fad931a8b58cb",
+      "beforeHash": "75ef663eefe186f1e133961ab0ac71a5494fd312be5ac5fbbd60fc765e926f96",
+      "afterHash": "d374198a598b60784ba996b17a8b86156438b4e4119d4551c5e506392b399914",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2276,8 +2276,8 @@
       "quotes": [
         "със закон"
       ],
-      "beforeHash": "38f4381f0bdb20aeb8502958ddc068a0716eddce8cee2ae6c04fad931a8b58cb",
-      "afterHash": "dbdb56a1ea104ef66008e320274f62a85cffaf3bd3b57689343ecf5ec2d2ff40",
+      "beforeHash": "d374198a598b60784ba996b17a8b86156438b4e4119d4551c5e506392b399914",
+      "afterHash": "6d1f50fc0df6a119016011a413b1f88f8875a65cf5d74292b96eedaef01d0729",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2314,8 +2314,8 @@
       "quotes": [
         "чл. 46 от Закона за Българската народна банка"
       ],
-      "beforeHash": "dbdb56a1ea104ef66008e320274f62a85cffaf3bd3b57689343ecf5ec2d2ff40",
-      "afterHash": "3975ef364f6597f9a03b37681668b132acb1040194ceb0dcebad37dd61e470a7",
+      "beforeHash": "6d1f50fc0df6a119016011a413b1f88f8875a65cf5d74292b96eedaef01d0729",
+      "afterHash": "0a48c48f70c464fff9a6c52458d2443452492565215b1285c7158f06c83b827f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2357,8 +2357,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "3975ef364f6597f9a03b37681668b132acb1040194ceb0dcebad37dd61e470a7",
-      "afterHash": "189ce98d3bd6582162abca3bc73f005ca081d99f40311338a7847218e232b6e2",
+      "beforeHash": "0a48c48f70c464fff9a6c52458d2443452492565215b1285c7158f06c83b827f",
+      "afterHash": "d7da1ac316a525ffdeaa4ece0e41df836ab3c367dfadeabfd88aa4f08d2b7b9b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2399,8 +2399,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "189ce98d3bd6582162abca3bc73f005ca081d99f40311338a7847218e232b6e2",
-      "afterHash": "c29c763f593fca8e9bf58b7aa83f214b6d67f7fee8374c932116967ffc0b14bc",
+      "beforeHash": "d7da1ac316a525ffdeaa4ece0e41df836ab3c367dfadeabfd88aa4f08d2b7b9b",
+      "afterHash": "80a45df834600560d3a39cbc2f72ab8c3f293b8a7b492cb22947e27ddc834a28",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2443,8 +2443,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "c29c763f593fca8e9bf58b7aa83f214b6d67f7fee8374c932116967ffc0b14bc",
-      "afterHash": "ab5fca0140cab45880bb0c3c0d5ec1d2325d8cdbf8e23e3ab8449c0e0e12391c",
+      "beforeHash": "80a45df834600560d3a39cbc2f72ab8c3f293b8a7b492cb22947e27ddc834a28",
+      "afterHash": "99d96fc860c4746dfe3b9776ff8f0df9abb383ac9d12984242c92f0fdffd35d6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2487,8 +2487,8 @@
       "quotes": [
         "(7) Първостепенните разпоредители с бюджет по ал. 1 и техните разпоредители с бюджет от по-ниска степен, включени в системата за електронни бюджетни разплащания, могат да откриват сметки в евро и друга валута в други банки след получено съгласие от Министерството на финансите, когато това е необходимо за осъществяване на картови разплащания и други банкови операции, неизвършвани от Българската народна банка, както и за откриване на акредитиви. При приключване на операциите тези сметки се закриват, като наличните салда по тях се възстановяват по съответните сметки в Българската народна банка."
       ],
-      "beforeHash": "ab5fca0140cab45880bb0c3c0d5ec1d2325d8cdbf8e23e3ab8449c0e0e12391c",
-      "afterHash": "c92b21b3cbb27081c0c759eca4972944dbbe590128a060d67174fb57595ef656",
+      "beforeHash": "99d96fc860c4746dfe3b9776ff8f0df9abb383ac9d12984242c92f0fdffd35d6",
+      "afterHash": "6e1820a115822ee11b450f7f57d3cd706639d12021d6d339190a0ed8a80201f0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2537,8 +2537,8 @@
       "quotes": [
         "Паричните постъпления в евро"
       ],
-      "beforeHash": "c92b21b3cbb27081c0c759eca4972944dbbe590128a060d67174fb57595ef656",
-      "afterHash": "daf3508165131b06af18ac2b7e52ef2c1f35287723a088b779b80dcc095e0d6f",
+      "beforeHash": "6e1820a115822ee11b450f7f57d3cd706639d12021d6d339190a0ed8a80201f0",
+      "afterHash": "4657509b28a773da52913c56d6aeb50c3bed69e5916628a68372cdd0216f92d8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2585,8 +2585,8 @@
       "quotes": [
         "националния оператор"
       ],
-      "beforeHash": "daf3508165131b06af18ac2b7e52ef2c1f35287723a088b779b80dcc095e0d6f",
-      "afterHash": "93d13635877e8d82017a39fb3ec89ad00a650052ea24190fe874ccc73fc87d7b",
+      "beforeHash": "4657509b28a773da52913c56d6aeb50c3bed69e5916628a68372cdd0216f92d8",
+      "afterHash": "733aa0d4b831f8f253eb89f510031837bc9ed1b0c0cebf59ed37ff50cd7a35cd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2634,8 +2634,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "93d13635877e8d82017a39fb3ec89ad00a650052ea24190fe874ccc73fc87d7b",
-      "afterHash": "98325897cb24ed823e715d85b927b291c58018cb9effda2ae07c47a3c6b3162b",
+      "beforeHash": "733aa0d4b831f8f253eb89f510031837bc9ed1b0c0cebf59ed37ff50cd7a35cd",
+      "afterHash": "e456acee0ac55e54ccc705f8e14e1e70d877b9a94d6800b286287309faa728ef",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2683,8 +2683,8 @@
       "quotes": [
         "(1) Министърът на финансите утвърждава счетоводни стандарти и сметкоплан и дава указания на бюджетните организации."
       ],
-      "beforeHash": "98325897cb24ed823e715d85b927b291c58018cb9effda2ae07c47a3c6b3162b",
-      "afterHash": "2b9e73af82faea49b0267de16fe4238cc002c1d9b83844de1d2550517cb5004c",
+      "beforeHash": "e456acee0ac55e54ccc705f8e14e1e70d877b9a94d6800b286287309faa728ef",
+      "afterHash": "4780fd95027b891fa44940f09172a20bbc6129962706a06db7620990cbdb36e6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2725,8 +2725,8 @@
       "quotes": [
         "(3) Извън случаите по ал. 1 стандартите, указанията и сметкопланът по чл. 164, ал. 1 и 3 се прилагат и от предприятия, които не са бюджетни организации и не са търговски дружества, но попадат в сектор „Държавно управление“, когато това е предвидено със закон."
       ],
-      "beforeHash": "2b9e73af82faea49b0267de16fe4238cc002c1d9b83844de1d2550517cb5004c",
-      "afterHash": "3b3f52b412500b3512027b92fad021a825d35c456dde67ae7e086c1f33683e34",
+      "beforeHash": "4780fd95027b891fa44940f09172a20bbc6129962706a06db7620990cbdb36e6",
+      "afterHash": "47ea122bc73ceb9f97316f34a3e28fe7db8906ad64bff91716533dee71a1bebf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2754,8 +2754,8 @@
       "quotes": [
         "чл. 165"
       ],
-      "beforeHash": "3b3f52b412500b3512027b92fad021a825d35c456dde67ae7e086c1f33683e34",
-      "afterHash": "413a8a9330871f98259e4c46a68ab29fe7d304ae4fe983bc3218a93b81528487",
+      "beforeHash": "47ea122bc73ceb9f97316f34a3e28fe7db8906ad64bff91716533dee71a1bebf",
+      "afterHash": "7da4a6ef8c76b51f99b5af7e0cc6d5650d2e1f0d295546da53d2b2a72711fb6a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2790,8 +2790,8 @@
       "quotes": [
         "чл. 165"
       ],
-      "beforeHash": "413a8a9330871f98259e4c46a68ab29fe7d304ae4fe983bc3218a93b81528487",
-      "afterHash": "e2bab632ee05bdb987d0f812a2c0d516478f94cfe0fb11c3fb5d4920d7da9dff",
+      "beforeHash": "7da4a6ef8c76b51f99b5af7e0cc6d5650d2e1f0d295546da53d2b2a72711fb6a",
+      "afterHash": "b1295ca7cbfacabce1bce76fa7f852a04bc23be5d8ed0db1f45dc8edb30f6cb2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2824,8 +2824,8 @@
       "quotes": [
         "чл. 165"
       ],
-      "beforeHash": "e2bab632ee05bdb987d0f812a2c0d516478f94cfe0fb11c3fb5d4920d7da9dff",
-      "afterHash": "42d4fa1c7a60b703c1c515fb3d3626921ce7006238cb4bdd5585e712fb4820d9",
+      "beforeHash": "b1295ca7cbfacabce1bce76fa7f852a04bc23be5d8ed0db1f45dc8edb30f6cb2",
+      "afterHash": "fbcc8bff3c036717cf49e9366db706a5e0eccc26e0812447089be66d0b1efd7a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2856,8 +2856,8 @@
       "quotes": [
         "чл. 165"
       ],
-      "beforeHash": "42d4fa1c7a60b703c1c515fb3d3626921ce7006238cb4bdd5585e712fb4820d9",
-      "afterHash": "94d6411a1caea9f1efc248b32d191b17cd8f2b75264cf7478fe9c6a12d474974",
+      "beforeHash": "fbcc8bff3c036717cf49e9366db706a5e0eccc26e0812447089be66d0b1efd7a",
+      "afterHash": "eab7c4d5fcbd1a0a483e72ee6d4f119268b3c172890a1100c32274a930840ea4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2888,8 +2888,8 @@
       "quotes": [
         "изискванията на Европейската система от национални и регионални сметки, както и на други изисквания на европейското и националното законодателство по отношение на отчетността на бюджетните организации и предприятията по чл. 165"
       ],
-      "beforeHash": "94d6411a1caea9f1efc248b32d191b17cd8f2b75264cf7478fe9c6a12d474974",
-      "afterHash": "59520e6a25b4379b04bf24abea7d7de2ab1b2b09dc6d784a93f2a33b7685b907",
+      "beforeHash": "eab7c4d5fcbd1a0a483e72ee6d4f119268b3c172890a1100c32274a930840ea4",
+      "afterHash": "ff70a07ed9a5a84a7e7c52f3fd54a800872858bf5e929e20f37346287000950c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2920,8 +2920,8 @@
       "quotes": [
         "60 до 260 евро"
       ],
-      "beforeHash": "59520e6a25b4379b04bf24abea7d7de2ab1b2b09dc6d784a93f2a33b7685b907",
-      "afterHash": "3915a6c469fbbbddc13052734246ddf590efed497b6e244a5a1b52b5eca8dfb3",
+      "beforeHash": "ff70a07ed9a5a84a7e7c52f3fd54a800872858bf5e929e20f37346287000950c",
+      "afterHash": "379ef9f4eebd780cbdfdc3350dc9cf13f09b5b10713d8532b1b07229fe9665ff",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2952,8 +2952,8 @@
       "quotes": [
         "260 до 1100 евро"
       ],
-      "beforeHash": "3915a6c469fbbbddc13052734246ddf590efed497b6e244a5a1b52b5eca8dfb3",
-      "afterHash": "9a352ba4ab3c801716d38c1d32ca313f577698fccc9e5d9bad3c05c6f1faedce",
+      "beforeHash": "379ef9f4eebd780cbdfdc3350dc9cf13f09b5b10713d8532b1b07229fe9665ff",
+      "afterHash": "2dc9faf783c533cd715b87f07ea41cba8864f439bab05b2f7b731de16f6c1733",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2985,8 +2985,8 @@
       "quotes": [
         "60 до 260 евро"
       ],
-      "beforeHash": "9a352ba4ab3c801716d38c1d32ca313f577698fccc9e5d9bad3c05c6f1faedce",
-      "afterHash": "66cee3fcfd4adb0cd166068a0db28ca958d6efbb5fa6a75613bfcfc1d2475b5d",
+      "beforeHash": "2dc9faf783c533cd715b87f07ea41cba8864f439bab05b2f7b731de16f6c1733",
+      "afterHash": "db9fd651efa5843f6f13a97825c2a534753ad5f709b22e0b62664caade2fd622",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3020,8 +3020,8 @@
       "quotes": [
         "а) системите за счетоводство и за статистическа отчетност на сектор „Държавно управление“;"
       ],
-      "beforeHash": "66cee3fcfd4adb0cd166068a0db28ca958d6efbb5fa6a75613bfcfc1d2475b5d",
-      "afterHash": "f063476c5bc373f511f1e47480b11398d17192d035ce4b8f1b9c0b2952183228",
+      "beforeHash": "db9fd651efa5843f6f13a97825c2a534753ad5f709b22e0b62664caade2fd622",
+      "afterHash": "359dde88816313c2cd9ba5b06879e3697088cf4eb971f9a1bd7497bd8b0d03f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3061,8 +3061,8 @@
       "quotes": [
         "в) национални числови фискални правила, изразени във вид на показател за бюджетни резултати, които допринасят за съответствието между провежданата фискална политика и задълженията в тази област съгласно Договора за функционирането на Европейския съюз;"
       ],
-      "beforeHash": "f063476c5bc373f511f1e47480b11398d17192d035ce4b8f1b9c0b2952183228",
-      "afterHash": "ac5537cc75ecbdea37ca87a6dfd57e4115a64ac25bd249a1f4f66983512db04d",
+      "beforeHash": "359dde88816313c2cd9ba5b06879e3697088cf4eb971f9a1bd7497bd8b0d03f4",
+      "afterHash": "55578fc5aaf62ae91d8bd8421a9b51eb810106c7b33ac15da82b8e02008d36da",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3102,8 +3102,8 @@
       "quotes": [
         "националните бюджетни цели в средносрочен план"
       ],
-      "beforeHash": "ac5537cc75ecbdea37ca87a6dfd57e4115a64ac25bd249a1f4f66983512db04d",
-      "afterHash": "943ab8006f496735a64bf882b70b6e0bc686e64f21bb20a2d0cbcb34cb9df19a",
+      "beforeHash": "55578fc5aaf62ae91d8bd8421a9b51eb810106c7b33ac15da82b8e02008d36da",
+      "afterHash": "43e0013c4502699bd928e48a27a6c1ffdd1f9e86f7d10290572be79820554bbc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3143,8 +3143,8 @@
       "quotes": [
         "з) независими фискални институции, като структурно независими органи или органи, които разполагат с функционална автономия по отношение на изпълнителната власт, създадени със закон."
       ],
-      "beforeHash": "943ab8006f496735a64bf882b70b6e0bc686e64f21bb20a2d0cbcb34cb9df19a",
-      "afterHash": "786da205ee2b0bc3332809fce0569fffe087e4c5ef4aed1f7af1bde5fc75d7fa",
+      "beforeHash": "43e0013c4502699bd928e48a27a6c1ffdd1f9e86f7d10290572be79820554bbc",
+      "afterHash": "11ca758770244f06d6be78ccc85df4332293d49e23758e57bf31857d26cc7e56",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3171,8 +3171,8 @@
       "quotes": [
         "8а. „Годишен доклад за напредъка“ е понятие по смисъла на чл. 2, т. 7 от Регламент (ЕС) 2024/1263."
       ],
-      "beforeHash": "786da205ee2b0bc3332809fce0569fffe087e4c5ef4aed1f7af1bde5fc75d7fa",
-      "afterHash": "922ad8280f9161138a623007ef7ce72254939bb7211114c481e224f36d409fbd",
+      "beforeHash": "11ca758770244f06d6be78ccc85df4332293d49e23758e57bf31857d26cc7e56",
+      "afterHash": "b86cb2f667c7585674f4a64f570081369fd438c5558ea0f484ffdb762d6cc678",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3199,8 +3199,8 @@
       "quotes": [
         "21а. „Национален средносрочен фискално-структурен план\" е понятие по смисъла на чл. 2, т. 6 от Регламент (ЕС) 2024/1263."
       ],
-      "beforeHash": "922ad8280f9161138a623007ef7ce72254939bb7211114c481e224f36d409fbd",
-      "afterHash": "9e4d940368bfc6daa198e5a44531323dccc2c9f4c1735de434dc31ef69aac8da",
+      "beforeHash": "b86cb2f667c7585674f4a64f570081369fd438c5558ea0f484ffdb762d6cc678",
+      "afterHash": "c871ccdabf66ecbefa578a090f84761933b573b1e8788f059ebed3a4cb2ad080",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3227,8 +3227,8 @@
       "quotes": [
         "21б. „Нетни разходи“ е понятие по смисъла на чл. 2, т. 2 от Регламент (ЕС) 2024/1263."
       ],
-      "beforeHash": "9e4d940368bfc6daa198e5a44531323dccc2c9f4c1735de434dc31ef69aac8da",
-      "afterHash": "26b9831063aad8555bd8105739cabaef236937e85e8fdddd55b536cec735180a",
+      "beforeHash": "c871ccdabf66ecbefa578a090f84761933b573b1e8788f059ebed3a4cb2ad080",
+      "afterHash": "64b1f66c7eb0bd2300b436907dc7e9a696237e7af80ec9b56b01c4a0ab95377a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3255,8 +3255,8 @@
       "quotes": [
         "24б. „План за нетните разходи“ е понятие по смисъла на чл. 2, т. 5 от Регламент (ЕС) 2024/1263."
       ],
-      "beforeHash": "26b9831063aad8555bd8105739cabaef236937e85e8fdddd55b536cec735180a",
-      "afterHash": "b7f1e700cad8723be04bb56f0f473aab1dddd86db84491d8b60837c9e4edd81c",
+      "beforeHash": "64b1f66c7eb0bd2300b436907dc7e9a696237e7af80ec9b56b01c4a0ab95377a",
+      "afterHash": "e0d7bd014077f70bd7c096eb1e7e64e8494bb99ed8d92526856255666b494997",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3283,8 +3283,8 @@
       "quotes": [
         "Европейския съюз"
       ],
-      "beforeHash": "b7f1e700cad8723be04bb56f0f473aab1dddd86db84491d8b60837c9e4edd81c",
-      "afterHash": "6848b3793eafe2723db4d4357051df78b8dc1eed58465f67bd8990779efbe63e",
+      "beforeHash": "e0d7bd014077f70bd7c096eb1e7e64e8494bb99ed8d92526856255666b494997",
+      "afterHash": "f32541eab64277ba71038e7b339104428731eb6d9f858b0b20d0676f2c38de6a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3323,8 +3323,8 @@
       "quotes": [
         "Европейския съюз"
       ],
-      "beforeHash": "6848b3793eafe2723db4d4357051df78b8dc1eed58465f67bd8990779efbe63e",
-      "afterHash": "615ff9319aff92f462a194eb04f467bee3a793bb3bd678027df64ff8e04c45b0",
+      "beforeHash": "f32541eab64277ba71038e7b339104428731eb6d9f858b0b20d0676f2c38de6a",
+      "afterHash": "4258ac86dfb8bd044f22e6fc8f6b9f7fa7a07079689e7416a1c4187618274879",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3363,8 +3363,8 @@
       "quotes": [
         "четири"
       ],
-      "beforeHash": "615ff9319aff92f462a194eb04f467bee3a793bb3bd678027df64ff8e04c45b0",
-      "afterHash": "5196656a66326c1227e75766b559b676267b60774bea152502d2187f7ef63da3",
+      "beforeHash": "4258ac86dfb8bd044f22e6fc8f6b9f7fa7a07079689e7416a1c4187618274879",
+      "afterHash": "60180ccf001ca1a8a4cb3e0b98d74b6cedba4783fbb6f83e7c225bf32559df2f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3401,8 +3401,8 @@
       "newText": "",
       "description": "Отменя § 1, т. 38",
       "quotes": [],
-      "beforeHash": "5196656a66326c1227e75766b559b676267b60774bea152502d2187f7ef63da3",
-      "afterHash": "2016e727f70595bdde147239f953e2efcdb0c0eb80157ac7e0698e16ad823835",
+      "beforeHash": "60180ccf001ca1a8a4cb3e0b98d74b6cedba4783fbb6f83e7c225bf32559df2f",
+      "afterHash": "855d0eee3f1389785dd497d2d76ab0802c98b8253b6d982ea4b407fadad612dd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3441,8 +3441,8 @@
       "quotes": [
         "а) салдото на единната сметка и салдата по всички останали невключени в единната сметка банкови сметки на бюджетните организации от подсектор „Централно управление“ и на социалноосигурителните фондове, обслужвани от Българската народна банка и от банки в страната;"
       ],
-      "beforeHash": "2016e727f70595bdde147239f953e2efcdb0c0eb80157ac7e0698e16ad823835",
-      "afterHash": "7550905dedb905ef212d9ad5a40fbaaff9292a5f338465d2a3eeee7b016b6803",
+      "beforeHash": "855d0eee3f1389785dd497d2d76ab0802c98b8253b6d982ea4b407fadad612dd",
+      "afterHash": "ab314b557efbb3af0aad0c7296718b70782bbfa855465d5418f725c14f683136",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3482,8 +3482,8 @@
       "quotes": [
         "в) вземания от фондове и механизми на Европейския съюз на бюджетните организации, без общините и техните разпоредители с бюджет;"
       ],
-      "beforeHash": "7550905dedb905ef212d9ad5a40fbaaff9292a5f338465d2a3eeee7b016b6803",
-      "afterHash": "78d0793aff162418bc76fefb3b152ff6383774dae614c330e34a1cc53707a9fa",
+      "beforeHash": "ab314b557efbb3af0aad0c7296718b70782bbfa855465d5418f725c14f683136",
+      "afterHash": "97b47ec7656b72148c7ac08f31f42dd9f4810054cc412239dbf15db3cb8b35d8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3523,8 +3523,8 @@
       "quotes": [
         "д) други вземания на централния бюджет по сметки и разчети с Българската народна банка."
       ],
-      "beforeHash": "78d0793aff162418bc76fefb3b152ff6383774dae614c330e34a1cc53707a9fa",
-      "afterHash": "694d61dfe13a9f31b9fa094b9a32be3148eeb506626d2cbeacf5d6f1c8b9df79",
+      "beforeHash": "97b47ec7656b72148c7ac08f31f42dd9f4810054cc412239dbf15db3cb8b35d8",
+      "afterHash": "7d419a3f8821d472a4e6b0834a3dea0f611038808a28250f09b72d4d1e250d88",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3550,8 +3550,8 @@
       "description": "Изменя § 1, т. 42",
       "follows": "разходване или",
       "quotes": [],
-      "beforeHash": "694d61dfe13a9f31b9fa094b9a32be3148eeb506626d2cbeacf5d6f1c8b9df79",
-      "afterHash": "7b074d083a63a8c9e2cdbde19421a92c71066339073462ffb62e87dab8143f32",
+      "beforeHash": "7d419a3f8821d472a4e6b0834a3dea0f611038808a28250f09b72d4d1e250d88",
+      "afterHash": "aae7a5c34d33a7196ef17ebe7a00c8578995c8894a643a9b19bf201a3c6c7a92",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3588,8 +3588,8 @@
       "quotes": [
         "самостоятелен"
       ],
-      "beforeHash": "7b074d083a63a8c9e2cdbde19421a92c71066339073462ffb62e87dab8143f32",
-      "afterHash": "b4aa79250e7594415038d3e9070dca574587001b6af8766954f05883595f24ec",
+      "beforeHash": "aae7a5c34d33a7196ef17ebe7a00c8578995c8894a643a9b19bf201a3c6c7a92",
+      "afterHash": "ce3a24c960b919128e7ce7cf2ea4831f82038624a6d74c5a3403c05fdb0de2af",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3620,8 +3620,8 @@
       "quotes": [
         "С този закон се въвеждат изискванията на Директива (ЕС) 2024/1265 на Съвета от 29 април 2024 година за изменение на Директива 2011/85/ЕС на Съвета от 8 ноември 2011 г. относно изискванията за бюджетните рамки на държавите членки (ОВ, L 2024/1265 от 30 април 2024 г.)."
       ],
-      "beforeHash": "b4aa79250e7594415038d3e9070dca574587001b6af8766954f05883595f24ec",
-      "afterHash": "7ead626bef93bb2f53c67fa2e7209c65dcd47eec9e3da8331c037b6af4b25a0b",
+      "beforeHash": "ce3a24c960b919128e7ce7cf2ea4831f82038624a6d74c5a3403c05fdb0de2af",
+      "afterHash": "339b50b0a445d23f2d6f475fd4cb0213c4a31e939b9c571509c0fcffbe2e3e9f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3647,8 +3647,8 @@
       "quotes": [
         "Издадените до влизането в сила на този закон указания на министъра на финансите относно отчетността на бюджетните предприятия се прилагат, доколкото друго не е определено от министъра на финансите с указанията по чл. 164, ал. 1 и 3."
       ],
-      "beforeHash": "7ead626bef93bb2f53c67fa2e7209c65dcd47eec9e3da8331c037b6af4b25a0b",
-      "afterHash": "722fbeaef6739db63ad3a3c50564041078e79094c44fc0e2a408f209c1c2e8c2",
+      "beforeHash": "339b50b0a445d23f2d6f475fd4cb0213c4a31e939b9c571509c0fcffbe2e3e9f",
+      "afterHash": "b499edd9fc813e10a1766a1fd6d828c01daf11cace5e9555c1fec74b1507176d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3674,8 +3674,8 @@
       "quotes": [
         "Министерският съвет приема наредбата по чл. 86а в едногодишен срок от влизането в сила на този закон."
       ],
-      "beforeHash": "722fbeaef6739db63ad3a3c50564041078e79094c44fc0e2a408f209c1c2e8c2",
-      "afterHash": "3b04eef5961089c724e5aea5e8d18f6ea66ce49bc20a7a8eaa81d9fe511ded8b",
+      "beforeHash": "b499edd9fc813e10a1766a1fd6d828c01daf11cace5e9555c1fec74b1507176d",
+      "afterHash": "b29d5cbfcae88a5a764a6c7ecb6a8e3b354f175ea896162d1d0d0376e931a994",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3701,8 +3701,8 @@
       "quotes": [
         "Разпоредбата на чл. 86а се прилага за бюджетната процедура за 2028 г."
       ],
-      "beforeHash": "3b04eef5961089c724e5aea5e8d18f6ea66ce49bc20a7a8eaa81d9fe511ded8b",
-      "afterHash": "ef293d249ef93ee18fdf0b2de45d390d3244c689f4345f115dabe92c1ae6a727",
+      "beforeHash": "b29d5cbfcae88a5a764a6c7ecb6a8e3b354f175ea896162d1d0d0376e931a994",
+      "afterHash": "77a61f2d4404dbd0fe97fdc5993e061353ff9730dc514782eab81c52a089fc46",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3728,8 +3728,8 @@
       "quotes": [
         "Законът влиза в сила от деня на обнародването му в „Държавен вестник“."
       ],
-      "beforeHash": "ef293d249ef93ee18fdf0b2de45d390d3244c689f4345f115dabe92c1ae6a727",
-      "afterHash": "e820d76e0c21d5cdb27622e5bb435198a6e39467189fac14aad3d21f2e5c74cb",
+      "beforeHash": "77a61f2d4404dbd0fe97fdc5993e061353ff9730dc514782eab81c52a089fc46",
+      "afterHash": "af275bf16b3f381f26249456cda328aeb20e310e93a5ee09518892d5eeecf090",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3756,8 +3756,8 @@
       "quotes": [
         "Европейския съюз"
       ],
-      "beforeHash": "924edaaad5344857980bdfc8abc881d80c4aec5c8470edeb5a898272078aaf23",
-      "afterHash": "7a5fa009ec47264b85326676f0f1f1a6ff0fda932a3ef8b98f873ea72594800e",
+      "beforeHash": "f1655c73ffa71547c5eaf7cb60dbef35239fcdbc23089c07b426f12175beb49d",
+      "afterHash": "0bde328b6f038bdf69b9e744deba1e4be0c885558bf430b65342a4b5bed8afe2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3815,7 +3815,8 @@
         "",
         "**(1)** (Доп. - ДВ, бр. 98 от 2020 г., в сила от 17.11.2020 г.) (Предишен текст на чл. 28 - ДВ, бр. 91 от 2017 г.) Максималният размер на разходите по консолидираната фискална програма не може да надвишава 40 на сто от брутния вътрешен продукт. В обхвата на разходите по изречение първо не се включват разходите, извършвани от сметки за средства от Европейския съюз, както и по други международни програми и договори, които са с режим на сметки за средства от Европейския съюз съгласно чл. 8, ал. 4, включително свързаното с тях национално съфинансиране.",
         "",
-        "**(2)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение през следващата година."
+        "**(2)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение през следващата година.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -3823,7 +3824,8 @@
         "",
         "**(2)** Превишение на размера по ал. 1 се допуска при активиране от Съвета на Европейския съюз на клаузи за дерогации по чл. 25 и/или чл. 26 от Регламент (ЕС) 2024/1263 или други дерогации, изключения или отклонения, предвидени в актове на Европейския съюз за периода на тяхното действие.",
         "",
-        "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1, извън случаите по ал. 2 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение."
+        "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1, извън случаите по ал. 2 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -3854,7 +3856,7 @@
             },
             {
               "type": "delete",
-              "text": "4. други оценки и прогнози."
+              "text": "4. други оценки и прогнози"
             },
             {
               "type": "add",
@@ -3886,7 +3888,11 @@
             },
             {
               "type": "add",
-              "text": "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж."
+              "text": "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж"
+            },
+            {
+              "type": "context",
+              "text": "."
             }
           ]
         }
@@ -3921,7 +3927,8 @@
         "",
         "**(2)** В съответствие с изискванията на Регламент (ЕС) 473/2013 министърът на финансите разработва проект на бюджетен план за предстоящата година на базата на сценариите, целите, оценките и прогнозите, използвани при разработването на проекта на държавния бюджет и проекта на актуализираната средносрочна бюджетна прогноза по ал. 1.",
         "",
-        "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж."
+        "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -4537,7 +4544,7 @@
             },
             {
               "type": "delete",
-              "text": "**(10)** (Предишна ал. 8 - ДВ, бр. 91 от 2017 г.) За сметка на преизпълнението на данъчните приходи по държавния бюджет Народното събрание по предложение на Министерския съвет може да одобрява допълнителни разходи и трансфери по държавния бюджет при спазване на фискалните правила по този закон."
+              "text": "**(10)** (Предишна ал. 8 - ДВ, бр. 91 от 2017 г.) За сметка на преизпълнението на данъчните приходи по държавния бюджет Народното събрание по предложение на Министерския съвет може да одобрява допълнителни разходи и трансфери по държавния бюджет при спазване на фискалните правила по този закон"
             },
             {
               "type": "add",
@@ -4581,7 +4588,11 @@
             },
             {
               "type": "add",
-              "text": "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите."
+              "text": "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите"
+            },
+            {
+              "type": "context",
+              "text": "."
             }
           ]
         }
@@ -4631,7 +4642,8 @@
         "",
         "(10) Алинея 8 не се прилага за бюджетите на Народното събрание, на съдебната власт и за бюджетите на общините, както и за бюджетите на бюджетните организации по чл. 22, ал. 5.",
         "",
-        "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите."
+        "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -4815,7 +4827,8 @@
         "",
         "**(2)** Официалната информация за гаранциите на сектор \"Държавно управление\" се публикува от Министерството на финансите в месеца, следващ месеца, през който тези данни са публикувани от Европейската комисия (Евростат) .",
         "",
-        "**(3)** (Нова - ДВ, бр. 43 от 2016 г.) Министерството на финансите публикува ежемесечно официална информация за дълга и гаранциите на подсектор \"Централно управление\"."
+        "**(3)** (Нова - ДВ, бр. 43 от 2016 г.) Министерството на финансите публикува ежемесечно официална информация за дълга и гаранциите на подсектор \"Централно управление\".",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -4823,7 +4836,8 @@
         "",
         "(2) Министерството на финансите до края на текущата година публикува годишни данни за предходната година за гаранциите на сектор „Държавно управление“, включително по подсектори.",
         "",
-        "(3) Министерството на финансите публикува ежемесечна и годишна информация за държавния и държавногарантирания дълг."
+        "(3) Министерството на финансите публикува ежемесечна и годишна информация за държавния и държавногарантирания дълг.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -4938,7 +4952,7 @@
             },
             {
               "type": "delete",
-              "text": "**(2)** Макроикономическите прогнози, включително основните допускания, на които тези прогнози се основават, се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след тяхното изготвяне."
+              "text": "**(2)** Макроикономическите прогнози, включително основните допускания, на които тези прогнози се основават, се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след тяхното изготвяне"
             },
             {
               "type": "add",
@@ -4946,7 +4960,11 @@
             },
             {
               "type": "add",
-              "text": "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози."
+              "text": "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози"
+            },
+            {
+              "type": "context",
+              "text": "."
             }
           ]
         }
@@ -4962,7 +4980,8 @@
         "",
         "(1) Министърът на финансите изготвя пролетна и есенна макроикономическа прогноза. Прогнозите трябва да се базират на последна актуална статистическа информация, като сроковете за изготвянето им се съобразяват със сроковете за разработването на проектите на средносрочната бюджетна прогноза, на държавния бюджет и актуализираната средносрочна бюджетна прогноза и документите, изготвяни в съответствие с Регламент (ЕС) 2024/1263 и Регламент (ЕС) 473/2013 на Европейския парламент и на Съвета от 21 май 2013 г. относно общите разпоредби за мониторинг и оценка на проектите за бюджетни планове и за гарантиране на коригирането на прекомерния дефицит на държавите членки в еврозоната (Регламент (ЕС) 473/2013), (ОВ, L 140 от 27 май 2013 г.).",
         "",
-        "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози."
+        "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -5312,7 +5331,8 @@
         "",
         "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) При разработването на прогнозите по ал. 1 се използват различни допускания, отчитащи в максималната възможна степен съответните рискови сценарии.",
         "",
-        "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) В случаите по чл. 6, ал. 1, т. 6 от Закона за Фискален съвет и автоматични корективни механизми Министерството на финансите изготвя и публикува на интернет страницата си анализ на причините, довели до значителното отклонение на макроикономическите прогнози от отчетните данни, включващ и съответните мерки за преодоляване на установените пропуски."
+        "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) В случаите по чл. 6, ал. 1, т. 6 от Закона за Фискален съвет и автоматични корективни механизми Министерството на финансите изготвя и публикува на интернет страницата си анализ на причините, довели до значителното отклонение на макроикономическите прогнози от отчетните данни, включващ и съответните мерки за преодоляване на установените пропуски.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5320,7 +5340,8 @@
         "",
         "",
         "",
-        "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) В случаите по чл. 6, ал. 1, т. 6 от Закона за Фискален съвет Министерството на финансите изготвя и публикува на интернет страницата си анализ на причините, довели до значителното отклонение на макроикономическите прогнози от отчетните данни, включващ и съответните мерки за преодоляване на установените пропуски."
+        "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) В случаите по чл. 6, ал. 1, т. 6 от Закона за Фискален съвет Министерството на финансите изготвя и публикува на интернет страницата си анализ на причините, довели до значителното отклонение на макроикономическите прогнози от отчетните данни, включващ и съответните мерки за преодоляване на установените пропуски.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -5369,7 +5390,8 @@
         "",
         "(3) При разработването на средносрочната бюджетна прогноза се осигурява съответствие на параметрите, допусканията и референтните стойности на фискалните правила за годините от периода на националния средносрочен фискално-структурен план, като за останалите години стойностите са индикативни.",
         "",
-        "(4) Одобрените документи по ал. 1 се публикуват на интернет страницата на Министерството на финансите след представянето им на Съвета на Европейския съюз и на Европейската комисия."
+        "(4) Одобрените документи по ал. 1 се публикуват на интернет страницата на Министерството на финансите след представянето им на Съвета на Европейския съюз и на Европейската комисия.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -5607,7 +5629,8 @@
         "",
         "",
         "",
-        "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите, когато държавният бюджет не е приет в срока по ал. 3, Народното събрание по предложение на Министерския съвет определя с решение допълнителен срок за събиране на приходи, за извършване на разходи и за предоставяне на трансфери. По отношение на поемането на държавен дълг се прилага съответно ал. 2."
+        "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите, когато държавният бюджет не е приет в срока по ал. 3, Народното събрание по предложение на Министерския съвет определя с решение допълнителен срок за събиране на приходи, за извършване на разходи и за предоставяне на трансфери. По отношение на поемането на държавен дълг се прилага съответно ал. 2.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5619,7 +5642,8 @@
         "",
         "",
         "",
-        "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите, когато държавният бюджет не е приет в срока по ал. 3, Народното събрание по предложение на Министерския съвет определя със закон допълнителен срок за събиране на приходи, за извършване на разходи и за предоставяне на трансфери. По отношение на поемането на държавен дълг се прилага съответно ал. 2."
+        "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите, когато държавният бюджет не е приет в срока по ал. 3, Народното събрание по предложение на Министерския съвет определя със закон допълнителен срок за събиране на приходи, за извършване на разходи и за предоставяне на трансфери. По отношение на поемането на държавен дълг се прилага съответно ал. 2.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -5773,7 +5797,8 @@
         "",
         "**(14)** (Нова - ДВ, бр. 91 от 2017 г.) С указанията по ал. 13 се определят и правилата за оценка на активите, служещи за обезпечение, като в зависимост от вида на активите оценката може да се определя на основата на налична пазарна информация за актуални и минали цени, стойности, определени на базата на модели, приемливи за определяне стойността на актива за регулаторни или отчетни цели, както и на базата на номиналната стойност на съответните активи. При оценката могат да се прилагат корективи и отбиви за рискове и други фактори, възпрепятстващи реализацията на съответното обезпечение по пазарни цени или номинални стойности.",
         "",
-        "**(15)** (Нова - ДВ, бр. 91 от 2017 г.) Указанията по ал. 13, включително правилата за оценка по ал. 14, се съгласуват с банките."
+        "**(15)** (Нова - ДВ, бр. 91 от 2017 г.) Указанията по ал. 13, включително правилата за оценка по ал. 14, се съгласуват с банките.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -5805,7 +5830,8 @@
         "",
         "**(14)** (Нова - ДВ, бр. 91 от 2017 г.) С указанията по ал. 13 се определят и правилата за оценка на активите, служещи за обезпечение, като в зависимост от вида на активите оценката може да се определя на основата на налична пазарна информация за актуални и минали цени, стойности, определени на базата на модели, приемливи за определяне стойността на актива за регулаторни или отчетни цели, както и на базата на номиналната стойност на съответните активи. При оценката могат да се прилагат корективи и отбиви за рискове и други фактори, възпрепятстващи реализацията на съответното обезпечение по пазарни цени или номинални стойности.",
         "",
-        "**(15)** (Нова - ДВ, бр. 91 от 2017 г.) Указанията по ал. 13, включително правилата за оценка по ал. 14, се съгласуват с банките."
+        "**(15)** (Нова - ДВ, бр. 91 от 2017 г.) Указанията по ал. 13, включително правилата за оценка по ал. 14, се съгласуват с банките.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -6337,7 +6363,8 @@
         "",
         "**(23)** (Изм. и доп. - ДВ, бр. 91 от 2017 г.) Въз основа на акт на Министерския съвет министърът на финансите може да извършва, освен в случаите по ал. 22, гаранционни и други депозити в банки за целите на финансиране чрез банки на проекти по международни програми и договори и за други цели и плащания, както и да придобива от името на държавата финансови активи при прилагане на държавни инструменти за финансова стабилизация и предоставяне на извънредна публична финансова подкрепа.",
         "",
-        "**(24)** (Нова - ДВ, бр. 91 от 2017 г.) Операциите по ал. 22 и 23 се извършват в рамките на общата наличност на единната сметка чрез сметки на централния бюджет при осигуряване на текущите плащания на централния бюджет и включените в единната сметка и СЕБРА бюджетни организации и лица по чл. 156."
+        "**(24)** (Нова - ДВ, бр. 91 от 2017 г.) Операциите по ал. 22 и 23 се извършват в рамките на общата наличност на единната сметка чрез сметки на централния бюджет при осигуряване на текущите плащания на централния бюджет и включените в единната сметка и СЕБРА бюджетни организации и лица по чл. 156.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -6393,7 +6420,8 @@
         "",
         "**(23)** (Изм. и доп. - ДВ, бр. 91 от 2017 г.) Въз основа на акт на Министерския съвет министърът на финансите може да извършва, освен в случаите по ал. 22, гаранционни и други депозити в банки за целите на финансиране чрез банки на проекти по международни програми и договори и за други цели и плащания, както и да придобива от името на държавата финансови активи при прилагане на държавни инструменти за финансова стабилизация и предоставяне на извънредна публична финансова подкрепа.",
         "",
-        "**(24)** (Нова - ДВ, бр. 91 от 2017 г.) Операциите по ал. 22 и 23 се извършват в рамките на общата наличност на единната сметка чрез сметки на централния бюджет при осигуряване на текущите плащания на централния бюджет и включените в единната сметка и СЕБРА бюджетни организации и лица по чл. 156."
+        "**(24)** (Нова - ДВ, бр. 91 от 2017 г.) Операциите по ал. 22 и 23 се извършват в рамките на общата наличност на единната сметка чрез сметки на централния бюджет при осигуряване на текущите плащания на централния бюджет и включените в единната сметка и СЕБРА бюджетни организации и лица по чл. 156.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -6516,7 +6544,8 @@
         "",
         "**(2)** Заповедта по ал. 1 се обнародва в \"Държавен вестник\" и се публикува на интернет страниците на Министерството на финансите и на Националния статистически институт.",
         "",
-        "**(3)** Извън случаите по ал. 1 стандартите, указанията и сметкопланът по чл. 164, ал. 1 и 3 се прилагат и от предприятия, които не са бюджетни организации и не са търговски дружества, но попадат в сектор „Държавно управление“, когато това е предвидено със закон."
+        "**(3)** Извън случаите по ал. 1 стандартите, указанията и сметкопланът по чл. 164, ал. 1 и 3 се прилагат и от предприятия, които не са бюджетни организации и не са търговски дружества, но попадат в сектор „Държавно управление“, когато това е предвидено със закон.",
+        ""
       ],
       "lawCode": "ZPF2"
     },
@@ -8845,7 +8874,7 @@
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за публичните финанси",
         "",
-        "(обн. - ДВ, бр. 43 от 2016 г., в сила от 07.06.2016 г.)",
+        "(обн. - ДВ, бр. 43 от 2016 г., в сила от 10.06.2016 г.)",
         "",
         "## § 32.",
         "",
@@ -10234,7 +10263,7 @@
         "",
         "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за публичните финанси",
         "",
-        "(обн. - ДВ, бр. 43 от 2016 г., в сила от 07.06.2016 г.)",
+        "(обн. - ДВ, бр. 43 от 2016 г., в сила от 10.06.2016 г.)",
         "",
         "## § 32.",
         "",
@@ -10445,7 +10474,8 @@
         "",
         "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС.",
         "",
-        "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО."
+        "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО.",
+        ""
       ],
       "modifiedLines": [
         "",
@@ -10577,7 +10607,8 @@
         "",
         "40. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Европейски стандарти за отчитане на устойчивостта от предприятия от трети държави\" са стандартите за отчитане на устойчивостта, приети с делегиран акт на Европейската комисия съгласно чл. 40б от Директива 2013/34/ЕС.",
         "",
-        "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО."
+        "41. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) \"Стандарти, признати за еквивалентни на Европейските стандарти за отчитане на устойчивостта\" са признатите за еквивалентни от Европейската комисия с акт за изпълнение относно еквивалентността на стандартите за отчитане във връзка с устойчивостта, приет съгласно чл. 23, параграф 4, трета алинея от Директива 2004/109/ЕО на Европейския парламент и на Съвета от 15 декември 2004 г. относно хармонизиране изискванията за прозрачност по отношение на информацията за издателите, чиито ценни книжа са допуснати за търгуване на регулиран пазар, и за изменение на Директива 2001/34/ЕО.",
+        ""
       ],
       "lawCode": "ZS3"
     }
@@ -10941,7 +10972,7 @@
           },
           {
             "type": "delete",
-            "text": "**(10)** (Предишна ал. 8 - ДВ, бр. 91 от 2017 г.) За сметка на преизпълнението на данъчните приходи по държавния бюджет Народното събрание по предложение на Министерския съвет може да одобрява допълнителни разходи и трансфери по държавния бюджет при спазване на фискалните правила по този закон."
+            "text": "**(10)** (Предишна ал. 8 - ДВ, бр. 91 от 2017 г.) За сметка на преизпълнението на данъчните приходи по държавния бюджет Народното събрание по предложение на Министерския съвет може да одобрява допълнителни разходи и трансфери по държавния бюджет при спазване на фискалните правила по този закон"
           },
           {
             "type": "add",
@@ -11073,7 +11104,11 @@
           },
           {
             "type": "add",
-            "text": "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите."
+            "text": "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -11082,10 +11117,6 @@
           {
             "type": "context",
             "text": "## Член 27."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -11145,6 +11176,10 @@
           },
           {
             "type": "delete",
+            "text": ""
+          },
+          {
+            "type": "delete",
             "text": "## Член 29."
           },
           {
@@ -11174,6 +11209,10 @@
           {
             "type": "add",
             "text": "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1, извън случаите по ал. 2 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "add",
@@ -11221,7 +11260,7 @@
         "lines": [
           {
             "type": "context",
-            "text": "(Изм. и доп. - ДВ, бр. 43 от 2016 г.) Министърът на финансите определя реда, начина и сроковете за предоставяне на информация за състоянието и движението на дълга на общините, социалноосигурителните фондове и други субекти, които попадат в сектор \"Държавно управление\", и притежаваните от тях активи под формата на дългови инструменти, включително за техните намерения за поемане на дълг, както и за издаване на гаранции от общините."
+            "text": ""
           },
           {
             "type": "context",
@@ -11277,11 +11316,11 @@
           },
           {
             "type": "context",
-            "text": "## Член 37."
+            "text": ""
           },
           {
             "type": "context",
-            "text": ""
+            "text": "## Член 37."
           }
         ]
       },
@@ -11397,7 +11436,7 @@
           },
           {
             "type": "delete",
-            "text": "**(2)** Макроикономическите прогнози, включително основните допускания, на които тези прогнози се основават, се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след тяхното изготвяне."
+            "text": "**(2)** Макроикономическите прогнози, включително основните допускания, на които тези прогнози се основават, се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след тяхното изготвяне"
           },
           {
             "type": "add",
@@ -11409,7 +11448,11 @@
           },
           {
             "type": "add",
-            "text": "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози."
+            "text": "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -11418,10 +11461,6 @@
           {
             "type": "context",
             "text": "## Член 69."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -11701,6 +11740,10 @@
           },
           {
             "type": "delete",
+            "text": ""
+          },
+          {
+            "type": "delete",
             "text": "## Член 76."
           },
           {
@@ -11813,7 +11856,7 @@
           },
           {
             "type": "delete",
-            "text": "4. други оценки и прогнози."
+            "text": "4. други оценки и прогнози"
           },
           {
             "type": "add",
@@ -12049,6 +12092,10 @@
           },
           {
             "type": "add",
+            "text": ""
+          },
+          {
+            "type": "add",
             "text": "## Член 76."
           },
           {
@@ -12082,6 +12129,10 @@
           {
             "type": "add",
             "text": "(4) Одобрените документи по ал. 1 се публикуват на интернет страницата на Министерството на финансите след представянето им на Съвета на Европейския съюз и на Европейската комисия."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "add",
@@ -12209,7 +12260,11 @@
           },
           {
             "type": "add",
-            "text": "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж."
+            "text": "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж"
+          },
+          {
+            "type": "context",
+            "text": "."
           },
           {
             "type": "context",
@@ -12218,10 +12273,6 @@
           {
             "type": "context",
             "text": "## Член 79."
-          },
-          {
-            "type": "context",
-            "text": ""
           }
         ]
       },
@@ -12577,11 +12628,11 @@
           },
           {
             "type": "context",
-            "text": "## Член 88."
+            "text": ""
           },
           {
             "type": "context",
-            "text": ""
+            "text": "## Член 88."
           }
         ]
       },
@@ -12974,6 +13025,10 @@
           {
             "type": "add",
             "text": "**(3)** Извън случаите по ал. 1 стандартите, указанията и сметкопланът по чл. 164, ал. 1 и 3 се прилагат и от предприятия, които не са бюджетни организации и не са търговски дружества, но попадат в сектор „Държавно управление“, когато това е предвидено със закон."
+          },
+          {
+            "type": "add",
+            "text": ""
           },
           {
             "type": "add",
@@ -14044,6 +14099,7 @@
       "**(5)** (Нова - ДВ, бр. 43 от 2016 г.) При организационни или нормативни промени, които засягат дейността на бюджетните организации, Министерският съвет може да извърши промени на класификацията по ал. 4.",
       "",
       "**(6)** (Нова - ДВ, бр. 43 от 2016 г.) Проектите на актове за утвърждаване на класификацията по ал. 4, както и за нейната промяна се изготвят и внасят в Министерския съвет от министъра на финансите по предложение на съответния първостепенен разпоредител с бюджет.",
+      "",
       "## Член 19.",
       "",
       "Разпоредбите на нормативни актове, които предвиждат увеличаване на разходите, намаляване на приходите и/или поемане на ангажименти за разходи/плащания, след като са приети годишните закони за държавния бюджет, за бюджета на държавното обществено осигуряване и за бюджета на Националната здравноосигурителна каса, не трябва да се предвижда да влизат в сила по-рано от изменението им или от влизането им в сила за следващата бюджетна година.",
@@ -14175,6 +14231,7 @@
       "**(1)** (Доп. - ДВ, бр. 98 от 2020 г., в сила от 17.11.2020 г.) (Предишен текст на чл. 28 - ДВ, бр. 91 от 2017 г.) Максималният размер на разходите по консолидираната фискална програма не може да надвишава 40 на сто от брутния вътрешен продукт. В обхвата на разходите по изречение първо не се включват разходите, извършвани от сметки за средства от Европейския съюз, както и по други международни програми и договори, които са с режим на сметки за средства от Европейския съюз съгласно чл. 8, ал. 4, включително свързаното с тях национално съфинансиране.",
       "",
       "**(2)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение през следващата година.",
+      "",
       "## Член 29.",
       "",
       "**(1)** Номиналният размер на консолидирания дълг на сектор \"Държавно управление\" към края на всяка година не може да надвишава 60 на сто от брутния вътрешен продукт.",
@@ -14246,6 +14303,7 @@
       "## Член 35.",
       "",
       "(Изм. и доп. - ДВ, бр. 43 от 2016 г.) Министърът на финансите определя реда, начина и сроковете за предоставяне на информация за състоянието и движението на дълга на общините, социалноосигурителните фондове и други субекти, които попадат в сектор \"Държавно управление\", и притежаваните от тях активи под формата на дългови инструменти, включително за техните намерения за поемане на дълг, както и за издаване на гаранции от общините.",
+      "",
       "## Член 36.",
       "",
       "**(1)** Официалната информация за консолидирания дълг на сектор \"Държавно управление\" се публикува от Министерството на финансите в месеца, следващ месеца, през който тези данни са публикувани от Европейската комисия (Евростат) .",
@@ -14253,6 +14311,7 @@
       "**(2)** Официалната информация за гаранциите на сектор \"Държавно управление\" се публикува от Министерството на финансите в месеца, следващ месеца, през който тези данни са публикувани от Европейската комисия (Евростат) .",
       "",
       "**(3)** (Нова - ДВ, бр. 43 от 2016 г.) Министерството на финансите публикува ежемесечно официална информация за дълга и гаранциите на подсектор \"Централно управление\".",
+      "",
       "## Член 37.",
       "",
       "**(1)** Със закона за държавния бюджет за съответната година се определят ограниченията за максималния размер на:",
@@ -14320,6 +14379,7 @@
       "**(3)** Резервът за непредвидени и/или неотложни разходи по централния бюджет се разходва въз основа на акт на Министерския съвет.",
       "",
       "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) Чрез централния бюджет се консолидират като агрегирани суми постъпленията, плащанията и средствата по чл. 154, без да се засягат салдата и лимитите за плащания по отделните сметки и депозити на съответните бюджетни организации и лицата по чл. 156 и при запазване на директното им участие в платежния процес и на съответните права и задължения на участниците в него.",
+      "",
       "## Член 44.",
       "",
       "**(1)** Резервът за непредвидени и/или неотложни разходи по бюджета на Народното събрание се разходва по решение на председателя на Народното събрание.",
@@ -14415,6 +14475,7 @@
       "**(1)** (Изм. - ДВ, бр. 91 от 2017 г.) Размерът по видове на основните бюджетни взаимоотношения между общинските бюджети и централния бюджет се приема със закона за държавния бюджет за съответната година.",
       "",
       "**(2)** (Изм. - ДВ, бр. 43 от 2016 г., изм. и доп. - ДВ, бр. 91 от 2017 г.) Размерът на бюджетните взаимоотношения по ал. 1 може да се променя по реда на раздел II на глава осма от съответния орган, когато това произтича от закон, от преструктуриране на делегираните от държавата дейности или при промени в натурални и/или стойностни показатели за финансиране на съответната дейност по бюджетите на общините.",
+      "",
       "## Член 52.",
       "",
       "**(1)** Бюджетните взаимоотношения на общинския бюджет с централния бюджет включват:",
@@ -14671,6 +14732,7 @@
       "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) При разработването на прогнозите по ал. 1 се използват различни допускания, отчитащи в максималната възможна степен съответните рискови сценарии.",
       "",
       "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) В случаите по чл. 6, ал. 1, т. 6 от Закона за Фискален съвет и автоматични корективни механизми Министерството на финансите изготвя и публикува на интернет страницата си анализ на причините, довели до значителното отклонение на макроикономическите прогнози от отчетните данни, включващ и съответните мерки за преодоляване на установените пропуски.",
+      "",
       "## Член 76.",
       "",
       "Конвергентната програма, Националната програма за реформи и средносрочната бюджетна прогноза се разработват при еднакви макроикономически и фискални прогнози и допускания.",
@@ -14818,6 +14880,7 @@
       "**(5)** (Нова - ДВ, бр. 43 от 2016 г.) Кметът на община в процедура по финансово оздравяване изпраща проекта на бюджет на общината за съгласуване от министъра на финансите.",
       "",
       "**(6)** (Нова - ДВ, бр. 43 от 2016 г.) В рамките на срока по ал. 4 кметът на общината представя проекта на бюджет за публично обсъждане от местната общност, като оповестява датата на обсъждането най-малко 7 дни предварително на интернет страницата на общината и в местните средства за масово осведомяване. Публичното обсъждане се провежда по ред, определен от общинския съвет. За постъпилите предложения се съставя протокол, който се внася в общинския съвет заедно с окончателния проект на бюджета.",
+      "",
       "## Глава седма.ПРИЕМАНЕ НА БЮДЖЕТИТЕ",
       "",
       "## Раздел I. Приемане на държавния бюджет и на бюджетите на държавното обществено осигуряване и на Националната здравноосигурителна каса",
@@ -14871,6 +14934,7 @@
       "",
       "",
       "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите, когато държавният бюджет не е приет в срока по ал. 3, Народното събрание по предложение на Министерския съвет определя с решение допълнителен срок за събиране на приходи, за извършване на разходи и за предоставяне на трансфери. По отношение на поемането на държавен дълг се прилага съответно ал. 2.",
+      "",
       "## Член 88.",
       "",
       "Първостепенните разпоредители с бюджет по държавния бюджет, както и разпоредителите с бюджет по чл. 86, ал. 3 не могат да натрупват нови задължения за разходи, както и да поемат ангажименти за разходи над определените им по реда на чл. 86, ал. 2, т. 5 и 6 и ал. 3 лимити освен при извършени промени за тези показатели по реда на този закон или ако за това има решение на Народното събрание.",
@@ -14980,6 +15044,7 @@
       "**(8)** (Нова - ДВ, бр. 91 от 2017 г.) При изчисляването на средногодишния размер на показателите по ал. 3, т. 1 и 2 се включват и съответните отчетени разходи на разпоредителите с бюджет от по-ниска степен по бюджета на общината за последните четири години, включително когато бюджетите им в рамките на този период са били част от бюджета на друг първостепенен разпоредител с бюджет.",
       "",
       "**(9)** (Нова - ДВ, бр. 91 от 2017 г.) Когато първостепенният разпоредител и/или разпоредители с бюджет от по-ниска степен по бюджета на общината са правоприемници на бюджетна организация, чийто бюджет е бил част от бюджета на друг първостепенен разпоредител с бюджет, ал. 8 се прилага за отчетените съответни разходи на бюджетната организация за последните четири години до преобразуването и.",
+      "",
       "## Член 95.",
       "",
       "С общинския бюджет може да се предвиди резерв за непредвидени и/или неотложни разходи в размер до 10 на сто от общия размер на разходите по бюджета на общината.",
@@ -15009,6 +15074,7 @@
       "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите по ал. 1 и 2 министърът на финансите определя размера на бюджетните взаимоотношения на съответните общини с държавния бюджет на основата на критерии и механизми в рамките на утвърдените с годишния закон за държавния бюджет параметри.",
       "",
       "**(5)** (Нова - ДВ, бр. 43 от 2016 г.) Кметът на съществуващата община по ал. 1 и кметът/кметовете на новообразуваната/новообразуваните община/общини по ал. 2 съвместно представят на министъра на финансите необходимата информация за натуралните и стойностните показатели на съответните общини в срок до 14 дни след срока съответно по ал. 1 - 3.",
+      "",
       "## Глава осма.ИЗПЪЛНЕНИЕ НА БЮДЖЕТИТЕ",
       "",
       "## Раздел I. Общи положения",
@@ -15048,6 +15114,7 @@
       "**(5)** (Нова - ДВ, бр. 91 от 2017 г.) Максималният размер на заема по ал. 1 не може да надвишава размерите на общата изравнителна субсидия и целевата субсидия за капиталови разходи на съответната община, приети с годишния закон за държавния бюджет.",
       "",
       "**(6)** (Нова - ДВ, бр. 91 от 2017 г.) Безлихвени заеми по ал. 1 не се отпускат на общини, когато решението на общинския съвет за поемане на дълг е прието след изтичането на 39 месеца от неговото избиране.",
+      "",
       "## Член 104.",
       "",
       "**(1)** За авансово финансиране на плащания по проекти, финансирани със средства от Европейския съюз и от други международни програми и договори, освен по реда на чл. 142, ал. 1, може да се отпускат временни безлихвени заеми:",
@@ -15171,6 +15238,7 @@
       "**(7)** Разпоредбата на ал. 6 се прилага, доколкото със закона за държавния бюджет за съответната година не е определено друго.",
       "",
       "**(8)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите по ал. 2 и 3 съответният първостепенен разпоредител с бюджет по държавния бюджет при необходимост извършва и промени в показателите по чл. 86, ал. 2, т. 5 и 6, за което уведомява министъра на финансите.",
+      "",
       "## Член 113.",
       "",
       "**(1)** (Изм. и доп. - ДВ, бр. 43 от 2016 г.) Разпоредбите на чл. 109, ал. 1, 2 и 4, чл. 110, ал. 1, 2, 3, 5, 6 и 7 и чл. 112, ал. 1, 2, 5, 6 и 7 не се прилагат за бюджетите на Народното събрание и на съдебната власт.",
@@ -15304,6 +15372,7 @@
       "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) Не се допуска натрупването на нови задължения за капиталови разходи и/или поемането на ангажименти за капиталови разходи за сметка на приходи, ако планираните по бюджета на общината приходи не се изпълняват.",
       "",
       "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) Не се допуска увеличение на наличните по бюджета на общината към края на годината просрочени задължения спрямо отчетените към края на предходната година, ако наличните към края на предходната година просрочени задължения надвишават 5 на сто от отчетените разходи.",
+      "",
       "## Член 129.",
       "",
       "",
@@ -15727,6 +15796,7 @@
       "**(14)** (Нова - ДВ, бр. 91 от 2017 г.) С указанията по ал. 13 се определят и правилата за оценка на активите, служещи за обезпечение, като в зависимост от вида на активите оценката може да се определя на основата на налична пазарна информация за актуални и минали цени, стойности, определени на базата на модели, приемливи за определяне стойността на актива за регулаторни или отчетни цели, както и на базата на номиналната стойност на съответните активи. При оценката могат да се прилагат корективи и отбиви за рискове и други фактори, възпрепятстващи реализацията на съответното обезпечение по пазарни цени или номинални стойности.",
       "",
       "**(15)** (Нова - ДВ, бр. 91 от 2017 г.) Указанията по ал. 13, включително правилата за оценка по ал. 14, се съгласуват с банките.",
+      "",
       "## Член 152а.",
       "",
       "(Нов - ДВ, бр. 91 от 2017 г.)",
@@ -15938,6 +16008,7 @@
       "**(23)** (Изм. и доп. - ДВ, бр. 91 от 2017 г.) Въз основа на акт на Министерския съвет министърът на финансите може да извършва, освен в случаите по ал. 22, гаранционни и други депозити в банки за целите на финансиране чрез банки на проекти по международни програми и договори и за други цели и плащания, както и да придобива от името на държавата финансови активи при прилагане на държавни инструменти за финансова стабилизация и предоставяне на извънредна публична финансова подкрепа.",
       "",
       "**(24)** (Нова - ДВ, бр. 91 от 2017 г.) Операциите по ал. 22 и 23 се извършват в рамките на общата наличност на единната сметка чрез сметки на централния бюджет при осигуряване на текущите плащания на централния бюджет и включените в единната сметка и СЕБРА бюджетни организации и лица по чл. 156.",
+      "",
       "## Член 155.",
       "",
       "**(1)** За целите на касовото управление и оптимизиране на сметките и плащанията на бюджетните организации министърът на финансите може да определи:",
@@ -17631,7 +17702,7 @@
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за публичните финанси",
       "",
-      "(обн. - ДВ, бр. 43 от 2016 г., в сила от 07.06.2016 г.)",
+      "(обн. - ДВ, бр. 43 от 2016 г., в сила от 10.06.2016 г.)",
       "",
       "## § 32.",
       "",
@@ -17840,6 +17911,7 @@
       "**(5)** (Нова - ДВ, бр. 43 от 2016 г.) При организационни или нормативни промени, които засягат дейността на бюджетните организации, Министерският съвет може да извърши промени на класификацията по ал. 4.",
       "",
       "**(6)** (Нова - ДВ, бр. 43 от 2016 г.) Проектите на актове за утвърждаване на класификацията по ал. 4, както и за нейната промяна се изготвят и внасят в Министерския съвет от министъра на финансите по предложение на съответния първостепенен разпоредител с бюджет.",
+      "",
       "## Член 19.",
       "",
       "Разпоредбите на нормативни актове, които предвиждат увеличаване на разходите, намаляване на приходите и/или поемане на ангажименти за разходи/плащания, след като са приети годишните закони за държавния бюджет, за бюджета на държавното обществено осигуряване и за бюджета на Националната здравноосигурителна каса, не трябва да се предвижда да влизат в сила по-рано от изменението им или от влизането им в сила за следващата бюджетна година.",
@@ -17933,6 +18005,7 @@
       "(10) Алинея 8 не се прилага за бюджетите на Народното събрание, на съдебната власт и за бюджетите на общините, както и за бюджетите на бюджетните организации по чл. 22, ал. 5.",
       "",
       "(11) Алинея 8 не се прилага за делегираните бюджети, когато със закон е предвидено разходване на преизпълнението на приходите.",
+      "",
       "## Член 27.",
       "",
       "**(1)** Целта за бюджетното салдо по консолидираната фискална програма, изчислено на касова основа, е постигане и/или поддържане на нулево или положително салдо.",
@@ -17954,6 +18027,7 @@
       "**(2)** Превишение на размера по ал. 1 се допуска при активиране от Съвета на Европейския съюз на клаузи за дерогации по чл. 25 и/или чл. 26 от Регламент (ЕС) 2024/1263 или други дерогации, изключения или отклонения, предвидени в актове на Европейския съюз за периода на тяхното действие.",
       "",
       "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) В случай на очаквано превишение на размера по ал. 1, извън случаите по ал. 2 със средносрочната бюджетна прогноза по чл. 79, ал. 3 се определят допълнителни мерки за постигане на допустимото съотношение.",
+      "",
       "## Член 29.",
       "",
       "**(1)** Номиналният размер на консолидирания дълг на сектор \"Държавно управление\" към края на всяка година не може да надвишава 60 на сто от брутния вътрешен продукт.",
@@ -18027,6 +18101,7 @@
       "## Член 35.",
       "",
       "(Изм. и доп. - ДВ, бр. 43 от 2016 г.) Министърът на финансите определя реда, начина и сроковете за предоставяне на информация за състоянието и движението на дълга на общините, социалноосигурителните фондове и други субекти, които попадат в сектор \"Държавно управление\", и притежаваните от тях активи под формата на дългови инструменти, включително за техните намерения за поемане на дълг, както и за издаване на гаранции от общините.",
+      "",
       "## Член 36.",
       "",
       "(1) Министерството на финансите публикува тримесечни данни за консолидирания дълг на сектор „Държавно управление“, включително по подсектори, преди края на следващото тримесечие или след публикуването на съответните данни от Европейската комисия (Евростат).",
@@ -18034,6 +18109,7 @@
       "(2) Министерството на финансите до края на текущата година публикува годишни данни за предходната година за гаранциите на сектор „Държавно управление“, включително по подсектори.",
       "",
       "(3) Министерството на финансите публикува ежемесечна и годишна информация за държавния и държавногарантирания дълг.",
+      "",
       "## Член 37.",
       "",
       "**(1)** Със закона за държавния бюджет за съответната година се определят ограниченията за максималния размер на:",
@@ -18101,6 +18177,7 @@
       "**(3)** Резервът за непредвидени и/или неотложни разходи по централния бюджет се разходва въз основа на акт на Министерския съвет.",
       "",
       "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) Чрез централния бюджет се консолидират като агрегирани суми постъпленията, плащанията и средствата по чл. 154, без да се засягат салдата и лимитите за плащания по отделните сметки и депозити на съответните бюджетни организации и лицата по чл. 156 и при запазване на директното им участие в платежния процес и на съответните права и задължения на участниците в него.",
+      "",
       "## Член 44.",
       "",
       "**(1)** Резервът за непредвидени и/или неотложни разходи по бюджета на Народното събрание се разходва по решение на председателя на Народното събрание.",
@@ -18196,6 +18273,7 @@
       "**(1)** (Изм. - ДВ, бр. 91 от 2017 г.) Размерът по видове на основните бюджетни взаимоотношения между общинските бюджети и централния бюджет се приема със закона за държавния бюджет за съответната година.",
       "",
       "**(2)** (Изм. - ДВ, бр. 43 от 2016 г., изм. и доп. - ДВ, бр. 91 от 2017 г.) Размерът на бюджетните взаимоотношения по ал. 1 може да се променя по реда на раздел II на глава осма от съответния орган, когато това произтича от закон, от преструктуриране на делегираните от държавата дейности или при промени в натурални и/или стойностни показатели за финансиране на съответната дейност по бюджетите на общините.",
+      "",
       "## Член 52.",
       "",
       "**(1)** Бюджетните взаимоотношения на общинския бюджет с централния бюджет включват:",
@@ -18339,6 +18417,7 @@
       "(1) Министърът на финансите изготвя пролетна и есенна макроикономическа прогноза. Прогнозите трябва да се базират на последна актуална статистическа информация, като сроковете за изготвянето им се съобразяват със сроковете за разработването на проектите на средносрочната бюджетна прогноза, на държавния бюджет и актуализираната средносрочна бюджетна прогноза и документите, изготвяни в съответствие с Регламент (ЕС) 2024/1263 и Регламент (ЕС) 473/2013 на Европейския парламент и на Съвета от 21 май 2013 г. относно общите разпоредби за мониторинг и оценка на проектите за бюджетни планове и за гарантиране на коригирането на прекомерния дефицит на държавите членки в еврозоната (Регламент (ЕС) 473/2013), (ОВ, L 140 от 27 май 2013 г.).",
       "",
       "(2) Макроикономическите прогнози се публикуват на интернет страницата на Министерството на финансите в срок до 10 дни след приемане от Фискалния съвет на решение в изпълнение на чл. 6, ал. 1, т. 2 от Закона за Фискален съвет. Неприемането на решение по изречение първо в срока, регламентиран в чл. 6, ал. 1, т. 2 от Закона за Фискален съвет, не е пречка за публикуването на макроикономическите прогнози.",
+      "",
       "## Член 69.",
       "",
       "**(1)** Бюджетните прогнози и проектите на бюджети се разработват:",
@@ -18453,6 +18532,7 @@
       "",
       "",
       "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) В случаите по чл. 6, ал. 1, т. 6 от Закона за Фискален съвет Министерството на финансите изготвя и публикува на интернет страницата си анализ на причините, довели до значителното отклонение на макроикономическите прогнози от отчетните данни, включващ и съответните мерки за преодоляване на установените пропуски.",
+      "",
       "## Член 76.",
       "",
       "(1) Министърът на финансите при взаимодействие с първостепенните разпоредители с бюджет и заинтересовани институции разработва нов или преработен национален средносрочен фискално-структурен план, както и годишен доклад за напредъка по неговото изпълнение съгласно изискванията на Регламент (ЕС) 2024/1263, които се одобряват от Министерския съвет и се представят на Народното събрание.",
@@ -18462,6 +18542,7 @@
       "(3) При разработването на средносрочната бюджетна прогноза се осигурява съответствие на параметрите, допусканията и референтните стойности на фискалните правила за годините от периода на националния средносрочен фискално-структурен план, като за останалите години стойностите са индикативни.",
       "",
       "(4) Одобрените документи по ал. 1 се публикуват на интернет страницата на Министерството на финансите след представянето им на Съвета на Европейския съюз и на Европейската комисия.",
+      "",
       "## Член 77.",
       "",
       "**(1)** (Изм. и доп. - ДВ, бр. 91 от 2017 г.) В сроковете по бюджетната процедура Националното сдружение на общините в Република България може да прави предложения за общия размер на основните бюджетни взаимоотношения на общинските бюджети с централния бюджет и други предложения по проекта на държавния бюджет за съответната година в частта му за общините и ги представя в Министерството на финансите.",
@@ -18494,6 +18575,7 @@
       "**(2)** В съответствие с изискванията на Регламент (ЕС) 473/2013 министърът на финансите разработва проект на бюджетен план за предстоящата година на базата на сценариите, целите, оценките и прогнозите, използвани при разработването на проекта на държавния бюджет и проекта на актуализираната средносрочна бюджетна прогноза по ал. 1.",
       "",
       "**(3)** Проектът на държавния бюджет, проектът на актуализирана средносрочна бюджетна прогноза и проектът на бюджетен план за предстоящата година отразяват политиките и мерките в отговор на приетите за съответната година от Съвета на Европейския съюз специфични препоръки относно икономическата, социалната, трудовата, структурната и бюджетната политика на Република България и на препоръките, отправени в контекста на Пакта за стабилност и растеж.",
+      "",
       "## Член 79.",
       "",
       "**(1)** Министърът на финансите изготвя и внася в Министерския съвет:",
@@ -18620,6 +18702,7 @@
       "**(5)** (Нова - ДВ, бр. 43 от 2016 г.) Кметът на община в процедура по финансово оздравяване изпраща проекта на бюджет на общината за съгласуване от министъра на финансите.",
       "",
       "**(6)** (Нова - ДВ, бр. 43 от 2016 г.) В рамките на срока по ал. 4 кметът на общината представя проекта на бюджет за публично обсъждане от местната общност, като оповестява датата на обсъждането най-малко 7 дни предварително на интернет страницата на общината и в местните средства за масово осведомяване. Публичното обсъждане се провежда по ред, определен от общинския съвет. За постъпилите предложения се съставя протокол, който се внася в общинския съвет заедно с окончателния проект на бюджета.",
+      "",
       "## Глава седма.ПРИЕМАНЕ НА БЮДЖЕТИТЕ",
       "",
       "## Раздел I. Приемане на държавния бюджет и на бюджетите на държавното обществено осигуряване и на Националната здравноосигурителна каса",
@@ -18679,6 +18762,7 @@
       "",
       "",
       "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите, когато държавният бюджет не е приет в срока по ал. 3, Народното събрание по предложение на Министерския съвет определя със закон допълнителен срок за събиране на приходи, за извършване на разходи и за предоставяне на трансфери. По отношение на поемането на държавен дълг се прилага съответно ал. 2.",
+      "",
       "## Член 88.",
       "",
       "Първостепенните разпоредители с бюджет по държавния бюджет, както и разпоредителите с бюджет по чл. 86, ал. 3 не могат да натрупват нови задължения за разходи, както и да поемат ангажименти за разходи над определените им по реда на чл. 86, ал. 2, т. 5 и 6 и ал. 3 лимити освен при извършени промени за тези показатели по реда на този закон или ако за това има решение на Народното събрание.",
@@ -18788,6 +18872,7 @@
       "**(8)** (Нова - ДВ, бр. 91 от 2017 г.) При изчисляването на средногодишния размер на показателите по ал. 3, т. 1 и 2 се включват и съответните отчетени разходи на разпоредителите с бюджет от по-ниска степен по бюджета на общината за последните четири години, включително когато бюджетите им в рамките на този период са били част от бюджета на друг първостепенен разпоредител с бюджет.",
       "",
       "**(9)** (Нова - ДВ, бр. 91 от 2017 г.) Когато първостепенният разпоредител и/или разпоредители с бюджет от по-ниска степен по бюджета на общината са правоприемници на бюджетна организация, чийто бюджет е бил част от бюджета на друг първостепенен разпоредител с бюджет, ал. 8 се прилага за отчетените съответни разходи на бюджетната организация за последните четири години до преобразуването и.",
+      "",
       "## Член 95.",
       "",
       "С общинския бюджет може да се предвиди резерв за непредвидени и/или неотложни разходи в размер до 10 на сто от общия размер на разходите по бюджета на общината.",
@@ -18817,6 +18902,7 @@
       "**(4)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите по ал. 1 и 2 министърът на финансите определя размера на бюджетните взаимоотношения на съответните общини с държавния бюджет на основата на критерии и механизми в рамките на утвърдените с годишния закон за държавния бюджет параметри.",
       "",
       "**(5)** (Нова - ДВ, бр. 43 от 2016 г.) Кметът на съществуващата община по ал. 1 и кметът/кметовете на новообразуваната/новообразуваните община/общини по ал. 2 съвместно представят на министъра на финансите необходимата информация за натуралните и стойностните показатели на съответните общини в срок до 14 дни след срока съответно по ал. 1 - 3.",
+      "",
       "## Глава осма.ИЗПЪЛНЕНИЕ НА БЮДЖЕТИТЕ",
       "",
       "## Раздел I. Общи положения",
@@ -18856,6 +18942,7 @@
       "**(5)** (Нова - ДВ, бр. 91 от 2017 г.) Максималният размер на заема по ал. 1 не може да надвишава размерите на общата изравнителна субсидия и целевата субсидия за капиталови разходи на съответната община, приети с годишния закон за държавния бюджет.",
       "",
       "**(6)** (Нова - ДВ, бр. 91 от 2017 г.) Безлихвени заеми по ал. 1 не се отпускат на общини, когато решението на общинския съвет за поемане на дълг е прието след изтичането на 39 месеца от неговото избиране.",
+      "",
       "## Член 104.",
       "",
       "**(1)** За авансово финансиране на плащания по проекти, финансирани със средства от Европейския съюз и от други международни програми и договори, освен по реда на чл. 142, ал. 1, може да се отпускат временни безлихвени заеми:",
@@ -18979,6 +19066,7 @@
       "**(7)** Разпоредбата на ал. 6 се прилага, доколкото със закона за държавния бюджет за съответната година не е определено друго.",
       "",
       "**(8)** (Нова - ДВ, бр. 43 от 2016 г.) В случаите по ал. 2 и 3 съответният първостепенен разпоредител с бюджет по държавния бюджет при необходимост извършва и промени в показателите по чл. 86, ал. 2, т. 5 и 6, за което уведомява министъра на финансите.",
+      "",
       "## Член 113.",
       "",
       "**(1)** (Изм. и доп. - ДВ, бр. 43 от 2016 г.) Разпоредбите на чл. 109, ал. 1, 2 и 4, чл. 110, ал. 1, 2, 3, 5, 6 и 7 и чл. 112, ал. 1, 2, 5, 6 и 7 не се прилагат за бюджетите на Народното събрание и на съдебната власт.",
@@ -19112,6 +19200,7 @@
       "**(3)** (Нова - ДВ, бр. 91 от 2017 г.) Не се допуска натрупването на нови задължения за капиталови разходи и/или поемането на ангажименти за капиталови разходи за сметка на приходи, ако планираните по бюджета на общината приходи не се изпълняват.",
       "",
       "**(4)** (Нова - ДВ, бр. 91 от 2017 г.) Не се допуска увеличение на наличните по бюджета на общината към края на годината просрочени задължения спрямо отчетените към края на предходната година, ако наличните към края на предходната година просрочени задължения надвишават 5 на сто от отчетените разходи.",
+      "",
       "## Член 129.",
       "",
       "",
@@ -19535,6 +19624,7 @@
       "**(14)** (Нова - ДВ, бр. 91 от 2017 г.) С указанията по ал. 13 се определят и правилата за оценка на активите, служещи за обезпечение, като в зависимост от вида на активите оценката може да се определя на основата на налична пазарна информация за актуални и минали цени, стойности, определени на базата на модели, приемливи за определяне стойността на актива за регулаторни или отчетни цели, както и на базата на номиналната стойност на съответните активи. При оценката могат да се прилагат корективи и отбиви за рискове и други фактори, възпрепятстващи реализацията на съответното обезпечение по пазарни цени или номинални стойности.",
       "",
       "**(15)** (Нова - ДВ, бр. 91 от 2017 г.) Указанията по ал. 13, включително правилата за оценка по ал. 14, се съгласуват с банките.",
+      "",
       "## Член 152а.",
       "",
       "(Нов - ДВ, бр. 91 от 2017 г.)",
@@ -19748,6 +19838,7 @@
       "**(23)** (Изм. и доп. - ДВ, бр. 91 от 2017 г.) Въз основа на акт на Министерския съвет министърът на финансите може да извършва, освен в случаите по ал. 22, гаранционни и други депозити в банки за целите на финансиране чрез банки на проекти по международни програми и договори и за други цели и плащания, както и да придобива от името на държавата финансови активи при прилагане на държавни инструменти за финансова стабилизация и предоставяне на извънредна публична финансова подкрепа.",
       "",
       "**(24)** (Нова - ДВ, бр. 91 от 2017 г.) Операциите по ал. 22 и 23 се извършват в рамките на общата наличност на единната сметка чрез сметки на централния бюджет при осигуряване на текущите плащания на централния бюджет и включените в единната сметка и СЕБРА бюджетни организации и лица по чл. 156.",
+      "",
       "## Член 155.",
       "",
       "**(1)** За целите на касовото управление и оптимизиране на сметките и плащанията на бюджетните организации министърът на финансите може да определи:",
@@ -19871,6 +19962,7 @@
       "**(2)** Заповедта по ал. 1 се обнародва в \"Държавен вестник\" и се публикува на интернет страниците на Министерството на финансите и на Националния статистически институт.",
       "",
       "**(3)** Извън случаите по ал. 1 стандартите, указанията и сметкопланът по чл. 164, ал. 1 и 3 се прилагат и от предприятия, които не са бюджетни организации и не са търговски дружества, но попадат в сектор „Държавно управление“, когато това е предвидено със закон.",
+      "",
       "## Член 166.",
       "",
       "**(1)** Бюджетните организации и предприятията по чл. 165 изготвят и представят годишните си финансови отчети на базата на стандартите, указанията и сметкоплана по чл. 164, ал. 1 и 3.",
@@ -21461,7 +21553,7 @@
       "",
       "Преходни и заключителни разпоредби към Закона за изменение и допълнение на Закона за публичните финанси",
       "",
-      "(обн. - ДВ, бр. 43 от 2016 г., в сила от 07.06.2016 г.)",
+      "(обн. - ДВ, бр. 43 от 2016 г., в сила от 10.06.2016 г.)",
       "",
       "## § 32.",
       "",

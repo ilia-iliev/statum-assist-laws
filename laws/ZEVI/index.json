@@ -43,24 +43,24 @@
       "diff_from_prev": "diffs/2013-08-02_to_2014-01-01.diff"
     },
     {
-      "date": "2014-04-11",
-      "path": "versions/2014-04-11.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2014-04-11.diff"
+      "date": "2014-04-14",
+      "path": "versions/2014-04-14.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2014-04-14.diff"
     },
     {
       "date": "2014-08-09",
       "path": "versions/2014-08-09.md",
-      "diff_from_prev": "diffs/2014-04-11_to_2014-08-09.diff"
+      "diff_from_prev": "diffs/2014-04-14_to_2014-08-09.diff"
     },
     {
-      "date": "2015-02-20",
-      "path": "versions/2015-02-20.md",
-      "diff_from_prev": "diffs/2014-08-09_to_2015-02-20.diff"
+      "date": "2015-02-23",
+      "path": "versions/2015-02-23.md",
+      "diff_from_prev": "diffs/2014-08-09_to_2015-02-23.diff"
     },
     {
       "date": "2015-03-06",
       "path": "versions/2015-03-06.md",
-      "diff_from_prev": "diffs/2015-02-20_to_2015-03-06.diff"
+      "diff_from_prev": "diffs/2015-02-23_to_2015-03-06.diff"
     },
     {
       "date": "2015-05-15",
@@ -73,14 +73,14 @@
       "diff_from_prev": "diffs/2015-05-15_to_2015-07-24.diff"
     },
     {
-      "date": "2015-12-18",
-      "path": "versions/2015-12-18.md",
-      "diff_from_prev": "diffs/2015-07-24_to_2015-12-18.diff"
+      "date": "2015-12-21",
+      "path": "versions/2015-12-21.md",
+      "diff_from_prev": "diffs/2015-07-24_to_2015-12-21.diff"
     },
     {
       "date": "2017-07-18",
       "path": "versions/2017-07-18.md",
-      "diff_from_prev": "diffs/2015-12-18_to_2017-07-18.diff"
+      "diff_from_prev": "diffs/2015-12-21_to_2017-07-18.diff"
     },
     {
       "date": "2018-05-08",
@@ -93,14 +93,14 @@
       "diff_from_prev": "diffs/2018-05-08_to_2018-07-01.diff"
     },
     {
-      "date": "2018-11-02",
-      "path": "versions/2018-11-02.md",
-      "diff_from_prev": "diffs/2018-07-01_to_2018-11-02.diff"
+      "date": "2018-11-05",
+      "path": "versions/2018-11-05.md",
+      "diff_from_prev": "diffs/2018-07-01_to_2018-11-05.diff"
     },
     {
       "date": "2019-05-21",
       "path": "versions/2019-05-21.md",
-      "diff_from_prev": "diffs/2018-11-02_to_2019-05-21.diff"
+      "diff_from_prev": "diffs/2018-11-05_to_2019-05-21.diff"
     },
     {
       "date": "2019-07-01",
@@ -108,24 +108,24 @@
       "diff_from_prev": "diffs/2019-05-21_to_2019-07-01.diff"
     },
     {
-      "date": "2020-07-21",
-      "path": "versions/2020-07-21.md",
-      "diff_from_prev": "diffs/2019-07-01_to_2020-07-21.diff"
+      "date": "2020-07-24",
+      "path": "versions/2020-07-24.md",
+      "diff_from_prev": "diffs/2019-07-01_to_2020-07-24.diff"
     },
     {
       "date": "2021-02-02",
       "path": "versions/2021-02-02.md",
-      "diff_from_prev": "diffs/2020-07-21_to_2021-02-02.diff"
+      "diff_from_prev": "diffs/2020-07-24_to_2021-02-02.diff"
     },
     {
-      "date": "2021-03-12",
-      "path": "versions/2021-03-12.md",
-      "diff_from_prev": "diffs/2021-02-02_to_2021-03-12.diff"
+      "date": "2021-03-15",
+      "path": "versions/2021-03-15.md",
+      "diff_from_prev": "diffs/2021-02-02_to_2021-03-15.diff"
     },
     {
       "date": "2022-06-07",
       "path": "versions/2022-06-07.md",
-      "diff_from_prev": "diffs/2021-03-12_to_2022-06-07.diff"
+      "diff_from_prev": "diffs/2021-03-15_to_2022-06-07.diff"
     },
     {
       "date": "2023-01-01",
@@ -133,19 +133,19 @@
       "diff_from_prev": "diffs/2022-06-07_to_2023-01-01.diff"
     },
     {
-      "date": "2023-02-02",
-      "path": "versions/2023-02-02.md",
-      "diff_from_prev": "diffs/2023-01-01_to_2023-02-02.diff"
+      "date": "2023-02-05",
+      "path": "versions/2023-02-05.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-02-05.diff"
     },
     {
-      "date": "2023-06-23",
-      "path": "versions/2023-06-23.md",
-      "diff_from_prev": "diffs/2023-02-02_to_2023-06-23.diff"
+      "date": "2023-06-26",
+      "path": "versions/2023-06-26.md",
+      "diff_from_prev": "diffs/2023-02-05_to_2023-06-26.diff"
     },
     {
       "date": "2023-10-13",
       "path": "versions/2023-10-13.md",
-      "diff_from_prev": "diffs/2023-06-23_to_2023-10-13.diff"
+      "diff_from_prev": "diffs/2023-06-26_to_2023-10-13.diff"
     },
     {
       "date": "2023-12-22",
@@ -153,39 +153,39 @@
       "diff_from_prev": "diffs/2023-10-13_to_2023-12-22.diff"
     },
     {
-      "date": "2024-03-29",
-      "path": "versions/2024-03-29.md",
-      "diff_from_prev": "diffs/2023-12-22_to_2024-03-29.diff"
+      "date": "2024-04-01",
+      "path": "versions/2024-04-01.md",
+      "diff_from_prev": "diffs/2023-12-22_to_2024-04-01.diff"
     },
     {
-      "date": "2025-02-18",
-      "path": "versions/2025-02-18.md",
-      "diff_from_prev": "diffs/2024-03-29_to_2025-02-18.diff"
+      "date": "2025-02-21",
+      "path": "versions/2025-02-21.md",
+      "diff_from_prev": "diffs/2024-04-01_to_2025-02-21.diff"
     },
     {
       "date": "2025-06-10",
       "path": "versions/2025-06-10.md",
-      "diff_from_prev": "diffs/2025-02-18_to_2025-06-10.diff"
+      "diff_from_prev": "diffs/2025-02-21_to_2025-06-10.diff"
     },
     {
-      "date": "2025-08-15",
-      "path": "versions/2025-08-15.md",
-      "diff_from_prev": "diffs/2025-06-10_to_2025-08-15.diff"
+      "date": "2025-08-18",
+      "path": "versions/2025-08-18.md",
+      "diff_from_prev": "diffs/2025-06-10_to_2025-08-18.diff"
     },
     {
       "date": "2025-11-14",
       "path": "versions/2025-11-14.md",
-      "diff_from_prev": "diffs/2025-08-15_to_2025-11-14.diff"
+      "diff_from_prev": "diffs/2025-08-18_to_2025-11-14.diff"
     },
     {
-      "date": "2026-06-16",
-      "path": "versions/2026-06-16.md",
-      "diff_from_prev": "diffs/2025-11-14_to_2026-06-16.diff"
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2025-11-14_to_2026-06-19.diff"
     },
     {
-      "date": "2026-08-04",
-      "path": "versions/2026-08-04.md",
-      "diff_from_prev": "diffs/2026-06-16_to_2026-08-04.diff"
+      "date": "2026-08-07",
+      "path": "versions/2026-08-07.md",
+      "diff_from_prev": "diffs/2026-06-19_to_2026-08-07.diff"
     }
   ],
   "amendments": [

@@ -8,14 +8,14 @@
       "path": "versions/2005-04-19.md"
     },
     {
-      "date": "2009-04-30",
-      "path": "versions/2009-04-30.md",
-      "diff_from_prev": "diffs/2005-04-19_to_2009-04-30.diff"
+      "date": "2009-05-03",
+      "path": "versions/2009-05-03.md",
+      "diff_from_prev": "diffs/2005-04-19_to_2009-05-03.diff"
     },
     {
-      "date": "2022-08-02",
-      "path": "versions/2022-08-02.md",
-      "diff_from_prev": "diffs/2009-04-30_to_2022-08-02.diff"
+      "date": "2022-08-05",
+      "path": "versions/2022-08-05.md",
+      "diff_from_prev": "diffs/2009-05-03_to_2022-08-05.diff"
     }
   ]
 }

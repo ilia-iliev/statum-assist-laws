@@ -8,24 +8,24 @@
       "path": "versions/2023-02-05.md"
     },
     {
-      "date": "2023-08-04",
-      "path": "versions/2023-08-04.md",
-      "diff_from_prev": "diffs/2023-02-05_to_2023-08-04.diff"
+      "date": "2023-08-07",
+      "path": "versions/2023-08-07.md",
+      "diff_from_prev": "diffs/2023-02-05_to_2023-08-07.diff"
     },
     {
       "date": "2023-10-13",
       "path": "versions/2023-10-13.md",
-      "diff_from_prev": "diffs/2023-08-04_to_2023-10-13.diff"
+      "diff_from_prev": "diffs/2023-08-07_to_2023-10-13.diff"
     },
     {
-      "date": "2023-11-17",
-      "path": "versions/2023-11-17.md",
-      "diff_from_prev": "diffs/2023-10-13_to_2023-11-17.diff"
+      "date": "2023-11-20",
+      "path": "versions/2023-11-20.md",
+      "diff_from_prev": "diffs/2023-10-13_to_2023-11-20.diff"
     },
     {
       "date": "2023-12-22",
       "path": "versions/2023-12-22.md",
-      "diff_from_prev": "diffs/2023-11-17_to_2023-12-22.diff"
+      "diff_from_prev": "diffs/2023-11-20_to_2023-12-22.diff"
     },
     {
       "date": "2024-01-01",

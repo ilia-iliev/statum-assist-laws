@@ -13,14 +13,14 @@
       "diff_from_prev": "diffs/2012-04-20_to_2013-08-02.diff"
     },
     {
-      "date": "2015-02-20",
-      "path": "versions/2015-02-20.md",
-      "diff_from_prev": "diffs/2013-08-02_to_2015-02-20.diff"
+      "date": "2015-02-23",
+      "path": "versions/2015-02-23.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2015-02-23.diff"
     },
     {
       "date": "2018-05-23",
       "path": "versions/2018-05-23.md",
-      "diff_from_prev": "diffs/2015-02-20_to_2018-05-23.diff"
+      "diff_from_prev": "diffs/2015-02-23_to_2018-05-23.diff"
     },
     {
       "date": "2019-01-01",
@@ -38,9 +38,9 @@
       "diff_from_prev": "diffs/2020-03-13_to_2022-08-02.diff"
     },
     {
-      "date": "2026-06-16",
-      "path": "versions/2026-06-16.md",
-      "diff_from_prev": "diffs/2022-08-02_to_2026-06-16.diff"
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2022-08-02_to_2026-06-19.diff"
     }
   ]
 }

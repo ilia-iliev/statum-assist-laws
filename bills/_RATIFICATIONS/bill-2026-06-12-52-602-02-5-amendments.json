@@ -15,11 +15,12 @@
     "primaryLawCode": "_RATIFICATIONS",
     "identity": {
       "signature": "exact"
-    }
+    },
+    "baseLawVersion": ""
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-09-17T19:58:03.253Z",
+    "validatedAt": "2026-12-14T10:38:28.513Z",
     "totalOperations": 0,
     "appliedOperations": 0
   },

@@ -9,7 +9,7 @@
       "Administrative Procedure Code"
     ],
     "latestDate": "2026-07-01",
-    "versionCount": 37
+    "versionCount": 35
   },
   {
     "code": "GPK",
@@ -20,7 +20,7 @@
       "Граждански процесуален кодекс",
       "Civil Procedure Code"
     ],
-    "latestDate": "2026-10-06",
+    "latestDate": "2026-10-09",
     "versionCount": 64
   },
   {
@@ -42,7 +42,7 @@
     "aliases": [
       "Kodeks Na Mezhdunarodnoto Chastno Pravo"
     ],
-    "latestDate": "2026-10-06",
+    "latestDate": "2026-10-09",
     "versionCount": 7
   },
   {
@@ -53,7 +53,7 @@
       "Kodeks Za Zastrahovaneto"
     ],
     "latestDate": "2026-10-23",
-    "versionCount": 45
+    "versionCount": 44
   },
   {
     "code": "NK2",
@@ -63,7 +63,7 @@
       "Nakazatelno-protsesualen Kodeks"
     ],
     "latestDate": "2026-08-01",
-    "versionCount": 80
+    "versionCount": 82
   },
   {
     "code": "VZ",
@@ -73,7 +73,7 @@
       "ВЗ",
       "Валутен закон"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 23
   },
   {
@@ -103,7 +103,7 @@
     "aliases": [
       "Zakon Za Balgarskata Agentsiya Po Bezopasnost Na Hranite"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 11
   },
   {
@@ -113,7 +113,7 @@
     "aliases": [
       "Zakon Za Balgarskata Banka Za Razvitie"
     ],
-    "latestDate": "2026-07-24",
+    "latestDate": "2026-07-27",
     "versionCount": 13
   },
   {
@@ -203,7 +203,7 @@
     "aliases": [
       "Zakon Za Borba S Trafika Na Hora"
     ],
-    "latestDate": "2019-10-15",
+    "latestDate": "2019-10-18",
     "versionCount": 9
   },
   {
@@ -213,7 +213,7 @@
     "aliases": [
       "Zakon Za Tsentara Za Otsenka Na Riska Po Hranitelnata Veriga"
     ],
-    "latestDate": "2024-03-19",
+    "latestDate": "2024-03-22",
     "versionCount": 6
   },
   {
@@ -235,7 +235,7 @@
       "Закон за ДАНС",
       "Закон за Държавна агенция „Национална сигурност“"
     ],
-    "latestDate": "2026-07-21",
+    "latestDate": "2026-07-24",
     "versionCount": 51
   },
   {
@@ -310,7 +310,7 @@
     "aliases": [
       "Zakon Za Darzhavnata Finansova Inspektsiya"
     ],
-    "latestDate": "2026-06-02",
+    "latestDate": "2026-06-05",
     "versionCount": 16
   },
   {
@@ -350,7 +350,7 @@
     "aliases": [
       "Zakon Za Dopalnitelniya Nadzor Varhu Finansovite Konglomerati"
     ],
-    "latestDate": "2026-03-10",
+    "latestDate": "2026-03-13",
     "versionCount": 13
   },
   {
@@ -363,8 +363,8 @@
       "Road Traffic Act",
       "Law on Road Traffic"
     ],
-    "latestDate": "2026-06-16",
-    "versionCount": 124
+    "latestDate": "2026-06-19",
+    "versionCount": 126
   },
   {
     "code": "ZDP2",
@@ -373,7 +373,7 @@
     "aliases": [
       "Zakon Za Darzhavnite Pomoshti"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 3
   },
   {
@@ -383,7 +383,7 @@
     "aliases": [
       "Zakon Za Dostap Do Prostranstveni Danni"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 8
   },
   {
@@ -393,7 +393,7 @@
     "aliases": [
       "Zakon Za Deynostite Po Predostavyane Na Uslugi"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 13
   },
   {
@@ -423,7 +423,7 @@
     "aliases": [
       "Zakon Za Denonsirane Na Sporazumenieto Za Osnovavaneto Na Mezhdunarodnata Investitsionna Banka I Na Sporazumenieto Za Organizatsiyata I Deynostta Na Mezhdunarodnata Banka Za Ikonomichesko Satrudnichestvo"
     ],
-    "latestDate": "2023-02-10",
+    "latestDate": "2023-02-13",
     "versionCount": 1
   },
   {
@@ -453,7 +453,7 @@
     "aliases": [
       "Zakon Za Energiynata Efektivnost"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 14
   },
   {
@@ -463,7 +463,7 @@
     "aliases": [
       "Zakon Za Ekstraditsiyata I Evropeyskata Zapoved Za Arest"
     ],
-    "latestDate": "2026-06-30",
+    "latestDate": "2026-07-03",
     "versionCount": 13
   },
   {
@@ -473,7 +473,7 @@
     "aliases": [
       "Zakon Za Elektronnata Identifikatsiya"
     ],
-    "latestDate": "2026-10-16",
+    "latestDate": "2026-10-19",
     "versionCount": 6
   },
   {
@@ -483,7 +483,7 @@
     "aliases": [
       "Zakon Za Eksportniya Kontrol Na Produkti, Svarzani S Otbranata, I Na Izdeliya I Tehnologii S Dvoyna Upotreba"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 12
   },
   {
@@ -493,7 +493,7 @@
     "aliases": [
       "Zakon Za Elektronnite Saobshtitelni Mrezhi I Fizicheska Infrastruktura"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 7
   },
   {
@@ -503,7 +503,7 @@
     "aliases": [
       "Zakon Za Elektronnata Targoviya"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 15
   },
   {
@@ -516,7 +516,7 @@
       "ЗЕВИ",
       "Zakon Za Energiyata Ot Vazobnovyaemi Iztochnitsi"
     ],
-    "latestDate": "2026-08-04",
+    "latestDate": "2026-08-07",
     "versionCount": 37
   },
   {
@@ -556,7 +556,7 @@
     "aliases": [
       "Zakon Za Finansovoto Upravlenie I Kontrol V Publichniya Sektor"
     ],
-    "latestDate": "2019-02-12",
+    "latestDate": "2019-02-15",
     "versionCount": 8
   },
   {
@@ -566,7 +566,7 @@
     "aliases": [
       "Zakon Za Fizicheskoto Vazpitanie I Sporta"
     ],
-    "latestDate": "2024-09-24",
+    "latestDate": "2024-09-27",
     "versionCount": 11
   },
   {
@@ -586,7 +586,7 @@
     "aliases": [
       "Zakon Za Geodeziyata I Kartografiyata"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 21
   },
   {
@@ -596,7 +596,7 @@
     "aliases": [
       "Zakon Za Genetichno Modifitsirani Organizmi"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 24
   },
   {
@@ -616,7 +616,7 @@
     "aliases": [
       "Zakon Za Garantirane Na Vlogovete V Bankite"
     ],
-    "latestDate": "2026-07-24",
+    "latestDate": "2026-07-27",
     "versionCount": 18
   },
   {
@@ -627,7 +627,7 @@
       "Zakon Za Hazarta"
     ],
     "latestDate": "2027-01-01",
-    "versionCount": 29
+    "versionCount": 30
   },
   {
     "code": "ZH2",
@@ -636,7 +636,7 @@
     "aliases": [
       "Zakon Za Hranite"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 11
   },
   {
@@ -646,7 +646,7 @@
     "aliases": [
       "Zakon Za Horata S Uvrezhdaniya"
     ],
-    "latestDate": "2024-05-01",
+    "latestDate": "2024-05-04",
     "versionCount": 11
   },
   {
@@ -676,7 +676,7 @@
     "aliases": [
       "Zakon Za Izpalnenie Na Konventsiyata Po Kasetachnite Boepripasi I Konventsiyata Za Zabranata Na Izpolzvaneto, Skladiraneto, Proizvodstvoto I Transfera Na Protivopehotni Mini I Za Tyahnoto Unishtozhavane"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 8
   },
   {
@@ -686,7 +686,7 @@
     "aliases": [
       "Zakon Za Informirane I Konsultirane S Rabotnitsite I Sluzhitelite V Mnogonatsionalni Predpriyatiya, Grupi Predpriyatiya I Evropeyski Druzhestva"
     ],
-    "latestDate": "2017-11-21",
+    "latestDate": "2017-11-24",
     "versionCount": 4
   },
   {
@@ -716,7 +716,7 @@
     "aliases": [
       "Zakon Za Industrialnite Parkove"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 4
   },
   {
@@ -726,7 +726,7 @@
     "aliases": [
       "Zakon Za Izpalnenie Na Reglament (es) 2019/125 Na Evropeyskiya Parlament I Na Saveta Ot 16 Yanuari 2019 G. Otnosno Targoviyata S Nyakoi Stoki, Koito Biha Mogli Da Badat Izpolzvani S Tsel Izpalnenie Na Smartno Nakazanie, Iztezaniya Ili Drugi Formi Na Zhestoko, Nechoveshko Ili Unizitelno Otnoshenie Ili Nakazanie"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 3
   },
   {
@@ -736,7 +736,7 @@
     "aliases": [
       "Zakon Za Inspektirane Na Truda"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 14
   },
   {
@@ -746,7 +746,7 @@
     "aliases": [
       "Zakon Za Kibersigurnost"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 7
   },
   {
@@ -756,7 +756,7 @@
     "aliases": [
       "Zakon Za Kontsesiite"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 15
   },
   {
@@ -821,7 +821,7 @@
     "aliases": [
       "Zakon Za Kompensirane Na Razhodite Na Potrebitelite Za Transport"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 3
   },
   {
@@ -831,7 +831,7 @@
     "aliases": [
       "Zakon Za Kamarata Na Stroitelite"
     ],
-    "latestDate": "2019-03-26",
+    "latestDate": "2019-03-29",
     "versionCount": 10
   },
   {
@@ -841,7 +841,7 @@
     "aliases": [
       "Zakon Za Kreditirane Na Studenti I Doktoranti"
     ],
-    "latestDate": "2026-01-23",
+    "latestDate": "2026-01-26",
     "versionCount": 8
   },
   {
@@ -861,7 +861,7 @@
     "aliases": [
       "Zakon Za Litsata, Obsluzhvashti Krediti, I Kupuvachite Na Krediti"
     ],
-    "latestDate": "2026-07-24",
+    "latestDate": "2026-07-27",
     "versionCount": 2
   },
   {
@@ -891,7 +891,7 @@
     "aliases": [
       "Zakon Za Metsenatstvoto"
     ],
-    "latestDate": "2020-08-04",
+    "latestDate": "2020-08-07",
     "versionCount": 12
   },
   {
@@ -901,7 +901,7 @@
     "aliases": [
       "Zakon Za Mladezhta"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 8
   },
   {
@@ -912,7 +912,7 @@
       "Zakon Za Merkite I Deystviyata Po Vreme Na Izvanrednoto Polozhenie, Obyaveno S Reshenie Na Narodnoto Sabranie Ot 13 Mart 2020 G. I Za Preodolyavane Na Posleditsite (zagl. Dop. - Dv, Br. 44 Ot 2020 G., V Sila Ot 14.05.2020 G.)"
     ],
     "latestDate": "2022-07-08",
-    "versionCount": 24
+    "versionCount": 25
   },
   {
     "code": "ZMGO",
@@ -931,7 +931,7 @@
     "aliases": [
       "Zakon Za Meditsinskite Izdeliya"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 21
   },
   {
@@ -941,7 +941,7 @@
     "aliases": [
       "Zakon Za Maslodaynata Roza"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 3
   },
   {
@@ -951,7 +951,7 @@
     "aliases": [
       "Zakon Za Ministerstvoto Na Vatreshnite Raboti"
     ],
-    "latestDate": "2026-07-21",
+    "latestDate": "2026-07-24",
     "versionCount": 49
   },
   {
@@ -961,7 +961,7 @@
     "aliases": [
       "Zakon Za Natsionalniya Arhiven Fond"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 18
   },
   {
@@ -971,7 +971,7 @@
     "aliases": [
       "Zakon Za Natsionalnata Akreditatsiya Na Organi Za Otsenyavane Na Saotvetstvieto (zagl. Izm. - Dv, Br. 41 Ot 2010 G., V Sila Ot 01.06.2010 G.)"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 16
   },
   {
@@ -981,7 +981,7 @@
     "aliases": [
       "Zakon Za Nesastoyatelnost Na Fizicheskite Litsa"
     ],
-    "latestDate": "2025-10-17",
+    "latestDate": "2025-10-20",
     "versionCount": 2
   },
   {
@@ -1011,7 +1011,7 @@
     "aliases": [
       "Zakon Za Nasarchavane Na Nauchnite Izsledvaniya I Inovatsiite"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 4
   },
   {
@@ -1031,7 +1031,7 @@
     "aliases": [
       "Zakon Za Nyakoi Prava Na Litsata, Koito Sa Bili Prezidenti Na Republika Balgariya"
     ],
-    "latestDate": "2016-06-07",
+    "latestDate": "2016-06-10",
     "versionCount": 4
   },
   {
@@ -1041,7 +1041,7 @@
     "aliases": [
       "Zakon Za Natsionalnata Standartizatsiya"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 12
   },
   {
@@ -1091,7 +1091,7 @@
     "aliases": [
       "Zakon Za Obshtestvenite Biblioteki"
     ],
-    "latestDate": "2026-03-27",
+    "latestDate": "2026-03-30",
     "versionCount": 10
   },
   {
@@ -1101,8 +1101,8 @@
     "aliases": [
       "Zakon Za Orazhiyata, Boepripasite, Vzrivnite Veshtestva I Pirotehnicheskite Izdeliya"
     ],
-    "latestDate": "2026-10-30",
-    "versionCount": 39
+    "latestDate": "2026-11-02",
+    "versionCount": 40
   },
   {
     "code": "ZOD",
@@ -1131,7 +1131,7 @@
     "aliases": [
       "Zakon Za Obshtite Iziskvaniya Za Bezopasnost Pri Predostavyane Na Atraktsionni Uslugi, Predstavlyavashti Iztochnik Na Povishena Opasnost"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 2
   },
   {
@@ -1141,7 +1141,7 @@
     "aliases": [
       "Zakon Za Obyavyavane Na Komunisticheskiya Rezhim V Balgariya Za Prestapen"
     ],
-    "latestDate": "2000-05-05",
+    "latestDate": "2000-05-08",
     "versionCount": 1
   },
   {
@@ -1151,7 +1151,7 @@
     "aliases": [
       "Zakon Za Ordenite I Medalite Na Republika Balgariya"
     ],
-    "latestDate": "2011-04-19",
+    "latestDate": "2011-04-22",
     "versionCount": 4
   },
   {
@@ -1171,7 +1171,7 @@
     "aliases": [
       "Zakon Za Otnemane Na Nezakonno Pridobitoto Imushtestvo (zagl. Izm. - Dv, Br. 84 Ot 2023 G., V Sila Ot 06.10.2023 G.)"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 20
   },
   {
@@ -1184,7 +1184,7 @@
       "Public Procurement Act"
     ],
     "latestDate": "2026-08-07",
-    "versionCount": 41
+    "versionCount": 38
   },
   {
     "code": "ZOPB",
@@ -1203,7 +1203,7 @@
     "aliases": [
       "Zakon Za Otgovornostta Za Predotvratyavane I Otstranyavane Na Ekologichni Shteti"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 14
   },
   {
@@ -1223,7 +1223,7 @@
     "aliases": [
       "Zakon Za Pochvite"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 10
   },
   {
@@ -1233,7 +1233,7 @@
     "aliases": [
       "Zakon Za Pchelarstvoto"
     ],
-    "latestDate": "2023-12-08",
+    "latestDate": "2023-12-11",
     "versionCount": 17
   },
   {
@@ -1253,7 +1253,7 @@
     "aliases": [
       "Zakon Za Preobrazuvane Na Darzhavnata Spestovna Kasa"
     ],
-    "latestDate": "2002-09-25",
+    "latestDate": "2002-09-28",
     "versionCount": 2
   },
   {
@@ -1274,7 +1274,7 @@
       "Zakon Za Pazarite Na Finansovi Instrumenti"
     ],
     "latestDate": "2026-08-07",
-    "versionCount": 34
+    "versionCount": 35
   },
   {
     "code": "ZPFKPP",
@@ -1283,7 +1283,7 @@
     "aliases": [
       "Zakon Za Podpomagane I Finansova Kompensatsiya Na Postradali Ot Prestapleniya"
     ],
-    "latestDate": "2023-10-06",
+    "latestDate": "2023-10-09",
     "versionCount": 6
   },
   {
@@ -1303,7 +1303,7 @@
     "aliases": [
       "Zakon Za Predostavyane Na Finansovi Uslugi Ot Razstoyanie"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 10
   },
   {
@@ -1313,7 +1313,7 @@
     "aliases": [
       "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Aktove Za Konfiskatsiya Ili Otnemane I Resheniya Za Nalagane Na Finansovi Sanktsii (zagl. Izm. - Dv, Br. 56 Ot 2022 G.)"
     ],
-    "latestDate": "2026-06-30",
+    "latestDate": "2026-07-03",
     "versionCount": 5
   },
   {
@@ -1333,7 +1333,7 @@
     "aliases": [
       "Zakon Za Priznavane, Izpalnenie I Izprashtane Na Sadebni Aktove Za Nalagane Na Nakazanie Lishavane Ot Svoboda Ili Na Merki, Vklyuchvashti Lishavane Ot Svoboda"
     ],
-    "latestDate": "2022-07-19",
+    "latestDate": "2022-07-22",
     "versionCount": 2
   },
   {
@@ -1406,7 +1406,7 @@
     "aliases": [
       "Zakon Za Prebroyavane Na Naselenieto I Zhilishtniya Fond V Republika Balgariya Prez 2021 G."
     ],
-    "latestDate": "2020-12-22",
+    "latestDate": "2020-12-25",
     "versionCount": 2
   },
   {
@@ -1416,7 +1416,7 @@
     "aliases": [
       "Zakon Za Pokritite Obligatsii"
     ],
-    "latestDate": "2026-03-10",
+    "latestDate": "2026-03-13",
     "versionCount": 4
   },
   {
@@ -1437,7 +1437,7 @@
       "Zakon Za Publichnite Predpriyatiya"
     ],
     "latestDate": "2026-07-31",
-    "versionCount": 12
+    "versionCount": 13
   },
   {
     "code": "ZPPIZ",
@@ -1466,7 +1466,7 @@
     "aliases": [
       "Zakon Za Preminavaneto Prez I Prebivavaneto Na Teritoriyata Na Republika Balgariya Na Sayuznicheski I Na Chuzhdi Vaorazheni Sili"
     ],
-    "latestDate": "2019-01-03",
+    "latestDate": "2019-01-06",
     "versionCount": 7
   },
   {
@@ -1506,7 +1506,7 @@
     "aliases": [
       "Zakon Za Protivodeystvie Na Terorizma"
     ],
-    "latestDate": "2026-07-21",
+    "latestDate": "2026-07-24",
     "versionCount": 9
   },
   {
@@ -1516,7 +1516,7 @@
     "aliases": [
       "Zakon Za Pryako Uchastie Na Grazhdanite V Darzhavnata Vlast I Mestnoto Samoupravlenie"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 14
   },
   {
@@ -1526,7 +1526,7 @@
     "aliases": [
       "Zakon Za Preduchilishtnoto I Uchilishtnoto Obrazovanie"
     ],
-    "latestDate": "2026-09-15",
+    "latestDate": "2026-09-18",
     "versionCount": 26
   },
   {
@@ -1536,7 +1536,7 @@
     "aliases": [
       "Zakon Za Prebroyavane Na Zemedelskite Stopanstva V Republika Balgariya Prez 2020 G."
     ],
-    "latestDate": "2019-03-15",
+    "latestDate": "2019-03-18",
     "versionCount": 1
   },
   {
@@ -1546,8 +1546,8 @@
     "aliases": [
       "Zakon Za Chastnata Ohranitelna Deynost"
     ],
-    "latestDate": "2027-04-20",
-    "versionCount": 8
+    "latestDate": "2027-04-23",
+    "versionCount": 9
   },
   {
     "code": "ZRASRB",
@@ -1556,7 +1556,7 @@
     "aliases": [
       "Zakon Za Razvitieto Na Akademichniya Sastav V Republika Balgariya"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 11
   },
   {
@@ -1636,7 +1636,7 @@
     "aliases": [
       "Zakon Za Saslovnata Organizatsiya Na Veterinarnite Lekari V Balgariya"
     ],
-    "latestDate": "2024-03-19",
+    "latestDate": "2024-03-22",
     "versionCount": 8
   },
   {
@@ -1687,7 +1687,7 @@
     "aliases": [
       "Zakon Za Sotsialnite Uslugi"
     ],
-    "latestDate": "2026-01-01",
+    "latestDate": "2026-01-02",
     "versionCount": 13
   },
   {
@@ -1698,7 +1698,7 @@
       "Zakon Za Sadebnata Vlast"
     ],
     "latestDate": "2026-11-02",
-    "versionCount": 96
+    "versionCount": 99
   },
   {
     "code": "ZSVDZN",
@@ -1717,7 +1717,7 @@
     "aliases": [
       "Zakon Za Statistikata Na Vatresayuznata Targoviya Sas Stoki (zagl. Izm. - Dv, Br. 61 Ot 2022 G.)"
     ],
-    "latestDate": "2022-08-02",
+    "latestDate": "2022-08-05",
     "versionCount": 2
   },
   {
@@ -1727,7 +1727,7 @@
     "aliases": [
       "Zakon Za Transliteratsiyata"
     ],
-    "latestDate": "2019-12-13",
+    "latestDate": "2019-12-16",
     "versionCount": 5
   },
   {
@@ -1757,7 +1757,7 @@
     "aliases": [
       "Zakon Za Trudovata Migratsiya I Trudovata Mobilnost"
     ],
-    "latestDate": "2025-06-27",
+    "latestDate": "2025-06-30",
     "versionCount": 9
   },
   {
@@ -1777,7 +1777,7 @@
     "aliases": [
       "Zakon Za Upravlenie Na Agrohranitelnata Veriga"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 7
   },
   {
@@ -1797,7 +1797,7 @@
     "aliases": [
       "Zakon Za Upravlenie I Funktsionirane Na Sistemata Za Zashtita Na Natsionalnata Sigurnost"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 7
   },
   {
@@ -1807,7 +1807,7 @@
     "aliases": [
       "Zakon Za Urezhdane Na Nyakoi Trudovi I Osiguritelni Prava Na Balgarski Grazhdani"
     ],
-    "latestDate": "2016-06-07",
+    "latestDate": "2016-06-10",
     "versionCount": 2
   },
   {
@@ -1847,7 +1847,7 @@
     "aliases": [
       "Zakon Za Ustroystvoto I Zastroyavaneto Na Stolichnata Obshtina"
     ],
-    "latestDate": "2018-04-10",
+    "latestDate": "2018-04-13",
     "versionCount": 9
   },
   {
@@ -1887,7 +1887,7 @@
     "aliases": [
       "Zakon Za Voennata Politsiya"
     ],
-    "latestDate": "2026-06-30",
+    "latestDate": "2026-07-03",
     "versionCount": 10
   },
   {
@@ -1897,7 +1897,7 @@
     "aliases": [
       "Zakon Za Voennite Pametnitsi"
     ],
-    "latestDate": "2017-08-01",
+    "latestDate": "2017-08-04",
     "versionCount": 4
   },
   {
@@ -1917,7 +1917,7 @@
     "aliases": [
       "Zakon Za Vinoto I Spirtnite Napitki"
     ],
-    "latestDate": "2026-06-16",
+    "latestDate": "2026-06-19",
     "versionCount": 15
   },
   {
@@ -1939,7 +1939,7 @@
       "Закон за здравето"
     ],
     "latestDate": "2026-11-01",
-    "versionCount": 114
+    "versionCount": 113
   },
   {
     "code": "ZZAQP",
@@ -1958,7 +1958,7 @@
     "aliases": [
       "Zakon Za Zashtita Pri Bedstviya"
     ],
-    "latestDate": "2020-07-07",
+    "latestDate": "2020-07-10",
     "versionCount": 24
   },
   {
@@ -2018,7 +2018,7 @@
     "aliases": [
       "Zakon Za Zadalzheniyata Kam Mezhdunarodniya Fond Za Obezshtetenie Pri Shteti, Prichineni Ot Zamarsyavane S Neft"
     ],
-    "latestDate": "2022-08-02",
+    "latestDate": "2022-08-05",
     "versionCount": 3
   },
   {
@@ -2039,7 +2039,7 @@
       "Zakon Za Zdravnoto Osiguryavane"
     ],
     "latestDate": "2026-08-01",
-    "versionCount": 137
+    "versionCount": 138
   },
   {
     "code": "ZZP",
@@ -2048,8 +2048,8 @@
     "aliases": [
       "Zakon Za Zashtita Na Potrebitelite"
     ],
-    "latestDate": "2026-09-27",
-    "versionCount": 57
+    "latestDate": "2027-02-03",
+    "versionCount": 58
   },
   {
     "code": "ZZR",
@@ -2068,7 +2068,7 @@
     "aliases": [
       "Zakon Za Zashtita Na Targovskata Tayna"
     ],
-    "latestDate": "2019-04-05",
+    "latestDate": "2019-04-08",
     "versionCount": 1
   },
   {
@@ -2080,7 +2080,7 @@
       "Закон за защита от вредното въздействие на химичните вещества и смеси"
     ],
     "latestDate": "2026-02-03",
-    "versionCount": 27
+    "versionCount": 28
   },
   {
     "code": "ZZWOS",

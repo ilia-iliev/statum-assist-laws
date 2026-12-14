@@ -4,23 +4,23 @@
   "aliases": [],
   "history": [
     {
-      "date": "2006-12-22",
-      "path": "versions/2006-12-22.md"
+      "date": "2006-12-25",
+      "path": "versions/2006-12-25.md"
     },
     {
-      "date": "2008-06-06",
-      "path": "versions/2008-06-06.md",
-      "diff_from_prev": "diffs/2006-12-22_to_2008-06-06.diff"
+      "date": "2008-06-09",
+      "path": "versions/2008-06-09.md",
+      "diff_from_prev": "diffs/2006-12-25_to_2008-06-09.diff"
     },
     {
-      "date": "2016-06-07",
-      "path": "versions/2016-06-07.md",
-      "diff_from_prev": "diffs/2008-06-06_to_2016-06-07.diff"
+      "date": "2016-06-10",
+      "path": "versions/2016-06-10.md",
+      "diff_from_prev": "diffs/2008-06-09_to_2016-06-10.diff"
     },
     {
       "date": "2018-01-01",
       "path": "versions/2018-01-01.md",
-      "diff_from_prev": "diffs/2016-06-07_to_2018-01-01.diff"
+      "diff_from_prev": "diffs/2016-06-10_to_2018-01-01.diff"
     },
     {
       "date": "2019-01-07",
