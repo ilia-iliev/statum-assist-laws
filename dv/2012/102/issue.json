@@ -34,9 +34,7 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=71193",
       "textSha256": "67c53b6b1bd0098712a16f637beb9169f05a9c79c70fdae59df32b9bd6844111",
       "path": "materials/71193.md",
-      "targetLawCodes": [
-        "ZFVS"
-      ]
+      "targetLawCodes": []
     },
     {
       "idMat": "71276",

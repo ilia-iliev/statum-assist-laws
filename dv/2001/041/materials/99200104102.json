@@ -1,12 +1,12 @@
 {
   "idMat": "99200104102",
-  "title": "Закон за изменение на Закона за устройство на територията (ДВ, бр. 1 от 2001 г.)",
+  "title": "Закон за изменение и допълнение на Закона за българското гражданство (ДВ, бр. 136 от 1998 г.)",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "targetLawCodes": [
-    "ZUT"
+    "ZBG"
   ],
-  "textSha256": "6d4c2662411a0128c459f9e3e7018fb07d0649b0e9338c7f60b5aeca36505371",
+  "textSha256": "a76f44880a2cd93759c382601bb7472a53321cc98652308d0b6aedbda28274e2",
   "path": "materials/99200104102.md"
 }

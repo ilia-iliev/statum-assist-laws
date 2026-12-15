@@ -1,10 +1,10 @@
 {
   "idMat": "99200104114",
-  "title": "Закон за рибарството и аквакултурите",
+  "title": "Закон за допълнение на Наказателния кодекс",
   "issuer": "Народно събрание",
-  "kind": "law",
+  "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "targetLawCodes": [],
-  "textSha256": "b1d628bb7fea5b92a54035f8445447ebe2fcf78f866536c2e9b9ce9845e387e1",
+  "textSha256": "66d4b74e61f6210f2819381448ab679ef2bcbba60db8eb562e05217bab312c51",
   "path": "materials/99200104114.md"
 }

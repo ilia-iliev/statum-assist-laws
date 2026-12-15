@@ -1,10 +1,12 @@
 {
   "idMat": "99200104112",
-  "title": "Закон за допълнение на Наказателния кодекс",
+  "title": "Закон за допълнение на Закона за здравното осигуряване",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": [],
-  "textSha256": "66d4b74e61f6210f2819381448ab679ef2bcbba60db8eb562e05217bab312c51",
+  "targetLawCodes": [
+    "ZZO"
+  ],
+  "textSha256": "f1627de3656061fd2b2afb0335938bf49bca2214673c1ab0c410929b4078f87d",
   "path": "materials/99200104112.md"
 }

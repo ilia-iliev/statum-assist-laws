@@ -1,12 +1,10 @@
 {
   "idMat": "99200104110",
-  "title": "Закон за допълнение на Закона за здравното осигуряване",
+  "title": "Закон за изменение на Кодекса за задължително обществено осигуряване",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": [
-    "ZZO"
-  ],
-  "textSha256": "f1627de3656061fd2b2afb0335938bf49bca2214673c1ab0c410929b4078f87d",
+  "targetLawCodes": [],
+  "textSha256": "08dcb0bf086762ef09c553f39beb07a4c412b7a23d142265aed293ab5a8ac1dd",
   "path": "materials/99200104110.md"
 }

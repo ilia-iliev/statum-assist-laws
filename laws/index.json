@@ -137,6 +137,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZBG",
+    "bgCode": "ЗБГ",
+    "title": "Закон за българското гражданство",
+    "aliases": [
+      "Zakon Za Balgarskoto Grazhdanstvo"
+    ],
+    "latestDate": "2026-06-19",
+    "versionCount": 24
+  },
+  {
     "code": "ZBJE",
     "bgCode": "ЗБЖЕ",
     "title": "Закон за българския жестов език",

@@ -12,8 +12,7 @@
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [
         "ZDS2",
-        "ZK2",
-        "ZFVS"
+        "ZK2"
       ],
       "textSha256": "8a2e03fa0b75aab59ff112579ca054667286eb7683183ff3e02e169d38eccfd9",
       "path": "materials/99199812401.md"

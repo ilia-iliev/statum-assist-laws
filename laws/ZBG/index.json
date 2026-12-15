@@ -1,0 +1,126 @@
+{
+  "law_code": "ZBG",
+  "law_title": "Закон за българското гражданство",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1999-02-18",
+      "path": "versions/1999-02-18.md"
+    },
+    {
+      "date": "2001-04-27",
+      "path": "versions/2001-04-27.md",
+      "diff_from_prev": "diffs/1999-02-18_to_2001-04-27.diff"
+    },
+    {
+      "date": "2002-12-03",
+      "path": "versions/2002-12-03.md",
+      "diff_from_prev": "diffs/2001-04-27_to_2002-12-03.diff"
+    },
+    {
+      "date": "2007-07-02",
+      "path": "versions/2007-07-02.md",
+      "diff_from_prev": "diffs/2002-12-03_to_2007-07-02.diff"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2007-07-02_to_2008-01-01.diff"
+    },
+    {
+      "date": "2009-09-15",
+      "path": "versions/2009-09-15.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2009-09-15.diff"
+    },
+    {
+      "date": "2009-10-19",
+      "path": "versions/2009-10-19.md",
+      "diff_from_prev": "diffs/2009-09-15_to_2009-10-19.diff"
+    },
+    {
+      "date": "2010-05-03",
+      "path": "versions/2010-05-03.md",
+      "diff_from_prev": "diffs/2009-10-19_to_2010-05-03.diff"
+    },
+    {
+      "date": "2012-02-10",
+      "path": "versions/2012-02-10.md",
+      "diff_from_prev": "diffs/2010-05-03_to_2012-02-10.diff"
+    },
+    {
+      "date": "2012-03-16",
+      "path": "versions/2012-03-16.md",
+      "diff_from_prev": "diffs/2012-02-10_to_2012-03-16.diff"
+    },
+    {
+      "date": "2013-02-22",
+      "path": "versions/2013-02-22.md",
+      "diff_from_prev": "diffs/2012-03-16_to_2013-02-22.diff"
+    },
+    {
+      "date": "2013-07-26",
+      "path": "versions/2013-07-26.md",
+      "diff_from_prev": "diffs/2013-02-22_to_2013-07-26.diff"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2013-07-26_to_2013-08-02.diff"
+    },
+    {
+      "date": "2013-12-20",
+      "path": "versions/2013-12-20.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2013-12-20.diff"
+    },
+    {
+      "date": "2014-11-28",
+      "path": "versions/2014-11-28.md",
+      "diff_from_prev": "diffs/2013-12-20_to_2014-11-28.diff"
+    },
+    {
+      "date": "2015-02-23",
+      "path": "versions/2015-02-23.md",
+      "diff_from_prev": "diffs/2014-11-28_to_2015-02-23.diff"
+    },
+    {
+      "date": "2015-03-24",
+      "path": "versions/2015-03-24.md",
+      "diff_from_prev": "diffs/2015-02-23_to_2015-03-24.diff"
+    },
+    {
+      "date": "2016-12-30",
+      "path": "versions/2016-12-30.md",
+      "diff_from_prev": "diffs/2015-03-24_to_2016-12-30.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2016-12-30_to_2019-01-01.diff"
+    },
+    {
+      "date": "2021-03-15",
+      "path": "versions/2021-03-15.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2021-03-15.diff"
+    },
+    {
+      "date": "2022-03-18",
+      "path": "versions/2022-03-18.md",
+      "diff_from_prev": "diffs/2021-03-15_to_2022-03-18.diff"
+    },
+    {
+      "date": "2022-04-04",
+      "path": "versions/2022-04-04.md",
+      "diff_from_prev": "diffs/2022-03-18_to_2022-04-04.diff"
+    },
+    {
+      "date": "2026-01-29",
+      "path": "versions/2026-01-29.md",
+      "diff_from_prev": "diffs/2022-04-04_to_2026-01-29.diff"
+    },
+    {
+      "date": "2026-06-19",
+      "path": "versions/2026-06-19.md",
+      "diff_from_prev": "diffs/2026-01-29_to_2026-06-19.diff"
+    }
+  ]
+}

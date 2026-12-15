@@ -12,9 +12,7 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=48897",
       "textSha256": "2543f0652b6b239ef1947e3c83237f03840a5280c5e38e21521f10d5f096c239",
       "path": "materials/48897.md",
-      "targetLawCodes": [
-        "ZFVS"
-      ]
+      "targetLawCodes": []
     },
     {
       "idMat": "48898",

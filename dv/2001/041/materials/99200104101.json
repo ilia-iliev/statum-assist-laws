@@ -1,11 +1,12 @@
 {
   "idMat": "99200104101",
-  "title": "Закон за допълнение на Закона за здравното осигуряване",
+  "title": "Закон за изменение на Закона за устройство на територията (ДВ, бр. 1 от 2001 г.)",
   "issuer": "Народно събрание",
   "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": [],
-  "textSha256": "124b29af2716a7572d123965c9efb70cea095d9c4ddba0cf93ed0446ccfefb34",
-  "path": "materials/99200104101.md",
-  "note": "Read by hand from page 10 of the PDF of the issue (ДВ бр. 41/2001): its text layer has no usable encoding. Checked against the page image."
+  "targetLawCodes": [
+    "ZUT"
+  ],
+  "textSha256": "239ede682577c9318324a9d539843ea9501f272a59b42ddcbe296d5ce994a4cf",
+  "path": "materials/99200104101.md"
 }

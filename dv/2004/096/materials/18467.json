@@ -8,7 +8,6 @@
   "path": "materials/18467.md",
   "targetLawCodes": [
     "ZS3",
-    "ZMSP",
-    "ZNFOIS"
+    "ZMSP"
   ]
 }
