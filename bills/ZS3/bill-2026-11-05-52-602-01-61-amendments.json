@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-14T10:37:26.883Z",
+    "validatedAt": "2026-12-14T22:09:31.060Z",
     "totalOperations": 111,
     "appliedOperations": 96,
     "skippedOperations": [
@@ -151,8 +151,8 @@
       "newText": "",
       "description": "Отменя чл. 48, ал. 10",
       "quotes": [],
-      "beforeHash": "f1655c73ffa71547c5eaf7cb60dbef35239fcdbc23089c07b426f12175beb49d",
-      "afterHash": "db5941682895f4fd05239a96a5cfab845c450983b2d4fc99745b35b68ae86bd0",
+      "beforeHash": "15a5b61f3124559faf80824204b40fbeb287fe5eaefd68953d3d29c213269b7d",
+      "afterHash": "35ddfc965c738574aa9db5a1bfbc7d8291f38ff64b9c0a546e18edb7d3cd0c70",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -197,8 +197,8 @@
       "quotes": [
         "ал. 1"
       ],
-      "beforeHash": "db5941682895f4fd05239a96a5cfab845c450983b2d4fc99745b35b68ae86bd0",
-      "afterHash": "40a741d05c312ac43ae16df64f8278d3fb229c334ec9f86274bc86e0d116a23c",
+      "beforeHash": "35ddfc965c738574aa9db5a1bfbc7d8291f38ff64b9c0a546e18edb7d3cd0c70",
+      "afterHash": "e6b227fff92d1aececa37606388176775c2721a94ac3f6c6c84c471a88717406",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -233,8 +233,8 @@
       "quotes": [
         "10"
       ],
-      "beforeHash": "40a741d05c312ac43ae16df64f8278d3fb229c334ec9f86274bc86e0d116a23c",
-      "afterHash": "1bed4cd96d0ff8d7a3c972aa3c768e84cf4ae7de956a583d75d75617376f426f",
+      "beforeHash": "e6b227fff92d1aececa37606388176775c2721a94ac3f6c6c84c471a88717406",
+      "afterHash": "74e8132163a1dce620581fbcf3c460598a3f11dd63d27a728980c23046568979",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -284,8 +284,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "1bed4cd96d0ff8d7a3c972aa3c768e84cf4ae7de956a583d75d75617376f426f",
-      "afterHash": "c7e349196df58d1c8ca373c3a6010bd5a867506f084af2e028dbe3092a6f87f7",
+      "beforeHash": "74e8132163a1dce620581fbcf3c460598a3f11dd63d27a728980c23046568979",
+      "afterHash": "3aaacc692cd95164fe0dd41f1fe4e2cfd5ac5fda54f0aadcf5abc2c379143b90",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -335,8 +335,8 @@
       "quotes": [
         "13"
       ],
-      "beforeHash": "c7e349196df58d1c8ca373c3a6010bd5a867506f084af2e028dbe3092a6f87f7",
-      "afterHash": "65dadb37455f54d09de0b49538cd6419a9aa8a159318a1e528cb752826e2014c",
+      "beforeHash": "3aaacc692cd95164fe0dd41f1fe4e2cfd5ac5fda54f0aadcf5abc2c379143b90",
+      "afterHash": "f89a5d2b16fe67ffc970dd86e063238c74d2b5b3b397c425837699432d5fe144",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -378,8 +378,8 @@
       "quotes": [
         "12"
       ],
-      "beforeHash": "65dadb37455f54d09de0b49538cd6419a9aa8a159318a1e528cb752826e2014c",
-      "afterHash": "6bd37e8577ec32bdde8caf403112b3afd4e5a05dc73a210ff289fa8922d71e55",
+      "beforeHash": "f89a5d2b16fe67ffc970dd86e063238c74d2b5b3b397c425837699432d5fe144",
+      "afterHash": "448ec7f4bd2a321614f7bc31132e7096b409e0c4ac0f56d95e2dafa73da03f86",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -423,8 +423,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "6bd37e8577ec32bdde8caf403112b3afd4e5a05dc73a210ff289fa8922d71e55",
-      "afterHash": "d9c15bebaa88c1081271a39c18d8937cc77af1a0e98b97def4d61f672ffe36c4",
+      "beforeHash": "448ec7f4bd2a321614f7bc31132e7096b409e0c4ac0f56d95e2dafa73da03f86",
+      "afterHash": "c6363fb1d4f452f9d5528b16210ebd5035ec2480bf6d0c067c23294f98f005af",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -469,8 +469,8 @@
       "quotes": [
         "и клоновете на чуждестранните юридически лица с нестопанска цел"
       ],
-      "beforeHash": "d9c15bebaa88c1081271a39c18d8937cc77af1a0e98b97def4d61f672ffe36c4",
-      "afterHash": "087c3168ff5484494edcefc472631039efe32f68f4012b1fb9130ced128519a0",
+      "beforeHash": "c6363fb1d4f452f9d5528b16210ebd5035ec2480bf6d0c067c23294f98f005af",
+      "afterHash": "4114591e57393683fe8b06b3d3bfb630a4beea4e5861c023c8f41f74beddcd34",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -498,8 +498,8 @@
       "quotes": [
         "50 000 евро"
       ],
-      "beforeHash": "087c3168ff5484494edcefc472631039efe32f68f4012b1fb9130ced128519a0",
-      "afterHash": "a1ad1d2c550fada5d9bcb70bad861a6d4e2f2e2569620d6dcaf3724f05311a19",
+      "beforeHash": "4114591e57393683fe8b06b3d3bfb630a4beea4e5861c023c8f41f74beddcd34",
+      "afterHash": "dd59a4d05e4dd9a90695c8cacdf6832a7039b1cf501e62e5c421e29f685017cf",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -537,8 +537,8 @@
       "quotes": [
         "130 000 евро"
       ],
-      "beforeHash": "a1ad1d2c550fada5d9bcb70bad861a6d4e2f2e2569620d6dcaf3724f05311a19",
-      "afterHash": "357c5f7ae02575a5cdb19ca8a9117c2e234c9be6d70c460370bdda40f165edc6",
+      "beforeHash": "dd59a4d05e4dd9a90695c8cacdf6832a7039b1cf501e62e5c421e29f685017cf",
+      "afterHash": "a960d9920cefc65c0fa817fa60bfff47d89a2d5fa43b47ed58d12c621683580f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -575,8 +575,8 @@
       "quotes": [
         "130 000 евро"
       ],
-      "beforeHash": "357c5f7ae02575a5cdb19ca8a9117c2e234c9be6d70c460370bdda40f165edc6",
-      "afterHash": "308b3f845caff089f3cb35f565f2d823fcbb1e4582276f57decd8facdb50a4d0",
+      "beforeHash": "a960d9920cefc65c0fa817fa60bfff47d89a2d5fa43b47ed58d12c621683580f",
+      "afterHash": "7e9c8ce93a8714ec7ee797253dafcbd083e63ddf4462861a43c386269293b034",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -620,8 +620,8 @@
       "quotes": [
         "2 050 000 евро"
       ],
-      "beforeHash": "308b3f845caff089f3cb35f565f2d823fcbb1e4582276f57decd8facdb50a4d0",
-      "afterHash": "6a1056d9de7ec04d0d6dcbaa7d57aaa824e8f735e027d54847071ba27e4822ce",
+      "beforeHash": "7e9c8ce93a8714ec7ee797253dafcbd083e63ddf4462861a43c386269293b034",
+      "afterHash": "22675f054dfadc709fe266d073d87e9efc0f2a17bab5479b5cc3b1d3a0d86ff7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -668,8 +668,8 @@
       "quotes": [
         "4 100 000 евро"
       ],
-      "beforeHash": "6a1056d9de7ec04d0d6dcbaa7d57aaa824e8f735e027d54847071ba27e4822ce",
-      "afterHash": "3cbe92d52fb88f8d9da442782c5a7aae04626753a97f5bfd58860b1585cae84d",
+      "beforeHash": "22675f054dfadc709fe266d073d87e9efc0f2a17bab5479b5cc3b1d3a0d86ff7",
+      "afterHash": "18e2a2de40b5268bdd057137d2ce111ab6f752c5000460ed3497f7a2bdf7ac1c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -715,8 +715,8 @@
       "quotes": [
         "510 000 евро"
       ],
-      "beforeHash": "3cbe92d52fb88f8d9da442782c5a7aae04626753a97f5bfd58860b1585cae84d",
-      "afterHash": "6f6b43986d661ad286fc26e315a18bef32bbb52c3807783d8fbccf417cdf7c52",
+      "beforeHash": "18e2a2de40b5268bdd057137d2ce111ab6f752c5000460ed3497f7a2bdf7ac1c",
+      "afterHash": "2601a984132724619eb345eac2693ace83389a29453e1dc5878ab16c00fe0c17",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -765,8 +765,8 @@
       "quotes": [
         "1 020 000 евро"
       ],
-      "beforeHash": "6f6b43986d661ad286fc26e315a18bef32bbb52c3807783d8fbccf417cdf7c52",
-      "afterHash": "cbf29e09d86f98482cb2c5a82295314b43dffefe8d219a2b453aa857c235a1c4",
+      "beforeHash": "2601a984132724619eb345eac2693ace83389a29453e1dc5878ab16c00fe0c17",
+      "afterHash": "bf0c7c8195e4b85bc60182dce21ecfd0474354e97a2393d294fc27fe50adc405",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -815,8 +815,8 @@
       "quotes": [
         "510 000 евро"
       ],
-      "beforeHash": "cbf29e09d86f98482cb2c5a82295314b43dffefe8d219a2b453aa857c235a1c4",
-      "afterHash": "366de278f83f7dceed15fb1e08424a02917d2fe0f075625e88abcc193be3dedd",
+      "beforeHash": "bf0c7c8195e4b85bc60182dce21ecfd0474354e97a2393d294fc27fe50adc405",
+      "afterHash": "0b5385ff2af340e848718f9e5ac573837d94cf9149ae64c8f85d05492f01d102",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -865,8 +865,8 @@
         "ограничена сигурност по устойчивостта"
       ],
       "everywhere": true,
-      "beforeHash": "366de278f83f7dceed15fb1e08424a02917d2fe0f075625e88abcc193be3dedd",
-      "afterHash": "85b08881d1271a8751d6cea3a70fccb30628149498f3af981254ba3f8d42dcf7",
+      "beforeHash": "0b5385ff2af340e848718f9e5ac573837d94cf9149ae64c8f85d05492f01d102",
+      "afterHash": "204de79efb48dcb9dea8b32694a5d141e9617fabc8748b834257744327e563da",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -900,8 +900,8 @@
       "quotes": [
         "(2) Одиторското заключение за изразяване на ограничена сигурност по устойчивостта се изготвя по начин, съобразен с правото на защитените предприятия във веригата на стойността да откажат да предоставят на отчитащото се предприятие информация, която надвишава информацията, посочена в доброволните стандарти."
       ],
-      "beforeHash": "85b08881d1271a8751d6cea3a70fccb30628149498f3af981254ba3f8d42dcf7",
-      "afterHash": "8e529155569538dcd9d9fa634b4e8dc2595b7744f805aa8f81b3169ea22c5ccc",
+      "beforeHash": "204de79efb48dcb9dea8b32694a5d141e9617fabc8748b834257744327e563da",
+      "afterHash": "b86f6124b6510ae0c214e9d94d54bacecd71fb809b2165cc6c10a5135ff7be21",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -930,8 +930,8 @@
       "quotes": [
         "одиторско заключение"
       ],
-      "beforeHash": "8e529155569538dcd9d9fa634b4e8dc2595b7744f805aa8f81b3169ea22c5ccc",
-      "afterHash": "3d94ecbeab11c1be301fc771db17c161bc733cc7e1ffe7110fc4a414f8812e10",
+      "beforeHash": "b86f6124b6510ae0c214e9d94d54bacecd71fb809b2165cc6c10a5135ff7be21",
+      "afterHash": "ef11f2565ebd9621a89de8a0bb5d6bfae4d5c94a3fcf74c87ccf9912c766fa4a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -976,8 +976,8 @@
       "quotes": [
         "сигурност"
       ],
-      "beforeHash": "3d94ecbeab11c1be301fc771db17c161bc733cc7e1ffe7110fc4a414f8812e10",
-      "afterHash": "84837dcae0ae3404f6e6f447dfb3ce86a31e53cea2fd1a59fa0eac03dcf642cd",
+      "beforeHash": "ef11f2565ebd9621a89de8a0bb5d6bfae4d5c94a3fcf74c87ccf9912c766fa4a",
+      "afterHash": "3d1f6b0021bf2a3ac21f981457636550f414d7ef5595302b69b315770894c0c6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -985,7 +985,7 @@
         ],
         "contextAfter": [],
         "expandedContextBefore": [
-          "**(13)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
+          "**(13)** (Нова - ДВ, бр. 95 от 2016 г., предишна ал. 11, изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
           "1. (нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г.) не са заявили за обявяване годишните си финансови отчети за предходната година в сроковете по ал. 1 и 2; списъкът се предоставя в срок до 31 октомври на текущата година;",
           "2. (нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г.) са заявили за обявяване в търговския регистър и регистъра за юридическите лица с нестопанска цел декларация по ал. 9, т. 2; списъкът се предоставя в срок до 31 юли на текущата година.",
           "**(14)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Списъците по ал. 13 следва да съдържат наименованието на предприятието и ЕИК от търговския регистър и регистъра на юридическите лица с нестопанска цел."
@@ -1017,8 +1017,8 @@
       "quotes": [
         "Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период"
       ],
-      "beforeHash": "84837dcae0ae3404f6e6f447dfb3ce86a31e53cea2fd1a59fa0eac03dcf642cd",
-      "afterHash": "11c3f08eea9cdb6db60d6bb3fdb0a976fb4600de84151966524e49001532eaed",
+      "beforeHash": "3d1f6b0021bf2a3ac21f981457636550f414d7ef5595302b69b315770894c0c6",
+      "afterHash": "0320b41424578b839a24eb191426308f54f357e716f65252cfa1dbcec661970b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1059,8 +1059,8 @@
       "quotes": [
         "Предприятията, които към 31 декември на отчетния период надвишават едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период"
       ],
-      "beforeHash": "11c3f08eea9cdb6db60d6bb3fdb0a976fb4600de84151966524e49001532eaed",
-      "afterHash": "aea474d57a9fe656ef766ae9a741531ed6b1b764d7f9d8531316c509c1f1e93d",
+      "beforeHash": "0320b41424578b839a24eb191426308f54f357e716f65252cfa1dbcec661970b",
+      "afterHash": "039bf23c7cdfa485cfe450287ccfa2578528d18ee51497c8ccaa0f0c71120acd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1100,8 +1100,8 @@
       "newText": "",
       "description": "Отменя чл. 41, ал. 2, т. 1",
       "quotes": [],
-      "beforeHash": "aea474d57a9fe656ef766ae9a741531ed6b1b764d7f9d8531316c509c1f1e93d",
-      "afterHash": "9d6db28d11ae8ffb0b7510019d723da94356434bf0ea5d0564d6640c33ae59d0",
+      "beforeHash": "039bf23c7cdfa485cfe450287ccfa2578528d18ee51497c8ccaa0f0c71120acd",
+      "afterHash": "b90fe268a1a98b26aa2521819413f94727188b1030d02b99046413798a9f94ed",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1141,8 +1141,8 @@
       "quotes": [
         "Отчитащите се предприятия по чл. 41, ал. 1"
       ],
-      "beforeHash": "9d6db28d11ae8ffb0b7510019d723da94356434bf0ea5d0564d6640c33ae59d0",
-      "afterHash": "3fa5735bfe6ef1afbc70956d6d67ed1649eff61da5df419ce358e95e91c60e9c",
+      "beforeHash": "b90fe268a1a98b26aa2521819413f94727188b1030d02b99046413798a9f94ed",
+      "afterHash": "f1d84034a6e8ce76dc509a21edb3c6213460d5faaa7bb8c60601ff3a1aafefb5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1191,8 +1191,8 @@
       "quotes": [
         "отчитащото се предприятие"
       ],
-      "beforeHash": "3fa5735bfe6ef1afbc70956d6d67ed1649eff61da5df419ce358e95e91c60e9c",
-      "afterHash": "f4a22b5ffe690def186241103a5ac025cbf75231be845fe5df8c6d5417b1f91d",
+      "beforeHash": "f1d84034a6e8ce76dc509a21edb3c6213460d5faaa7bb8c60601ff3a1aafefb5",
+      "afterHash": "2a4b412229180be68e940e5d88e3e072755c4a08bf9ba5392c8fe01642f2b60d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1241,8 +1241,8 @@
       "quotes": [
         "(7) Отчитащото се предприятие може да не включи в отчета си за устойчивостта следното:\n1. по изключение, информация, чието оповестяване би нанесло сериозна вреда на търговската позиция на предприятието, когато са изпълнени едновременно следните условия:\nа) подобен пропуск не пречи на обективното и балансирано разбиране за развитието, резултатите от дейността и състоянието на предприятието или на свързаните с него основни рискове или основни въздействия;\nб) предприятието не може да представи информацията на обобщена основа или по друг начин, който би му позволил да постигне целите на отчитането по устойчивостта, без това да нанесе сериозна вреда на търговската позиция на предприятието.\n2. информация, съответстваща на интелектуален капитал, интелектуална собственост, ноу-хау, технологична информация или резултати от иновации, когато тази информация е търговска тайна съгласно определението в чл. 3 от Закона за защита на търговската тайна;\n3. класифицирана информация съгласно определението в чл. 2, т. 7 от Регламент (ЕС) 2023/2418 на Европейския парламент и на Съвета от 18 октомври 2023 година за създаване на Инструмент за укрепване на европейската отбранителна промишленост чрез съвместни поръчки (ОВ, L 2023/2418 от 26 октомври 2023 г.);\n4. друга информация, която се ползва от защита от неразрешен достъп или разкриване с оглед на задължения, предвидени в други правни актове на Европейския съюз или в българското законодателство, или за да се гарантира неприкосновеността на личния живот или сигурността на физическо лице, или сигурността на юридическо лице."
       ],
-      "beforeHash": "f4a22b5ffe690def186241103a5ac025cbf75231be845fe5df8c6d5417b1f91d",
-      "afterHash": "b0868ca699169aa94a9621e77b52d8a706c4740fad15c2a1b24ab94cb770502d",
+      "beforeHash": "2a4b412229180be68e940e5d88e3e072755c4a08bf9ba5392c8fe01642f2b60d",
+      "afterHash": "d6669f94896dd02df8b6fe93377e8ec8ebedc94f25ebddcd01144f8bef4e54cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1291,8 +1291,8 @@
       "quotes": [
         "(8) Отчитащо се предприятие прилага ал. 7 само ако за информацията, която не е включена в отчета за устойчивостта, са изпълнени едновременно и следните условия:\n1. предприятието е оповестило факта, че информация по съответната точка от 1 до 4 на ал. 7 не е включена в отчета за устойчивостта;\n2. предприятието оценява към края на всеки отчетен период дали са налице основанията информацията да не бъде включвана в отчета за устойчивостта."
       ],
-      "beforeHash": "b0868ca699169aa94a9621e77b52d8a706c4740fad15c2a1b24ab94cb770502d",
-      "afterHash": "cf11a12987bded760930155d44f79ad9232a2ff5a6f98dc4d5a2cfd00affbd21",
+      "beforeHash": "d6669f94896dd02df8b6fe93377e8ec8ebedc94f25ebddcd01144f8bef4e54cc",
+      "afterHash": "3081d386effa99f711709dd8b2ef88b7abbc42001c63d65fde101e7017f8faff",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1339,8 +1339,8 @@
       "quotes": [
         "(9) Информацията по ал. 1 - 8 се оповестява в съответствие с изискванията на Европейските стандарти за отчитане на устойчивостта."
       ],
-      "beforeHash": "cf11a12987bded760930155d44f79ad9232a2ff5a6f98dc4d5a2cfd00affbd21",
-      "afterHash": "76c0c5826afb529cd2e5ade673ecc4fe7ff317f88d36a58b97030d1554923678",
+      "beforeHash": "3081d386effa99f711709dd8b2ef88b7abbc42001c63d65fde101e7017f8faff",
+      "afterHash": "974e81bb768935ef800590f2d9608422e96bb6f0325d2edfd448d305ff6443a6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1387,8 +1387,8 @@
       "newText": "",
       "description": "Отменя чл. 48, ал. 11",
       "quotes": [],
-      "beforeHash": "76c0c5826afb529cd2e5ade673ecc4fe7ff317f88d36a58b97030d1554923678",
-      "afterHash": "caaa8d7c00743699e0016324deb58cf46393f21e30b48e7376047116ff6d456d",
+      "beforeHash": "974e81bb768935ef800590f2d9608422e96bb6f0325d2edfd448d305ff6443a6",
+      "afterHash": "de68a6998d9fbc498b5c20db1fa849bc5ca3bc83b0887544d7051480690c6ad6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1426,8 +1426,8 @@
       "newText": "",
       "description": "Отменя чл. 48, ал. 12",
       "quotes": [],
-      "beforeHash": "caaa8d7c00743699e0016324deb58cf46393f21e30b48e7376047116ff6d456d",
-      "afterHash": "531c88288c9558cb201dd44c7ed846732ac9be5e550e9a14ceffaf68b967bf9f",
+      "beforeHash": "de68a6998d9fbc498b5c20db1fa849bc5ca3bc83b0887544d7051480690c6ad6",
+      "afterHash": "6e1b67529e4c9669ab3f8ff28fdc2365d912c59bbf0f060f80b3c8e08e61932b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1463,8 +1463,8 @@
       "quotes": [
         "по чл. 48"
       ],
-      "beforeHash": "531c88288c9558cb201dd44c7ed846732ac9be5e550e9a14ceffaf68b967bf9f",
-      "afterHash": "36ac45037c6e4db410e3707ecee4f9b00a612fb9091381774e665c0bbd07106b",
+      "beforeHash": "6e1b67529e4c9669ab3f8ff28fdc2365d912c59bbf0f060f80b3c8e08e61932b",
+      "afterHash": "3f4102746b860d3c913038a700db4e39d33f6a66eb5c09c127a616f2c388dd47",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1499,8 +1499,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "36ac45037c6e4db410e3707ecee4f9b00a612fb9091381774e665c0bbd07106b",
-      "afterHash": "e2e1eacdd47bc13c848b97d16f4cd46e5ceebc534174432482c097cba4987cd0",
+      "beforeHash": "3f4102746b860d3c913038a700db4e39d33f6a66eb5c09c127a616f2c388dd47",
+      "afterHash": "561cce599004f5fbddd15a3018e53efb240dca8e055b13d012c2c0cea30b7185",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1547,8 +1547,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 1, т. 2, буква „в“",
       "quotes": [],
-      "beforeHash": "e2e1eacdd47bc13c848b97d16f4cd46e5ceebc534174432482c097cba4987cd0",
-      "afterHash": "9f50b0b318a5f8bf589fb355d28f8dc4b7e051476e31611627444e8107ff2400",
+      "beforeHash": "561cce599004f5fbddd15a3018e53efb240dca8e055b13d012c2c0cea30b7185",
+      "afterHash": "3102ac6d44abe5441813564b3af03d5a6b52045343ac05c0aec59725f90242a9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1598,8 +1598,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "9f50b0b318a5f8bf589fb355d28f8dc4b7e051476e31611627444e8107ff2400",
-      "afterHash": "e073637755bdff54606d12658c9789d51c084f423b6cf283bfd324ed1f923ef4",
+      "beforeHash": "3102ac6d44abe5441813564b3af03d5a6b52045343ac05c0aec59725f90242a9",
+      "afterHash": "2a8c8ecf06676ec2059af36c9e7e4e80849f2056c35bc5081db26482bbebcff4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1648,8 +1648,8 @@
       "newText": "",
       "description": "Изменя чл. 50, ал. 2, т. 2, буква „в“",
       "quotes": [],
-      "beforeHash": "e073637755bdff54606d12658c9789d51c084f423b6cf283bfd324ed1f923ef4",
-      "afterHash": "fde98b58ab4ae57b3d9f2d2c042b271bde69443fd3f8df4c288633fa838a29dc",
+      "beforeHash": "2a8c8ecf06676ec2059af36c9e7e4e80849f2056c35bc5081db26482bbebcff4",
+      "afterHash": "5edb7858d51aca0a3ff2e23fc91ee1dbd85dddc37283e5ead79b7ac2dd90d853",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1698,8 +1698,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "fde98b58ab4ae57b3d9f2d2c042b271bde69443fd3f8df4c288633fa838a29dc",
-      "afterHash": "bb4465f473ca390e3e1d9ef2066163a0e71748eb8768059c0da3ad8a4e75c568",
+      "beforeHash": "5edb7858d51aca0a3ff2e23fc91ee1dbd85dddc37283e5ead79b7ac2dd90d853",
+      "afterHash": "37af084ac4838f33fc05b1c22eb508f3de50b1c8e66df16f47528537ef5fb608",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1747,8 +1747,8 @@
       "quotes": [
         "заключение"
       ],
-      "beforeHash": "bb4465f473ca390e3e1d9ef2066163a0e71748eb8768059c0da3ad8a4e75c568",
-      "afterHash": "af9b5f069eca82f7bbba575ec4569a980845bee697d6370899e6a6631e39f29f",
+      "beforeHash": "37af084ac4838f33fc05b1c22eb508f3de50b1c8e66df16f47528537ef5fb608",
+      "afterHash": "25af58bdbd1392195e8839754f72e0450d3fa5d3908913a88583389f37ad5f57",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1797,8 +1797,8 @@
       "quotes": [
         "Когато са изпълнени условията на ал. 1 - 4, освобождаването се прилага и"
       ],
-      "beforeHash": "af9b5f069eca82f7bbba575ec4569a980845bee697d6370899e6a6631e39f29f",
-      "afterHash": "c5c24187d30c99951a5430c1cc76a403d30a3bc5db5b86c0e8320e1a8e2641e7",
+      "beforeHash": "25af58bdbd1392195e8839754f72e0450d3fa5d3908913a88583389f37ad5f57",
+      "afterHash": "8a8b882117af5aed768ecc9e0cf42266e0bec9aacb691cd703c38177ef35ecc0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1840,8 +1840,8 @@
       "quotes": [
         "Предприятието майка на група, която към 31 декември на отчетния период надвишава на консолидирана основа едновременно 450 000 000 евро нетни приходи от продажби и 1000 души средна численост на персонала за отчетния период"
       ],
-      "beforeHash": "c5c24187d30c99951a5430c1cc76a403d30a3bc5db5b86c0e8320e1a8e2641e7",
-      "afterHash": "ad0c05eed7059fab6e2ed1109ff787b6643f7c7bbb8dddd25bf79f1a73b48ab8",
+      "beforeHash": "8a8b882117af5aed768ecc9e0cf42266e0bec9aacb691cd703c38177ef35ecc0",
+      "afterHash": "0ca86270edb8dba508cea8f3b9b8a9fe209ffec0bb3a6e157614d8810eeb4cb0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1882,8 +1882,8 @@
       "quotes": [
         "Отчитащото се предприятие по ал. 1"
       ],
-      "beforeHash": "ad0c05eed7059fab6e2ed1109ff787b6643f7c7bbb8dddd25bf79f1a73b48ab8",
-      "afterHash": "5714aa3d4f8338d6c188adb8b7aec218c340d73bb96401e2c53e089db910e534",
+      "beforeHash": "0ca86270edb8dba508cea8f3b9b8a9fe209ffec0bb3a6e157614d8810eeb4cb0",
+      "afterHash": "aa630a14007ec9984364a40b964391ccd08300f5789c5bec006129f0918663c2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1932,8 +1932,8 @@
       "quotes": [
         "(7) Отчитащото се предприятие по ал. 1 може да не включи в консолидирания отчет за устойчивостта следното:\n1. по изключение, информация, чието оповестяване би нанесло сериозна вреда на търговската позиция на групата, когато са изпълнени едновременно следните условия:\nа) подобен пропуск не пречи на обективното и балансирано разбиране за развитието, резултатите от дейността и състоянието на групата или на свързаните с нея основни рискове или основни въздействия;\nб) отчитащото се предприятие не може да представи информацията на обобщена основа или по друг начин, който би му позволил да постигне целите на отчитането на устойчивостта, без това да нанесе сериозна вреда на търговската позиция на групата;\n2. информация, съответстваща на интелектуален капитал, интелектуална собственост, ноу-хау, технологична информация или резултати от иновации, когато тази информация е търговска тайна съгласно определението в чл. 3 от Закона за защита на търговската тайна;\n3. класифицирана информация съгласно определението в чл. 2, т. 7 от Регламент (ЕС) 2023/2418 на Европейския парламент и на Съвета от 18 октомври 2023 година за създаване на Инструмент за укрепване на европейската отбранителна промишленост чрез съвместни поръчки (ОВ, L 2023/2418 от 26 октомври 2023 г.);\n4. друга информация, която се ползва от защита от неразрешен достъп или разкриване с оглед на задължения, предвидени в други правни актове на Европейския съюз или в българското законодателство, или за да се гарантира неприкосновеността на личния живот или сигурността на физическо лице, или сигурността на юридическо лице."
       ],
-      "beforeHash": "5714aa3d4f8338d6c188adb8b7aec218c340d73bb96401e2c53e089db910e534",
-      "afterHash": "6520f458dfd14a7d9be286467ae847566ee826a94336825c8f813dbd32018d2a",
+      "beforeHash": "aa630a14007ec9984364a40b964391ccd08300f5789c5bec006129f0918663c2",
+      "afterHash": "b5f0f67e0fd66a75a1dec989645f334bd7c4f9ec9a25ffaa11a90719b806df84",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1979,8 +1979,8 @@
       "quotes": [
         "(8) Отчитащо се предприятие по ал. 1 прилага ал. 7 само ако за информацията, която не е включена в отчета за устойчивостта, са изпълнени едновременно и следните условия:\n1. в консолидирания отчет за устойчивостта отчитащото се предприятие е оповестило факта, че информация по съответната точка от 1 до 4 на ал. 7 не е включена;\n2. отчитащото се предприятие оценява към края на всеки отчетен период дали са налице основанията информацията да не бъде включвана в консолидирания отчет за устойчивостта."
       ],
-      "beforeHash": "6520f458dfd14a7d9be286467ae847566ee826a94336825c8f813dbd32018d2a",
-      "afterHash": "83caede9a259f54d17223ba5eb3db47eefe0697c3e1a99cc89272b89ec72e49c",
+      "beforeHash": "b5f0f67e0fd66a75a1dec989645f334bd7c4f9ec9a25ffaa11a90719b806df84",
+      "afterHash": "ac3adb7cb79b4bdca0a291a89fb55b86d892a5e741e8c924ae146bb91ae09dbc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2023,8 +2023,8 @@
       "quotes": [
         "отчитащото се предприятие"
       ],
-      "beforeHash": "83caede9a259f54d17223ba5eb3db47eefe0697c3e1a99cc89272b89ec72e49c",
-      "afterHash": "8d387f5891ffe6cff1ee6e48417e7a206941733d964744b0363a7b159c99218a",
+      "beforeHash": "ac3adb7cb79b4bdca0a291a89fb55b86d892a5e741e8c924ae146bb91ae09dbc",
+      "afterHash": "2e143b2b2e02df0330b4b1f73b28a2315c8676be9af9ac9b4b457efb42164eb0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2067,8 +2067,8 @@
       "quotes": [
         "(10) Когато през отчетния период в групата е извършено придобиване или сливане на предприятия, както и при напускане на групата на дъщерни предприятия, отчитащото се предприятие може да не включи в консолидирания отчет за устойчивостта за този период информация, свързана с предприятията, предмет на придобиването/сливането, или напусналите групата дъщерни предприятия."
       ],
-      "beforeHash": "8d387f5891ffe6cff1ee6e48417e7a206941733d964744b0363a7b159c99218a",
-      "afterHash": "278c9aff5b1ba8d0b00e70915195b50e8d320c1b118ea2ea22bb61fc8d992f30",
+      "beforeHash": "2e143b2b2e02df0330b4b1f73b28a2315c8676be9af9ac9b4b457efb42164eb0",
+      "afterHash": "ec5f9aec0c575e5c24ceef16f3bba1667f3a550a680a05b8d1443243a4390165",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2107,8 +2107,8 @@
       "quotes": [
         "(11) Когато отчитащото се предприятие е приложило ал. 10, то посочва това обстоятелство в консолидирания отчет за устойчивостта и включва информация относно всяко значително събитие, което е засегнало предприятието, предмет на придобиването/сливането, или напусналото групата дъщерно предприятие през отчетния период, и което оказва влияние върху въздействията на групата върху въпросите по устойчивостта, или свързаните с тях рискове или възможности."
       ],
-      "beforeHash": "278c9aff5b1ba8d0b00e70915195b50e8d320c1b118ea2ea22bb61fc8d992f30",
-      "afterHash": "50b45f7db911747e73e821d609171ecf160cd8bc11b37c4210f0c7916e57a6ea",
+      "beforeHash": "ec5f9aec0c575e5c24ceef16f3bba1667f3a550a680a05b8d1443243a4390165",
+      "afterHash": "9f0b1d8b18277db25f58dbefccccb789fbcb47cd144fbc3346d92583e490e14e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2136,8 +2136,8 @@
       "quotes": [
         "по ал. 1-8"
       ],
-      "beforeHash": "50b45f7db911747e73e821d609171ecf160cd8bc11b37c4210f0c7916e57a6ea",
-      "afterHash": "e6ad673de831a913dfe8094e5c1b511e729c58f50971c42e1d48cfdde01040f4",
+      "beforeHash": "9f0b1d8b18277db25f58dbefccccb789fbcb47cd144fbc3346d92583e490e14e",
+      "afterHash": "848aaeceecb17e1a77a43378ee17698f3f59a9013e42d4ac91aff469d5986be7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2177,8 +2177,8 @@
       "quotes": [
         "отчитащото се предприятие"
       ],
-      "beforeHash": "e6ad673de831a913dfe8094e5c1b511e729c58f50971c42e1d48cfdde01040f4",
-      "afterHash": "5dac36e472237fcaa9f024771c700f8fea2c0846df2b04863a6a0e7433bbc5e5",
+      "beforeHash": "848aaeceecb17e1a77a43378ee17698f3f59a9013e42d4ac91aff469d5986be7",
+      "afterHash": "85f7a51bcfdc4bc603a0ce3b527c5faa42da1c545d057ead8ec48efeb0c9501d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2218,8 +2218,8 @@
       "quotes": [
         "(14) Предприятие майка, което е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, може да не включва в своя консолидиран доклад за дейността консолидиран отчет за устойчивостта с информация за въздействието на групата върху въпросите по устойчивостта, както и информация за начина, по който въпросите по устойчивостта засягат развитието, резултатите и състоянието на групата."
       ],
-      "beforeHash": "5dac36e472237fcaa9f024771c700f8fea2c0846df2b04863a6a0e7433bbc5e5",
-      "afterHash": "bbc3ba036ed9610aa0aa68de033ec1203799129e0c0fc20534830907de4dafa4",
+      "beforeHash": "85f7a51bcfdc4bc603a0ce3b527c5faa42da1c545d057ead8ec48efeb0c9501d",
+      "afterHash": "1f83a6ad601a8201bef4c87435fae6a62f5da2227e9aa4b2da497ca8428d1387",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2246,8 +2246,8 @@
       "quotes": [
         "Чл. 51а. (1) Отчитащо се предприятие по чл. 41, ал. 1 или по чл. 51, ал. 1 изпълнява изискванията за отчитане на информация за веригата на стойност по чл. 48, ал. 5 или съответно чл. 51, ал. 5, като използва информация, получена пряко от предприятията в неговата верига на стойност, или оценки за тази информация, ако е целесъобразно.\n(2) Отчитащо се предприятие за целите на отчитането на устойчивостта може да поиска информация от защитено предприятие, което участва в неговата верига на стойността, при условията на ал. 3-7.\n(3) Отчитащото се предприятие може да установи дали предприятие от неговата верига на стойност е защитено предприятие въз основа на писмена декларация от това предприятие, без да извършва проверка на съдържащата се в декларацията информация.\n(4) Отчитащото се предприятие не може да се позове на декларацията по ал. 3, когато знае или разумно може да се очаква да знае, че декларацията от предприятието от неговата верига на стойност е с явно невярно съдържание.\n(5) Защитено предприятие може да откаже предоставянето на информация, превишаваща обхвата на доброволните стандарти.\n(6) Когато отчитащо се предприятие иска, пряко или непряко, информация от защитени предприятия за целите на отчитането на устойчивостта и част от или цялата такава информация превишава информацията, посочена в доброволните стандарти, отчитащото се предприятие задължително информира защитените предприятия относно:\n1. информацията, която превишава обхвата на информацията, посочена в доброволните стандарти;\n2. правото по ал. 5 на защитените предприятия да откажат предоставяне на информацията, която превишава информацията, посочена в доброволните стандарти.\n(7) Договори и други съглашения между отчитащо се и защитено предприятие не могат да съдържат задължения за защитеното предприятие да предоставя на отчитащото се предприятие с цел изпълнение на изискванията за отчитане на устойчивостта информация, превишаваща обхвата на доброволните стандарти. Всяка договорна клауза, която противоречи на предходното изречение, не е обвързваща, като това не засяга останалите клаузи на договора.\n(8) Отчитащо се предприятие, което е отчело необходимата информация за неговата верига на стойност, без да е включило информация от защитени предприятия, която превишава обхвата на доброволните стандарти, се счита, че е изпълнило задължението за отчитане на информацията за веригата на стойност по чл. 48, ал. 5 или чл. 51, ал. 5.\n(9) Алинеи 5 - 8:\n1. не засягат искания за информация за цели, различни от отчитането на устойчивостта, включително искания, свързани с провеждането на процес по комплексна проверка;\n2. не създават задължения за предприятията във веригата на стойността да предоставят информация за целите на отчитането на устойчивостта."
       ],
-      "beforeHash": "bbc3ba036ed9610aa0aa68de033ec1203799129e0c0fc20534830907de4dafa4",
-      "afterHash": "d8720103f475bdbf46a8a5e46dc188a225beacceff7d0b21c506f0045e8067d3",
+      "beforeHash": "1f83a6ad601a8201bef4c87435fae6a62f5da2227e9aa4b2da497ca8428d1387",
+      "afterHash": "674780d08b88262dba30a202a7292924e629aeef37d19f41e794ce29919ae1a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2273,8 +2273,8 @@
       "quotes": [
         "ал. 1 - 12"
       ],
-      "beforeHash": "d8720103f475bdbf46a8a5e46dc188a225beacceff7d0b21c506f0045e8067d3",
-      "afterHash": "2e4c0176c965edfe33813c58b264bbc76c4c3da742a6045d4c73f2a40e88d823",
+      "beforeHash": "674780d08b88262dba30a202a7292924e629aeef37d19f41e794ce29919ae1a7",
+      "afterHash": "538ae432b067cfcb49c63f3d621d137aef99240dd85dc3008132881f11676bd9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2309,8 +2309,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "2e4c0176c965edfe33813c58b264bbc76c4c3da742a6045d4c73f2a40e88d823",
-      "afterHash": "71694979a6a05a626cb25ee38c8bc3592f6f91f28ff3577ce6b0e66530da2cc7",
+      "beforeHash": "538ae432b067cfcb49c63f3d621d137aef99240dd85dc3008132881f11676bd9",
+      "afterHash": "d1ac4b9cb713306917d541de3e2901e9c9be6c0472fce092240c9dce65aeda2e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2360,8 +2360,8 @@
       "quotes": [
         "ал. 1 - 9 и ал. 12"
       ],
-      "beforeHash": "71694979a6a05a626cb25ee38c8bc3592f6f91f28ff3577ce6b0e66530da2cc7",
-      "afterHash": "0fba204dcc6613a6a914105960df0f85a2f45af126d5144d8831e8330809e999",
+      "beforeHash": "d1ac4b9cb713306917d541de3e2901e9c9be6c0472fce092240c9dce65aeda2e",
+      "afterHash": "e0fa29e52d82dfd4852ef795298bc8cff18262f91e3541cb16d98cd5c394cbc6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2412,8 +2412,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "0fba204dcc6613a6a914105960df0f85a2f45af126d5144d8831e8330809e999",
-      "afterHash": "8b7ed3c612e4cdd48bf422dc1af7d98dd05fba60eb7fdb4a5ec17bcba10d432f",
+      "beforeHash": "e0fa29e52d82dfd4852ef795298bc8cff18262f91e3541cb16d98cd5c394cbc6",
+      "afterHash": "db7f7532d8a21fd989f742d108049b88116225a2f57d20137eb13ecc3e962383",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2464,8 +2464,8 @@
       "quotes": [
         "ал. 1 - 9 и ал. 12"
       ],
-      "beforeHash": "8b7ed3c612e4cdd48bf422dc1af7d98dd05fba60eb7fdb4a5ec17bcba10d432f",
-      "afterHash": "d787c65940970dd3dd471313e1676c8b649fa9740d064f5583d8b3220e2ce86d",
+      "beforeHash": "db7f7532d8a21fd989f742d108049b88116225a2f57d20137eb13ecc3e962383",
+      "afterHash": "52c8af259981dacde061dba3a216e5e70cb10bc172aa8267f4ee9e579b9c41b5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2514,8 +2514,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "d787c65940970dd3dd471313e1676c8b649fa9740d064f5583d8b3220e2ce86d",
-      "afterHash": "f9fb12418f3b0fb43741b41e0de22d21ee5ac262e0979d2f438d9fa1ad421178",
+      "beforeHash": "52c8af259981dacde061dba3a216e5e70cb10bc172aa8267f4ee9e579b9c41b5",
+      "afterHash": "55fce605d0373baf57d653af3feaef2c2ef98cd55521b26537854d0f1687be75",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2563,8 +2563,8 @@
       "quotes": [
         "заключение"
       ],
-      "beforeHash": "f9fb12418f3b0fb43741b41e0de22d21ee5ac262e0979d2f438d9fa1ad421178",
-      "afterHash": "355ae860edcf1415b01f8a3de93ab45e53c850dafa34e21644f1561bb2296924",
+      "beforeHash": "55fce605d0373baf57d653af3feaef2c2ef98cd55521b26537854d0f1687be75",
+      "afterHash": "05be3fc467e856db523befdbb858e9574821a069eb850d051f7e01d58b0b84bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2613,8 +2613,8 @@
       "quotes": [
         "Когато са изпълнени условията на ал. 1- 4, освобождаването се прилага и"
       ],
-      "beforeHash": "355ae860edcf1415b01f8a3de93ab45e53c850dafa34e21644f1561bb2296924",
-      "afterHash": "8af033ce7bda19d75711ba8dca2b455e99095d5e7fae5e0053803bde7b54e8a0",
+      "beforeHash": "05be3fc467e856db523befdbb858e9574821a069eb850d051f7e01d58b0b84bb",
+      "afterHash": "a20039918b17e608d81c36cacd748190586158dc0fcc56b0df5cf5f375a3d983",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2655,8 +2655,8 @@
       "quotes": [
         "(1) Дъщерни предприятия на крайно предприятие майка, регулирано от законодателството на трета държава, публикуват консолидирания отчет за устойчивостта на предприятието от трета държава, ако към 31 декември на предходния отчетен период нетните приходи от продажби на дъщерното предприятие надвишават 200 000 000 евро съгласно неговия индивидуален годишен финансов отчет."
       ],
-      "beforeHash": "8af033ce7bda19d75711ba8dca2b455e99095d5e7fae5e0053803bde7b54e8a0",
-      "afterHash": "aece7514be66a2120c69f73f362508ca0f621f16c8f0e17e794bc159609fb7ef",
+      "beforeHash": "a20039918b17e608d81c36cacd748190586158dc0fcc56b0df5cf5f375a3d983",
+      "afterHash": "388025e294593dc989b0cf7f1f401b2c4f1a57331b9fd6c93cafee9ce8a450aa",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2699,8 +2699,8 @@
       "quotes": [
         "450 000 000 евро за всеки от последните два поредни годишни отчетни периода на крайното предприятие майка от трета държава"
       ],
-      "beforeHash": "aece7514be66a2120c69f73f362508ca0f621f16c8f0e17e794bc159609fb7ef",
-      "afterHash": "b2d04fb39585329214492706e612a8ee3dad8852f86e474a9fbb9e5dcdd66167",
+      "beforeHash": "388025e294593dc989b0cf7f1f401b2c4f1a57331b9fd6c93cafee9ce8a450aa",
+      "afterHash": "98f776f245684110eb4d8dc6ee9025b67e029b1b4ba107dc67cc77be63a37917",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2745,8 +2745,8 @@
       "quotes": [
         "по чл. 51, ал. 2, т. 1, букви „в“ - „д“, т. 2 - 6 и, когато е приложимо, по чл. 51, ал. 2, т. 8"
       ],
-      "beforeHash": "b2d04fb39585329214492706e612a8ee3dad8852f86e474a9fbb9e5dcdd66167",
-      "afterHash": "febf101cbd2a1bab887252d6c10204b1f5b60e082ed53467aa507273d1c3de2a",
+      "beforeHash": "98f776f245684110eb4d8dc6ee9025b67e029b1b4ba107dc67cc77be63a37917",
+      "afterHash": "56b8a6dd89c3fd55cd8a2f0265e7c29d52fd131d79ca823869d5d43e335a4589",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2793,8 +2793,8 @@
       "quotes": [
         "450 000 000 евро за всеки от последните два поредни годишни отчетни периода на предприятието от трета държава"
       ],
-      "beforeHash": "febf101cbd2a1bab887252d6c10204b1f5b60e082ed53467aa507273d1c3de2a",
-      "afterHash": "d2589cda8a4c9ad30bac849592b37d5971e19771e4864aee9e7e2902d4b2c318",
+      "beforeHash": "56b8a6dd89c3fd55cd8a2f0265e7c29d52fd131d79ca823869d5d43e335a4589",
+      "afterHash": "f4d1fa867e0beb66d2a84701e1818267481c0196ee0585a57e353f3c23e8df02",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2845,8 +2845,8 @@
       "quotes": [
         "200 000 000"
       ],
-      "beforeHash": "d2589cda8a4c9ad30bac849592b37d5971e19771e4864aee9e7e2902d4b2c318",
-      "afterHash": "72e39f4bce39edaaf05d31b1507e9ce8877aee44f4c7904300a926d0ee8ec09a",
+      "beforeHash": "f4d1fa867e0beb66d2a84701e1818267481c0196ee0585a57e353f3c23e8df02",
+      "afterHash": "e3ce45f69e143c719c3fd8dda8c60b638b093f6cf2189809912ba6253695b12f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2895,8 +2895,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "72e39f4bce39edaaf05d31b1507e9ce8877aee44f4c7904300a926d0ee8ec09a",
-      "afterHash": "0482d07f50099dd63007940e2048e1b13dfc2a55a8a69ef062e736a82846d913",
+      "beforeHash": "e3ce45f69e143c719c3fd8dda8c60b638b093f6cf2189809912ba6253695b12f",
+      "afterHash": "2fd2a48f38d41db8574f89087e738dfe62ce925883db19499f22a9d90e7aadb6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2939,8 +2939,8 @@
       "quotes": [
         "заключение"
       ],
-      "beforeHash": "0482d07f50099dd63007940e2048e1b13dfc2a55a8a69ef062e736a82846d913",
-      "afterHash": "4201c038221cb4495be32d1321764220a8ddf58d738b087a5ae278ed64823f3e",
+      "beforeHash": "2fd2a48f38d41db8574f89087e738dfe62ce925883db19499f22a9d90e7aadb6",
+      "afterHash": "8e3220415e5a05feb943a51e44e9e1349b9c0e0ca9fc11d20f08a3ac17f25667",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2983,8 +2983,8 @@
       "quotes": [
         "одиторското заключение"
       ],
-      "beforeHash": "4201c038221cb4495be32d1321764220a8ddf58d738b087a5ae278ed64823f3e",
-      "afterHash": "9d28b91e13e1cfc0514a44683492818c9f815a3282d73926b43006774be66850",
+      "beforeHash": "8e3220415e5a05feb943a51e44e9e1349b9c0e0ca9fc11d20f08a3ac17f25667",
+      "afterHash": "09ac2295d3f460b19e41161ee38dc650ddc6cf6d9edbea90a8ce2fa3dc3d7d59",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3025,8 +3025,8 @@
       "quotes": [
         "(11) Когато предприятието от трета държава е финансово холдингово дружество, чиито дъщерни предприятия имат бизнес модели и дейности, които са независими едни от други, дъщерните предприятия по ал. 1 и клоновете по ал. 4 могат да не публикуват консолидирания отчет за устойчивостта на предприятието от трета държава."
       ],
-      "beforeHash": "9d28b91e13e1cfc0514a44683492818c9f815a3282d73926b43006774be66850",
-      "afterHash": "78d2ebd558c6011c9efefc9bbe7b4b1f650bbf5380713fc456480954f9e04279",
+      "beforeHash": "09ac2295d3f460b19e41161ee38dc650ddc6cf6d9edbea90a8ce2fa3dc3d7d59",
+      "afterHash": "3672e75b1afacad7660c66b1c076e1da0874e114c159498989e2e66933528a32",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3054,8 +3054,8 @@
       "quotes": [
         "3 700 до 11 150 евро"
       ],
-      "beforeHash": "78d2ebd558c6011c9efefc9bbe7b4b1f650bbf5380713fc456480954f9e04279",
-      "afterHash": "86cef0c831209e77a44fbcc8becc2acc14aec360d1ed28ff9ff6e0ca2986c1e6",
+      "beforeHash": "3672e75b1afacad7660c66b1c076e1da0874e114c159498989e2e66933528a32",
+      "afterHash": "f1010af3fb44c9fb58e136a5356930eeb1f03caccdf70b3964c7a422e7e128f0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3090,8 +3090,8 @@
       "quotes": [
         "7 450 до 14 900 евро"
       ],
-      "beforeHash": "86cef0c831209e77a44fbcc8becc2acc14aec360d1ed28ff9ff6e0ca2986c1e6",
-      "afterHash": "294d2b53598365825c34922c120d76672366d7d8fc08a9ed22d2b6699c06be08",
+      "beforeHash": "f1010af3fb44c9fb58e136a5356930eeb1f03caccdf70b3964c7a422e7e128f0",
+      "afterHash": "1d29524a309b690cde3c3335e5c5a62d7ea47baa3ea8ac8ed57a3b252b3b8085",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3126,8 +3126,8 @@
       "quotes": [
         "10 200 до 102 250 евро"
       ],
-      "beforeHash": "294d2b53598365825c34922c120d76672366d7d8fc08a9ed22d2b6699c06be08",
-      "afterHash": "cece33f795a8b55ae6ce906271224fe182dc05a8d046c17a44bf950936fbbc8f",
+      "beforeHash": "1d29524a309b690cde3c3335e5c5a62d7ea47baa3ea8ac8ed57a3b252b3b8085",
+      "afterHash": "6f943368a1edc2591773a838e1b85f3ef3381a8aa6dc4ab9163889d43a8aac55",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3165,8 +3165,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "cece33f795a8b55ae6ce906271224fe182dc05a8d046c17a44bf950936fbbc8f",
-      "afterHash": "234494f4aed14fc8af75fb5c67709aa0a4a1ecb29f43c7e3adbff96f945e30d0",
+      "beforeHash": "6f943368a1edc2591773a838e1b85f3ef3381a8aa6dc4ab9163889d43a8aac55",
+      "afterHash": "7a94dcff48d10d425a3691f53033b2c0bcac50fc985f7abc4afd7936e929ee95",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3202,8 +3202,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "234494f4aed14fc8af75fb5c67709aa0a4a1ecb29f43c7e3adbff96f945e30d0",
-      "afterHash": "ab72dd175f6621085fef3f1313444b93eab2ed2727fe88e1249288fa9230118d",
+      "beforeHash": "7a94dcff48d10d425a3691f53033b2c0bcac50fc985f7abc4afd7936e929ee95",
+      "afterHash": "d5e46a614f749db0dc97e04fab095c049c62753be914ac2c1506117f95821f9b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3239,8 +3239,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "ab72dd175f6621085fef3f1313444b93eab2ed2727fe88e1249288fa9230118d",
-      "afterHash": "ff24615e45f9ca3d9b78e1f2605a9e83ee7ab26a2a95e75ae025c007f2ebb5cc",
+      "beforeHash": "d5e46a614f749db0dc97e04fab095c049c62753be914ac2c1506117f95821f9b",
+      "afterHash": "d68c9442787045b52a01419b4e630b563fea890b0f732c8a42157b36c68e67db",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3276,18 +3276,18 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "ff24615e45f9ca3d9b78e1f2605a9e83ee7ab26a2a95e75ae025c007f2ebb5cc",
-      "afterHash": "3011607db104c08bfdce216c52b4cdcc8ce28ec58ea2b347161d324946f19e28",
+      "beforeHash": "d68c9442787045b52a01419b4e630b563fea890b0f732c8a42157b36c68e67db",
+      "afterHash": "f605b12ff05ecd462a8fa746320c4fb50f286fedf738ab98c8646b0fdcd27f02",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
         "contextAfter": [
-          "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
+          "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
         ],
         "expandedContextBefore": [],
         "expandedContextAfter": [
           "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV включи непълна или невярна информация в отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв.",
-          "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+          "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
         ],
         "beforeText": "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв.",
         "afterText": "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 евро, а на предприятието се налага имуществена санкция в размер от 2000 до 5000 евро",
@@ -3314,8 +3314,8 @@
       "description": "Изменя чл. 72, ал. 2",
       "commaAfterGoes": true,
       "quotes": [],
-      "beforeHash": "3011607db104c08bfdce216c52b4cdcc8ce28ec58ea2b347161d324946f19e28",
-      "afterHash": "0528ea7925bdeb883148f8e3ca107954fc713a4ca57362e62263377748f4519c",
+      "beforeHash": "f605b12ff05ecd462a8fa746320c4fb50f286fedf738ab98c8646b0fdcd27f02",
+      "afterHash": "82efa9e3894561c6538dab540f1994578fdda1257da1c62a9ac090b61025b924",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3326,10 +3326,10 @@
         ],
         "expandedContextBefore": [],
         "expandedContextAfter": [
-          "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+          "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
         ],
-        "beforeText": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
-        "afterText": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, , се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "beforeText": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "afterText": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, , се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
         "removedFragment": "или не спази изискуемия формат",
         "addedFragment": ""
       }
@@ -3354,8 +3354,8 @@
       "quotes": [
         "500 до 1 500 евро"
       ],
-      "beforeHash": "0528ea7925bdeb883148f8e3ca107954fc713a4ca57362e62263377748f4519c",
-      "afterHash": "6caabcc629087b1b82632297de63204f28608f432ff1acfbd8054e7b07380086",
+      "beforeHash": "82efa9e3894561c6538dab540f1994578fdda1257da1c62a9ac090b61025b924",
+      "afterHash": "dbda284bec39b96ab003496f6572855af6adb810a5e11311f52d0ad9c161aa70",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3366,10 +3366,10 @@
         ],
         "expandedContextBefore": [],
         "expandedContextAfter": [
-          "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+          "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
         ],
-        "beforeText": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
-        "afterText": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "beforeText": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "afterText": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
         "removedFragment": "1 000 до 3 000 лв.",
         "addedFragment": "500 до 1 500 евро"
       }
@@ -3394,8 +3394,8 @@
       "quotes": [
         "1 000 до 7 650 евро"
       ],
-      "beforeHash": "6caabcc629087b1b82632297de63204f28608f432ff1acfbd8054e7b07380086",
-      "afterHash": "1250dd68713bac3c4892c9d2dcb92022ac8a96b7cfa8866b88f29b9f0a12705f",
+      "beforeHash": "dbda284bec39b96ab003496f6572855af6adb810a5e11311f52d0ad9c161aa70",
+      "afterHash": "24c69dd7a00a31315ab475630009f2bbd7ce0eefc514aa450e8619bc937cae7f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3406,10 +3406,10 @@
         ],
         "expandedContextBefore": [],
         "expandedContextAfter": [
-          "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+          "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
         ],
-        "beforeText": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
-        "afterText": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "beforeText": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "afterText": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
         "removedFragment": "2 000 до 15 000 лв.",
         "addedFragment": "1 000 до 7 650 евро"
       }
@@ -3434,15 +3434,15 @@
       "quotes": [
         "250 до 1 500 евро"
       ],
-      "beforeHash": "1250dd68713bac3c4892c9d2dcb92022ac8a96b7cfa8866b88f29b9f0a12705f",
-      "afterHash": "6d5a2f355981066e3fd489b8c43a06b896740ece098ab5356cdbc50f1528eb44",
+      "beforeHash": "24c69dd7a00a31315ab475630009f2bbd7ce0eefc514aa450e8619bc937cae7f",
+      "afterHash": "31083b6039aefacc2ec58fecaf11d7082a23daac7875acab9c6e314c27bc5a01",
       "matchCount": 1,
       "display": {
         "contextBefore": [
-          "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
+          "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
         ],
         "contextAfter": [
-          "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+          "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
         ],
         "expandedContextBefore": [
           "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв."
@@ -3474,15 +3474,15 @@
       "quotes": [
         "1 000 до 2 550 евро"
       ],
-      "beforeHash": "6d5a2f355981066e3fd489b8c43a06b896740ece098ab5356cdbc50f1528eb44",
-      "afterHash": "e5093c792e2cd1bba52b2a26843a9d976a84a9d9392dd6d9026b717c18e62c11",
+      "beforeHash": "31083b6039aefacc2ec58fecaf11d7082a23daac7875acab9c6e314c27bc5a01",
+      "afterHash": "6c1d310de9e0b3fff7609f5e5673c1e06d4ebc2fb0740029a3269b32556c165e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
-          "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
+          "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
         ],
         "contextAfter": [
-          "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+          "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
         ],
         "expandedContextBefore": [
           "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв."
@@ -3514,8 +3514,8 @@
       "quotes": [
         "500 до 1 500 евро"
       ],
-      "beforeHash": "e5093c792e2cd1bba52b2a26843a9d976a84a9d9392dd6d9026b717c18e62c11",
-      "afterHash": "f83750e4af96b39d2e213c5477fbb07263bdf381d0f861e27b01182415aa34ed",
+      "beforeHash": "6c1d310de9e0b3fff7609f5e5673c1e06d4ebc2fb0740029a3269b32556c165e",
+      "afterHash": "847b35884f303b1a874b49130120a5187cfacbf39e31219cbfe695ae9565e327",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3550,8 +3550,8 @@
       "quotes": [
         "1 000 до 7 650 евро"
       ],
-      "beforeHash": "f83750e4af96b39d2e213c5477fbb07263bdf381d0f861e27b01182415aa34ed",
-      "afterHash": "e2d04d6f521f9aaa7414eb5d6a90a51072e536027f5b38596169834a99d25724",
+      "beforeHash": "847b35884f303b1a874b49130120a5187cfacbf39e31219cbfe695ae9565e327",
+      "afterHash": "fcc11d994bc394e02dd9daea8b4a03eb6a136a27f513176bb42fc64cf00d158d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3586,8 +3586,8 @@
       "quotes": [
         "(1) Който е задължен и не публикува финансов отчет, доклад за дейността с отчет за устойчивостта, отчет за устойчивостта по чл. 52б, одиторски доклад или доклад за изразяване на сигурност върху отчета за устойчивостта в сроковете по чл. 38 или при публикуването им не спази изискуемия формат, ред и начин на маркиране, се наказва с глоба в размер от 100 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 0,1 до 0,5 на сто от нетните приходи от продажби за отчетния период, за който се отнася непубликуваният документ, но не по-малко от 100 евро."
       ],
-      "beforeHash": "e2d04d6f521f9aaa7414eb5d6a90a51072e536027f5b38596169834a99d25724",
-      "afterHash": "f63bbc332240d8c6ea80ade480e17be4499db75c9171ac11df7fe185d5f0e298",
+      "beforeHash": "fcc11d994bc394e02dd9daea8b4a03eb6a136a27f513176bb42fc64cf00d158d",
+      "afterHash": "5ff2ec9a7b455a761a9fd592ca010b6d16645bf563daa61bd412122c40a44f58",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3622,8 +3622,8 @@
       "quotes": [
         "250 до 2 550 евро"
       ],
-      "beforeHash": "f63bbc332240d8c6ea80ade480e17be4499db75c9171ac11df7fe185d5f0e298",
-      "afterHash": "2899566ad07a2f8dc2acfae49d896c022b2465418c96befa012685e16cae7bff",
+      "beforeHash": "5ff2ec9a7b455a761a9fd592ca010b6d16645bf563daa61bd412122c40a44f58",
+      "afterHash": "126fbc95d26d5615ce9a83bf7a4b7cd05cf290fdd209193264aa8bbab3100aa5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3658,8 +3658,8 @@
       "quotes": [
         "1 000 до 5 100 евро"
       ],
-      "beforeHash": "2899566ad07a2f8dc2acfae49d896c022b2465418c96befa012685e16cae7bff",
-      "afterHash": "bbc28f360ee0d7446ab53890107581297d28946554e38b797080ae55b4424f4f",
+      "beforeHash": "126fbc95d26d5615ce9a83bf7a4b7cd05cf290fdd209193264aa8bbab3100aa5",
+      "afterHash": "b9bb2890b513c02ec0d464e2506419ea4efae201617c17f8f7fdca42e3dfd4b0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3694,8 +3694,8 @@
       "quotes": [
         "250 до 2 550 евро"
       ],
-      "beforeHash": "bbc28f360ee0d7446ab53890107581297d28946554e38b797080ae55b4424f4f",
-      "afterHash": "760686dcdc0bbab7dbd8cb59c9d49e7b3d69d7daf0a15ba140e021d267ee67e6",
+      "beforeHash": "b9bb2890b513c02ec0d464e2506419ea4efae201617c17f8f7fdca42e3dfd4b0",
+      "afterHash": "26de51d99461af31bd159b3e646f945aa27827ada57f3e95b1f69a17bce83c97",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3732,8 +3732,8 @@
       "quotes": [
         "1 000 до 5 100 евро"
       ],
-      "beforeHash": "760686dcdc0bbab7dbd8cb59c9d49e7b3d69d7daf0a15ba140e021d267ee67e6",
-      "afterHash": "34c3ad5fa9ab50e26c094ba5b3f1de788c013beab280b1e50c70559cce03b2b7",
+      "beforeHash": "26de51d99461af31bd159b3e646f945aa27827ada57f3e95b1f69a17bce83c97",
+      "afterHash": "57707704a60e25314381c8cf0472b5188ea50447fd918d476835eba13be5fec3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3770,8 +3770,8 @@
       "quotes": [
         "250 до 2 550 евро"
       ],
-      "beforeHash": "34c3ad5fa9ab50e26c094ba5b3f1de788c013beab280b1e50c70559cce03b2b7",
-      "afterHash": "5c7dc8289db0235556c6d0d761b473b6dce88fb363f95c38cd978084309cba79",
+      "beforeHash": "57707704a60e25314381c8cf0472b5188ea50447fd918d476835eba13be5fec3",
+      "afterHash": "92bcf7dbe9bf718712a5a955c33dc739acb6a7c524f2256450b1246b3f437a30",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3809,8 +3809,8 @@
       "quotes": [
         "евро"
       ],
-      "beforeHash": "5c7dc8289db0235556c6d0d761b473b6dce88fb363f95c38cd978084309cba79",
-      "afterHash": "3cbecfa1ee2848ba9f39378d7a148674ff473849b07c77a42f9f99330dd792be",
+      "beforeHash": "92bcf7dbe9bf718712a5a955c33dc739acb6a7c524f2256450b1246b3f437a30",
+      "afterHash": "8552a8b3eda9545a732482ea2f6bc64948fa0e52ebbb6ac34c6d716f1c231c74",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3845,8 +3845,8 @@
       "quotes": [
         "в) за предприятията, регулирани от законодателството на трета държава, по чл. 52б - приходите, определени от или по смисъла на рамката за финансово отчитане, на базата на която се съставят финансовите отчети на предприятието."
       ],
-      "beforeHash": "3cbecfa1ee2848ba9f39378d7a148674ff473849b07c77a42f9f99330dd792be",
-      "afterHash": "1142ac354d4eac8babbbacade8e850089eab3d191fbfbebe69502a3f4ec20cc5",
+      "beforeHash": "8552a8b3eda9545a732482ea2f6bc64948fa0e52ebbb6ac34c6d716f1c231c74",
+      "afterHash": "417f8158f6988391d8683bd6da3bd0280a6afbef11728a86bf3255251ec10b95",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3886,8 +3886,8 @@
       "quotes": [
         "11а. „Средна численост на персонала за отчетния период“ е средносписъчният брой на персонала на предприятието, изчислен за отчетния период по реда на чл. 4в от Закона за малките и средните предприятия."
       ],
-      "beforeHash": "1142ac354d4eac8babbbacade8e850089eab3d191fbfbebe69502a3f4ec20cc5",
-      "afterHash": "2a2f17cd0eee996aa8af6cdb85c6979cf363ccfd4208e95889512971a61fa55e",
+      "beforeHash": "417f8158f6988391d8683bd6da3bd0280a6afbef11728a86bf3255251ec10b95",
+      "afterHash": "af49a2b6bcbd1a57e7e3139d28c87b19146b9b6e514fbc542517279261864f0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3914,8 +3914,8 @@
       "quotes": [
         "39. „Доброволни стандарти“ за целите на чл. 37а и на глава седма, раздели III и IV, са стандартите, чието използване е доброволно, приети съгласно чл. 29ва от Директива 2013/34/ЕС с Делегиран регламент (ЕС) 2026/1560 на Комисията от 3 юли 2026 година за допълнение на Директива 2013/34/ЕС на Европейския парламент и на Съвета чрез установяване на доброволни стандарти за отчитането във връзка с устойчивостта за предприятията, защитени от тавана на веригата на стойността."
       ],
-      "beforeHash": "2a2f17cd0eee996aa8af6cdb85c6979cf363ccfd4208e95889512971a61fa55e",
-      "afterHash": "ed1ea72fa0bf72ecfd9d8d5a3ea5a1f19b50a99d8caf25cf8e921f36fb9d1c67",
+      "beforeHash": "af49a2b6bcbd1a57e7e3139d28c87b19146b9b6e514fbc542517279261864f0d",
+      "afterHash": "9fae3e6c48c1ebaa953c7ce59e916988d0b16632f3b40a7bb8a2c4c61db53c2f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3955,8 +3955,8 @@
       "quotes": [
         "42. „Отчитащо се предприятие“ за целите на чл. 37а и на глава седма, раздели III и IV, е всяко предприятие по чл. 41, ал. 1 или предприятие майка по чл. 51, ал. 1, което е задължено да изготвя отчет/консолидиран отчет за устойчивостта."
       ],
-      "beforeHash": "ed1ea72fa0bf72ecfd9d8d5a3ea5a1f19b50a99d8caf25cf8e921f36fb9d1c67",
-      "afterHash": "683220c74ed503ee3036b7adcfacc491c003a28e31bdf35985c79400eabc60c4",
+      "beforeHash": "9fae3e6c48c1ebaa953c7ce59e916988d0b16632f3b40a7bb8a2c4c61db53c2f",
+      "afterHash": "268b96d29e6b786c2c075b5720200ce49e5ce5263454dba3e4385df31884b98a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3984,8 +3984,8 @@
       "quotes": [
         "43. „Защитено предприятие“ за целите на чл. 37а и на глава седма, раздели III и IV, е предприятие, различно от отчитащо се предприятие, което едновременно:\nа) към края на предходния отчетен период не надвишава 1000 души средна численост на персонала; и\nб) е част от веригата на стойността на отчитащо се предприятие.\nДъщерните предприятия не са защитени предприятия по отношение на предприятието майка. Дъщерните предприятия на предприятие майка, което е защитено предприятие, не са защитени предприятия, освен ако самите те не отговарят на критериите по букви „а“ и „б“."
       ],
-      "beforeHash": "683220c74ed503ee3036b7adcfacc491c003a28e31bdf35985c79400eabc60c4",
-      "afterHash": "ad94e401df2a452fc64bb75dde10d7ea0a78c40f25fbeca6b0c8018b1f67fba3",
+      "beforeHash": "268b96d29e6b786c2c075b5720200ce49e5ce5263454dba3e4385df31884b98a",
+      "afterHash": "c06f99d765f5d594657e98e8a59e3d11edf61281a606dc0739579e459bfbe0d7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4013,8 +4013,8 @@
       "quotes": [
         "44. „Бизнес модели и дейности, които са независими едни от други“ за целите на чл. 51, ал. 14 и чл. 52б, ал. 11 са такива, при които дъщерните предприятия на финансово холдингово дружество не са тясно свързани помежду си чрез своята стопанска дейност, например когато дейностите на едно дъщерно предприятие не са предпоставка или не подпомагат пряко дейностите на друго дъщерно предприятие."
       ],
-      "beforeHash": "ad94e401df2a452fc64bb75dde10d7ea0a78c40f25fbeca6b0c8018b1f67fba3",
-      "afterHash": "fd7cf6bb3dab947a967b9f7d90af9e1015c793e352887232de45e8ff32996985",
+      "beforeHash": "c06f99d765f5d594657e98e8a59e3d11edf61281a606dc0739579e459bfbe0d7",
+      "afterHash": "304e6be437ced4535ec243a77ab8dc47354d99f114985e1eb4a7d6d0fa80ee1f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4042,8 +4042,8 @@
       "quotes": [
         "8. Директива (ЕС) 2026/470 на Европейския парламент и на Съвета от 24 февруари 2026 година за изменение на директиви 2006/43/ЕО, 2013/34/ЕС, (ЕС) 2022/2464 и (ЕС) 2024/1760 по отношение на някои изисквания за отчитане на предприятията във връзка с устойчивостта и някои изисквания за дължима грижа на дружествата във връзка с устойчивостта (ОВ, L 2026/470, 26 февруари 2026 г.)."
       ],
-      "beforeHash": "fd7cf6bb3dab947a967b9f7d90af9e1015c793e352887232de45e8ff32996985",
-      "afterHash": "b167371329f2d16d08b84fab68c216f2b5f76e1d0f567af41cab7e016f7bdfbc",
+      "beforeHash": "304e6be437ced4535ec243a77ab8dc47354d99f114985e1eb4a7d6d0fa80ee1f",
+      "afterHash": "5e305bce98be9d1b8c80431d1a2adc04f470f2344321e692687897877ab810fa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4069,8 +4069,8 @@
       "quotes": [
         "(1) При определяне на категорията си за 2026 г. предприятията и групите предприятия използват критериите на изменените чл. 19 и чл. 21.\n(2) Промяна в категорията се извършва по реда на чл. 20 и чл. 22."
       ],
-      "beforeHash": "b167371329f2d16d08b84fab68c216f2b5f76e1d0f567af41cab7e016f7bdfbc",
-      "afterHash": "866995dc3c396953280879f4fed56a982bd99fcd5ff019f3d6589e8c8f81fefe",
+      "beforeHash": "5e305bce98be9d1b8c80431d1a2adc04f470f2344321e692687897877ab810fa",
+      "afterHash": "cd9401f732361298338b4fbf6b8dfb32dafac29a7cc084826649d2c1d1f85471",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4096,8 +4096,8 @@
       "quotes": [
         "Първият отчетен период, за който отчитащите се предприятия прилагат изискването по чл. 41, ал. 3 и чл. 44, ал. 2 да маркират своите отчети за устойчивостта, е периодът, през който са влезли в сила правила относно маркирането чрез Делегиран регламент (ЕС) 2019/815."
       ],
-      "beforeHash": "866995dc3c396953280879f4fed56a982bd99fcd5ff019f3d6589e8c8f81fefe",
-      "afterHash": "54684256545f7d20f1fb7481eb2dab67a71a8349f840b590bb96270d863c4c44",
+      "beforeHash": "cd9401f732361298338b4fbf6b8dfb32dafac29a7cc084826649d2c1d1f85471",
+      "afterHash": "34a51ad8b808a187713081bc1f97868fc8261f43c7cdba3bb8d79e22aa51b54a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5388,13 +5388,13 @@
         "",
         "**(10)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Едноличните търговци по ал. 9, т. 1 не подават декларация, че не са осъществявали дейност през отчетния период.",
         "",
-        "**(11)** (Нова - ДВ, бр. 95 от 2016 г., изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
+        "**(11)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
         "",
         "**(12)** (Изм. и доп. - ДВ, бр. 97 от 2017 г., в сила от 01.01.2018 г., предишна ал. 10 - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятие майка, което едновременно е и дъщерно предприятие (междинна майка) и съгласно приложимите счетоводни стандарти не е задължено да съставя консолидиран финансов отчет, публикува на български език консолидирания финансов отчет на първото предприятие майка, в което междинната майка е консолидирана, в тримесечен срок от крайния задължителен срок за публикуването му от консолидиращото предприятие майка. Заедно с консолидирания финансов отчет се публикуват консолидираните годишни доклади по глава седма и одиторският доклад. Когато предприятието майка е регулирано от законодателството на трета държава, консолидираният финансов отчет се заверява от одитори или одиторски дружества, които извършват одит съгласно законодателството на държавата, приложимо към предприятието майка.",
         "",
         "",
         "",
-        "**(13)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
+        "**(13)** (Нова - ДВ, бр. 95 от 2016 г., предишна ал. 11, изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
         "",
         "1. (нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г.) не са заявили за обявяване годишните си финансови отчети за предходната година в сроковете по ал. 1 и 2; списъкът се предоставя в срок до 31 октомври на текущата година;",
         "",
@@ -5450,13 +5450,13 @@
         "",
         "**(10)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Едноличните търговци по ал. 9, т. 1 не подават декларация, че не са осъществявали дейност през отчетния период.",
         "",
-        "**(11)** (Нова - ДВ, бр. 95 от 2016 г., изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
+        "**(11)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
         "",
         "**(12)** (Изм. и доп. - ДВ, бр. 97 от 2017 г., в сила от 01.01.2018 г., предишна ал. 10 - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятие майка, което едновременно е и дъщерно предприятие (междинна майка) и съгласно приложимите счетоводни стандарти не е задължено да съставя консолидиран финансов отчет, публикува на български език консолидирания финансов отчет на първото предприятие майка, в което междинната майка е консолидирана, в тримесечен срок от крайния задължителен срок за публикуването му от консолидиращото предприятие майка. Заедно с консолидирания финансов отчет се публикуват консолидираните годишни доклади по глава седма и одиторският доклад. Когато предприятието майка е регулирано от законодателството на трета държава, консолидираният финансов отчет се заверява от одитори или одиторски дружества, които извършват одит съгласно законодателството на държавата, приложимо към предприятието майка.",
         "",
         "",
         "",
-        "**(13)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
+        "**(13)** (Нова - ДВ, бр. 95 от 2016 г., предишна ал. 11, изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
         "",
         "1. (нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г.) не са заявили за обявяване годишните си финансови отчети за предходната година в сроковете по ал. 1 и 2; списъкът се предоставя в срок до 31 октомври на текущата година;",
         "",
@@ -6657,7 +6657,7 @@
             },
             {
               "type": "delete",
-              "text": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
+              "text": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
             },
             {
               "type": "delete",
@@ -6669,7 +6669,7 @@
             },
             {
               "type": "add",
-              "text": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро."
+              "text": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро."
             },
             {
               "type": "add",
@@ -6685,7 +6685,7 @@
             },
             {
               "type": "context",
-              "text": "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+              "text": "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
             }
           ]
         }
@@ -6694,22 +6694,22 @@
         "",
         "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв.",
         "",
-        "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+        "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
         "",
         "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV включи непълна или невярна информация в отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв.",
         "",
-        "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
+        "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
         ""
       ],
       "modifiedLines": [
         "",
         "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 евро, а на предприятието се налага имуществена санкция в размер от 2000 до 5000 евро",
         "",
-        "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро.",
+        "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро.",
         "",
         "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV включи непълна или невярна информация в отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 250 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 1 000 до 2 550 евро.",
         "",
-        "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
+        "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
         ""
       ],
       "lawCode": "ZS3"
@@ -9871,7 +9871,7 @@
           },
           {
             "type": "delete",
-            "text": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
+            "text": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв."
           },
           {
             "type": "delete",
@@ -9887,7 +9887,7 @@
           },
           {
             "type": "delete",
-            "text": "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+            "text": "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
           },
           {
             "type": "delete",
@@ -10147,7 +10147,7 @@
           },
           {
             "type": "add",
-            "text": "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро."
+            "text": "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро."
           },
           {
             "type": "add",
@@ -10163,7 +10163,7 @@
           },
           {
             "type": "add",
-            "text": "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
+            "text": "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер."
           },
           {
             "type": "add",
@@ -10577,12 +10577,12 @@
       "",
       "2. приложимата счетоводна база за финансово отчитане;",
       "",
-      "3. (изм. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) приложимата рамка за отчитане на устойчивостта;",
+      "3. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) приложимата рамка за отчитане на устойчивостта;",
       "",
       "",
-      "4. (изм. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) съдържанието и съставянето на финансовите отчети, докладите за дейността, включително отчитането на устойчивостта, и докладите за плащанията към правителствата на предприятията и групите предприятия;",
+      "4. (предишна т. 3, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) съдържанието и съставянето на финансовите отчети, докладите за дейността, включително отчитането на устойчивостта, и докладите за плащанията към правителствата на предприятията и групите предприятия;",
       "",
-      "5. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) задълженията за независим финансов одит, ангажиментите за изразяване на сигурност по устойчивостта и публичността на финансовите отчети, докладите за дейността и докладите за плащанията към правителствата на предприятията и групите предприятия;",
+      "5. (предишна т. 4, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) задълженията за независим финансов одит, ангажиментите за изразяване на сигурност по устойчивостта и публичността на финансовите отчети, докладите за дейността и докладите за плащанията към правителствата на предприятията и групите предприятия;",
       "",
       "6. (предишна т. 5 - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) задълженията и отговорностите на ръководителя на предприятието.",
       "",
@@ -11124,11 +11124,11 @@
       "",
       "",
       "",
-      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
+      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 4, доп. - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
       "",
       "**(6)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 5 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) По реда на този закон не се допуска промяна на счетоводната база (приложимите счетоводни стандарти) повече от веднъж, освен когато това се изисква от закон.",
       "",
-      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
+      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 6, изм. - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
       "",
       "## Член 35.",
       "",
@@ -11253,13 +11253,13 @@
       "",
       "**(10)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Едноличните търговци по ал. 9, т. 1 не подават декларация, че не са осъществявали дейност през отчетния период.",
       "",
-      "**(11)** (Нова - ДВ, бр. 95 от 2016 г., изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
+      "**(11)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
       "",
       "**(12)** (Изм. и доп. - ДВ, бр. 97 от 2017 г., в сила от 01.01.2018 г., предишна ал. 10 - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятие майка, което едновременно е и дъщерно предприятие (междинна майка) и съгласно приложимите счетоводни стандарти не е задължено да съставя консолидиран финансов отчет, публикува на български език консолидирания финансов отчет на първото предприятие майка, в което междинната майка е консолидирана, в тримесечен срок от крайния задължителен срок за публикуването му от консолидиращото предприятие майка. Заедно с консолидирания финансов отчет се публикуват консолидираните годишни доклади по глава седма и одиторският доклад. Когато предприятието майка е регулирано от законодателството на трета държава, консолидираният финансов отчет се заверява от одитори или одиторски дружества, които извършват одит съгласно законодателството на държавата, приложимо към предприятието майка.",
       "",
       "",
       "",
-      "**(13)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
+      "**(13)** (Нова - ДВ, бр. 95 от 2016 г., предишна ал. 11, изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
       "",
       "1. (нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г.) не са заявили за обявяване годишните си финансови отчети за предходната година в сроковете по ал. 1 и 2; списъкът се предоставя в срок до 31 октомври на текущата година;",
       "",
@@ -11893,11 +11893,11 @@
       "",
       "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв.",
       "",
-      "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
+      "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, или не спази изискуемия формат, се наказва с глоба в размер от 1000 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 15 000 лв.",
       "",
       "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV включи непълна или невярна информация в отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 3000 лв., а на предприятието се налага имуществена санкция в размер от 2000 до 5000 лв.",
       "",
-      "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
+      "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
       "",
       "## Член 73.",
       "",
@@ -12378,12 +12378,12 @@
       "",
       "2. приложимата счетоводна база за финансово отчитане;",
       "",
-      "3. (изм. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) приложимата рамка за отчитане на устойчивостта;",
+      "3. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) приложимата рамка за отчитане на устойчивостта;",
       "",
       "",
-      "4. (изм. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) съдържанието и съставянето на финансовите отчети, докладите за дейността, включително отчитането на устойчивостта, и докладите за плащанията към правителствата на предприятията и групите предприятия;",
+      "4. (предишна т. 3, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) съдържанието и съставянето на финансовите отчети, докладите за дейността, включително отчитането на устойчивостта, и докладите за плащанията към правителствата на предприятията и групите предприятия;",
       "",
-      "5. (нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) задълженията за независим финансов одит, ангажиментите за изразяване на сигурност по устойчивостта и публичността на финансовите отчети, докладите за дейността и докладите за плащанията към правителствата на предприятията и групите предприятия;",
+      "5. (предишна т. 4, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) задълженията за независим финансов одит, ангажиментите за изразяване на сигурност по устойчивостта и публичността на финансовите отчети, докладите за дейността и докладите за плащанията към правителствата на предприятията и групите предприятия;",
       "",
       "6. (предишна т. 5 - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) задълженията и отговорностите на ръководителя на предприятието.",
       "",
@@ -12925,11 +12925,11 @@
       "",
       "",
       "",
-      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
+      "**(5)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 4, доп. - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., изм. и доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятията, които съставят годишните си финансови отчети на базата на Международните счетоводни стандарти, могат да преминат към съставянето им на базата на Националните счетоводни стандарти, с изключение на предприятията по ал. 2.",
       "",
       "**(6)** (Изм. - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 5 - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г., доп. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) По реда на този закон не се допуска промяна на счетоводната база (приложимите счетоводни стандарти) повече от веднъж, освен когато това се изисква от закон.",
       "",
-      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., нова - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
+      "**(7)** (Нова - ДВ, бр. 98 от 2018 г., в сила от 01.01.2019 г., предишна ал. 6, изм. - ДВ, бр. 37 от 2019 г., в сила от 07.05.2019 г.) Консолидираните и междинните финансови отчети се съставят на базата на счетоводните стандарти, въз основа на които се съставя годишният финансов отчет на предприятието, което съставя консолидирания или междинния финансов отчет, с изключение на предприятията по ал. 3.",
       "",
       "## Член 35.",
       "",
@@ -13056,13 +13056,13 @@
       "",
       "**(10)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Едноличните търговци по ал. 9, т. 1 не подават декларация, че не са осъществявали дейност през отчетния период.",
       "",
-      "**(11)** (Нова - ДВ, бр. 95 от 2016 г., изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
+      "**(11)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Такси по чл. 12, ал. 1, т. 1 от Закона за търговския регистър и регистъра на юридическите лица с нестопанска цел за публикуване на декларациите по ал. 9, т. 2 не се дължат.",
       "",
       "**(12)** (Изм. и доп. - ДВ, бр. 97 от 2017 г., в сила от 01.01.2018 г., предишна ал. 10 - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Предприятие майка, което едновременно е и дъщерно предприятие (междинна майка) и съгласно приложимите счетоводни стандарти не е задължено да съставя консолидиран финансов отчет, публикува на български език консолидирания финансов отчет на първото предприятие майка, в което междинната майка е консолидирана, в тримесечен срок от крайния задължителен срок за публикуването му от консолидиращото предприятие майка. Заедно с консолидирания финансов отчет се публикуват консолидираните годишни доклади по глава седма и одиторският доклад. Когато предприятието майка е регулирано от законодателството на трета държава, консолидираният финансов отчет се заверява от одитори или одиторски дружества, които извършват одит съгласно законодателството на държавата, приложимо към предприятието майка.",
       "",
       "",
       "",
-      "**(13)** (Нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
+      "**(13)** (Нова - ДВ, бр. 95 от 2016 г., предишна ал. 11, изм. - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г.) Агенцията по вписванията предоставя в електронен вид на Националната агенция за приходите списъци с предприятията, които:",
       "",
       "1. (нова - ДВ, бр. 96 от 2019 г., в сила от 01.01.2020 г., изм. - ДВ, бр. 104 от 2020 г., в сила от 01.01.2021 г.) не са заявили за обявяване годишните си финансови отчети за предходната година в сроковете по ал. 1 и 2; списъкът се предоставя в срок до 31 октомври на текущата година;",
       "",
@@ -13761,11 +13761,11 @@
       "",
       "**(1)** Който е задължен и не състави финансов отчет и/или годишни доклади по глава седма, раздели I - IV, се наказва с глоба в размер от 500 до 3000 евро, а на предприятието се налага имуществена санкция в размер от 2000 до 5000 евро",
       "",
-      "**(2)** (Изм. и доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро.",
+      "**(2)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV не включи в доклада за дейността отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 500 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 21 000 до 7 650 евро.",
       "",
       "**(3)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) Който в нарушение на глава седма, раздели III и IV включи непълна или невярна информация в отчет за устойчивостта, съответно в консолидирания доклад за дейността - консолидиран отчет за устойчивостта, се наказва с глоба в размер от 250 до 1 500 евро, а на предприятието се налага имуществена санкция в размер от 1 000 до 2 550 евро.",
       "",
-      "**(4)** (Нова - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
+      "**(4)** (Предишна ал. 2, доп. - ДВ, бр. 72 от 2024 г., в сила от 06.07.2024 г.) При повторно нарушение по ал. 1, 2 и 3 се налага глоба или имуществена санкция в двоен размер.",
       "",
       "## Член 73.",
       "",

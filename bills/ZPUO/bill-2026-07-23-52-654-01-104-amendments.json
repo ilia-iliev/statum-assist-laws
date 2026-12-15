@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-14T10:37:02.232Z",
+    "validatedAt": "2026-12-14T22:09:09.421Z",
     "totalOperations": 65,
     "appliedOperations": 65,
     "skippedOperations": []
@@ -51,8 +51,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "879af50508026199ef4137763cb75c6c30f81f3a515c70224a59124ad4e7f0e8",
-      "afterHash": "56217d63f36e1c8e83fabf6730e0a8d17a6e22cd373fd67b3316d52fbb137998",
+      "beforeHash": "3d5e1817ae61b71216cf343c02a81ee172343d39b973fc3249c019743643434d",
+      "afterHash": "fc7b14ddf4254653de165b68e7cf6b0b60c670b06b6b7fb7aa756eb994263bd8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -90,8 +90,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "56217d63f36e1c8e83fabf6730e0a8d17a6e22cd373fd67b3316d52fbb137998",
-      "afterHash": "40842b9b58195c69d47350d5f9a59cf3d14a3f3924fed8413751fcf892c482ee",
+      "beforeHash": "fc7b14ddf4254653de165b68e7cf6b0b60c670b06b6b7fb7aa756eb994263bd8",
+      "afterHash": "40e4b21e149a54f118278059cf6572a31f6cc9f60ba31f65385124acbacb3756",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -129,8 +129,8 @@
       "quotes": [
         "2"
       ],
-      "beforeHash": "40842b9b58195c69d47350d5f9a59cf3d14a3f3924fed8413751fcf892c482ee",
-      "afterHash": "300d4413529a50d837661d4873a87227639d1d801cb19ec5d13e41d00d5d96ba",
+      "beforeHash": "40e4b21e149a54f118278059cf6572a31f6cc9f60ba31f65385124acbacb3756",
+      "afterHash": "fef41a1eb1bfbfb2d7a604c2b214b381d3875d91286f3f3b0a990577cfa6a3a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -168,8 +168,8 @@
       "quotes": [
         "9"
       ],
-      "beforeHash": "300d4413529a50d837661d4873a87227639d1d801cb19ec5d13e41d00d5d96ba",
-      "afterHash": "284fab3ea48903c10edd9f48f9834c09f3429fa7b393ffa705e2e9b322d37598",
+      "beforeHash": "fef41a1eb1bfbfb2d7a604c2b214b381d3875d91286f3f3b0a990577cfa6a3a1",
+      "afterHash": "d5f852e43fc85d0a99b4a14a8f96ecba2fb72e85e8a50ff36cfd03cf44442526",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -212,8 +212,8 @@
       "quotes": [
         "7"
       ],
-      "beforeHash": "284fab3ea48903c10edd9f48f9834c09f3429fa7b393ffa705e2e9b322d37598",
-      "afterHash": "9babab9e30c13b14a8f44eacb2d938b2a85831068c01bbc8914b507e2a6a6dcc",
+      "beforeHash": "d5f852e43fc85d0a99b4a14a8f96ecba2fb72e85e8a50ff36cfd03cf44442526",
+      "afterHash": "cfd802f642d12d3eb5e2693053ec57b444c29bcfaef70b7624011c0a81b16adb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -260,8 +260,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "9babab9e30c13b14a8f44eacb2d938b2a85831068c01bbc8914b507e2a6a6dcc",
-      "afterHash": "edb9038eb1268f1444c0bd80ff90186c14b07653901befc257b9594cecd77d04",
+      "beforeHash": "cfd802f642d12d3eb5e2693053ec57b444c29bcfaef70b7624011c0a81b16adb",
+      "afterHash": "b48f780dd33a10240fa0b6821ddde04267f917cfe46362dfb2a6dd14520d9669",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -306,8 +306,8 @@
       "renumberTo": "5",
       "derived": true,
       "quotes": [],
-      "beforeHash": "edb9038eb1268f1444c0bd80ff90186c14b07653901befc257b9594cecd77d04",
-      "afterHash": "657e90e36948f23040728e461b87fde6b5fff649370096057db68d00bed46546",
+      "beforeHash": "b48f780dd33a10240fa0b6821ddde04267f917cfe46362dfb2a6dd14520d9669",
+      "afterHash": "4d38fa11bb31fd278684a72e74e2d1be148132dee8cfbab3f8de5170453ccfdd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -352,8 +352,8 @@
       "renumberTo": "4",
       "derived": true,
       "quotes": [],
-      "beforeHash": "657e90e36948f23040728e461b87fde6b5fff649370096057db68d00bed46546",
-      "afterHash": "f390f9b871420ffc4f5bf1fa6a711d44807b6f481502f3ed39f81c0fd425aac3",
+      "beforeHash": "4d38fa11bb31fd278684a72e74e2d1be148132dee8cfbab3f8de5170453ccfdd",
+      "afterHash": "ddcf1a0f360f6bdc21acfa8d5d600f9046199011248f04372f6b1bd14dd9854e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -400,8 +400,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "f390f9b871420ffc4f5bf1fa6a711d44807b6f481502f3ed39f81c0fd425aac3",
-      "afterHash": "0f4bb9f0ab7a0265466558c7609ed9e5178386742161139f8f0365a946326fa0",
+      "beforeHash": "ddcf1a0f360f6bdc21acfa8d5d600f9046199011248f04372f6b1bd14dd9854e",
+      "afterHash": "0a8b68b591289a9559d41bdce24a524abadc2be60fb46167634988d51239e500",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -445,8 +445,8 @@
       "quotes": [
         "7"
       ],
-      "beforeHash": "0f4bb9f0ab7a0265466558c7609ed9e5178386742161139f8f0365a946326fa0",
-      "afterHash": "62b615e1dcef530c555bb511be54102c13226743232715c58ebbf95adb90eecb",
+      "beforeHash": "0a8b68b591289a9559d41bdce24a524abadc2be60fb46167634988d51239e500",
+      "afterHash": "5fba81112ff81945615188b62d2f4a48aa5367214681f587954b3406972a372c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -495,8 +495,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "62b615e1dcef530c555bb511be54102c13226743232715c58ebbf95adb90eecb",
-      "afterHash": "fa83265fca2ac76f4cfe9b2b5a97c11ce6a186c57189071129d6193faa605889",
+      "beforeHash": "5fba81112ff81945615188b62d2f4a48aa5367214681f587954b3406972a372c",
+      "afterHash": "c93432f9aa4371a7351e5825d68a95769750546449c9a21d95e8f46c297a53cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -544,8 +544,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "fa83265fca2ac76f4cfe9b2b5a97c11ce6a186c57189071129d6193faa605889",
-      "afterHash": "553d5b32ee74697850c7efe1b27a4211e6892328c52a290c3994f645da5fd131",
+      "beforeHash": "c93432f9aa4371a7351e5825d68a95769750546449c9a21d95e8f46c297a53cc",
+      "afterHash": "f7e0b4bbe7a374b0abc6eba8e0dd7b0e6c008158c40fa6ffbe6a999df244599a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -582,8 +582,8 @@
       "quotes": [
         "Обучение, свързано с религиите, включително с елементи на конфесионално обучение, в системата на предучилищното и училищното образование се осъществява само при условията и по реда на този закон."
       ],
-      "beforeHash": "553d5b32ee74697850c7efe1b27a4211e6892328c52a290c3994f645da5fd131",
-      "afterHash": "314d097dc2342ef8b1d76b07527b87d152f40566a9057bfea657866e0af4e512",
+      "beforeHash": "f7e0b4bbe7a374b0abc6eba8e0dd7b0e6c008158c40fa6ffbe6a999df244599a",
+      "afterHash": "efd0aea5ae5e27897807fe783f7af501ca4def3383c2e55c460be4823be3c2a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -619,8 +619,8 @@
       "quotes": [
         "4. езикова подкрепа на децата и учениците, които не владеят български език в достатъчна степен."
       ],
-      "beforeHash": "314d097dc2342ef8b1d76b07527b87d152f40566a9057bfea657866e0af4e512",
-      "afterHash": "8ec5822b6a6e665d22d0891231944ac4b0ff51d32b004867acf168ff51bf6dd2",
+      "beforeHash": "efd0aea5ae5e27897807fe783f7af501ca4def3383c2e55c460be4823be3c2a7",
+      "afterHash": "cfeb192208a040cad70ea6a0d656400f75e2ab68e2f3aee7345737b6b0e09faf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -646,8 +646,8 @@
       "quotes": [
         "Чл. 16. (1) За децата и учениците, които не владеят български език в достатъчна степен за ефективно усвояване на компетентностите, заложени в държавните образователни стандарти за предучилищно образование и за общообразователна подготовка, включително за които българският език не е майчин, се предоставя езикова подкрепа според потребностите им.\n\n(2) Степента на владеене на български език се установява при условия и по ред, определени в държавния образователен стандарт за усвояването на българския книжовен език, чрез прилагане на утвърдени от министъра на образованието и науката стандартизирани инструменти.\n\n(3) Степента на владеене на български език се установява задължително:\n\n1. при постъпването на децата в предучилищно образование, както и в края му;\n\n2. при постъпването в първи клас на ученици, които не са били включени в предучилищно образование;\n\n3. при постъпването в системата на училищното образование на ученици, които са завършили клас, етап или степен в друга образователна система;\n\n4. при постъпване в системата на училищното образование на ученици с временна\nзакрила или търсещи или получили право на убежище или международна закрила, които\nне са завършили или не разполагат с документ за завършен клас, етап или степен в друга\nобразователна система.\n(4) Езикова подкрепа включва:\n1. обща подкрепа за личностно развитие чрез допълнителни модули или\nдопълнително обучение по български език, както и чрез консултации по български език;\n2. подготвителен езиков клас преди постъпването в първи клас\n(5) Видът на езиковата подкрепа по ал. 4 се определя от детската градина или\nучилището според потребностите на детето или ученика и степента на владеенето му на\nбългарски език.\n(6) Родителят е длъжен да осигури присъствието на детето си в определения по\nал. 5 вид езикова подкрепа.\n(7) Езиковата подкрепа по ал. 4, т. 2 се организира в дневна, индивидуална, или\nдистанционна форма на обучение.\n(9) Съдържанието на езиковата подкрепа по ал. 4, т. 2 се определя при условия и\nпо ред, определени в държавния образователен стандарт за усвояването на българския\nкнижовен език, а организацията - в държавния образователен стандарт за приобщаващо\nобразование – за езиковата подкрепа по ал. 4, т. 1, и в държавния образователен стандарт\nза организацията на дейностите в училищното образование – за езиковата подкрепа по\nал. 4, т. 2.\n(10) Децата и учениците, на които се предоставя езикова подкрепа, може да се\nвключват във всички форми на обща подкрепа за личностно развитие и в други\nорганизирани от институцията дейности в зависимост от степента, в която владеят\nбългарски език.\n(11) Езиковата подкрепа се финансира при условия и по ред, определени в\nдържавния образователен стандарт за финансирането на институциите."
       ],
-      "beforeHash": "8ec5822b6a6e665d22d0891231944ac4b0ff51d32b004867acf168ff51bf6dd2",
-      "afterHash": "ce3ec039b0f80553e429c5304bd71bc54826989b1395af36725254bc0ce49bf3",
+      "beforeHash": "cfeb192208a040cad70ea6a0d656400f75e2ab68e2f3aee7345737b6b0e09faf",
+      "afterHash": "ce4d26467d14c2c4180491b3c68df2bc68122ceeb0a96929f265078062e458e0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -680,8 +680,8 @@
       "quotes": [
         "при условията на чл. 16"
       ],
-      "beforeHash": "ce3ec039b0f80553e429c5304bd71bc54826989b1395af36725254bc0ce49bf3",
-      "afterHash": "674f84899d3b04b6c683fad9b35308d0f015ff1b831e7dd29dbc128de9fe7e71",
+      "beforeHash": "ce4d26467d14c2c4180491b3c68df2bc68122ceeb0a96929f265078062e458e0",
+      "afterHash": "34c93141f7e49956d36f5697d96e6c2f61da27d0bc5eadae0e775c57f652aec9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -718,8 +718,8 @@
       "quotes": [
         "(3) В детските градини и училищата, в които се обучават деца и ученици с\nпредоставена временна закрила или търсещи или получили международна закрила в\n\nстраната по реда на Закона за убежището и бежанците, при необходимост се осигурява обучение по български език при условията на чл. 16."
       ],
-      "beforeHash": "674f84899d3b04b6c683fad9b35308d0f015ff1b831e7dd29dbc128de9fe7e71",
-      "afterHash": "3735ebdb86b91593213238f4f03c5a73b50a6e8ea820fa2277c31661e33d476c",
+      "beforeHash": "34c93141f7e49956d36f5697d96e6c2f61da27d0bc5eadae0e775c57f652aec9",
+      "afterHash": "128c92b952c5da84a4a675da7040bcc91f0de4f757bd0d987f2fd803fc65f960",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -757,8 +757,8 @@
       "quotes": [
         "при осъществяването на езиковата подкрепа,"
       ],
-      "beforeHash": "3735ebdb86b91593213238f4f03c5a73b50a6e8ea820fa2277c31661e33d476c",
-      "afterHash": "ecfe360e641c772262104a9ab48ddfde750928315dbea7be3d3a96bea99ed0cf",
+      "beforeHash": "128c92b952c5da84a4a675da7040bcc91f0de4f757bd0d987f2fd803fc65f960",
+      "afterHash": "3daf4a0539fcab103074d4609abd9172fb2a4be4e3c01bfadadea5db2ce18e34",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -787,8 +787,8 @@
       "quotes": [
         "(1) Овладяването на българския книжовен език от децата в предучилищното образование се проследява при провеждане на педагогическите ситуации в направление „Български език и литература“, както и в хода на предоставянето на обща подкрепа по чл. 16, ал. 4, т. 1."
       ],
-      "beforeHash": "ecfe360e641c772262104a9ab48ddfde750928315dbea7be3d3a96bea99ed0cf",
-      "afterHash": "7735c70f3d4694e5882cb15e2b4d1458f35f45a910f4904fc2ed4c806a904e51",
+      "beforeHash": "3daf4a0539fcab103074d4609abd9172fb2a4be4e3c01bfadadea5db2ce18e34",
+      "afterHash": "ecc3328f2391dcf3061af2f607e72d560080b10e27337db7f46c7bfb2239a4cb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -824,8 +824,8 @@
       "quotes": [
         "и е обект на проследяване в хода на езиковата подкрепа по чл. 16"
       ],
-      "beforeHash": "7735c70f3d4694e5882cb15e2b4d1458f35f45a910f4904fc2ed4c806a904e51",
-      "afterHash": "48971742c7f3a9dab3f4e4bb2cec363ae3426f47c62d89da9a2764fba5385966",
+      "beforeHash": "ecc3328f2391dcf3061af2f607e72d560080b10e27337db7f46c7bfb2239a4cb",
+      "afterHash": "44699c016af171194738c49d77a52703d5309a9ae41d5703aa84ba457b02a111",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -860,8 +860,8 @@
       "quotes": [
         "(5) При условията и по реда на този закон всички училища, които осъществяват обучение в начален етап на основно образование, може да осигуряват подготовка по български език в подготвителен езиков клас."
       ],
-      "beforeHash": "48971742c7f3a9dab3f4e4bb2cec363ae3426f47c62d89da9a2764fba5385966",
-      "afterHash": "d8bc482611fee1fac78908d4d1d3a85949136b1a1eff72295d98c6b8f86f350f",
+      "beforeHash": "44699c016af171194738c49d77a52703d5309a9ae41d5703aa84ba457b02a111",
+      "afterHash": "a3f6a5509ceee83adf48cc370e16662fc0e76f8fd7fac9a108871c8e6f2dfe6b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -892,8 +892,8 @@
       "quotes": [
         "както и учебният предмет Добродетели и религии"
       ],
-      "beforeHash": "d8bc482611fee1fac78908d4d1d3a85949136b1a1eff72295d98c6b8f86f350f",
-      "afterHash": "92811adbb4021044f82b854c2ff94bb5ea9f0998e187192775b7e8e16e861b0b",
+      "beforeHash": "a3f6a5509ceee83adf48cc370e16662fc0e76f8fd7fac9a108871c8e6f2dfe6b",
+      "afterHash": "75254082bedaea9d4d3c3efc85359adc0505f7814a1daf6bc2a5f9a48d2c56a6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -936,8 +936,8 @@
       "quotes": [
         "С изключение на учебния предмет Добродетели и религии, учебните програми"
       ],
-      "beforeHash": "92811adbb4021044f82b854c2ff94bb5ea9f0998e187192775b7e8e16e861b0b",
-      "afterHash": "887f8884dd7e24eb5f80107e01187ba56d5c72ecc89b9df251a74959c2b5dc74",
+      "beforeHash": "75254082bedaea9d4d3c3efc85359adc0505f7814a1daf6bc2a5f9a48d2c56a6",
+      "afterHash": "ec921dd8727e34f37d04535dae93cd387c7b0076797f51c284437dfce3b17d72",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -980,8 +980,8 @@
       "quotes": [
         "(8) Учебният предмет Добродетели и религии е насочен към ценностно формиране на личността и възпитание в добродетели и за изучаването му се разработват алтернативни учебни програми, предоставящи възможност за избор между учебно съдържание с елементи на конфесионално обучение и без елементи на конфесионално обучение. Изборът на учебна програма по учебния предмет Добродетели и религии се извършва при условията на чл. 12, ал. 2."
       ],
-      "beforeHash": "887f8884dd7e24eb5f80107e01187ba56d5c72ecc89b9df251a74959c2b5dc74",
-      "afterHash": "bbde1ef2eb3fd36ad347271cb68bdca79f7d941dc916bc42fe18d4a468ef86f1",
+      "beforeHash": "ec921dd8727e34f37d04535dae93cd387c7b0076797f51c284437dfce3b17d72",
+      "afterHash": "6646b7b6276f29f64579801d2df886a3fc2ef526080a22f1deb9467ead2bdf2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1020,8 +1020,8 @@
       "quotes": [
         "(10) За осъществяване на езиковата подкрепа по чл. 16, ал. 4, т. 2 министърът на образованието и науката утвърждава учебна програма, която определя и броя на учебните часове."
       ],
-      "beforeHash": "bbde1ef2eb3fd36ad347271cb68bdca79f7d941dc916bc42fe18d4a468ef86f1",
-      "afterHash": "5eea9eb4fd40f71927dbcfa780e001572b83fc3844705289c441bb453d693837",
+      "beforeHash": "6646b7b6276f29f64579801d2df886a3fc2ef526080a22f1deb9467ead2bdf2a",
+      "afterHash": "89fcfcf31a227317d9fbc9b0fd349b1f4173c33b6e19d5b41d5be81b3e153be5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1049,8 +1049,8 @@
       "quotes": [
         "(2) В задължителните учебни часове в съответствие с държавния образователен стандарт за учебния план се включва и изучаването на учебния предмет Добродетели и религии."
       ],
-      "beforeHash": "5eea9eb4fd40f71927dbcfa780e001572b83fc3844705289c441bb453d693837",
-      "afterHash": "490ac5c84584befdd618f7743ec804f8718540472a868aaee62e70fc5f9bfe75",
+      "beforeHash": "89fcfcf31a227317d9fbc9b0fd349b1f4173c33b6e19d5b41d5be81b3e153be5",
+      "afterHash": "6829794d55e1717082d04da63f35919c71fcf0502f7ec9c76525ce6af1686480",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1091,8 +1091,8 @@
       "quotes": [
         "(2) В избираемите учебни часове може да се изучават и учебните предмети по чл. 76, ал. 1, 2, 3 и 5, както и учебният предмет Религия."
       ],
-      "beforeHash": "490ac5c84584befdd618f7743ec804f8718540472a868aaee62e70fc5f9bfe75",
-      "afterHash": "3798f2175e92771471d83c15287908efa5f8287d8cc1cbfd923292424e9a07af",
+      "beforeHash": "6829794d55e1717082d04da63f35919c71fcf0502f7ec9c76525ce6af1686480",
+      "afterHash": "e6cb7f7656bdb630d23e6e7ef1adc0b7bf25a85c7ca5b24af73380565dc6210c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1127,8 +1127,8 @@
       "quotes": [
         "до един учебен час на класа"
       ],
-      "beforeHash": "3798f2175e92771471d83c15287908efa5f8287d8cc1cbfd923292424e9a07af",
-      "afterHash": "6f4763e552de70b21d697b4e9da4638264847edf7fa169b05600b7854dd85292",
+      "beforeHash": "e6cb7f7656bdb630d23e6e7ef1adc0b7bf25a85c7ca5b24af73380565dc6210c",
+      "afterHash": "406eb5d42d2c9b5ef55c16ae872a4cc12d5e0c6f9acc04d1a32919a317db16a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1168,8 +1168,8 @@
       "quotes": [
         "с изключение на подготвителния езиков клас,"
       ],
-      "beforeHash": "6f4763e552de70b21d697b4e9da4638264847edf7fa169b05600b7854dd85292",
-      "afterHash": "82deebc3ea82f2f16920e20221d3dfbc3babde73069ac9a5b8d86473039c6b09",
+      "beforeHash": "406eb5d42d2c9b5ef55c16ae872a4cc12d5e0c6f9acc04d1a32919a317db16a1",
+      "afterHash": "9220ad6234894d75f1d76b380269474d8d9e65d26ee8978daee021494a03729d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1206,8 +1206,8 @@
       "quotes": [
         "Учениците, записани за обучение в подготвителен езиков клас, се организират в групи."
       ],
-      "beforeHash": "82deebc3ea82f2f16920e20221d3dfbc3babde73069ac9a5b8d86473039c6b09",
-      "afterHash": "bb3f11d11eb71ea3e3b46f17d73f387b68704c782fff1c1069ab8f6333c33886",
+      "beforeHash": "9220ad6234894d75f1d76b380269474d8d9e65d26ee8978daee021494a03729d",
+      "afterHash": "2bce128d6e9fe375c51353037827d4c81746696a737000adf5be94e9c8d36f38",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1246,8 +1246,8 @@
       "quotes": [
         "(8) Индивидуално обучение може да се организира и за ученик, избрал обучение по учебна програма без елементи на конфесионално обучение на учебния предмет добродетели и религия, ако в училището няма достатъчен брой желаещи от класовете в съответния етап от степента на образование за сформиране на група."
       ],
-      "beforeHash": "bb3f11d11eb71ea3e3b46f17d73f387b68704c782fff1c1069ab8f6333c33886",
-      "afterHash": "abbe79adb51ba5b2242d0e556c9eee81ab9b93c8da9484958734d3d6753c135e",
+      "beforeHash": "2bce128d6e9fe375c51353037827d4c81746696a737000adf5be94e9c8d36f38",
+      "afterHash": "99b2a0dff84c7b98fa774991b629054daed35ae6785eec26a5c428f902efc4c7",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1276,8 +1276,8 @@
       "quotes": [
         "и групите"
       ],
-      "beforeHash": "abbe79adb51ba5b2242d0e556c9eee81ab9b93c8da9484958734d3d6753c135e",
-      "afterHash": "076bba0d8727a275a7a881e84884e5ca0d4e2bfbfc063a9121a4f0066da2cdb1",
+      "beforeHash": "99b2a0dff84c7b98fa774991b629054daed35ae6785eec26a5c428f902efc4c7",
+      "afterHash": "b422cee550c3f243f9d469edb55b8cf37165c0efa89d1d708f0548e7b6330d25",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1311,8 +1311,8 @@
       "quotes": [
         "и групите"
       ],
-      "beforeHash": "076bba0d8727a275a7a881e84884e5ca0d4e2bfbfc063a9121a4f0066da2cdb1",
-      "afterHash": "5320bc2c29d1037bfc37daae9ad786c6040b4a0666c88e4e89a06e495b89efb3",
+      "beforeHash": "b422cee550c3f243f9d469edb55b8cf37165c0efa89d1d708f0548e7b6330d25",
+      "afterHash": "19863f7d9fba4a23dda1582d20090e466076d77ff14f31c8916cf8cd99675cc3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1346,8 +1346,8 @@
       "quotes": [
         "7. ученик в подготвителен езиков клас"
       ],
-      "beforeHash": "5320bc2c29d1037bfc37daae9ad786c6040b4a0666c88e4e89a06e495b89efb3",
-      "afterHash": "9636363ae446154c7668a769056fb514fb5c2efb744bcba7501550c1b5fbcec7",
+      "beforeHash": "19863f7d9fba4a23dda1582d20090e466076d77ff14f31c8916cf8cd99675cc3",
+      "afterHash": "e615d4f62f44ea315662a0a091565d0e9619f41957ec8855c2d11c453f58299f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1390,8 +1390,8 @@
       "quotes": [
         "Обучението в подготвителния езиков клас се организира в групи"
       ],
-      "beforeHash": "9636363ae446154c7668a769056fb514fb5c2efb744bcba7501550c1b5fbcec7",
-      "afterHash": "f2bdddb01e447fe2e4e8eae0acbc801321d80336729c87e2fa3bc3c23836710e",
+      "beforeHash": "e615d4f62f44ea315662a0a091565d0e9619f41957ec8855c2d11c453f58299f",
+      "afterHash": "3483c1a55abb52667eddb753b19a5351bcfb243cdc8dd6ece18220fd04df9fe0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1431,8 +1431,8 @@
       "quotes": [
         "6. учениците, които се обучават в подготвителен езиков клас, когато в училището няма достатъчен брой ученици за сформиране на група"
       ],
-      "beforeHash": "f2bdddb01e447fe2e4e8eae0acbc801321d80336729c87e2fa3bc3c23836710e",
-      "afterHash": "57cb2c4f9e89306823f411ac21b6c1f4904c8ef8ed09348496547b921541e722",
+      "beforeHash": "3483c1a55abb52667eddb753b19a5351bcfb243cdc8dd6ece18220fd04df9fe0",
+      "afterHash": "54325fd2322dcc2582f9bf387f9abfd34c9d2d1e73df74ed80b974ac7724489b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1473,8 +1473,8 @@
       "quotes": [
         "Индивидуалната форма за учениците в подготвителен езиков клас включва\nиндивидуални часове, текуща обратна връзка и годишна оценка в съответствие с чл. 120,\nал. 9."
       ],
-      "beforeHash": "57cb2c4f9e89306823f411ac21b6c1f4904c8ef8ed09348496547b921541e722",
-      "afterHash": "28c86cdc0ccdde00344110b6213318c3d3f985aeeffedd27df15144c1588f0c4",
+      "beforeHash": "54325fd2322dcc2582f9bf387f9abfd34c9d2d1e73df74ed80b974ac7724489b",
+      "afterHash": "d1cdc2b902e50a6f3807f7c5ea62e98283b6afb21990e122141b10c93988fe4f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1523,8 +1523,8 @@
       "quotes": [
         "а обучението в подготвения\nезиков клас – по учебната програма по чл. 76, ал. 10"
       ],
-      "beforeHash": "28c86cdc0ccdde00344110b6213318c3d3f985aeeffedd27df15144c1588f0c4",
-      "afterHash": "adeccd84e438f8f917cccbced80b24d4fdda3be64b36edd03225279124ced77d",
+      "beforeHash": "d1cdc2b902e50a6f3807f7c5ea62e98283b6afb21990e122141b10c93988fe4f",
+      "afterHash": "85a17653cdbd4e9d7b532e54c805be4569c8647eb181f139656dd09018a01311",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1570,8 +1570,8 @@
       "quotes": [
         "(2) По изключение дистанционна форма може да се организира и за обучение:\n1. в класовете от I до IV включително - когато ученикът е на лечение в чужбина\nза период над 30 дни;\n2. на ученици от подготвения езиков клас - когато в училището няма\nдостатъчен брой ученици за сформиране на група."
       ],
-      "beforeHash": "adeccd84e438f8f917cccbced80b24d4fdda3be64b36edd03225279124ced77d",
-      "afterHash": "2866e1bc18a72d714530a71a1b062cdfb290fc36e8589205e46ba5b47bbfe56b",
+      "beforeHash": "85a17653cdbd4e9d7b532e54c805be4569c8647eb181f139656dd09018a01311",
+      "afterHash": "1fab3eec3e95a677b8d759542a9ce421fc5a8b8868cecd2ce9d0a144fa0f580a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1620,8 +1620,8 @@
       "quotes": [
         "а за учениците от подготвения\nезиков клас – по учебната програма по чл. 76, ал. 10"
       ],
-      "beforeHash": "2866e1bc18a72d714530a71a1b062cdfb290fc36e8589205e46ba5b47bbfe56b",
-      "afterHash": "0e55fd5b7141da6d15d0972c23804a7a508bbfc286c88d7aac18baac4bc7077f",
+      "beforeHash": "1fab3eec3e95a677b8d759542a9ce421fc5a8b8868cecd2ce9d0a144fa0f580a",
+      "afterHash": "7d0b8b1ddb443c3c3323f178657bf1aadadd9b043d6bc60f3f7c422413b43ffb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1667,8 +1667,8 @@
       "quotes": [
         "Дистанционната форма на обучение в подготвения езиков клас включва\nучебни часове, самоподготовка, текуща обратна връзка и определяне на годишна оценка\nпо чл. 120, ал. 9."
       ],
-      "beforeHash": "0e55fd5b7141da6d15d0972c23804a7a508bbfc286c88d7aac18baac4bc7077f",
-      "afterHash": "5a094955351041d5232d3e1d7ca60ac9605c38b8058162e0734465a090ae7019",
+      "beforeHash": "7d0b8b1ddb443c3c3323f178657bf1aadadd9b043d6bc60f3f7c422413b43ffb",
+      "afterHash": "9311e7e0a8a2394e829809f3efcd3ad3bdfc9d411b2ec21e09efe27b1c4dcbeb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1709,8 +1709,8 @@
       "quotes": [
         "(5) За учениците в подготвения езиков клас, оценката е показател за степента,\nв която са постигнати очакваните резултати, заложени в учебната програма по чл. 76, ал.\n10."
       ],
-      "beforeHash": "5a094955351041d5232d3e1d7ca60ac9605c38b8058162e0734465a090ae7019",
-      "afterHash": "e52f96404eb9736b72af25fac1c5f3d31417f413e7eb32a96cb6cca845bef760",
+      "beforeHash": "9311e7e0a8a2394e829809f3efcd3ad3bdfc9d411b2ec21e09efe27b1c4dcbeb",
+      "afterHash": "7dcb2c7edaa68bb55908554deca61ee72c78907ce35a130334c75e916118bee5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1756,8 +1756,8 @@
       "quotes": [
         "по учебния предмет Добродетели и религии,"
       ],
-      "beforeHash": "e52f96404eb9736b72af25fac1c5f3d31417f413e7eb32a96cb6cca845bef760",
-      "afterHash": "5d23e2ac3f2ea7ddbb35479a72759508d8f49b3750c3daf714359e16b010b9d8",
+      "beforeHash": "7dcb2c7edaa68bb55908554deca61ee72c78907ce35a130334c75e916118bee5",
+      "afterHash": "2c94a6d7bdedd9f25bd7e218dbb8e7d41b7d70cd22567ef88cb7b99cc0c29f41",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1803,8 +1803,8 @@
       "quotes": [
         "(9) На учениците от подготвения езиков клас се поставя само годишна оценка\nза владеенето на български език, която се изразява с качествен показател „владее езика в\nдостатъчна степен“ или „не владее езика в достатъчна степен“."
       ],
-      "beforeHash": "5d23e2ac3f2ea7ddbb35479a72759508d8f49b3750c3daf714359e16b010b9d8",
-      "afterHash": "a799985402ef81c4b46d2ad83ac8f2d4c9a5273b0f9a1352610159a8cdfc0c88",
+      "beforeHash": "2c94a6d7bdedd9f25bd7e218dbb8e7d41b7d70cd22567ef88cb7b99cc0c29f41",
+      "afterHash": "5105a5a2bee46db91aab7b5309beee4c32707d0f231fe03922f2c1cc334c169c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1832,8 +1832,8 @@
       "quotes": [
         "(3) С изключение на случаите по чл. 124, ал. 1, ученик в началния етап на основно\nобразование продължава обучението си в следващия клас независимо от годишните си\n\nоценки по изучаваните учебни предмети, а ученик в I клас – независимо от общата си\nгодишна оценка, ако се обучава в дневна, индивидуална, самостоятелна, дистанционна\nили комбинирана форма и неговата възраст е съответната за този клас или я надхвърля,\nно с не повече от три години."
       ],
-      "beforeHash": "a799985402ef81c4b46d2ad83ac8f2d4c9a5273b0f9a1352610159a8cdfc0c88",
-      "afterHash": "920de3f6db3d92598d1bd905d48ebf8b0808194b63d36f2164466f8dbc7a2bfd",
+      "beforeHash": "5105a5a2bee46db91aab7b5309beee4c32707d0f231fe03922f2c1cc334c169c",
+      "afterHash": "7caf521ecb85b585e3d447b492f738ff7f75e2e2217f58740106e5665c00d024",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1870,8 +1870,8 @@
       "quotes": [
         "(4) Ученик в подготвителния езиков клас продължава обучението си в първи клас\nнезависимо от годишната си оценка."
       ],
-      "beforeHash": "920de3f6db3d92598d1bd905d48ebf8b0808194b63d36f2164466f8dbc7a2bfd",
-      "afterHash": "9fd3ea3227e9a0bc7bf96837fc23be77cd72ecbd78a1189e6357b7da21426dfe",
+      "beforeHash": "7caf521ecb85b585e3d447b492f738ff7f75e2e2217f58740106e5665c00d024",
+      "afterHash": "e78a58d4962b4fe3044af835d5f6a8d22528a1d139e898735f3be3f0efa572dd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1899,8 +1899,8 @@
       "quotes": [
         "(2) За учениците по ал. 1 от I клас, които не са постигнали очакваните резултати,\nзаложени в учебната програма по Български език и литература, се прилага\nинструментариум за диагностика на владеенето на български език, утвърден със заповед\nна министъра на образованието и науката. Инструментариумът се прилага от учител в\nначален етап на основната степен, който се определя със заповед на директора на\nучилището и не може да е учителят, който преподава на ученика по учебния предмет\nБългарски език и литература."
       ],
-      "beforeHash": "9fd3ea3227e9a0bc7bf96837fc23be77cd72ecbd78a1189e6357b7da21426dfe",
-      "afterHash": "edc13a88ff75d7341305721c21a7305e553fe2719d9992f3a39d8baeae247328",
+      "beforeHash": "e78a58d4962b4fe3044af835d5f6a8d22528a1d139e898735f3be3f0efa572dd",
+      "afterHash": "070055c1bd7b1b0e9f87db1eccae4a7db16a96792de3246e054973340c3a4c5a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1933,8 +1933,8 @@
       "quotes": [
         "(3) Ученикът по ал. 2 повтаря класа, когато резултатите от приложения\nИнструментариум показват, че той не владее български език в достатъчна степен за\nефективно усвояване на компетентностите, заложени в държавния образователен\nстандарт за общообразователна подготовка. В останалите случаи, ученикът продължава\nобучението си във II клас, като му се предоставя езикова подкрепа по чл. 16, ал. 4, т. 1."
       ],
-      "beforeHash": "edc13a88ff75d7341305721c21a7305e553fe2719d9992f3a39d8baeae247328",
-      "afterHash": "f93163073c1e98bc1c817ae68aefc03ba7e49ca51f193fa64a98890afc2a734e",
+      "beforeHash": "070055c1bd7b1b0e9f87db1eccae4a7db16a96792de3246e054973340c3a4c5a",
+      "afterHash": "fbdf9b31265fdd30437be3bf48a8d4b74e0cb34d9707edafd0d094cf57427199",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1963,8 +1963,8 @@
       "quotes": [
         "За учениците по ал. 1 и ал. 3, изр. първо, с изключение на тези, които са се\nобучавали в самостоятелна форма, както и за учениците от подготвителния клас,\nполучили годишна оценка „не владее езика в достатъчна степен“, задължително се\nорганизира допълнително обучение по време на лятната ваканция при условия и по ред,\nопределени със заповед на директора на училището."
       ],
-      "beforeHash": "f93163073c1e98bc1c817ae68aefc03ba7e49ca51f193fa64a98890afc2a734e",
-      "afterHash": "f92a405f49fdb925efa7304373770db6b5b820c371853c0565023ac98bf09734",
+      "beforeHash": "fbdf9b31265fdd30437be3bf48a8d4b74e0cb34d9707edafd0d094cf57427199",
+      "afterHash": "daa966190fcced5c5248bf7f887a694e50ad4274ec38938485717264c83c7fcc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1998,8 +1998,8 @@
       "quotes": [
         "(3) На ученик, преминал обучение в подготвителен езиков клас, се издава\nудостоверение за завършения клас, в което се вписва годишната оценка и се дават\nпрепоръки за езикова подкрепа през следващата учебна година."
       ],
-      "beforeHash": "f92a405f49fdb925efa7304373770db6b5b820c371853c0565023ac98bf09734",
-      "afterHash": "e757d1822100162e4d6a8cfe4ad27db3189a50caf74427bbaa9e229eb285bfa5",
+      "beforeHash": "daa966190fcced5c5248bf7f887a694e50ad4274ec38938485717264c83c7fcc",
+      "afterHash": "4c47022e152c061ad018f33eba12607c70fc81789cee52461815252a946087aa",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2027,8 +2027,8 @@
       "quotes": [
         "както от подготвителния езиков клас,"
       ],
-      "beforeHash": "e757d1822100162e4d6a8cfe4ad27db3189a50caf74427bbaa9e229eb285bfa5",
-      "afterHash": "c09e7ca9d5b2e5209664cb18afb5e2706e53d07ab94f6470157e5fa319a7d3c8",
+      "beforeHash": "4c47022e152c061ad018f33eba12607c70fc81789cee52461815252a946087aa",
+      "afterHash": "c1ba625d8614ae80a5ea4813c3fcf8eae2577b5505c630e2a32295021172b91b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2058,8 +2058,8 @@
       "quotes": [
         "3. обучение в подготвителния езиков клас"
       ],
-      "beforeHash": "c09e7ca9d5b2e5209664cb18afb5e2706e53d07ab94f6470157e5fa319a7d3c8",
-      "afterHash": "d7159b8472ad931b16da299abfd4454927886a7503ccbbaff90f110d72ad785b",
+      "beforeHash": "c1ba625d8614ae80a5ea4813c3fcf8eae2577b5505c630e2a32295021172b91b",
+      "afterHash": "2210ec628de292ac15dd8495917cadd60c386079dd1f950916dbcdeb27149983",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2100,8 +2100,8 @@
       "quotes": [
         "Добродетели и религии"
       ],
-      "beforeHash": "d7159b8472ad931b16da299abfd4454927886a7503ccbbaff90f110d72ad785b",
-      "afterHash": "4f785f1ea9f085787158ebb927cc8f6588cf741bb99575f115c3f65f2d21bfb7",
+      "beforeHash": "2210ec628de292ac15dd8495917cadd60c386079dd1f950916dbcdeb27149983",
+      "afterHash": "8fa430d2c4d47600a837e89da797dce1b8c761321f6b378af1c6141c62b43aa2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2131,8 +2131,8 @@
       "quotes": [
         "2. се обучава в подготвителен езиков клас независимо от формата на обучение или в I-XII клас в дневна, вечерна или комбинирана форма и не е посещавал училище по неуважителни причини за период, по-дълъг от два месеца;"
       ],
-      "beforeHash": "4f785f1ea9f085787158ebb927cc8f6588cf741bb99575f115c3f65f2d21bfb7",
-      "afterHash": "26b006f7315764b78fcdc8a5f49520ee559c75e7dfa735a4ee486227d44fff99",
+      "beforeHash": "8fa430d2c4d47600a837e89da797dce1b8c761321f6b378af1c6141c62b43aa2",
+      "afterHash": "b5787e88ebf126fd141eb17a9f49e97f059e4cffac49d7483b6ec6623bc97005",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2173,8 +2173,8 @@
       "quotes": [
         "от 50 до 150 евро"
       ],
-      "beforeHash": "26b006f7315764b78fcdc8a5f49520ee559c75e7dfa735a4ee486227d44fff99",
-      "afterHash": "f04d15fd09c185914dbf886575069896e1184219213b5a0cf9d6e542c96c02b0",
+      "beforeHash": "b5787e88ebf126fd141eb17a9f49e97f059e4cffac49d7483b6ec6623bc97005",
+      "afterHash": "c930da016b37d02211cb6e50b1f2893c25433a78b0317f902f6b97632694475f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2215,8 +2215,8 @@
       "quotes": [
         "(2) С глоба в размер от 50 до 150 евро се наказват родители, които не осигуряват присъствието на децата си в поне 70 на сто от:\n1. педагогическите ситуации, предвидени за възрастовата група – за децата, подлежащи на задължително предучилищно образование, записани в целодневна, полудневна или почасова форма на организация в детска градина или училище;\n2. сбора на задължителните и избираемите учебни часове от училищния учебен план – за децата, подлежащи на задължително училищно образование, записани в дневна, вечерна, дистанционна или комбинирана форма на обучение в училище;\n3. учебните часове, предвидени в учебната програма за обучение в подготвителния езиков клас или в допълнителното обучение по чл. 124, ал. 4."
       ],
-      "beforeHash": "f04d15fd09c185914dbf886575069896e1184219213b5a0cf9d6e542c96c02b0",
-      "afterHash": "65411fe245ce06ad93042c02723b28da0106fbd0f98b58541c16e05dc673b9d8",
+      "beforeHash": "c930da016b37d02211cb6e50b1f2893c25433a78b0317f902f6b97632694475f",
+      "afterHash": "19414dd992308ff9d38a09860fc1e2c62b13baae587beb10ba5609faa96fd4e9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2256,8 +2256,8 @@
       "newText": "",
       "description": "Отменя чл. 347, ал. 3",
       "quotes": [],
-      "beforeHash": "65411fe245ce06ad93042c02723b28da0106fbd0f98b58541c16e05dc673b9d8",
-      "afterHash": "9771aa9f03563a9b7059685c075816e014fb9e8dd8cc5a4993b8f90dd39554b2",
+      "beforeHash": "19414dd992308ff9d38a09860fc1e2c62b13baae587beb10ba5609faa96fd4e9",
+      "afterHash": "b58ff58a4c755dc659c4d8fcf1a3f2ba61ce6503f6c09ddcdc01fa147a51480e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2297,8 +2297,8 @@
       "quotes": [
         "от 100 до 500 евро"
       ],
-      "beforeHash": "9771aa9f03563a9b7059685c075816e014fb9e8dd8cc5a4993b8f90dd39554b2",
-      "afterHash": "3047cd59b82f972c1281e5c6b6ac5eae3343a0d444d34ec41fcd03f2a4bf15b4",
+      "beforeHash": "b58ff58a4c755dc659c4d8fcf1a3f2ba61ce6503f6c09ddcdc01fa147a51480e",
+      "afterHash": "986b81913652b184f7c82068637db24ae750468c964ea1584f91c90684f22e0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2341,8 +2341,8 @@
       "quotes": [
         "от 5000 до 10 000 евро"
       ],
-      "beforeHash": "3047cd59b82f972c1281e5c6b6ac5eae3343a0d444d34ec41fcd03f2a4bf15b4",
-      "afterHash": "82377243b81111fd5a42be790847b0394de3850e78397eb82f23100987568ce9",
+      "beforeHash": "986b81913652b184f7c82068637db24ae750468c964ea1584f91c90684f22e0d",
+      "afterHash": "0d5c77008c0642bdb47704c98b2e70671178ef5357aa7bf6efff99e833a6a558",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2380,8 +2380,8 @@
       "quotes": [
         "от 1000 до 5000 евро"
       ],
-      "beforeHash": "82377243b81111fd5a42be790847b0394de3850e78397eb82f23100987568ce9",
-      "afterHash": "e81643e66822d5f326267c8655df21b17f03df53b9dd9cb0ec482a7398bf26c1",
+      "beforeHash": "0d5c77008c0642bdb47704c98b2e70671178ef5357aa7bf6efff99e833a6a558",
+      "afterHash": "6f436f114ca819db481f6bc41ab004735b6004aaf7a9e358a7079b31fca3057d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2416,8 +2416,8 @@
       "quotes": [
         "от 5000 до 10 000 евро"
       ],
-      "beforeHash": "e81643e66822d5f326267c8655df21b17f03df53b9dd9cb0ec482a7398bf26c1",
-      "afterHash": "728c551e6813bbcd3168b95e751f896dafb0f74f0f0674ba2d01a67d4755caf4",
+      "beforeHash": "6f436f114ca819db481f6bc41ab004735b6004aaf7a9e358a7079b31fca3057d",
+      "afterHash": "5f51a0cea463fd7d5a64ba0d57ac82351581138671e06eb6244e555ec777b439",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2450,8 +2450,8 @@
       "quotes": [
         "от 1000 до 5000 евро"
       ],
-      "beforeHash": "728c551e6813bbcd3168b95e751f896dafb0f74f0f0674ba2d01a67d4755caf4",
-      "afterHash": "4da57027b32776f6cec6fbad36af1d9bd6e9508fd6b21174febe6aca811f86a7",
+      "beforeHash": "5f51a0cea463fd7d5a64ba0d57ac82351581138671e06eb6244e555ec777b439",
+      "afterHash": "2622f6c12dffd679a6f5403e94efda609e84fbb22a484815cd3fae1d812a70af",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2484,8 +2484,8 @@
       "quotes": [
         "13а „Конфесионално обучение“ е обучение за основните положения на религиите на признатото източноправославно вероизповедание, като и на регистрираните вероизповедания по Закона за вероизповеданията с повече от 8 на сто на самоопределилите се към съответното вероизповедание лица спрямо общия брой на\n\nпреброените лица при последното преброяване на населението по данни на Националния\nстатистически институт."
       ],
-      "beforeHash": "4da57027b32776f6cec6fbad36af1d9bd6e9508fd6b21174febe6aca811f86a7",
-      "afterHash": "1eae7e2d3e5f0133d92b1f23cf841ad434a461bf0e8ba55f6ce99e19ff945f0d",
+      "beforeHash": "2622f6c12dffd679a6f5403e94efda609e84fbb22a484815cd3fae1d812a70af",
+      "afterHash": "020c31aedceecf4ea1641819005ca10cdace98d40b569c2dfd8f4fd43a06e707",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2511,8 +2511,8 @@
       "quotes": [
         "Предоставянето на езикова подкрепа под формата на подготвителен езиков\nклас започва от учебната 2027-2028 година."
       ],
-      "beforeHash": "1eae7e2d3e5f0133d92b1f23cf841ad434a461bf0e8ba55f6ce99e19ff945f0d",
-      "afterHash": "5901c243c43902476bb1614419f616d267be0affe683a115434f3ea93cffd5ec",
+      "beforeHash": "020c31aedceecf4ea1641819005ca10cdace98d40b569c2dfd8f4fd43a06e707",
+      "afterHash": "c21c9e236018d5264eca0cac0a27b7e8129b723778f137eb8f2e0a94f0b9dc3b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -2538,8 +2538,8 @@
       "quotes": [
         "Обучението по учебния предмет Добродетели и религии в училищата започва\nот учебната 2028-2029 година за учениците, които постъпват в I клас, като през\nследващите години се въвежда последователно в съответствие с държавния\nобразователен стандарт за учебния план."
       ],
-      "beforeHash": "5901c243c43902476bb1614419f616d267be0affe683a115434f3ea93cffd5ec",
-      "afterHash": "bcc04ad748ad1af1719c0d63fe588b14c5d28f94641162ec8e708362e7f3edaa",
+      "beforeHash": "c21c9e236018d5264eca0cac0a27b7e8129b723778f137eb8f2e0a94f0b9dc3b",
+      "afterHash": "9c9109054430f302038fcfb661720dd4ba0d7927bb7bdd928ae62e43d31caaa3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -10093,11 +10093,11 @@
       "",
       "**(2)** (Нова - ДВ, бр. 17 от 2020 г.) В средно училище, в обединено училище и в профилирана гимназия в градовете с население над 30 хил. души, при условията на ал. 1, т. 1, 2 и 4, може да се утвърждава държавен план-прием за обучение в паралелки за придобиване на професионална квалификация дори когато на територията на общината има едно или няколко училища, които предлагат същото обучение, но материално-техническата база, с която разполагат, не е достатъчна и/или липсва достатъчна възможност за осигуряване на обучението с необходимите учители по професионална подготовка.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2020 г.) В случаите по ал. 2 държавният план-прием за обучение в паралелките за придобиване на професионална квалификация в средно училище, в обединено училище и в профилирана гимназия се утвърждава след разрешение на министъра на образованието и науката, ако съществува необходимост от специалисти с професионална квалификация по съответна професия.",
+      "**(3)** (Нова - ДВ, бр. 17 от 2020 г.) В случаите по ал. 2 държавният план-прием за обучение в паралелките за придобиване на професионална квалификация в средно училище, в обединено училище и в профилирана гимназия се утвърждава след разрешение на министъра на образованието и науката, ако съществува необходимост от специалисти с професионална квалификация по съответна професия.",
       "",
       "**(4)** (Предишна ал. 2 - ДВ, бр. 17 от 2020 г.) В професионални гимназии може да се утвърждава държавен план-прием за обучение в паралелки, в които във втори гимназиален етап се осъществява профилирана подготовка, само ако няма друго училище на територията на общината, което да предлага същото обучение.",
       "",
-      "**(5)** (Нова - ДВ, бр. 17 от 2020 г.) Условията по ал. 1 и 4 се прилагат съответно и при утвърждаване на допълнителния държавен план-прием.",
+      "**(5)** (Предишна ал. 3, изм. - ДВ, бр. 17 от 2020 г.) Условията по ал. 1 и 4 се прилагат съответно и при утвърждаване на допълнителния държавен план-прием.",
       "",
       "## Член 145.",
       "",
@@ -11932,9 +11932,9 @@
       "",
       "**(4)** (Предишна ал. 3 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Размерите на стандартите се определят в зависимост от:",
       "",
-      "1. (предишна т. 1 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) съдържанието на дейностите по възпитанието и обучението на децата и учениците;",
+      "1. съдържанието на дейностите по възпитанието и обучението на децата и учениците;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) вида и спецификата на училището или детската градина;",
+      "2. (изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) вида и спецификата на училището или детската градина;",
       "",
       "3. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) формата на обучение;",
       "",
@@ -11948,7 +11948,7 @@
       "",
       "",
       "",
-      "**(5)** (Изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Не по-малко от две трети от средствата по чл. 280, ал. 3, т. 1 се разпределят между бюджетите на първостепенните разпоредители с бюджет въз основа на броя на децата и учениците и разходен стандарт за дете и ученик.",
+      "**(5)** (Предишна ал. 4, изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Не по-малко от две трети от средствата по чл. 280, ал. 3, т. 1 се разпределят между бюджетите на първостепенните разпоредители с бюджет въз основа на броя на децата и учениците и разходен стандарт за дете и ученик.",
       "",
       "",
       "",
@@ -11964,21 +11964,21 @@
       "",
       "**(10)** (Предишна ал. 9 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Средствата по ал. 6 за всяка дейност се разпределят:",
       "",
-      "1. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) не по-малко от 85 на сто - на базата на основния компонент на формулите;",
+      "1. (изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) не по-малко от 85 на сто - на базата на основния компонент на формулите;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) останалите до 15 на сто - въз основа на допълнителни компоненти на формулата.",
+      "2. (изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) останалите до 15 на сто - въз основа на допълнителни компоненти на формулата.",
       "",
-      "**(11)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от допълнителните компоненти на формулата за съответната дейност може да се предвиди резерв за нерегулярни разходи в размер до две на сто от средствата за съответната дейност. Неразпределените към 15 ноември на текущата година средства от резерва се предоставят на училищата и детските градини по съответната дейност, като се разпределят пропорционално на броя на децата и учениците.",
+      "**(11)** (Предишна ал. 10, изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от допълнителните компоненти на формулата за съответната дейност може да се предвиди резерв за нерегулярни разходи в размер до две на сто от средствата за съответната дейност. Неразпределените към 15 ноември на текущата година средства от резерва се предоставят на училищата и детските градини по съответната дейност, като се разпределят пропорционално на броя на децата и учениците.",
       "",
       "**(12)** (Предишна ал. 11 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от допълнителните компоненти на формулите се предвиждат средства в размер до 0,5 на сто за финансиране на логопедични кабинети.",
       "",
       "**(13)** (Предишна ал. 12 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от формулите се утвърждават и:",
       "",
-      "1. (предишна т. 1 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) условията и редът за разпределение на средствата по отделните допълнителни компоненти, включени в съответната формула, в т.ч. резерва;",
+      "1. условията и редът за разпределение на средствата по отделните допълнителни компоненти, включени в съответната формула, в т.ч. резерва;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) правила за промени в разпределението на средствата между училищата и детските градини при изменение на параметрите на основния компонент на формулата.",
+      "2. (изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) правила за промени в разпределението на средствата между училищата и детските градини при изменение на параметрите на основния компонент на формулата.",
       "",
-      "**(14)** (Изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Освен средствата, разпределени по реда на ал. 1 - 13, държавните и общинските детски градини и училища получават допълнително финансиране за:",
+      "**(14)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Освен средствата, разпределени по реда на ал. 1 - 13, държавните и общинските детски градини и училища получават допълнително финансиране за:",
       "",
       "1. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) работа с деца и ученици от уязвими групи;",
       "",
@@ -11986,9 +11986,9 @@
       "",
       "3. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) издръжка на защитените детски градини и училища.",
       "",
-      "**(15)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Правилата за разпределение на средствата по ал. 14, т. 1 се определят с държавния образователен стандарт за финансирането на институциите, на средствата по ал. 14, т. 2 - с акта по чл. 6а, ал. 2 от Закона за професионалното образование и обучение, а на средствата по ал. 14, т. 3 - с акта по чл. 54, ал. 5.",
+      "**(15)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Правилата за разпределение на средствата по ал. 14, т. 1 се определят с държавния образователен стандарт за финансирането на институциите, на средствата по ал. 14, т. 2 - с акта по чл. 6а, ал. 2 от Закона за професионалното образование и обучение, а на средствата по ал. 14, т. 3 - с акта по чл. 54, ал. 5.",
       "",
-      "**(16)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Броят на децата, на групите и паралелките, както и на образователните институции, въз основа на които се разпределят средствата по ал. 1 и 6, се определя по данни от националната електронна информационна система на Министерството на образованието и науката към 1 януари на текущата година.",
+      "**(16)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Броят на децата, на групите и паралелките, както и на образователните институции, въз основа на които се разпределят средствата по ал. 1 и 6, се определя по данни от националната електронна информационна система на Министерството на образованието и науката към 1 януари на текущата година.",
       "",
       "**(17)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Броят на учениците, въз основа на които се разпределят средствата по ал. 1 и 6, се определя по данни от националната електронна информационна система на Министерството на образованието и науката към 1 януари на текущата година за:",
       "",
@@ -11998,21 +11998,21 @@
       "",
       "",
       "",
-      "**(18)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) В случаите на разлики между разчетения брой на децата и учениците, на групите и паралелките, както и на образователните институции, въз основа на които са предвидени средствата по ал. 1 със закона за държавния бюджет на Република България за съответната година, и на данните по ал. 16 и 17 се извършват компенсирани промени по съответните бюджети и по бюджета на Министерството на образованието и науката за размера на средствата, необходими за отстраняване на тези разлики.",
+      "**(18)** (Предишна ал. 13, изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) В случаите на разлики между разчетения брой на децата и учениците, на групите и паралелките, както и на образователните институции, въз основа на които са предвидени средствата по ал. 1 със закона за държавния бюджет на Република България за съответната година, и на данните по ал. 16 и 17 се извършват компенсирани промени по съответните бюджети и по бюджета на Министерството на образованието и науката за размера на средствата, необходими за отстраняване на тези разлики.",
       "",
       "",
       "",
-      "**(19)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-висок от броя им по информационната система, до извършването на промените по ал. 18 първостепенният разпоредител с бюджет заделя като резерв разликата от средствата, формирана по съответния стандарт.",
+      "**(19)** (Предишна ал. 14, изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-висок от броя им по информационната система, до извършването на промените по ал. 18 първостепенният разпоредител с бюджет заделя като резерв разликата от средствата, формирана по съответния стандарт.",
       "",
       "",
       "",
-      "**(20)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-нисък от броя им по информационната система, средствата по формулата за съответната дейност се разпределят, като недостигът се разпределя пропорционално на средствата по формула до извършването на промените по ал. 18.",
+      "**(20)** (Предишна ал. 15, изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-нисък от броя им по информационната система, средствата по формулата за съответната дейност се разпределят, като недостигът се разпределя пропорционално на средствата по формула до извършването на промените по ал. 18.",
       "",
-      "**(21)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Промени в разпределението на средствата по формула през бюджетната година в резултат от промени в броя на децата и учениците, както и на групите и паралелките се допускат само в следните случаи:",
+      "**(21)** (Предишна ал. 16, доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Промени в разпределението на средствата по формула през бюджетната година в резултат от промени в броя на децата и учениците, както и на групите и паралелките се допускат само в следните случаи:",
       "",
-      "1. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) преместване на дете или ученик между институции, финансирани от един и същ първостепенен разпоредител с бюджет, с изключение на случаите на преместване на ученик в друго училище по реда на чл. 199, ал. 1, т. 4;",
+      "1. (доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) преместване на дете или ученик между институции, финансирани от един и същ първостепенен разпоредител с бюджет, с изключение на случаите на преместване на ученик в друго училище по реда на чл. 199, ал. 1, т. 4;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) когато в началото на учебната година е необходимо да бъде финансиран по-големият брой на децата или учениците, и на групите или паралелките в някои институции, финансирани от един и същ първостепенен разпоредител с бюджет.",
+      "2. (доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) когато в началото на учебната година е необходимо да бъде финансиран по-големият брой на децата или учениците, и на групите или паралелките в някои институции, финансирани от един и същ първостепенен разпоредител с бюджет.",
       "",
       "**(22)** (Предишна ал. 17 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Не се утвърждават формули за дейности, по които получател на средствата е само едно училище или детска градина или са предоставени за частни училища или детски градини.",
       "",
@@ -12020,13 +12020,13 @@
       "",
       "**(24)** (Предишна ал. 21 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Освен средствата по ал. 6 в бюджетите на държавните и общинските училища и детски градини, прилагащи система на делегиран бюджет, се включват и разходи за сметка на:",
       "",
-      "1. (предишна т. 1 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) установеното към края на предходната година превишение на постъпленията над плащанията по бюджета на училището или детската градина;",
+      "1. установеното към края на предходната година превишение на постъпленията над плащанията по бюджета на училището или детската градина;",
       "",
-      "2. (предишна т. 2 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) собствените приходи на училището или детската градина;",
+      "2. собствените приходи на училището или детската градина;",
       "",
-      "3. (предишна т. 3 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) допълнително финансиране, извън средствата по чл. 280, ал. 3, осигурено за сметка на други средства по бюджета на финансиращия орган;",
+      "3. допълнително финансиране, извън средствата по чл. 280, ал. 3, осигурено за сметка на други средства по бюджета на финансиращия орган;",
       "",
-      "4. (предишна т. 4 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) дължимите към бюджета на училището средства, непреведени от финансиращия орган към края на предходната година.",
+      "4. дължимите към бюджета на училището средства, непреведени от финансиращия орган към края на предходната година.",
       "",
       "**(25)** (Нова - ДВ, бр. 17 от 2020 г.) Училищата със споразумение по чл. 28, ал. 3 превеждат на висшите училища средства за частта от трудовите възнаграждения на лицата, заемащи академична длъжност, които осъществяват обучение в училището.",
       "",
@@ -15694,11 +15694,11 @@
       "",
       "**(2)** (Нова - ДВ, бр. 17 от 2020 г.) В средно училище, в обединено училище и в профилирана гимназия в градовете с население над 30 хил. души, при условията на ал. 1, т. 1, 2 и 4, може да се утвърждава държавен план-прием за обучение в паралелки за придобиване на професионална квалификация дори когато на територията на общината има едно или няколко училища, които предлагат същото обучение, но материално-техническата база, с която разполагат, не е достатъчна и/или липсва достатъчна възможност за осигуряване на обучението с необходимите учители по професионална подготовка.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 17 от 2020 г.) В случаите по ал. 2 държавният план-прием за обучение в паралелките за придобиване на професионална квалификация в средно училище, в обединено училище и в профилирана гимназия се утвърждава след разрешение на министъра на образованието и науката, ако съществува необходимост от специалисти с професионална квалификация по съответна професия.",
+      "**(3)** (Нова - ДВ, бр. 17 от 2020 г.) В случаите по ал. 2 държавният план-прием за обучение в паралелките за придобиване на професионална квалификация в средно училище, в обединено училище и в профилирана гимназия се утвърждава след разрешение на министъра на образованието и науката, ако съществува необходимост от специалисти с професионална квалификация по съответна професия.",
       "",
       "**(4)** (Предишна ал. 2 - ДВ, бр. 17 от 2020 г.) В професионални гимназии може да се утвърждава държавен план-прием за обучение в паралелки, в които във втори гимназиален етап се осъществява профилирана подготовка, само ако няма друго училище на територията на общината, което да предлага същото обучение.",
       "",
-      "**(5)** (Нова - ДВ, бр. 17 от 2020 г.) Условията по ал. 1 и 4 се прилагат съответно и при утвърждаване на допълнителния държавен план-прием.",
+      "**(5)** (Предишна ал. 3, изм. - ДВ, бр. 17 от 2020 г.) Условията по ал. 1 и 4 се прилагат съответно и при утвърждаване на допълнителния държавен план-прием.",
       "",
       "## Член 145.",
       "",
@@ -17537,9 +17537,9 @@
       "",
       "**(4)** (Предишна ал. 3 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Размерите на стандартите се определят в зависимост от:",
       "",
-      "1. (предишна т. 1 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) съдържанието на дейностите по възпитанието и обучението на децата и учениците;",
+      "1. съдържанието на дейностите по възпитанието и обучението на децата и учениците;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) вида и спецификата на училището или детската градина;",
+      "2. (изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) вида и спецификата на училището или детската градина;",
       "",
       "3. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) формата на обучение;",
       "",
@@ -17553,7 +17553,7 @@
       "",
       "",
       "",
-      "**(5)** (Изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Не по-малко от две трети от средствата по чл. 280, ал. 3, т. 1 се разпределят между бюджетите на първостепенните разпоредители с бюджет въз основа на броя на децата и учениците и разходен стандарт за дете и ученик.",
+      "**(5)** (Предишна ал. 4, изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Не по-малко от две трети от средствата по чл. 280, ал. 3, т. 1 се разпределят между бюджетите на първостепенните разпоредители с бюджет въз основа на броя на децата и учениците и разходен стандарт за дете и ученик.",
       "",
       "",
       "",
@@ -17569,21 +17569,21 @@
       "",
       "**(10)** (Предишна ал. 9 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Средствата по ал. 6 за всяка дейност се разпределят:",
       "",
-      "1. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) не по-малко от 85 на сто - на базата на основния компонент на формулите;",
+      "1. (изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) не по-малко от 85 на сто - на базата на основния компонент на формулите;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) останалите до 15 на сто - въз основа на допълнителни компоненти на формулата.",
+      "2. (изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) останалите до 15 на сто - въз основа на допълнителни компоненти на формулата.",
       "",
-      "**(11)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от допълнителните компоненти на формулата за съответната дейност може да се предвиди резерв за нерегулярни разходи в размер до две на сто от средствата за съответната дейност. Неразпределените към 15 ноември на текущата година средства от резерва се предоставят на училищата и детските градини по съответната дейност, като се разпределят пропорционално на броя на децата и учениците.",
+      "**(11)** (Предишна ал. 10, изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от допълнителните компоненти на формулата за съответната дейност може да се предвиди резерв за нерегулярни разходи в размер до две на сто от средствата за съответната дейност. Неразпределените към 15 ноември на текущата година средства от резерва се предоставят на училищата и детските градини по съответната дейност, като се разпределят пропорционално на броя на децата и учениците.",
       "",
       "**(12)** (Предишна ал. 11 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от допълнителните компоненти на формулите се предвиждат средства в размер до 0,5 на сто за финансиране на логопедични кабинети.",
       "",
       "**(13)** (Предишна ал. 12 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Като част от формулите се утвърждават и:",
       "",
-      "1. (предишна т. 1 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) условията и редът за разпределение на средствата по отделните допълнителни компоненти, включени в съответната формула, в т.ч. резерва;",
+      "1. условията и редът за разпределение на средствата по отделните допълнителни компоненти, включени в съответната формула, в т.ч. резерва;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) правила за промени в разпределението на средствата между училищата и детските градини при изменение на параметрите на основния компонент на формулата.",
+      "2. (изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) правила за промени в разпределението на средствата между училищата и детските градини при изменение на параметрите на основния компонент на формулата.",
       "",
-      "**(14)** (Изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Освен средствата, разпределени по реда на ал. 1 - 13, държавните и общинските детски градини и училища получават допълнително финансиране за:",
+      "**(14)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Освен средствата, разпределени по реда на ал. 1 - 13, държавните и общинските детски градини и училища получават допълнително финансиране за:",
       "",
       "1. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) работа с деца и ученици от уязвими групи;",
       "",
@@ -17591,9 +17591,9 @@
       "",
       "3. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) издръжка на защитените детски градини и училища.",
       "",
-      "**(15)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Правилата за разпределение на средствата по ал. 14, т. 1 се определят с държавния образователен стандарт за финансирането на институциите, на средствата по ал. 14, т. 2 - с акта по чл. 6а, ал. 2 от Закона за професионалното образование и обучение, а на средствата по ал. 14, т. 3 - с акта по чл. 54, ал. 5.",
+      "**(15)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Правилата за разпределение на средствата по ал. 14, т. 1 се определят с държавния образователен стандарт за финансирането на институциите, на средствата по ал. 14, т. 2 - с акта по чл. 6а, ал. 2 от Закона за професионалното образование и обучение, а на средствата по ал. 14, т. 3 - с акта по чл. 54, ал. 5.",
       "",
-      "**(16)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Броят на децата, на групите и паралелките, както и на образователните институции, въз основа на които се разпределят средствата по ал. 1 и 6, се определя по данни от националната електронна информационна система на Министерството на образованието и науката към 1 януари на текущата година.",
+      "**(16)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Броят на децата, на групите и паралелките, както и на образователните институции, въз основа на които се разпределят средствата по ал. 1 и 6, се определя по данни от националната електронна информационна система на Министерството на образованието и науката към 1 януари на текущата година.",
       "",
       "**(17)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Броят на учениците, въз основа на които се разпределят средствата по ал. 1 и 6, се определя по данни от националната електронна информационна система на Министерството на образованието и науката към 1 януари на текущата година за:",
       "",
@@ -17603,21 +17603,21 @@
       "",
       "",
       "",
-      "**(18)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) В случаите на разлики между разчетения брой на децата и учениците, на групите и паралелките, както и на образователните институции, въз основа на които са предвидени средствата по ал. 1 със закона за държавния бюджет на Република България за съответната година, и на данните по ал. 16 и 17 се извършват компенсирани промени по съответните бюджети и по бюджета на Министерството на образованието и науката за размера на средствата, необходими за отстраняване на тези разлики.",
+      "**(18)** (Предишна ал. 13, изм. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) В случаите на разлики между разчетения брой на децата и учениците, на групите и паралелките, както и на образователните институции, въз основа на които са предвидени средствата по ал. 1 със закона за държавния бюджет на Република България за съответната година, и на данните по ал. 16 и 17 се извършват компенсирани промени по съответните бюджети и по бюджета на Министерството на образованието и науката за размера на средствата, необходими за отстраняване на тези разлики.",
       "",
       "",
       "",
-      "**(19)** (Изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-висок от броя им по информационната система, до извършването на промените по ал. 18 първостепенният разпоредител с бюджет заделя като резерв разликата от средствата, формирана по съответния стандарт.",
+      "**(19)** (Предишна ал. 14, изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-висок от броя им по информационната система, до извършването на промените по ал. 18 първостепенният разпоредител с бюджет заделя като резерв разликата от средствата, формирана по съответния стандарт.",
       "",
       "",
       "",
-      "**(20)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-нисък от броя им по информационната система, средствата по формулата за съответната дейност се разпределят, като недостигът се разпределя пропорционално на средствата по формула до извършването на промените по ал. 18.",
+      "**(20)** (Предишна ал. 15, изм. и доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г., изм. - ДВ, бр. 17 от 2020 г.) Когато разчетеният брой на децата и учениците, на групите и паралелките, както и на образователните институции е по-нисък от броя им по информационната система, средствата по формулата за съответната дейност се разпределят, като недостигът се разпределя пропорционално на средствата по формула до извършването на промените по ал. 18.",
       "",
-      "**(21)** (Нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Промени в разпределението на средствата по формула през бюджетната година в резултат от промени в броя на децата и учениците, както и на групите и паралелките се допускат само в следните случаи:",
+      "**(21)** (Предишна ал. 16, доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Промени в разпределението на средствата по формула през бюджетната година в резултат от промени в броя на децата и учениците, както и на групите и паралелките се допускат само в следните случаи:",
       "",
-      "1. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) преместване на дете или ученик между институции, финансирани от един и същ първостепенен разпоредител с бюджет, с изключение на случаите на преместване на ученик в друго училище по реда на чл. 199, ал. 1, т. 4;",
+      "1. (доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) преместване на дете или ученик между институции, финансирани от един и същ първостепенен разпоредител с бюджет, с изключение на случаите на преместване на ученик в друго училище по реда на чл. 199, ал. 1, т. 4;",
       "",
-      "2. (нова - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) когато в началото на учебната година е необходимо да бъде финансиран по-големият брой на децата или учениците, и на групите или паралелките в някои институции, финансирани от един и същ първостепенен разпоредител с бюджет.",
+      "2. (доп. - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) когато в началото на учебната година е необходимо да бъде финансиран по-големият брой на децата или учениците, и на групите или паралелките в някои институции, финансирани от един и същ първостепенен разпоредител с бюджет.",
       "",
       "**(22)** (Предишна ал. 17 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Не се утвърждават формули за дейности, по които получател на средствата е само едно училище или детска градина или са предоставени за частни училища или детски градини.",
       "",
@@ -17625,13 +17625,13 @@
       "",
       "**(24)** (Предишна ал. 21 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) Освен средствата по ал. 6 в бюджетите на държавните и общинските училища и детски градини, прилагащи система на делегиран бюджет, се включват и разходи за сметка на:",
       "",
-      "1. (предишна т. 1 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) установеното към края на предходната година превишение на постъпленията над плащанията по бюджета на училището или детската градина;",
+      "1. установеното към края на предходната година превишение на постъпленията над плащанията по бюджета на училището или детската градина;",
       "",
-      "2. (предишна т. 2 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) собствените приходи на училището или детската градина;",
+      "2. собствените приходи на училището или детската градина;",
       "",
-      "3. (предишна т. 3 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) допълнително финансиране, извън средствата по чл. 280, ал. 3, осигурено за сметка на други средства по бюджета на финансиращия орган;",
+      "3. допълнително финансиране, извън средствата по чл. 280, ал. 3, осигурено за сметка на други средства по бюджета на финансиращия орган;",
       "",
-      "4. (предишна т. 4 - ДВ, бр. 99 от 2017 г., в сила от 01.01.2018 г.) дължимите към бюджета на училището средства, непреведени от финансиращия орган към края на предходната година.",
+      "4. дължимите към бюджета на училището средства, непреведени от финансиращия орган към края на предходната година.",
       "",
       "**(25)** (Нова - ДВ, бр. 17 от 2020 г.) Училищата със споразумение по чл. 28, ал. 3 превеждат на висшите училища средства за частта от трудовите възнаграждения на лицата, заемащи академична длъжност, които осъществяват обучение в училището.",
       "",

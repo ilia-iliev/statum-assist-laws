@@ -243,7 +243,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-14T14:46:50.474Z",
+    "validatedAt": "2026-12-14T22:05:09.851Z",
     "totalOperations": 238,
     "appliedOperations": 234,
     "skippedOperations": [
@@ -302,8 +302,8 @@
       "quotes": [
         "техника и консумативи и други помощни и технически материали, включително и средства за извършване на видеозаснемане на запис в помещението в изборния ден, което не се излъчва публично, включително и публичния видеозапис по време на броенето и съставянето на изборния протокол."
       ],
-      "beforeHash": "15e85e4ad162e4eb035d4af48e5ee4c4565c9189c75557d0cc739465fde2cd65",
-      "afterHash": "6c1faad3dacba52352ab82e0ca8e4ff4b9ad9ee314531e200c73db5860ac47ef",
+      "beforeHash": "fca22c931a141928582f96a33d85d3e2064fd78b116af5d2cc6f7edb74bdd430",
+      "afterHash": "cbceca6cdb8ce9132e5f8d3e05ca845c4816e6ec51957f61b8c5b4b288f9e1f4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -346,8 +346,8 @@
       "quotes": [
         "както и след проверка, че видеозаснемането на запис в помещението е изправно и работещо"
       ],
-      "beforeHash": "6c1faad3dacba52352ab82e0ca8e4ff4b9ad9ee314531e200c73db5860ac47ef",
-      "afterHash": "9d905202d4de4904c41e02d631173475e8b1f670d223778ead12f9b0fc64dc0d",
+      "beforeHash": "cbceca6cdb8ce9132e5f8d3e05ca845c4816e6ec51957f61b8c5b4b288f9e1f4",
+      "afterHash": "604f7d02d0ca1432c815c62bf15ec218912df61e9a45dcf8bc71e2a4d082f356",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -383,8 +383,8 @@
       "description": "Изменя чл. 278, ал. 6",
       "oldNumbering": true,
       "quotes": [],
-      "beforeHash": "9d905202d4de4904c41e02d631173475e8b1f670d223778ead12f9b0fc64dc0d",
-      "afterHash": "668938de83d2629ef31b9de5b5b6e117d7f64fb3383a5a216630cfbbe9d5f00c",
+      "beforeHash": "604f7d02d0ca1432c815c62bf15ec218912df61e9a45dcf8bc71e2a4d082f356",
+      "afterHash": "bd11583e250b7b2d4e7fb5e43eee6e60767fc3b4845e371de23593544f15416f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -425,8 +425,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "668938de83d2629ef31b9de5b5b6e117d7f64fb3383a5a216630cfbbe9d5f00c",
-      "afterHash": "20e28a6c64d9e460684ef84b6778909b90bdf6932061d991867f6a2946da63cd",
+      "beforeHash": "bd11583e250b7b2d4e7fb5e43eee6e60767fc3b4845e371de23593544f15416f",
+      "afterHash": "71b0b8cfaf48cbe331da15f518c45a903a7850ea2180f876e01be3d6084b8282",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -469,8 +469,8 @@
       "sentence": 1,
       "oldNumbering": true,
       "quotes": [],
-      "beforeHash": "20e28a6c64d9e460684ef84b6778909b90bdf6932061d991867f6a2946da63cd",
-      "afterHash": "80c06db044be514c0b5f7a4e6f1a52367c0cc28c8290127a2e4dee8fb43f9055",
+      "beforeHash": "71b0b8cfaf48cbe331da15f518c45a903a7850ea2180f876e01be3d6084b8282",
+      "afterHash": "bd8c39e5a68aa612831c060ff49e14a0ddb8694895742d4d1f54c39296adbcd1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -510,8 +510,8 @@
       "description": "Изменя чл. 445, ал. 7",
       "oldNumbering": true,
       "quotes": [],
-      "beforeHash": "80c06db044be514c0b5f7a4e6f1a52367c0cc28c8290127a2e4dee8fb43f9055",
-      "afterHash": "8572cbf409ef96d16a9f8238aeb674e41569c604df9e7da4ed72171b46ee7f41",
+      "beforeHash": "bd8c39e5a68aa612831c060ff49e14a0ddb8694895742d4d1f54c39296adbcd1",
+      "afterHash": "57af28b3c7194314beca24620f434e784aeb9e92ca5e8c9221643a25e644d00d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -553,8 +553,8 @@
       "newText": "",
       "description": "Отменя чл. 37, ал. 3а, т. 1",
       "quotes": [],
-      "beforeHash": "8572cbf409ef96d16a9f8238aeb674e41569c604df9e7da4ed72171b46ee7f41",
-      "afterHash": "9d749419b515a8cd4eb3fb162a4aa417e59efb0040c9b35001a3bc4c60a4623c",
+      "beforeHash": "57af28b3c7194314beca24620f434e784aeb9e92ca5e8c9221643a25e644d00d",
+      "afterHash": "37b6575be704f594b972cff4ada55955e058f379606a4497f01e8f4defb37f62",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -593,8 +593,8 @@
       "newText": "",
       "description": "Отменя чл. 215, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "9d749419b515a8cd4eb3fb162a4aa417e59efb0040c9b35001a3bc4c60a4623c",
-      "afterHash": "9fd67d8a44426be052e6e15c73cd5ca9f7627e1a5cf078a65e280fa9d4e3b899",
+      "beforeHash": "37b6575be704f594b972cff4ada55955e058f379606a4497f01e8f4defb37f62",
+      "afterHash": "d0f9746157896918e84e64a30fd084ff4d2f19414d4cf7769d77016604267d2a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -630,8 +630,8 @@
       "newText": "",
       "description": "Отменя чл. 230, ал. 1",
       "quotes": [],
-      "beforeHash": "9fd67d8a44426be052e6e15c73cd5ca9f7627e1a5cf078a65e280fa9d4e3b899",
-      "afterHash": "ac9bdc949ab56084aaa17d791a139de8d9e95e784b68ae744dbe941d32dc6ea9",
+      "beforeHash": "d0f9746157896918e84e64a30fd084ff4d2f19414d4cf7769d77016604267d2a",
+      "afterHash": "95e4039ab9bf0c1a03d46fa2a74e423f63c68111b99d493541b3446cad35eeed",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -666,8 +666,8 @@
       "newText": "",
       "description": "Отменя чл. 275, ал. 1, т. 7",
       "quotes": [],
-      "beforeHash": "ac9bdc949ab56084aaa17d791a139de8d9e95e784b68ae744dbe941d32dc6ea9",
-      "afterHash": "9f6b3e2be72c2cec8917a148106feeb0f3890d7f53ec8b8264baf11fc63e6aa2",
+      "beforeHash": "95e4039ab9bf0c1a03d46fa2a74e423f63c68111b99d493541b3446cad35eeed",
+      "afterHash": "c7583031049cc3918dcb28eae1af84fadacd0cd8eca03bfc6b645f4e85c2ee21",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -704,8 +704,8 @@
       "newText": "",
       "description": "Отменя чл. 275, ал. 1, т. 8",
       "quotes": [],
-      "beforeHash": "9f6b3e2be72c2cec8917a148106feeb0f3890d7f53ec8b8264baf11fc63e6aa2",
-      "afterHash": "f5f03bcbce2e1ae097d4e5711827bc7063659fab692af852497b3bc263afcd1e",
+      "beforeHash": "c7583031049cc3918dcb28eae1af84fadacd0cd8eca03bfc6b645f4e85c2ee21",
+      "afterHash": "d1ef9d946eb5ba986c9d02a9769e67eed9eb4d7755b6c26e10ec5df27b9fe556",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -742,8 +742,8 @@
       "newText": "",
       "description": "Отменя чл. 275, ал. 1, т. 13",
       "quotes": [],
-      "beforeHash": "f5f03bcbce2e1ae097d4e5711827bc7063659fab692af852497b3bc263afcd1e",
-      "afterHash": "b37a628076a2923b9b4033acec837f6a318a207dad5ea83aab5eb59db5d60c58",
+      "beforeHash": "d1ef9d946eb5ba986c9d02a9769e67eed9eb4d7755b6c26e10ec5df27b9fe556",
+      "afterHash": "9e999bfef13bf29a61e428debe3e3ac4563069b192b832576d349ca5ed80ce6b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -779,8 +779,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 5",
       "quotes": [],
-      "beforeHash": "b37a628076a2923b9b4033acec837f6a318a207dad5ea83aab5eb59db5d60c58",
-      "afterHash": "33df08dbeb7be7aa3015702d50bbf838eda3979d762705508049d22ebca893f7",
+      "beforeHash": "9e999bfef13bf29a61e428debe3e3ac4563069b192b832576d349ca5ed80ce6b",
+      "afterHash": "d958790309aec794cbe9f982f0066c57f374f6f06ddff71e00ea8cd70756c236",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -819,8 +819,8 @@
       "newText": "",
       "description": "Отменя чл. 434, ал. 1, т. 7",
       "quotes": [],
-      "beforeHash": "33df08dbeb7be7aa3015702d50bbf838eda3979d762705508049d22ebca893f7",
-      "afterHash": "b28d2955058cdc6eb6d2103e2299b09778576eb4d0b689dd95248df34bd3ee17",
+      "beforeHash": "d958790309aec794cbe9f982f0066c57f374f6f06ddff71e00ea8cd70756c236",
+      "afterHash": "07709f8c026b9452eb15f8e8cd616c4d4a7e11e020a582d16364f9d8f8cd5a0f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -857,8 +857,8 @@
       "newText": "",
       "description": "Отменя чл. 434, ал. 1, т. 8",
       "quotes": [],
-      "beforeHash": "b28d2955058cdc6eb6d2103e2299b09778576eb4d0b689dd95248df34bd3ee17",
-      "afterHash": "62e925bc7eec5542cd6f7c64264e302d37eca56baa1ff1e2cc200003a1f66e24",
+      "beforeHash": "07709f8c026b9452eb15f8e8cd616c4d4a7e11e020a582d16364f9d8f8cd5a0f",
+      "afterHash": "8eceab5c975c9cffd8e03e71adb5123ab1c1c969901dc4b331006255285b6c05",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -893,8 +893,8 @@
       "description": "Преномерира чл. 86",
       "renumberTo": "ал. 2",
       "quotes": [],
-      "beforeHash": "62e925bc7eec5542cd6f7c64264e302d37eca56baa1ff1e2cc200003a1f66e24",
-      "afterHash": "c94a35c2d43e9d50b3cfee482c5cee4986be3c06cfdcd4a62a5773ff1a0174c0",
+      "beforeHash": "8eceab5c975c9cffd8e03e71adb5123ab1c1c969901dc4b331006255285b6c05",
+      "afterHash": "c581b2f4d84a970b64e7a3949156145551080c8dd2c6850cdca91bdaf8c99f3d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -927,8 +927,8 @@
       "quotes": [
         "(1) Заседанията на общинска избирателна комисия се излъчват в реално време в интернет чрез интернет страницата на комисията, на която предварително се обявява проект за дневен ред."
       ],
-      "beforeHash": "c94a35c2d43e9d50b3cfee482c5cee4986be3c06cfdcd4a62a5773ff1a0174c0",
-      "afterHash": "925d0faf100f474db1c623511eb11532cd267ef08c9ba04e32eb94b57f72aedf",
+      "beforeHash": "c581b2f4d84a970b64e7a3949156145551080c8dd2c6850cdca91bdaf8c99f3d",
+      "afterHash": "1a83e86fa6338652fcbcfc1ff297e5b8a9c03bba7ab9cd24e9fb298b9b0db7b5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -958,8 +958,8 @@
       "quotes": [
         "видеонаблюдението в реално време и видеозаснемане при приемането и проверката на всеки един от протоколите в момента на предаването им от лицата по чл. 444, ал. 1."
       ],
-      "beforeHash": "925d0faf100f474db1c623511eb11532cd267ef08c9ba04e32eb94b57f72aedf",
-      "afterHash": "65341228b82740ae420c80b49ca90cf34a234681023cacc5df7d6647cdf4e830",
+      "beforeHash": "1a83e86fa6338652fcbcfc1ff297e5b8a9c03bba7ab9cd24e9fb298b9b0db7b5",
+      "afterHash": "5855ee05361f2a05c15c3505aae75bc1dfc7ff622a80213c70911405bef23c02",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -988,8 +988,8 @@
       "quotes": [
         "(3) Общинската избирателна комисия публикува на интернет страницата си видеозапис (архив) от заседанията на комисията незабавно след приключване на съответното заседание."
       ],
-      "beforeHash": "65341228b82740ae420c80b49ca90cf34a234681023cacc5df7d6647cdf4e830",
-      "afterHash": "e48a45c55f87af26d37496145ea2a08e9349acabbd06dfc5c47636ce9608d586",
+      "beforeHash": "5855ee05361f2a05c15c3505aae75bc1dfc7ff622a80213c70911405bef23c02",
+      "afterHash": "e526ae2b359cd596562ab3b603a116be907f6cd28fcaab3944877e174b038b49",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1014,8 +1014,8 @@
       "description": "Преномерира чл. 272",
       "renumberTo": "ал. 1",
       "quotes": [],
-      "beforeHash": "e48a45c55f87af26d37496145ea2a08e9349acabbd06dfc5c47636ce9608d586",
-      "afterHash": "534f17b350e36071e1826a6bc9e75de66bc7386272bdaf06cdbf53d1d7e8971a",
+      "beforeHash": "e526ae2b359cd596562ab3b603a116be907f6cd28fcaab3944877e174b038b49",
+      "afterHash": "b9a7df3324e19eefe1d01bb327242e74e736200561b2dc8595c774bec657cee4",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -1047,8 +1047,8 @@
       "description": "Преномерира чл. 230, ал. 2",
       "quotes": [],
       "renumberTo": "1",
-      "beforeHash": "534f17b350e36071e1826a6bc9e75de66bc7386272bdaf06cdbf53d1d7e8971a",
-      "afterHash": "7c1ce4a4075dd6f572eb7af817f4e0336ae3f22fa86005bd4c3e43f556b41d31",
+      "beforeHash": "b9a7df3324e19eefe1d01bb327242e74e736200561b2dc8595c774bec657cee4",
+      "afterHash": "d96a7540b4f3418c2fb7fc18da6c072264cfcf3415178a9937b4c330b3088336",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1087,8 +1087,8 @@
       "description": "Преномерира чл. 230, ал. 3",
       "quotes": [],
       "renumberTo": "2",
-      "beforeHash": "7c1ce4a4075dd6f572eb7af817f4e0336ae3f22fa86005bd4c3e43f556b41d31",
-      "afterHash": "184f6376e422cecef84949f3e8167602ee87bf9cfc44023135e18171707258b8",
+      "beforeHash": "d96a7540b4f3418c2fb7fc18da6c072264cfcf3415178a9937b4c330b3088336",
+      "afterHash": "701aeb3011190c8d1c8163ca001978d85334fc21459eae75d667913ef6db449e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1128,8 +1128,8 @@
       "description": "Преномерира чл. 230, ал. 4",
       "quotes": [],
       "renumberTo": "3",
-      "beforeHash": "184f6376e422cecef84949f3e8167602ee87bf9cfc44023135e18171707258b8",
-      "afterHash": "da440805a5e088b42f14215b4767c0f886520d871ecd914c4cfb39f85a6e2118",
+      "beforeHash": "701aeb3011190c8d1c8163ca001978d85334fc21459eae75d667913ef6db449e",
+      "afterHash": "457a4dea78c749468dc29d0ca57ab0455ff9636284040d0bce92215eb0418921",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1168,8 +1168,8 @@
       "description": "Преномерира чл. 230, ал. 5",
       "quotes": [],
       "renumberTo": "4",
-      "beforeHash": "da440805a5e088b42f14215b4767c0f886520d871ecd914c4cfb39f85a6e2118",
-      "afterHash": "47892c0c402373ee26026f60e3bb0511866dc16b07dcd171a82591cecfac79e1",
+      "beforeHash": "457a4dea78c749468dc29d0ca57ab0455ff9636284040d0bce92215eb0418921",
+      "afterHash": "8718619a308693f178e2bcd9b73f21ae75772722d1a28ecd2570b8653f920813",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1207,8 +1207,8 @@
       "description": "Преномерира чл. 278, ал. 6",
       "quotes": [],
       "renumberTo": "5",
-      "beforeHash": "47892c0c402373ee26026f60e3bb0511866dc16b07dcd171a82591cecfac79e1",
-      "afterHash": "a894047cff55d10a88ea661f6600c1a1b67ceb13b97c4befdc15f37f3f999989",
+      "beforeHash": "8718619a308693f178e2bcd9b73f21ae75772722d1a28ecd2570b8653f920813",
+      "afterHash": "b91f41757b42aace57ef985baf4962b5a47aa214b8798ba4d6e96a6ca451829a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1250,8 +1250,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "a894047cff55d10a88ea661f6600c1a1b67ceb13b97c4befdc15f37f3f999989",
-      "afterHash": "f3f8567d295827a93dc6b67b41cf7c19dd04f1edbed8b0f6e67976a1b49ee807",
+      "beforeHash": "b91f41757b42aace57ef985baf4962b5a47aa214b8798ba4d6e96a6ca451829a",
+      "afterHash": "cf77210636fde6b9087b5ee46f0da7c10d35398a754167baa29a7146dccd1d41",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1287,8 +1287,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "f3f8567d295827a93dc6b67b41cf7c19dd04f1edbed8b0f6e67976a1b49ee807",
-      "afterHash": "fb68303cafa250be2daed625a6469ed08142874b97ae7783d77e73999f4a59ec",
+      "beforeHash": "cf77210636fde6b9087b5ee46f0da7c10d35398a754167baa29a7146dccd1d41",
+      "afterHash": "f64cb496631cc6a77ebadb94039cc328c7b4a080b7924ab49f9b946f189504a2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1330,8 +1330,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "fb68303cafa250be2daed625a6469ed08142874b97ae7783d77e73999f4a59ec",
-      "afterHash": "8bdea619d891a73d560c44458ff6883316b09b419819c96e79a8ae4e70b6f4f3",
+      "beforeHash": "f64cb496631cc6a77ebadb94039cc328c7b4a080b7924ab49f9b946f189504a2",
+      "afterHash": "92a5b4dab01a12ded37b6ed8e29d7e001906d21ff2b4251b3e56ac56598f9d38",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1375,8 +1375,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "8bdea619d891a73d560c44458ff6883316b09b419819c96e79a8ae4e70b6f4f3",
-      "afterHash": "a2daffe713c1550e00b5fa26a3cef1a9968fd9e5c7a629d5bf2c4aa6bcb978b2",
+      "beforeHash": "92a5b4dab01a12ded37b6ed8e29d7e001906d21ff2b4251b3e56ac56598f9d38",
+      "afterHash": "4fda598ca6da5aa9beb39b16fa16a2e93df78b864167565d52268eafde2e82dd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1421,8 +1421,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "a2daffe713c1550e00b5fa26a3cef1a9968fd9e5c7a629d5bf2c4aa6bcb978b2",
-      "afterHash": "57d99f0a6b3f5ee391ef460254e485bbe4b00d0a9ebf438d868ef9f708d3f9ef",
+      "beforeHash": "4fda598ca6da5aa9beb39b16fa16a2e93df78b864167565d52268eafde2e82dd",
+      "afterHash": "77e0373a2d8d9a4f7e7d2ab49a7e0fb828e3378297e83890fcb17f417885762f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1467,8 +1467,8 @@
       "quotes": [
         "5"
       ],
-      "beforeHash": "57d99f0a6b3f5ee391ef460254e485bbe4b00d0a9ebf438d868ef9f708d3f9ef",
-      "afterHash": "a1e502a5adc4054d6928a581471f644484745162f2c0b28a591d8bf2dc17e254",
+      "beforeHash": "77e0373a2d8d9a4f7e7d2ab49a7e0fb828e3378297e83890fcb17f417885762f",
+      "afterHash": "4d8f958a09ef87ac06dd80c75e977547b16075fc24cacb38c5c2c2a1ad68484f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1513,8 +1513,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "a1e502a5adc4054d6928a581471f644484745162f2c0b28a591d8bf2dc17e254",
-      "afterHash": "dc6c550ac7b4f69ab29c1b173d69741f390a6812b1c36b0b24cf831e36e8f0cd",
+      "beforeHash": "4d8f958a09ef87ac06dd80c75e977547b16075fc24cacb38c5c2c2a1ad68484f",
+      "afterHash": "d8a0d8abc70110c217e32327011623b1c364eadc3bfccf2daa9526ee3a7a44ee",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1559,8 +1559,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "dc6c550ac7b4f69ab29c1b173d69741f390a6812b1c36b0b24cf831e36e8f0cd",
-      "afterHash": "678351aa6ed7b43ccc6275f1e3b8f06f827e855a443ca04b7506c6930ae002f6",
+      "beforeHash": "d8a0d8abc70110c217e32327011623b1c364eadc3bfccf2daa9526ee3a7a44ee",
+      "afterHash": "1957934ebdeab014439f686f0b06735390132e4f92d25505f08de600c0cf51fd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1604,8 +1604,8 @@
       "quotes": [
         "2"
       ],
-      "beforeHash": "678351aa6ed7b43ccc6275f1e3b8f06f827e855a443ca04b7506c6930ae002f6",
-      "afterHash": "809dd5f4b1367a787c58fa393a9770c45a3c00e0c8f6c2de784550c1fe0a1f19",
+      "beforeHash": "1957934ebdeab014439f686f0b06735390132e4f92d25505f08de600c0cf51fd",
+      "afterHash": "fdffe600282a821f5f66d2a070d8dacf6de5d3cc6ff38c7d489c5e83b7d057a5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1645,8 +1645,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "809dd5f4b1367a787c58fa393a9770c45a3c00e0c8f6c2de784550c1fe0a1f19",
-      "afterHash": "fb6c32aa9e3929753295e43fb06b343ac54be4ace01a97e22a66e7c8521db1f7",
+      "beforeHash": "fdffe600282a821f5f66d2a070d8dacf6de5d3cc6ff38c7d489c5e83b7d057a5",
+      "afterHash": "05000c8d9bc8cef85063d3662b2e05cec02fa0667d2de7e4fbd82a9c0dbb4b9a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1682,8 +1682,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "fb6c32aa9e3929753295e43fb06b343ac54be4ace01a97e22a66e7c8521db1f7",
-      "afterHash": "4294399e26a8b1fdb599c3d5bc6eaa84fdb61c69f85b248c07cf5d48b6e09ca2",
+      "beforeHash": "05000c8d9bc8cef85063d3662b2e05cec02fa0667d2de7e4fbd82a9c0dbb4b9a",
+      "afterHash": "c2613ae5073138ba1ef568be2a291077027f8569d109c391a240184f282eeac3",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1725,8 +1725,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "4294399e26a8b1fdb599c3d5bc6eaa84fdb61c69f85b248c07cf5d48b6e09ca2",
-      "afterHash": "199e127be475fe60af47f93ef29e39054c7199005aa5ff743b59b261433bf520",
+      "beforeHash": "c2613ae5073138ba1ef568be2a291077027f8569d109c391a240184f282eeac3",
+      "afterHash": "0f3b5a05460da3d91507adf2305f8582817c3845916d8f510dcc37ed88fee3d9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1770,8 +1770,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "199e127be475fe60af47f93ef29e39054c7199005aa5ff743b59b261433bf520",
-      "afterHash": "d5e3fae02888a76322eba61c50c04711dcfb0424c5c6d4cdab5c4a341cc8518b",
+      "beforeHash": "0f3b5a05460da3d91507adf2305f8582817c3845916d8f510dcc37ed88fee3d9",
+      "afterHash": "3cd5b0aaae2b07c14daeb72293c7a06ed43ba5c92e681347cae80e89efd36847",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1816,8 +1816,8 @@
       "quotes": [
         "6"
       ],
-      "beforeHash": "d5e3fae02888a76322eba61c50c04711dcfb0424c5c6d4cdab5c4a341cc8518b",
-      "afterHash": "df28aea649f905e5f57d5bdd4badc88077444691c2f5ff731fce94e3d2129875",
+      "beforeHash": "3cd5b0aaae2b07c14daeb72293c7a06ed43ba5c92e681347cae80e89efd36847",
+      "afterHash": "005baa3103a240e4f35205353bc3ad0d8e987017c34d6e395b1990243a14d171",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1862,8 +1862,8 @@
       "quotes": [
         "5"
       ],
-      "beforeHash": "df28aea649f905e5f57d5bdd4badc88077444691c2f5ff731fce94e3d2129875",
-      "afterHash": "64610c0bac89d02d2691e43c662d176432da0666e5eeea1cd49e423cd3a5974a",
+      "beforeHash": "005baa3103a240e4f35205353bc3ad0d8e987017c34d6e395b1990243a14d171",
+      "afterHash": "7d12be4902d2e685aca93dd65e3cc91184afdfc7af7f0910ab5261df331a2716",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1908,8 +1908,8 @@
       "quotes": [
         "4"
       ],
-      "beforeHash": "64610c0bac89d02d2691e43c662d176432da0666e5eeea1cd49e423cd3a5974a",
-      "afterHash": "8535639e5c95860aa8039446b0018a18cc28f205f0564d8c3a9bf12ce252bf4a",
+      "beforeHash": "7d12be4902d2e685aca93dd65e3cc91184afdfc7af7f0910ab5261df331a2716",
+      "afterHash": "07cc8dd02bb88b8d59661e2df02df6c020f9e20981c244975d30ca3768a39c1e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -1954,8 +1954,8 @@
       "quotes": [
         "3"
       ],
-      "beforeHash": "8535639e5c95860aa8039446b0018a18cc28f205f0564d8c3a9bf12ce252bf4a",
-      "afterHash": "29be8025b569b8cf3bea16f34f2522bdb219458c0b63b57504c3cf45cc63dd1f",
+      "beforeHash": "07cc8dd02bb88b8d59661e2df02df6c020f9e20981c244975d30ca3768a39c1e",
+      "afterHash": "591545721231c2b9a8fbc0029da13cd735049ed72297dd6aa5e1ae551090bb19",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2000,8 +2000,8 @@
       "quotes": [
         "1"
       ],
-      "beforeHash": "29be8025b569b8cf3bea16f34f2522bdb219458c0b63b57504c3cf45cc63dd1f",
-      "afterHash": "85e04ed21d9243f9d35ef4e7dfeea83f10a8f62702ab5b1928c257fd0a12a517",
+      "beforeHash": "591545721231c2b9a8fbc0029da13cd735049ed72297dd6aa5e1ae551090bb19",
+      "afterHash": "671b91b6557f087cad73eccb740a42d78a6b4a5cb5afa2d45916c657c4138b94",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2044,8 +2044,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 8",
       "quotes": [],
       "renumberTo": "9",
-      "beforeHash": "85e04ed21d9243f9d35ef4e7dfeea83f10a8f62702ab5b1928c257fd0a12a517",
-      "afterHash": "449895edb47dac4be3fc58cb936aeaa03736df7afff8e98679f80a7124c5680e",
+      "beforeHash": "671b91b6557f087cad73eccb740a42d78a6b4a5cb5afa2d45916c657c4138b94",
+      "afterHash": "b3575f4109c7a5f17b5cccb2c216bd1de8e2e370f6b61a85b14c4446b78f9a9a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2088,8 +2088,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 7",
       "quotes": [],
       "renumberTo": "8",
-      "beforeHash": "449895edb47dac4be3fc58cb936aeaa03736df7afff8e98679f80a7124c5680e",
-      "afterHash": "18fb38599f246161f9aea545d4b2304ff4db7da2b2787c73352a4fb569923d17",
+      "beforeHash": "b3575f4109c7a5f17b5cccb2c216bd1de8e2e370f6b61a85b14c4446b78f9a9a",
+      "afterHash": "31bc4178488f20fc736322b7ac7d1e0318dce3752976f96a58ff8eec4968cc0a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2134,8 +2134,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 6",
       "quotes": [],
       "renumberTo": "7",
-      "beforeHash": "18fb38599f246161f9aea545d4b2304ff4db7da2b2787c73352a4fb569923d17",
-      "afterHash": "3bfb3652b7484f919d90e3123dfeebeecb36fa45f407b11bd0236c92de9c7735",
+      "beforeHash": "31bc4178488f20fc736322b7ac7d1e0318dce3752976f96a58ff8eec4968cc0a",
+      "afterHash": "7e80c6d199f1d20fcc15cb3df721e65809163a37b989b3b7d524cc2aced51a98",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2182,8 +2182,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 5",
       "quotes": [],
       "renumberTo": "6",
-      "beforeHash": "3bfb3652b7484f919d90e3123dfeebeecb36fa45f407b11bd0236c92de9c7735",
-      "afterHash": "a6290a7a09df37cf6ad706b975369a279772b7cb0c4cbaeed0cbdd5a55cfaeef",
+      "beforeHash": "7e80c6d199f1d20fcc15cb3df721e65809163a37b989b3b7d524cc2aced51a98",
+      "afterHash": "0db661674af5a184e020c99affefb419af4c4f7825a910d521886e40229f0fcf",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2230,8 +2230,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 4",
       "quotes": [],
       "renumberTo": "5",
-      "beforeHash": "a6290a7a09df37cf6ad706b975369a279772b7cb0c4cbaeed0cbdd5a55cfaeef",
-      "afterHash": "1d9ff32c9ea98a2e389f1b2bc868d76b575529e9cc0435dfaf7581bec5c82025",
+      "beforeHash": "0db661674af5a184e020c99affefb419af4c4f7825a910d521886e40229f0fcf",
+      "afterHash": "4a143ef11d0d6823ec4701da5bc0e44e035453783ce125bfe618dfdaeb2b5b59",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2278,8 +2278,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 3",
       "quotes": [],
       "renumberTo": "4",
-      "beforeHash": "1d9ff32c9ea98a2e389f1b2bc868d76b575529e9cc0435dfaf7581bec5c82025",
-      "afterHash": "3255c3f57e0a699d5edf1d7018e011abc93d856912dc40d3c64569ccac55ea65",
+      "beforeHash": "4a143ef11d0d6823ec4701da5bc0e44e035453783ce125bfe618dfdaeb2b5b59",
+      "afterHash": "ab29159dc8ce3a373ba50c63fa00c212eeea2f1cedb3b3fc7366df0643b0b326",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2326,8 +2326,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 2",
       "quotes": [],
       "renumberTo": "3",
-      "beforeHash": "3255c3f57e0a699d5edf1d7018e011abc93d856912dc40d3c64569ccac55ea65",
-      "afterHash": "f32936c7dff78c555975f93e459df1c7374a50d9e0eb7225c7d84ae2dab21016",
+      "beforeHash": "ab29159dc8ce3a373ba50c63fa00c212eeea2f1cedb3b3fc7366df0643b0b326",
+      "afterHash": "6b9e0b59adefb33e43e885a32305b5fbe8c8db83cf744592c63facf0a289bca4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2370,8 +2370,8 @@
       "description": "Преномерира чл. 51, ал. 2, т. 1",
       "quotes": [],
       "renumberTo": "2",
-      "beforeHash": "f32936c7dff78c555975f93e459df1c7374a50d9e0eb7225c7d84ae2dab21016",
-      "afterHash": "d86419ee51f238e52850feadb60a76195e005e4502eb5dffe57e8b17c8e1b66a",
+      "beforeHash": "6b9e0b59adefb33e43e885a32305b5fbe8c8db83cf744592c63facf0a289bca4",
+      "afterHash": "00b619cae5fcad8d21e9f0d1e0515972f2c308ed2e57ed08540c9bddef0cc4e0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2416,8 +2416,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 3",
       "quotes": [],
       "renumberTo": "2",
-      "beforeHash": "d86419ee51f238e52850feadb60a76195e005e4502eb5dffe57e8b17c8e1b66a",
-      "afterHash": "b8a01d4cef6602d8983a82f211e86b840ce1209597fa3e837ec817daa4154da9",
+      "beforeHash": "00b619cae5fcad8d21e9f0d1e0515972f2c308ed2e57ed08540c9bddef0cc4e0",
+      "afterHash": "618066764bcd75be1a24c7338861bbb83ebd2de4b033a9046454a52836c5207e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2462,8 +2462,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 4",
       "quotes": [],
       "renumberTo": "3",
-      "beforeHash": "b8a01d4cef6602d8983a82f211e86b840ce1209597fa3e837ec817daa4154da9",
-      "afterHash": "a04010c3b473d3b197f4cadbce3991bc89b2ddede569058fae5480689c65d985",
+      "beforeHash": "618066764bcd75be1a24c7338861bbb83ebd2de4b033a9046454a52836c5207e",
+      "afterHash": "6132da7bd23978628a4fca0c09fbb4e1da63445c2eb35c09ea328fb5fde58546",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2507,8 +2507,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 5",
       "quotes": [],
       "renumberTo": "4",
-      "beforeHash": "a04010c3b473d3b197f4cadbce3991bc89b2ddede569058fae5480689c65d985",
-      "afterHash": "1dfcdafa1132ed290666005d00a40c32a67ceafcdeb1a1f90e48492954df6431",
+      "beforeHash": "6132da7bd23978628a4fca0c09fbb4e1da63445c2eb35c09ea328fb5fde58546",
+      "afterHash": "1b99767f34eb8a29ec34a25df180ace58de272584ddec5342d516d10fcb551e7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2555,8 +2555,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 6",
       "quotes": [],
       "renumberTo": "5",
-      "beforeHash": "1dfcdafa1132ed290666005d00a40c32a67ceafcdeb1a1f90e48492954df6431",
-      "afterHash": "f36eecc60b2e270dd755f98d19d1c709e95c540d6c84408bda2fc56e115310b0",
+      "beforeHash": "1b99767f34eb8a29ec34a25df180ace58de272584ddec5342d516d10fcb551e7",
+      "afterHash": "8604b84c292ae41049b2709f6791845b067f1b7be54728304b78ab2292c72ea4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2604,8 +2604,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 7",
       "quotes": [],
       "renumberTo": "6",
-      "beforeHash": "f36eecc60b2e270dd755f98d19d1c709e95c540d6c84408bda2fc56e115310b0",
-      "afterHash": "303a7142b33ce10f0be7bd8e3635e4d634852780d1fdc8d620c8a493cb6f7b7f",
+      "beforeHash": "8604b84c292ae41049b2709f6791845b067f1b7be54728304b78ab2292c72ea4",
+      "afterHash": "768431cef1caa8a8eee1b95dcb31218c04b61f91bdb9baed94d35afc3ee6ae9e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2654,8 +2654,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 8",
       "quotes": [],
       "renumberTo": "7",
-      "beforeHash": "303a7142b33ce10f0be7bd8e3635e4d634852780d1fdc8d620c8a493cb6f7b7f",
-      "afterHash": "32fe8ccbd94940d7f14fe79cd04c0fe0c9366986a83e42321241e63ca6aa8da4",
+      "beforeHash": "768431cef1caa8a8eee1b95dcb31218c04b61f91bdb9baed94d35afc3ee6ae9e",
+      "afterHash": "75f109c566bdc988b7a34b296f30054c9ec62bb68577eb81738343aa599d3e5f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2703,8 +2703,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 9",
       "quotes": [],
       "renumberTo": "8",
-      "beforeHash": "32fe8ccbd94940d7f14fe79cd04c0fe0c9366986a83e42321241e63ca6aa8da4",
-      "afterHash": "2d2076fb86802155e2b3e8bc6055bda131bb311cbe9f7e870bf71cb12c863d2b",
+      "beforeHash": "75f109c566bdc988b7a34b296f30054c9ec62bb68577eb81738343aa599d3e5f",
+      "afterHash": "889d043d71ea85c447867260f86be0c1278d90ff49068f834f48be8357f40194",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2753,8 +2753,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 10",
       "quotes": [],
       "renumberTo": "9",
-      "beforeHash": "2d2076fb86802155e2b3e8bc6055bda131bb311cbe9f7e870bf71cb12c863d2b",
-      "afterHash": "bd551ec96533d6013ea605a600f84a268aa89f9bcee276aa93677f48ecb70d40",
+      "beforeHash": "889d043d71ea85c447867260f86be0c1278d90ff49068f834f48be8357f40194",
+      "afterHash": "a1b3fb6e4eacf8b14e28fa853a3adee58337944b36699a71a3ad7be41139fc59",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2802,8 +2802,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 11",
       "quotes": [],
       "renumberTo": "10",
-      "beforeHash": "bd551ec96533d6013ea605a600f84a268aa89f9bcee276aa93677f48ecb70d40",
-      "afterHash": "d5f0d2e19bab5574752fe2c1d283648f2483d8456738a245b3a32929ab93c06b",
+      "beforeHash": "a1b3fb6e4eacf8b14e28fa853a3adee58337944b36699a71a3ad7be41139fc59",
+      "afterHash": "d94887ed721bb66bf847a7ed2de5540a0abcaf8734c8e5826150772714ed96e1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2851,8 +2851,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 12",
       "quotes": [],
       "renumberTo": "11",
-      "beforeHash": "d5f0d2e19bab5574752fe2c1d283648f2483d8456738a245b3a32929ab93c06b",
-      "afterHash": "7e90c86573f8075e17e06891f9b186b3df2bfa2816a8923aad15d7a1711bfdf3",
+      "beforeHash": "d94887ed721bb66bf847a7ed2de5540a0abcaf8734c8e5826150772714ed96e1",
+      "afterHash": "0cbdd873d968ada25b480eadf53e7704d069f73210dbc4fc0bfc82f6a739b7b0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2901,8 +2901,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 13",
       "quotes": [],
       "renumberTo": "12",
-      "beforeHash": "7e90c86573f8075e17e06891f9b186b3df2bfa2816a8923aad15d7a1711bfdf3",
-      "afterHash": "38a0ed94b29cb779fb3d566ae72ba81f037798db3ac6a765a730ce6874a9253a",
+      "beforeHash": "0cbdd873d968ada25b480eadf53e7704d069f73210dbc4fc0bfc82f6a739b7b0",
+      "afterHash": "70b8b3889da36986e38ce249efb44788b548b6e2c141006c6a7334f60322121b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -2951,8 +2951,8 @@
       "description": "Преномерира чл. 215, ал. 1, т. 14",
       "quotes": [],
       "renumberTo": "13",
-      "beforeHash": "38a0ed94b29cb779fb3d566ae72ba81f037798db3ac6a765a730ce6874a9253a",
-      "afterHash": "41315cdff52c407c5cde5bd018ecf7e4fd759ec41b248cbd6aff97396b5f3a0e",
+      "beforeHash": "70b8b3889da36986e38ce249efb44788b548b6e2c141006c6a7334f60322121b",
+      "afterHash": "600487162985bae0d6e28979936549b05ff3d2c3847a2a3b0573896a671b6268",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3000,8 +3000,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "41315cdff52c407c5cde5bd018ecf7e4fd759ec41b248cbd6aff97396b5f3a0e",
-      "afterHash": "6d9c42680579d594dfe9d0c31ea6e31f370fb199f7ba1d75ecf374efbc7d9638",
+      "beforeHash": "600487162985bae0d6e28979936549b05ff3d2c3847a2a3b0573896a671b6268",
+      "afterHash": "62cc52e2bcfea091e3f9a5a8d7287a76f1bb4c357f11e499a462ec501608d92e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3049,8 +3049,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "6d9c42680579d594dfe9d0c31ea6e31f370fb199f7ba1d75ecf374efbc7d9638",
-      "afterHash": "0ad1809266386d887c94ec6363b87a6ac9bed64fa51fad069a6f00bae71a10c6",
+      "beforeHash": "62cc52e2bcfea091e3f9a5a8d7287a76f1bb4c357f11e499a462ec501608d92e",
+      "afterHash": "f05317aec1462d990ca25f78e89e4c7feb41777e47ff8ea4c32d3aae6beaa456",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3095,8 +3095,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 9",
       "quotes": [],
       "renumberTo": "7",
-      "beforeHash": "0ad1809266386d887c94ec6363b87a6ac9bed64fa51fad069a6f00bae71a10c6",
-      "afterHash": "44b4dc52f40379f9f0273d8868e011079d0c8c7b5ea96722a44006bf0f55548f",
+      "beforeHash": "f05317aec1462d990ca25f78e89e4c7feb41777e47ff8ea4c32d3aae6beaa456",
+      "afterHash": "607b6621076559b37ebe44b39cf74d38e105f54afd0b7726ab40abf9756a91e0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3143,8 +3143,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 10",
       "quotes": [],
       "renumberTo": "8",
-      "beforeHash": "44b4dc52f40379f9f0273d8868e011079d0c8c7b5ea96722a44006bf0f55548f",
-      "afterHash": "0f04a5052a2bea86f098a4180b7c5e197552d4299834758d09d3e2d4e0462a47",
+      "beforeHash": "607b6621076559b37ebe44b39cf74d38e105f54afd0b7726ab40abf9756a91e0",
+      "afterHash": "62692274b512b40db3280a01bdd3f54ae6eea39d8b96675253c2afd07414a749",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3192,8 +3192,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 11",
       "quotes": [],
       "renumberTo": "9",
-      "beforeHash": "0f04a5052a2bea86f098a4180b7c5e197552d4299834758d09d3e2d4e0462a47",
-      "afterHash": "134f242902b6f88cc5610e308c441a5e993389a6af443cc62a47a332f598896b",
+      "beforeHash": "62692274b512b40db3280a01bdd3f54ae6eea39d8b96675253c2afd07414a749",
+      "afterHash": "f711a6786724b06311446b966e4e2f1e6acc667adacfc3b30623b12259f3e837",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3241,8 +3241,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 12",
       "quotes": [],
       "renumberTo": "10",
-      "beforeHash": "134f242902b6f88cc5610e308c441a5e993389a6af443cc62a47a332f598896b",
-      "afterHash": "27cbac7a5b0ce2f7e6441d761dfe8833290beb9437aeea37c4a2bf4ed0cce451",
+      "beforeHash": "f711a6786724b06311446b966e4e2f1e6acc667adacfc3b30623b12259f3e837",
+      "afterHash": "358a8821e039a566581f02bf28122efe5cc9320a56d773009da42257fde991cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3289,8 +3289,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 14",
       "quotes": [],
       "renumberTo": "11",
-      "beforeHash": "27cbac7a5b0ce2f7e6441d761dfe8833290beb9437aeea37c4a2bf4ed0cce451",
-      "afterHash": "bb2c3287f2edb868a5b4493c13d063b1d2d6cb795b241b3538fbb4e85ba67a6c",
+      "beforeHash": "358a8821e039a566581f02bf28122efe5cc9320a56d773009da42257fde991cc",
+      "afterHash": "a48cd9ac4c505d3d7c6fa7e6c67caedd06b9f306a280924f33014859def501cc",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3336,8 +3336,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 15",
       "quotes": [],
       "renumberTo": "12",
-      "beforeHash": "bb2c3287f2edb868a5b4493c13d063b1d2d6cb795b241b3538fbb4e85ba67a6c",
-      "afterHash": "d75b5e221e5d79484fcf684a12554189b52300b773b30bf7c876a7ba992c5a1d",
+      "beforeHash": "a48cd9ac4c505d3d7c6fa7e6c67caedd06b9f306a280924f33014859def501cc",
+      "afterHash": "283414c32d54f697511936959b2e7e6d09c06cd19bde9eb4382bf3d41fbff457",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3383,8 +3383,8 @@
       "description": "Преномерира чл. 275, ал. 1, т. 16",
       "quotes": [],
       "renumberTo": "13",
-      "beforeHash": "d75b5e221e5d79484fcf684a12554189b52300b773b30bf7c876a7ba992c5a1d",
-      "afterHash": "d931c008004db81530ad9f4464ee933a4425b0ebb7b455374be38a731bf27d8a",
+      "beforeHash": "283414c32d54f697511936959b2e7e6d09c06cd19bde9eb4382bf3d41fbff457",
+      "afterHash": "6c00f439d9cd37cf07d955d56afdf0618e4e5df8ebb45dbdc88ae7c7b55e6831",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3431,8 +3431,8 @@
       "description": "Преномерира чл. 434, ал. 1, т. 9",
       "quotes": [],
       "renumberTo": "7",
-      "beforeHash": "d931c008004db81530ad9f4464ee933a4425b0ebb7b455374be38a731bf27d8a",
-      "afterHash": "f4ce1a1c1288694610de33a9910bb1a7e1033ae4e7fffe07524e8d9b267ac2a6",
+      "beforeHash": "6c00f439d9cd37cf07d955d56afdf0618e4e5df8ebb45dbdc88ae7c7b55e6831",
+      "afterHash": "bba0ceff4ebbdc4c3a8c41a7a8dc3a22aea2e4bf9ae9a877915468b5145424ad",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3477,8 +3477,8 @@
       "description": "Преномерира чл. 434, ал. 1, т. 10",
       "quotes": [],
       "renumberTo": "8",
-      "beforeHash": "f4ce1a1c1288694610de33a9910bb1a7e1033ae4e7fffe07524e8d9b267ac2a6",
-      "afterHash": "5f077db3014a88c5652b7592d371774fb8512ea26f2e4155d0420ed15b72c865",
+      "beforeHash": "bba0ceff4ebbdc4c3a8c41a7a8dc3a22aea2e4bf9ae9a877915468b5145424ad",
+      "afterHash": "2b853f2caeee7df0ae249c6d533d95fc4c1dc57badb572eefe46dc6724cddf1e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3526,8 +3526,8 @@
       "description": "Преномерира чл. 434, ал. 1, т. 11",
       "quotes": [],
       "renumberTo": "9",
-      "beforeHash": "5f077db3014a88c5652b7592d371774fb8512ea26f2e4155d0420ed15b72c865",
-      "afterHash": "77959fb438bd976a9e0f1ca7c2ce91891e91e51e0a7c1faa7f6c7f4fef6f4b01",
+      "beforeHash": "2b853f2caeee7df0ae249c6d533d95fc4c1dc57badb572eefe46dc6724cddf1e",
+      "afterHash": "2bbf28ee22c86481bcdeaf3e0e6659912189a362bd125b8897ae422a9145b647",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3574,8 +3574,8 @@
       "description": "Преномерира чл. 434, ал. 1, т. 12",
       "quotes": [],
       "renumberTo": "10",
-      "beforeHash": "77959fb438bd976a9e0f1ca7c2ce91891e91e51e0a7c1faa7f6c7f4fef6f4b01",
-      "afterHash": "9c7f091a6d563a2774509f693089527e20bdd7492d1b1de161d070899dcf54bd",
+      "beforeHash": "2bbf28ee22c86481bcdeaf3e0e6659912189a362bd125b8897ae422a9145b647",
+      "afterHash": "3c65699ee31269801c8640e546b7dec9621abab6cd1f2553aa6f791ff8b9ad8b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3621,8 +3621,8 @@
       "description": "Преномерира чл. 434, ал. 1, т. 14",
       "quotes": [],
       "renumberTo": "11",
-      "beforeHash": "9c7f091a6d563a2774509f693089527e20bdd7492d1b1de161d070899dcf54bd",
-      "afterHash": "45a24545a4a6a6e4a13a795bf10f2ef369c8d1961b1e2ec623160a5367c474e7",
+      "beforeHash": "3c65699ee31269801c8640e546b7dec9621abab6cd1f2553aa6f791ff8b9ad8b",
+      "afterHash": "474eb9fe72d8c37637ba41b471b1fccaedd6993f46daba5d4aadd84f8c615e8d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3667,8 +3667,8 @@
       "description": "Преномерира чл. 434, ал. 1, т. 15",
       "quotes": [],
       "renumberTo": "12",
-      "beforeHash": "45a24545a4a6a6e4a13a795bf10f2ef369c8d1961b1e2ec623160a5367c474e7",
-      "afterHash": "3592b5d56ae646802ff4339b376b6bd2ad32645fd9e239d7211cf9b915252951",
+      "beforeHash": "474eb9fe72d8c37637ba41b471b1fccaedd6993f46daba5d4aadd84f8c615e8d",
+      "afterHash": "470750ce9a6e1404a6e2dc1b84b32ff765c11c444c0db0e825ce15634325f5ea",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -3710,8 +3710,8 @@
       "description": "Заличава наименованието на раздел II в глава четиринадесета",
       "quotes": [],
       "removeHeading": true,
-      "beforeHash": "3592b5d56ae646802ff4339b376b6bd2ad32645fd9e239d7211cf9b915252951",
-      "afterHash": "1bba7e4d1df58e9089348d1525fb846e1fbd4281a43c11cce46f35b68d776c30",
+      "beforeHash": "470750ce9a6e1404a6e2dc1b84b32ff765c11c444c0db0e825ce15634325f5ea",
+      "afterHash": "49c41f799bc018f3f06c6cb598fd7c2872195d9419a543314bf781e70e68daec",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3737,8 +3737,8 @@
       "description": "Преномерира раздел III на раздел II в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "II",
-      "beforeHash": "1bba7e4d1df58e9089348d1525fb846e1fbd4281a43c11cce46f35b68d776c30",
-      "afterHash": "9d89569f0ff55097bf5bc1dfa86ad56c25f3460da2ccd69fee134a9d76e941a2",
+      "beforeHash": "49c41f799bc018f3f06c6cb598fd7c2872195d9419a543314bf781e70e68daec",
+      "afterHash": "587a6935c577f39cb1aed63c636ce580c385473aa4fcd830a3adb146bec7087c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3764,8 +3764,8 @@
       "description": "Преномерира раздел IV на раздел III в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "III",
-      "beforeHash": "9d89569f0ff55097bf5bc1dfa86ad56c25f3460da2ccd69fee134a9d76e941a2",
-      "afterHash": "1c12ae93511304ca7d78ddc19fe85a6695f138c4701c5019e252dfe10d8b15e1",
+      "beforeHash": "587a6935c577f39cb1aed63c636ce580c385473aa4fcd830a3adb146bec7087c",
+      "afterHash": "4e8f161c1510b76a2060c870f398d35e6a6d6613be80b260441bdc24d1da9e71",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3791,8 +3791,8 @@
       "description": "Преномерира раздел V на раздел IV в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "IV",
-      "beforeHash": "1c12ae93511304ca7d78ddc19fe85a6695f138c4701c5019e252dfe10d8b15e1",
-      "afterHash": "91e438935c2057233bc6b83198b1f5c52f4d94796803c940c49f5b2147cc77bf",
+      "beforeHash": "4e8f161c1510b76a2060c870f398d35e6a6d6613be80b260441bdc24d1da9e71",
+      "afterHash": "59c6b212cd0887b3196d7c4a09ab82d94b7ebc8b1ea0881fa806bdd37ddeece6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3818,8 +3818,8 @@
       "description": "Преномерира раздел VI на раздел V в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "V",
-      "beforeHash": "91e438935c2057233bc6b83198b1f5c52f4d94796803c940c49f5b2147cc77bf",
-      "afterHash": "e05d72f9b0dc9c5ccbd580e739cac8d5b675c35bebe01f6c3a450e6a1ae61c9a",
+      "beforeHash": "59c6b212cd0887b3196d7c4a09ab82d94b7ebc8b1ea0881fa806bdd37ddeece6",
+      "afterHash": "c3316dce781e038a195999e4bb14ba77602d3daa3254cfc0d80acf5425e24c9e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3845,8 +3845,8 @@
       "description": "Преномерира раздел VII на раздел VI в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "VI",
-      "beforeHash": "e05d72f9b0dc9c5ccbd580e739cac8d5b675c35bebe01f6c3a450e6a1ae61c9a",
-      "afterHash": "a5718673312e402f9ccb7484ce9af60c274342bb59cf42c27e9644c62939e9b7",
+      "beforeHash": "c3316dce781e038a195999e4bb14ba77602d3daa3254cfc0d80acf5425e24c9e",
+      "afterHash": "37936af3bda0daf0d3226a4bb20cf4ab592f42e1fbda16fcd39fb3338865a54d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3872,8 +3872,8 @@
       "description": "Преномерира раздел VIII на раздел VII в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "VII",
-      "beforeHash": "a5718673312e402f9ccb7484ce9af60c274342bb59cf42c27e9644c62939e9b7",
-      "afterHash": "16a8e6a3f8a4fd47b2cd451998528a6cd04d49e96628ab25a03adf9656e9df7b",
+      "beforeHash": "37936af3bda0daf0d3226a4bb20cf4ab592f42e1fbda16fcd39fb3338865a54d",
+      "afterHash": "27ecb38e2804905b886ab9cd174775bd4fc4f6a751dcb2072c4e600a8b76cfa3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3899,8 +3899,8 @@
       "description": "Преномерира раздел IX на раздел VIII в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "VIII",
-      "beforeHash": "16a8e6a3f8a4fd47b2cd451998528a6cd04d49e96628ab25a03adf9656e9df7b",
-      "afterHash": "c15358b75ebbdba48869cfaa78f08a8c605f9768b33f7ed3ad16d08eba36c953",
+      "beforeHash": "27ecb38e2804905b886ab9cd174775bd4fc4f6a751dcb2072c4e600a8b76cfa3",
+      "afterHash": "b176ab578df608302c5d27b1e1de2a2acd5fc4004509de1762703221793b8495",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3926,8 +3926,8 @@
       "description": "Преномерира раздел X на раздел IX в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "IX",
-      "beforeHash": "c15358b75ebbdba48869cfaa78f08a8c605f9768b33f7ed3ad16d08eba36c953",
-      "afterHash": "c9155717cb325993b2e81ee7edb990ee89622c4fdf5cd7b8c8656b37156f337e",
+      "beforeHash": "b176ab578df608302c5d27b1e1de2a2acd5fc4004509de1762703221793b8495",
+      "afterHash": "5306339e8c374de4abc027927a95fcc6f0662d4ed63f74dbebf742504fd58448",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3953,8 +3953,8 @@
       "description": "Преномерира раздел XI на раздел X в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "X",
-      "beforeHash": "c9155717cb325993b2e81ee7edb990ee89622c4fdf5cd7b8c8656b37156f337e",
-      "afterHash": "3d821e1c8b9c2cc28142464ea9c7e01c6ce80979436c6d64dff7b944231c8d3b",
+      "beforeHash": "5306339e8c374de4abc027927a95fcc6f0662d4ed63f74dbebf742504fd58448",
+      "afterHash": "3a42aa60aab9cd3165487037c94d6dea0b8e2eec308e173be6990a6e96e1f4b1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -3980,8 +3980,8 @@
       "description": "Преномерира раздел XII на раздел XI в глава четиринадесета",
       "quotes": [],
       "sectionRenumberedTo": "XI",
-      "beforeHash": "3d821e1c8b9c2cc28142464ea9c7e01c6ce80979436c6d64dff7b944231c8d3b",
-      "afterHash": "61ebc8f370a093eb841240efaba876076903b65d226a17c49aaf22b311889acd",
+      "beforeHash": "3a42aa60aab9cd3165487037c94d6dea0b8e2eec308e173be6990a6e96e1f4b1",
+      "afterHash": "2711141fad1ed54e067b128eb7e16b75fb66ee23cd774e6386a2e3aa370aad99",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4011,8 +4011,8 @@
       "quotes": [
         "Централната избирателна комисия въвежда техническа възможност на поддържаната от нея Интернет-страница, за изпращането само на едно заявление от един IP-адрес, както и ограничение от територията на Република България да не могат да бъдат подавани електронни заявления."
       ],
-      "beforeHash": "61ebc8f370a093eb841240efaba876076903b65d226a17c49aaf22b311889acd",
-      "afterHash": "2610456cc9d5fbd6beba6fd1ce60f2393698384ad10d71349715ea47b911ff40",
+      "beforeHash": "2711141fad1ed54e067b128eb7e16b75fb66ee23cd774e6386a2e3aa370aad99",
+      "afterHash": "4c995de3cf40872a913c1e5c3198679a2a65861f18d8e8b451d01d50e813e116",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4046,8 +4046,8 @@
       "newText": "",
       "description": "Изменя чл. 18, ал. 1",
       "quotes": [],
-      "beforeHash": "2610456cc9d5fbd6beba6fd1ce60f2393698384ad10d71349715ea47b911ff40",
-      "afterHash": "6e055bd322be08168357069f769cdc2a5e768b27efd61ea882be2e95393fa54a",
+      "beforeHash": "4c995de3cf40872a913c1e5c3198679a2a65861f18d8e8b451d01d50e813e116",
+      "afterHash": "73f5c821ab1e8afb9589b3f0703cf0bb73e23362a50929c0169793a7379cdcaf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4088,8 +4088,8 @@
       "quotes": [
         "Дейностите по въвеждане на данните от изборните книжа, тяхното прехвърляне и изчисляването на резултатите от гласуването се извършват само от държавни институции или ведомства."
       ],
-      "beforeHash": "6e055bd322be08168357069f769cdc2a5e768b27efd61ea882be2e95393fa54a",
-      "afterHash": "3f88cf15c2d3bcccee800ee855720c980ae66fb784df4df52a6402ce4f3f8e91",
+      "beforeHash": "73f5c821ab1e8afb9589b3f0703cf0bb73e23362a50929c0169793a7379cdcaf",
+      "afterHash": "947da3ef0d36b75a54fa7f3a4d777b5126082765d17e362dd3de1323d3ecf594",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4126,8 +4126,8 @@
       "quotes": [
         "(6) Централната избирателна комисия организира и осигурява помещения за работа на Районните избирателни комисии в изборния ден, които отговарят на следните минимални изисквания:\n1. Основна зала с капацитет за представителите на РИК, СИК, сътрудниците на РИК и служителите на ИО;\n2. Зона за изчакване, видима за контролните органи и наблюдателите;\n3. Отделно помещение за преброяване на бюлетини;\n4. Зона за почивка за членовете на РИК и служителите на ИО;\n5. Санитарни възли с достатъчен капацитет."
       ],
-      "beforeHash": "3f88cf15c2d3bcccee800ee855720c980ae66fb784df4df52a6402ce4f3f8e91",
-      "afterHash": "8e405768539b4dcf302f8e33f9860aa0dab808d5cab43933ab79bf15ae78e98d",
+      "beforeHash": "947da3ef0d36b75a54fa7f3a4d777b5126082765d17e362dd3de1323d3ecf594",
+      "afterHash": "b4a3839c458caff8258ba6bde7dd771a3401d68b1b5613235dfd32b082466858",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4153,8 +4153,8 @@
       "newText": "",
       "description": "Изменя чл. 22, ал. 2",
       "quotes": [],
-      "beforeHash": "8e405768539b4dcf302f8e33f9860aa0dab808d5cab43933ab79bf15ae78e98d",
-      "afterHash": "16ec772b28a982b2d78a7cf2088bf4e65e0ef80a927993cd4379dbd6c113f131",
+      "beforeHash": "b4a3839c458caff8258ba6bde7dd771a3401d68b1b5613235dfd32b082466858",
+      "afterHash": "6f1be0f990ec9c3c20048a67f1bba0b179fba1066a876e4412dc86172f16394c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4190,8 +4190,8 @@
       "quotes": [
         "увреждането е възникнало или констатирано след срока по ал.1 и"
       ],
-      "beforeHash": "16ec772b28a982b2d78a7cf2088bf4e65e0ef80a927993cd4379dbd6c113f131",
-      "afterHash": "1f5b9e89d70ac942cdd52d2c452d195b06a5602a39b39d3142da7c9df17071ff",
+      "beforeHash": "6f1be0f990ec9c3c20048a67f1bba0b179fba1066a876e4412dc86172f16394c",
+      "afterHash": "b1b6e2efb710a0d1f4e52c21f028e297844fbd85b410355a3a8e19fb8beff53c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4231,8 +4231,8 @@
       "quotes": [
         "(8) При назначаването на членовете н Централната избирателна комисия зе запазва съотношението между парламентарно представените партии и коалиции. Мандатите се разпределят по метода на най-големия остатък. Представителите на една партия ии коалиция не може да имат мнозинство в комисията.\nАко има партия или коалиция с мнозинство в НС, първо се изчисляват нейните мандати, които трябва да са по-малко от половината (т.е., най-голямото цяло число, по-малко от половината от общия брой мандати), а останалите мандати се разпределят между другите партии и коалиции като се използва отново методът на най-големия остатък.\nПри наличието на две или повече партии и коалиции с абсолютно равни остатъци, се дава предимство на партията или коалицията, получила по-малък брой действителни гласове на проведените избори."
       ],
-      "beforeHash": "1f5b9e89d70ac942cdd52d2c452d195b06a5602a39b39d3142da7c9df17071ff",
-      "afterHash": "2f97be7b93ee4675a9ec651e30ad8c8f65d35b31c6e49c8bcf5c559a3f93b971",
+      "beforeHash": "b1b6e2efb710a0d1f4e52c21f028e297844fbd85b410355a3a8e19fb8beff53c",
+      "afterHash": "7e10820cd15df47fbcbfedf222f72f22f160b3d9092a5d99f10a2c946330e928",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4270,8 +4270,8 @@
       "quotes": [
         "Член 46а. (нов) Критерии за избор на членове на ЦИК\n(1) Кандидатите за членове на ЦИК трябва да имат минимум 10 години юридически опит, или опит в публичната администрация или опит на длъжност в изборния процес.\n(2) Номинациите за членове на ЦИК се публикуват на официалния уебсайт на Народното събрание, като се предоставя възможност за представяне на становища в срок от 14 дни."
       ],
-      "beforeHash": "2f97be7b93ee4675a9ec651e30ad8c8f65d35b31c6e49c8bcf5c559a3f93b971",
-      "afterHash": "a76494587383497e410a2fc704ba9bebac1012336b72477f15cef727c8763e62",
+      "beforeHash": "7e10820cd15df47fbcbfedf222f72f22f160b3d9092a5d99f10a2c946330e928",
+      "afterHash": "faf5c27b6ed998a90ec5998fef22ca930c37ed2b22daebdfa206b03772c77667",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4297,8 +4297,8 @@
       "quotes": [
         "Член 48а. (нов) Политическа неутралност и отчетност на членовете на ЦИК\n(1) Членовете на ЦИК подават декларации за политическа необвързаност при встъпване в длъжност, които се публикуват на официалния уебсайт на Народното събрание.\n(2) По време на мандата си членовете на ЦИК нямат право да заемат партийни длъжности или да участват в политически кампании.\n(3) В срок от две години след изтичане на мандата си членовете на ЦИК нямат право да заемат изборни длъжности, за които са предложени от политически партии."
       ],
-      "beforeHash": "a76494587383497e410a2fc704ba9bebac1012336b72477f15cef727c8763e62",
-      "afterHash": "9003a90dd81e4f53473eb6369388a7504eb0608b72716b8776d983a03bfd3aa9",
+      "beforeHash": "faf5c27b6ed998a90ec5998fef22ca930c37ed2b22daebdfa206b03772c77667",
+      "afterHash": "f22a9a8e2e7b9b02c83a66b5ae6d2005b034c6e4d160e13b43e4b7f00a0031f9",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4326,8 +4326,8 @@
       "quotes": [
         "Мандатът на членовете на ЦИК е четири години и се актуализира при промяна в политическото разпределение на парламентарните групи в Народното събрание след проведени парламентарни избори."
       ],
-      "beforeHash": "9003a90dd81e4f53473eb6369388a7504eb0608b72716b8776d983a03bfd3aa9",
-      "afterHash": "7968c5da5d59cd603563ae2810fe58211b38547d53e1b14c363bf62e809e1bad",
+      "beforeHash": "f22a9a8e2e7b9b02c83a66b5ae6d2005b034c6e4d160e13b43e4b7f00a0031f9",
+      "afterHash": "b7db928675cf16e24c23c7570e31f275ee0ba39eb2c214ff12316f200472ef2c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4369,8 +4369,8 @@
       "quotes": [
         "1. замяната му с друг член, извършена със заявление от председателя на партията или представляващият коалицията, която го е предложила"
       ],
-      "beforeHash": "7968c5da5d59cd603563ae2810fe58211b38547d53e1b14c363bf62e809e1bad",
-      "afterHash": "df5414881e33b2c8f7155d8ea07a696d4262c96501aada42a1f5ad4ee6636d40",
+      "beforeHash": "b7db928675cf16e24c23c7570e31f275ee0ba39eb2c214ff12316f200472ef2c",
+      "afterHash": "d9b1cef219baae3bc6c50319426d8610fa5290e5e18dd86d521eeec4e34d5af2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4411,8 +4411,8 @@
       "quotes": [
         "(4) Централната избирателна комисия заседава, когато присъстват повече от половината от нейните членове и се произнася с решения, които се приемат с мнозинство повече от половината от присъстващите членове и се подписват от председателя и секретаря. Когато за приемане на решение липсва необходимото мнозинство или липсва произнасяне с решение по отправено искане за произнасяне с такова, се смята, че е налице решение за отхвърляне, което подлежи на обжалване по реда на кодекса в тридневен срок от публикуването на протокола от съответното заседание чрез Централната избирателна комисия пред Върховния административния съд по реда на чл.58, алинея 1, 2 и 3.\n(5) При отмяна на решение за отхвърляне Централната избирателна комисия постановява ново решение на следващото свое заседание, което приема с мнозинство повече от половината от присъстващите членове."
       ],
-      "beforeHash": "df5414881e33b2c8f7155d8ea07a696d4262c96501aada42a1f5ad4ee6636d40",
-      "afterHash": "8a3e5673985f91cc887450c3cef3078da1f4b1e2957ff2d800606cb5739f0203",
+      "beforeHash": "d9b1cef219baae3bc6c50319426d8610fa5290e5e18dd86d521eeec4e34d5af2",
+      "afterHash": "4ec9c1253e8d2ddd6a0d479d588737a9ad376b2325778b8afa2e352bc4aec1af",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4462,8 +4462,8 @@
       "quotes": [
         "в това число и единни задължителни указания за работата, видеонаблюдението и организацията на помещенията на районните и общински избирателни комисии осигуряващи достъп на лицата по чл. 288а и 446а при приемане и проверка на протоколите на секционните избирателни комисии и останалите книжа и материали"
       ],
-      "beforeHash": "8a3e5673985f91cc887450c3cef3078da1f4b1e2957ff2d800606cb5739f0203",
-      "afterHash": "e340718068cff1ba24ce96493eef2c6d78ddd85f559bac0d986aadff489353ec",
+      "beforeHash": "4ec9c1253e8d2ddd6a0d479d588737a9ad376b2325778b8afa2e352bc4aec1af",
+      "afterHash": "d0a39a30c2722c66ff7fd1259bde5a1975545d90caf230c6a69e8c0266858177",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4503,8 +4503,8 @@
       "quotes": [
         "34. определя условията и реда за видеозаснемането на запис по време на изборния ден, което не се излъчва публично и за публичния видеозапис след обявяване края на изборния ден в секционните избирателни комисии по време на броенето и съставянето на изборния протокол, при спазване изискванията за защита на личните данни, с изключение на гласуване с подвижна избирателна кутия, в избирателни секции в лечебни заведения, домове за стари хора и други специализирани институции за предоставяне на социални услуги, в избирателни секции на плавателни съдове под българско знаме, както и в избирателни секции извън страната; определя условията и реда за видеонаблюдението в реално време и видеозаснемане при приемането и проверката на всеки един от протоколите в момента на предаването им от лицата по чл. 285, ал. 1 и лицата по чл. 444, ал. 1 съответно в районната или общинската избирателна комисия при спазване на изискванията за защита на личните данни, като техническото осигуряване на видеонаблюдението на живо и видеозаснемането на запис се извършва от Министерския съвет;"
       ],
-      "beforeHash": "e340718068cff1ba24ce96493eef2c6d78ddd85f559bac0d986aadff489353ec",
-      "afterHash": "5a0b09c10200fe75e22abb30e4e14b449faaf77eaf18ee96f66c99a00e49d9e2",
+      "beforeHash": "d0a39a30c2722c66ff7fd1259bde5a1975545d90caf230c6a69e8c0266858177",
+      "afterHash": "04b43c13429bdda2d855c79111d20f0d875351140873bb2e09afc64daff8004e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4547,8 +4547,8 @@
       "quotes": [
         "Централната избирателна комисия назначава, разпределя и определя възнагражденията на специалистите, експертите и техническите сътрудници за подпомагане на Районните избирателни комисии. Назначението и разпределението на специалистите, експертите и техническите сътрудници следва да са пропорционални на представителството на партиите и коалициите в Народното събрание."
       ],
-      "beforeHash": "5a0b09c10200fe75e22abb30e4e14b449faaf77eaf18ee96f66c99a00e49d9e2",
-      "afterHash": "25eddeafb93ae9606f04c95a4c7603d22dc3f6a1f498f25bbc5d23b0badb2884",
+      "beforeHash": "04b43c13429bdda2d855c79111d20f0d875351140873bb2e09afc64daff8004e",
+      "afterHash": "b5a9f7e0b5b8d0a77806b4f7ccf754746772eaf1570e31318da1ac63e9bbf51a",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4587,8 +4587,8 @@
       "quotes": [
         "(3) Пълномощията на член на комисията се прекратяват предсрочно и при замяната му с друг член, извършена на основание внесено заявление от председателя на партията, съответно представляващия коалицията, която го е предложила"
       ],
-      "beforeHash": "25eddeafb93ae9606f04c95a4c7603d22dc3f6a1f498f25bbc5d23b0badb2884",
-      "afterHash": "76c686733a7e1a04a3e8704a92b20dc70df55442a90de775e80f8b498e591152",
+      "beforeHash": "b5a9f7e0b5b8d0a77806b4f7ccf754746772eaf1570e31318da1ac63e9bbf51a",
+      "afterHash": "9bf63c8e73258d75c98fbcdcc9a3b2b8c95eaf27636df4400bed00ae0a4f5b09",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4618,8 +4618,8 @@
       "quotes": [
         "видеонаблюдението в реално време и видеозаснемане при приемането и проверката на всеки един от протоколите в момента на предаването им от лицата по чл. 285, ал. 1"
       ],
-      "beforeHash": "76c686733a7e1a04a3e8704a92b20dc70df55442a90de775e80f8b498e591152",
-      "afterHash": "54b6b10ec39a63d7bbc024366f299403fca952f39baf5fe1af322ecc3db880ac",
+      "beforeHash": "9bf63c8e73258d75c98fbcdcc9a3b2b8c95eaf27636df4400bed00ae0a4f5b09",
+      "afterHash": "a86d456197281fef4b369d0423828af76261ad42c85508e587391df9ae752fbe",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4654,8 +4654,8 @@
       "quotes": [
         "(3) Пълномощията на член на комисията се прекратяват предсрочно и при замяната му с друг член, извършена на основание внесено заявление от председателя на партията, съответно представляващия коалицията, която го е предложила"
       ],
-      "beforeHash": "54b6b10ec39a63d7bbc024366f299403fca952f39baf5fe1af322ecc3db880ac",
-      "afterHash": "c55924258b6c518baa8a3e7ba66c784215e58a3a7dbad92eb92cbecae88463f4",
+      "beforeHash": "a86d456197281fef4b369d0423828af76261ad42c85508e587391df9ae752fbe",
+      "afterHash": "ef578f5bde23852407ccfd635b9024a045a79c22fe6fbd1a09c3bbe2d5bf5e2f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4681,8 +4681,8 @@
       "quotes": [
         "не по-късно от 10 дни"
       ],
-      "beforeHash": "c55924258b6c518baa8a3e7ba66c784215e58a3a7dbad92eb92cbecae88463f4",
-      "afterHash": "9734fee787eed0953df660fcf840618adc70ca8244ec77bbbb9d7757b33ecf0a",
+      "beforeHash": "ef578f5bde23852407ccfd635b9024a045a79c22fe6fbd1a09c3bbe2d5bf5e2f",
+      "afterHash": "9dc73d6b5df57b90878dbef87d79527c0fbe70027f4fcc505bb33f858918f874",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4716,8 +4716,8 @@
       "quotes": [
         "(10) Пълномощията на член на комисията се прекратяват предсрочно и при замяната му с друг член, извършена на основание внесено заявление от председателя на партията, съответно представляващия коалицията, която го е предложила. Предложения за замени могат да се правят не по-късно от три дни предиз изборния ден."
       ],
-      "beforeHash": "9734fee787eed0953df660fcf840618adc70ca8244ec77bbbb9d7757b33ecf0a",
-      "afterHash": "f9c0b940784421d0b05041a428b5c7c8dff68da5df131a334d5ed927e243d9db",
+      "beforeHash": "9dc73d6b5df57b90878dbef87d79527c0fbe70027f4fcc505bb33f858918f874",
+      "afterHash": "4544fa031fc371dba8f2b504cf10d96b70eef12fda9585bb51be734fa66cf31f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4743,8 +4743,8 @@
       "lastOccurrence": true,
       "commaJoin": true,
       "quotes": [],
-      "beforeHash": "f9c0b940784421d0b05041a428b5c7c8dff68da5df131a334d5ed927e243d9db",
-      "afterHash": "ed8d8521f60b8d8e3f8472541e67d556d272dcd25f5cc2ae803d5e4cb945538c",
+      "beforeHash": "4544fa031fc371dba8f2b504cf10d96b70eef12fda9585bb51be734fa66cf31f",
+      "afterHash": "d5069ad295575d54bdc1a687dfa36cc38e2e53d72d5ef7c3e1fb8dfd6ca46596",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4776,8 +4776,8 @@
       "quotes": [
         "и имат завършено средно образование."
       ],
-      "beforeHash": "ed8d8521f60b8d8e3f8472541e67d556d272dcd25f5cc2ae803d5e4cb945538c",
-      "afterHash": "331156e38addcbf32e449031ced1af20ae15194923f7d0f4f7fcab52251f8682",
+      "beforeHash": "d5069ad295575d54bdc1a687dfa36cc38e2e53d72d5ef7c3e1fb8dfd6ca46596",
+      "afterHash": "06b28f2c700f2cdc3e504700578b1ef48da05e8cde04a9563120a5d377b3b72d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4808,8 +4808,8 @@
       "quotes": [
         "като за всяка от длъжностите, влизащи в ръководството на комисията и които осъществяват дейностите по предаване на секционните протоколи в районната избирателна комисия, респективно в общинската избирателка комисия, е с петдесет процента по – висок от този на членовете. Същото по-високо възнаграждение получават и членовете, които осъществяват дейностите по предаването на секционните протоколи по предходното изречение"
       ],
-      "beforeHash": "331156e38addcbf32e449031ced1af20ae15194923f7d0f4f7fcab52251f8682",
-      "afterHash": "34e0c0d095e6760b60fe4e163982948c5d568965303e628094be9dbb9f2bdef5",
+      "beforeHash": "06b28f2c700f2cdc3e504700578b1ef48da05e8cde04a9563120a5d377b3b72d",
+      "afterHash": "d263750ba58a02e39965498e32ec6adb47f35bd929cab26d6b7c33d1f49337f0",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4849,8 +4849,8 @@
       "quotes": [
         "и до трима застъпници в районната\nили общинска избирателна комисия"
       ],
-      "beforeHash": "34e0c0d095e6760b60fe4e163982948c5d568965303e628094be9dbb9f2bdef5",
-      "afterHash": "1dc115b53161587ec2582d2b2ef60254584ec8f854167d3cf9214a570156f2fc",
+      "beforeHash": "d263750ba58a02e39965498e32ec6adb47f35bd929cab26d6b7c33d1f49337f0",
+      "afterHash": "011ffccd28ea619893c04955bea2d1b6eba3174004880aad5fd7f840b21fc7b8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4892,8 +4892,8 @@
       "quotes": [
         "и до\nтрима застъпници в общинската избирателна комисия"
       ],
-      "beforeHash": "1dc115b53161587ec2582d2b2ef60254584ec8f854167d3cf9214a570156f2fc",
-      "afterHash": "11bdeb0775570990e3354ca69aed5105e0ead8d9d57248412fd6154affa5a0c3",
+      "beforeHash": "011ffccd28ea619893c04955bea2d1b6eba3174004880aad5fd7f840b21fc7b8",
+      "afterHash": "ec10a053557c45ee3bd78bf823ff10abbe018c5bbad0174e18f70acbf710ef96",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -4935,8 +4935,8 @@
       "quotes": [
         "както и във всички обособени зони по чл.\n287а и 445а"
       ],
-      "beforeHash": "11bdeb0775570990e3354ca69aed5105e0ead8d9d57248412fd6154affa5a0c3",
-      "afterHash": "551bec7fd2ecd8da8d0f827a7ec0c5d45dc4b4693ea28a4f45f79795e902adde",
+      "beforeHash": "ec10a053557c45ee3bd78bf823ff10abbe018c5bbad0174e18f70acbf710ef96",
+      "afterHash": "da44d0d6e817bb5b2eb8ff84882bc9d1ed3a38bbffc9fe5d3ec86f361f255214",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -4977,8 +4977,8 @@
       "quotes": [
         "В районната, съответно общинска избирателна комисия при приемането на\nизборните книжа и при отчитането и въвеждането на изборните резултати, при\nработата в същите помещения могат да присъстват и до трима представител на\nпартия, коалиция и инициативен комитет, регистрирали кандидати."
       ],
-      "beforeHash": "551bec7fd2ecd8da8d0f827a7ec0c5d45dc4b4693ea28a4f45f79795e902adde",
-      "afterHash": "0d00d6633ce5489ce20aaba4bfd4ad931ab91d18f8a9f914b0319bc3c6367c43",
+      "beforeHash": "da44d0d6e817bb5b2eb8ff84882bc9d1ed3a38bbffc9fe5d3ec86f361f255214",
+      "afterHash": "7c103e63b64e1fb47f0ab72e29e31723b414b9de1fcc034a6da5b0cd7a2724c1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5018,8 +5018,8 @@
       "quotes": [
         "както и във\nвсички обособени зони по чл. 287а и 445а"
       ],
-      "beforeHash": "0d00d6633ce5489ce20aaba4bfd4ad931ab91d18f8a9f914b0319bc3c6367c43",
-      "afterHash": "05fedaa5a3d3dec3c5b2323a143ecb9d9cf7281a421150cefcc85b920f1995fc",
+      "beforeHash": "7c103e63b64e1fb47f0ab72e29e31723b414b9de1fcc034a6da5b0cd7a2724c1",
+      "afterHash": "61d4946f54c8b0888c45bbb7b30d2dc469f2a3dda44b40df38f6fd3d726943d6",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5054,8 +5054,8 @@
       "newText": "",
       "description": "Изменя чл. 206",
       "quotes": [],
-      "beforeHash": "05fedaa5a3d3dec3c5b2323a143ecb9d9cf7281a421150cefcc85b920f1995fc",
-      "afterHash": "35bced969e09a1a08848c210bc0d1bb8c2b55f24a13c5479b75e70a047a906e4",
+      "beforeHash": "61d4946f54c8b0888c45bbb7b30d2dc469f2a3dda44b40df38f6fd3d726943d6",
+      "afterHash": "b6e3948b830200f43655ddd4da220f0296daa990069bb10252ba776ca64db9bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5090,8 +5090,8 @@
       "quotes": [
         "(1) В избирателната секция избирателят може да гласува само с бюлетина за\nмашинно гласуване."
       ],
-      "beforeHash": "35bced969e09a1a08848c210bc0d1bb8c2b55f24a13c5479b75e70a047a906e4",
-      "afterHash": "5bf55b8cdb01a481c335a374ff6a9864a28edd89a7368fcb14449a4655b1cfaf",
+      "beforeHash": "b6e3948b830200f43655ddd4da220f0296daa990069bb10252ba776ca64db9bb",
+      "afterHash": "1d11eb4ea2c8775002e6f02dd2f14abfa4358965e23165147903539d247f1230",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5127,8 +5127,8 @@
       "newText": "",
       "description": "Отменя чл. 206, ал. 1",
       "quotes": [],
-      "beforeHash": "5bf55b8cdb01a481c335a374ff6a9864a28edd89a7368fcb14449a4655b1cfaf",
-      "afterHash": "605963ba3e4d2f72cf1234984d9fae220bcaa49d8be48649ec09a5b7181c50f1",
+      "beforeHash": "1d11eb4ea2c8775002e6f02dd2f14abfa4358965e23165147903539d247f1230",
+      "afterHash": "30bce64752a2479b16f358598caeb087e1698c30e1ab759c9aa045eae6111282",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5161,8 +5161,8 @@
       "newText": "",
       "description": "Отменя чл. 206, ал. 2",
       "quotes": [],
-      "beforeHash": "605963ba3e4d2f72cf1234984d9fae220bcaa49d8be48649ec09a5b7181c50f1",
-      "afterHash": "11af6271058c767cd5f2cb1cf39343ccd1c2636f670ece18969761edc6428e63",
+      "beforeHash": "30bce64752a2479b16f358598caeb087e1698c30e1ab759c9aa045eae6111282",
+      "afterHash": "1d2e5692231d23944e081f0c1adb3dc8414e1c1ca7a3320c73c0bacaefef2192",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5195,8 +5195,8 @@
       "newText": "",
       "description": "Отменя чл. 206, ал. 3",
       "quotes": [],
-      "beforeHash": "11af6271058c767cd5f2cb1cf39343ccd1c2636f670ece18969761edc6428e63",
-      "afterHash": "e08c393ad32f33b7d2e94bcbbb88061ff65af41b6e1dcc150ef96ed47a0dd867",
+      "beforeHash": "1d2e5692231d23944e081f0c1adb3dc8414e1c1ca7a3320c73c0bacaefef2192",
+      "afterHash": "af54bd401029c3e3be9c6a8a8a93dbbff4800460cb539fdc6e8f6bae95722a2b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5229,8 +5229,8 @@
       "newText": "",
       "description": "Отменя чл. 206, ал. 4",
       "quotes": [],
-      "beforeHash": "e08c393ad32f33b7d2e94bcbbb88061ff65af41b6e1dcc150ef96ed47a0dd867",
-      "afterHash": "b8f6e7bde630bfa3facf8cf2f18e13aa60798fd2c4decb40a82257da7d97ab9a",
+      "beforeHash": "af54bd401029c3e3be9c6a8a8a93dbbff4800460cb539fdc6e8f6bae95722a2b",
+      "afterHash": "063bc912d452ca93cc3815f77968eab69190333a3d1c290d2f1d28e9d4afe16c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5261,8 +5261,8 @@
       "newText": "",
       "description": "Отменя чл. 208",
       "quotes": [],
-      "beforeHash": "b8f6e7bde630bfa3facf8cf2f18e13aa60798fd2c4decb40a82257da7d97ab9a",
-      "afterHash": "f990cf8003506435c7b7463f641ea1ccf955651ebab43337fb8d304dd1614f0d",
+      "beforeHash": "063bc912d452ca93cc3815f77968eab69190333a3d1c290d2f1d28e9d4afe16c",
+      "afterHash": "77b70d67f0f9efcc63ed1e3a0862783c4169177f75b508f119d42ba1c42199ba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5291,8 +5291,8 @@
       "newText": "",
       "description": "Отменя чл. 209",
       "quotes": [],
-      "beforeHash": "f990cf8003506435c7b7463f641ea1ccf955651ebab43337fb8d304dd1614f0d",
-      "afterHash": "19503e088b5f2e5680f1f1c51ddc06eec96984987c65c27791150097e13b6f73",
+      "beforeHash": "77b70d67f0f9efcc63ed1e3a0862783c4169177f75b508f119d42ba1c42199ba",
+      "afterHash": "b600cc40edef5f44fdbb6f6fb005b89f1a77a850a1ecd4b5633a2e107077087c",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5323,8 +5323,8 @@
       "newText": "",
       "description": "Отменя чл. 210",
       "quotes": [],
-      "beforeHash": "19503e088b5f2e5680f1f1c51ddc06eec96984987c65c27791150097e13b6f73",
-      "afterHash": "7a99349f54fab3e256fa554ccac78ede9168b7b0408446c9f862241827dc1e11",
+      "beforeHash": "b600cc40edef5f44fdbb6f6fb005b89f1a77a850a1ecd4b5633a2e107077087c",
+      "afterHash": "cfeee4cf32db4360a3412363ce33a789a03819ed865bbed60fde09de57ddda0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5352,8 +5352,8 @@
       "newText": "",
       "description": "Отменя чл. 211",
       "quotes": [],
-      "beforeHash": "7a99349f54fab3e256fa554ccac78ede9168b7b0408446c9f862241827dc1e11",
-      "afterHash": "1b33e8c45023b18b1c9bf44a32809b4641752c7a9d24ecbbfff3c1f08b860d4a",
+      "beforeHash": "cfeee4cf32db4360a3412363ce33a789a03819ed865bbed60fde09de57ddda0d",
+      "afterHash": "2116ba43418c37e28c9475551ec4baeff0edb5d12efec42b048000d7b289c3c3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5388,8 +5388,8 @@
       "quotes": [
         "(3) Бюлетината е проектирана в бял цвят, изработена от плътна непрозрачна хартия, която не позволява да се разкрива тайната на гласуването, с поредни номера и е защитена с полиграфическа защита. Бюлетината предоставя възможност избирателят да не гласува за нито една партия, коалиция или инициативен комитет. Централната избирателна комисия утвърждава образеца на бюлетината."
       ],
-      "beforeHash": "1b33e8c45023b18b1c9bf44a32809b4641752c7a9d24ecbbfff3c1f08b860d4a",
-      "afterHash": "0edfb5c177618d4717ee01c1f3c52e9b2c705d61e4014ce23f2b415431aa29a0",
+      "beforeHash": "2116ba43418c37e28c9475551ec4baeff0edb5d12efec42b048000d7b289c3c3",
+      "afterHash": "f11f1ced27ca6fe3ebc0dac52427a86334bb34c4110f3956bee430964824b51f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5430,8 +5430,8 @@
       "quotes": [
         "(4) След произвеждане на гласуването се отпечатва от системата бюлетина, която се пуска в специална кутия. Избирателят не може да промени\nсвоя вот чрез повторно гласуване. Кутиите са прозрачни и се запечатват с\nхартиени ленти, подпечатани с печата на секционната избирателна комисия и\nподписани от присъстващите членове на комисията."
       ],
-      "beforeHash": "0edfb5c177618d4717ee01c1f3c52e9b2c705d61e4014ce23f2b415431aa29a0",
-      "afterHash": "46172accb38fb2929c8d36c1eac9bc82a6cbca37a33b3c81876ae690c45cc4ec",
+      "beforeHash": "f11f1ced27ca6fe3ebc0dac52427a86334bb34c4110f3956bee430964824b51f",
+      "afterHash": "2ba52f7e573dd555608c6bd113d61074cf10653c0dc21033dd5f513b2e6436d5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5471,8 +5471,8 @@
       "quotes": [
         "(5) „Когато избирателната кутия се напълни с бюлетини, върху нейния отвор се\nзалепва хартиена лента с подписите на членовете на комисията, така че да не\nможе да бъде използвана повече, и се подпечатва с печата на секционната\nизбирателна комисия. Пълната кутия остава на масата за гласуване.\nПредседателят проверява изправността на втората кутия и дали тя е празна.\nКутията се затваря и запечатва с хартиени ленти, подписани от присъстващите\nчленове на комисията. Хартиените ленти се подпечатват с печата на\n\nсекционната избирателна комисия и гласуването продължава. Това обстоятелство\nсе вписва в протокола на секционната избирателна комисия. Двете кутии се\nотварят едновременно след приключване на гласуването и намерените в тях бюлетини се броят заедно."
       ],
-      "beforeHash": "46172accb38fb2929c8d36c1eac9bc82a6cbca37a33b3c81876ae690c45cc4ec",
-      "afterHash": "a97860f49def1a290b09de23a22fc8eb41797c7bd5a9372c3eb26e80c39cba70",
+      "beforeHash": "2ba52f7e573dd555608c6bd113d61074cf10653c0dc21033dd5f513b2e6436d5",
+      "afterHash": "49043f34e5b3581e3ae6d3c0d3196ba91ee4eb1e956a0c878f2b0006139206db",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5513,19 +5513,19 @@
         "по чл.3,",
         "Централната избирателна кутия заменя машината за гласуване с друга и провежда съответствие за нея"
       ],
-      "beforeHash": "a97860f49def1a290b09de23a22fc8eb41797c7bd5a9372c3eb26e80c39cba70",
-      "afterHash": "3a5660a73baa433724570a1fd6c09a863e67734a848f5e52219c7345baf1e423",
+      "beforeHash": "49043f34e5b3581e3ae6d3c0d3196ba91ee4eb1e956a0c878f2b0006139206db",
+      "afterHash": "d17d64a63c15d517dc793bf5287a3e76255bebe0a8f2c07719c795d062ac3335",
       "matchCount": 1,
       "display": {
         "contextBefore": [
-          "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване."
+          "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване."
         ],
         "contextAfter": [],
         "expandedContextBefore": [
           "(Нов - ДВ, бр. 88 от 2020 г.)",
           "**(1)** (Изм. и доп. - ДВ, бр. 104 от 2022 г.) Техническите устройства за машинно гласуване са държавна собственост, която се придобива и управлява от Централната избирателна комисия. Централната избирателна комисия закупува технически устройства за машинно гласуване или възлага изработването на такива устройства, както и придобива права върху програмни продукти или възлага разработването на програмни продукти по такъв начин, че държавата да разполага с права за тяхното използване и модификация с оглед целта, за която се придобиват.",
           "**(2)** (Изм. - ДВ, бр. 15 от 2022 г., в сила от 22.02.2022 г., изм. и доп. - ДВ, бр. 55 от 2026 г.) Министерството на иновациите и дигиталната трансформация съвместно с Българския институт за стандартизация и Българския институт по метрология удостоверяват съответствието на доставения тип техническо устройство за машинно гласуване с изискванията по чл. 213, ал. 3 и изискванията на техническата спецификация по методика, утвърдена от министъра на иновациите и дигиталната трансформация, председателя на Българския институт по метрология и председателя на управителния съвет на Българския институт за стандартизация.",
-          "**(3)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия."
+          "**(3)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия."
         ],
         "expandedContextAfter": [],
         "beforeText": "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г., изм. - ДВ, бр. 104 от 2022 г.) Когато при удостоверяването по ал. 2 се установи несъответствие на устройствата за машинно гласуване с принципите по чл. 3, Централната избирателна комисия провежда съответния избор само с хартиени бюлетини.",
@@ -5553,8 +5553,8 @@
       "description": "Изменя чл. 218, ал. 2",
       "sentence": 1,
       "quotes": [],
-      "beforeHash": "3a5660a73baa433724570a1fd6c09a863e67734a848f5e52219c7345baf1e423",
-      "afterHash": "0686681e79657b7f937a727385451d0403abda6693406fac48386b04b459a2d4",
+      "beforeHash": "d17d64a63c15d517dc793bf5287a3e76255bebe0a8f2c07719c795d062ac3335",
+      "afterHash": "5911ad2cf0974fe7678dafaa0577f5e1f8aaf6cdff7208dce7149402924b62a7",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5595,8 +5595,8 @@
       "description": "Изменя чл. 218, ал. 2",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "0686681e79657b7f937a727385451d0403abda6693406fac48386b04b459a2d4",
-      "afterHash": "33984e972ce633fd70b61244971a320b81875c45745a85b2aad320b9a3a879f5",
+      "beforeHash": "5911ad2cf0974fe7678dafaa0577f5e1f8aaf6cdff7208dce7149402924b62a7",
+      "afterHash": "3f450a58ad2c13f697715baf447161301870a41ef5e59f1843318e660dda6620",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5637,8 +5637,8 @@
       "description": "Изменя чл. 218, ал. 4",
       "sentence": 1,
       "quotes": [],
-      "beforeHash": "33984e972ce633fd70b61244971a320b81875c45745a85b2aad320b9a3a879f5",
-      "afterHash": "cd04c4b6996f0b46801eabea8335b6528bf47a31f84ff0b25253b6c3c3d08ac7",
+      "beforeHash": "3f450a58ad2c13f697715baf447161301870a41ef5e59f1843318e660dda6620",
+      "afterHash": "3dfe8b6d0a51bcb947c12a134f1f2e42cd68addf2f5c1e7bf2f869aceeb75172",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5677,8 +5677,8 @@
       "newText": "",
       "description": "Изменя чл. 219",
       "quotes": [],
-      "beforeHash": "cd04c4b6996f0b46801eabea8335b6528bf47a31f84ff0b25253b6c3c3d08ac7",
-      "afterHash": "aab2bd3fc1588d12af9cd374fce80ab260dea76fb77bad9ed556af5b8bcc6751",
+      "beforeHash": "3dfe8b6d0a51bcb947c12a134f1f2e42cd68addf2f5c1e7bf2f869aceeb75172",
+      "afterHash": "562f2e38c989a404b5621b2d085f34aa8ec18d8c855935602aa9cd2807f101e3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5708,8 +5708,8 @@
       "quotes": [
         "когато избирател упражнява чрез нея правото си на глас"
       ],
-      "beforeHash": "aab2bd3fc1588d12af9cd374fce80ab260dea76fb77bad9ed556af5b8bcc6751",
-      "afterHash": "285a1f56a83b39402c1dfe79136429ac4caa9d5e98af013a192260857676d6f5",
+      "beforeHash": "562f2e38c989a404b5621b2d085f34aa8ec18d8c855935602aa9cd2807f101e3",
+      "afterHash": "7a072055fe20df0ef5e465369aaa34c8da75dfa28cd0413dc188017a1257244b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5742,8 +5742,8 @@
       "quotes": [
         "след гласуване"
       ],
-      "beforeHash": "285a1f56a83b39402c1dfe79136429ac4caa9d5e98af013a192260857676d6f5",
-      "afterHash": "cb519a3954cc1238ac725aea337708987fed942aedc14afb0721d1f69dbc2bf5",
+      "beforeHash": "7a072055fe20df0ef5e465369aaa34c8da75dfa28cd0413dc188017a1257244b",
+      "afterHash": "294205c4bfed668ebf51693633d79094ebe7b21c7844aa1bb99b3d51873e4ba1",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5780,8 +5780,8 @@
       "quotes": [
         "За избирател, който се придвижва с придружител, но може сам да извърши необходимите действия при гласуването, придружителят се допуска само до машината за гласуване, след което се отстранява до вратата на секцията, докато избирателят гласува сам."
       ],
-      "beforeHash": "cb519a3954cc1238ac725aea337708987fed942aedc14afb0721d1f69dbc2bf5",
-      "afterHash": "0698a12db25024efa4244165a82092833666fd5be62df17e38e22606faf5ecc8",
+      "beforeHash": "294205c4bfed668ebf51693633d79094ebe7b21c7844aa1bb99b3d51873e4ba1",
+      "afterHash": "0decb4ccfcc56d485c2e5ecf16bf783482a6be5ff0773d053d38ac59d83ed6a3",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -5820,8 +5820,8 @@
       "description": "Изменя чл. 237, ал. 2",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "0698a12db25024efa4244165a82092833666fd5be62df17e38e22606faf5ecc8",
-      "afterHash": "36853385a2830101fed2f5ec91ba384231c711161007675c55c5b6ab92ffe7e8",
+      "beforeHash": "0decb4ccfcc56d485c2e5ecf16bf783482a6be5ff0773d053d38ac59d83ed6a3",
+      "afterHash": "2b561d9994c559f3bf8705d43b0c199c42a6c8ae335898e4b1dbded4a9378e10",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5859,8 +5859,8 @@
       "quotes": [
         "избирателна кутия"
       ],
-      "beforeHash": "36853385a2830101fed2f5ec91ba384231c711161007675c55c5b6ab92ffe7e8",
-      "afterHash": "12293105090f494dcb009dbf8ba70e66694eadd11090eec114ef8548d220695a",
+      "beforeHash": "2b561d9994c559f3bf8705d43b0c199c42a6c8ae335898e4b1dbded4a9378e10",
+      "afterHash": "c25ddaaa96aa61fc809d7ec2e5fcea5c325d2373f70a776f687af60087067db4",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5895,8 +5895,8 @@
       "newText": "",
       "description": "Отменя чл. 238, ал. 3",
       "quotes": [],
-      "beforeHash": "12293105090f494dcb009dbf8ba70e66694eadd11090eec114ef8548d220695a",
-      "afterHash": "46406673fa7cdb9adbee05f79568bacc04b1e80ee8671756f38c10460bb9207f",
+      "beforeHash": "c25ddaaa96aa61fc809d7ec2e5fcea5c325d2373f70a776f687af60087067db4",
+      "afterHash": "476f0a76bcaaf77279ee82309b405bfa3b4f5feb81387109421602a8adc6ab75",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5932,8 +5932,8 @@
       "newText": "",
       "description": "Отменя чл. 238, ал. 4",
       "quotes": [],
-      "beforeHash": "46406673fa7cdb9adbee05f79568bacc04b1e80ee8671756f38c10460bb9207f",
-      "afterHash": "306afed866ab020fe4ae1bc7c89c07b99b227052a87e107f312024d71eeb9b90",
+      "beforeHash": "476f0a76bcaaf77279ee82309b405bfa3b4f5feb81387109421602a8adc6ab75",
+      "afterHash": "97613986ecacb95d57d7742d1297365c8cdf081487aae4227275eac602e67243",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5968,8 +5968,8 @@
       "newText": "",
       "description": "Отменя чл. 238, ал. 5",
       "quotes": [],
-      "beforeHash": "306afed866ab020fe4ae1bc7c89c07b99b227052a87e107f312024d71eeb9b90",
-      "afterHash": "0b32d45c21c3dba6f0bae747bfd1bc06d2d6b173b1c1c6669d794cf484140e2d",
+      "beforeHash": "97613986ecacb95d57d7742d1297365c8cdf081487aae4227275eac602e67243",
+      "afterHash": "6c5071d4db0fd88f361bc11604b1d759682b070c6eb0ab87c9489698ad845b60",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6001,8 +6001,8 @@
       "newText": "",
       "description": "Отменя чл. 261",
       "quotes": [],
-      "beforeHash": "0b32d45c21c3dba6f0bae747bfd1bc06d2d6b173b1c1c6669d794cf484140e2d",
-      "afterHash": "d7555596fa920b98ef286501333aa73d41d7dec73f470a9fd4ab6b1d9bf403c6",
+      "beforeHash": "6c5071d4db0fd88f361bc11604b1d759682b070c6eb0ab87c9489698ad845b60",
+      "afterHash": "ce747cd611b50877c91d94729d4ad8c6943df9be81f0f466b65a44f252fb797d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6037,8 +6037,8 @@
       "newText": "",
       "description": "Заличава заглавието на чл. 262",
       "quotes": [],
-      "beforeHash": "d7555596fa920b98ef286501333aa73d41d7dec73f470a9fd4ab6b1d9bf403c6",
-      "afterHash": "6a8b98d390ff4249a2538a21fdc0723762fefbfbf78257828d9c2c530641a00f",
+      "beforeHash": "ce747cd611b50877c91d94729d4ad8c6943df9be81f0f466b65a44f252fb797d",
+      "afterHash": "2eb263ed67d23834f87d67331d83d72fcc889a9bdec943c58b0aaf705facc9f8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6072,8 +6072,8 @@
       "quotes": [
         "Чл.262. Участниците в изборите се подреждат на информационните материали за гласуване и визуално се позиционират в електронното табло на машината за гласуване по азбучен ред. Партиите и коалициите, както и инициативните комитети, които не са регистрирали кандидатски листи, не участват в подредбата."
       ],
-      "beforeHash": "6a8b98d390ff4249a2538a21fdc0723762fefbfbf78257828d9c2c530641a00f",
-      "afterHash": "64379c4fc4f83d641eb7f8c14c5044c1e719451123fc6f1bad76cf0d2de7b55d",
+      "beforeHash": "2eb263ed67d23834f87d67331d83d72fcc889a9bdec943c58b0aaf705facc9f8",
+      "afterHash": "df2a8960f92d89712bfb62e94ae4adbc75ccc92d2dd9d48423c7925ef688c0f2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6106,8 +6106,8 @@
       "newText": "",
       "description": "Отменя чл. 265",
       "quotes": [],
-      "beforeHash": "64379c4fc4f83d641eb7f8c14c5044c1e719451123fc6f1bad76cf0d2de7b55d",
-      "afterHash": "25b921113f7ca787b7fc664fe56a21a7efd9d0d7001b9e1cfefd8d16378c731c",
+      "beforeHash": "df2a8960f92d89712bfb62e94ae4adbc75ccc92d2dd9d48423c7925ef688c0f2",
+      "afterHash": "94fe3f0afa61cbd6f9bd7da6c5752cd5c46cdd6c4ff4a9e4f0ec046e19c20918",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6142,8 +6142,8 @@
       "newText": "",
       "description": "Отменя чл. 266",
       "quotes": [],
-      "beforeHash": "25b921113f7ca787b7fc664fe56a21a7efd9d0d7001b9e1cfefd8d16378c731c",
-      "afterHash": "3c2a4158af31274f9f7580e14ec5b88ab5df247d025180c119a97c3dcbc2a637",
+      "beforeHash": "94fe3f0afa61cbd6f9bd7da6c5752cd5c46cdd6c4ff4a9e4f0ec046e19c20918",
+      "afterHash": "8ee0c9294dd19a2d2651aa8f362093f2a76f991cb9321ddec3b9ccbf4819a78e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6172,8 +6172,8 @@
       "newText": "",
       "description": "Отменя чл. 267",
       "quotes": [],
-      "beforeHash": "3c2a4158af31274f9f7580e14ec5b88ab5df247d025180c119a97c3dcbc2a637",
-      "afterHash": "6a456e9359fb818d7aa20ee21d6ee0351ba2817806c7fefd86a4797c3f146abb",
+      "beforeHash": "8ee0c9294dd19a2d2651aa8f362093f2a76f991cb9321ddec3b9ccbf4819a78e",
+      "afterHash": "77be2f7afb253af6631606e4cb2b04e5e136a2f5dfcfe7c1fd5e9000dcc7bbce",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6208,8 +6208,8 @@
       "quotes": [
         "Последващото вписване в отпечатаната бюлетина на специални символи, като букви, цифри или други знаци, я прави недействителна."
       ],
-      "beforeHash": "6a456e9359fb818d7aa20ee21d6ee0351ba2817806c7fefd86a4797c3f146abb",
-      "afterHash": "e2dd8edef8d91b8b8d857205418dc020063c777c567154b49e443bd846d3dbcb",
+      "beforeHash": "77be2f7afb253af6631606e4cb2b04e5e136a2f5dfcfe7c1fd5e9000dcc7bbce",
+      "afterHash": "681713619754b90858a22837df16609f6bdc2194c9a784e906dba659c18581d5",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6247,8 +6247,8 @@
       "quotes": [
         "Районната избирателна комисия незабавно осигурява заместваща машина за гласуване."
       ],
-      "beforeHash": "e2dd8edef8d91b8b8d857205418dc020063c777c567154b49e443bd846d3dbcb",
-      "afterHash": "b19b9fb072fac9166cb9a36941c278a3ddca549160d1c1b566916cbb832fa49f",
+      "beforeHash": "681713619754b90858a22837df16609f6bdc2194c9a784e906dba659c18581d5",
+      "afterHash": "c200f5f662dbde88ce0a7e1a260802af17e1558dacec9132ebc46a69cce858a5",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6279,8 +6279,8 @@
       "newText": "",
       "description": "Отменя чл. 270, ал. 2",
       "quotes": [],
-      "beforeHash": "b19b9fb072fac9166cb9a36941c278a3ddca549160d1c1b566916cbb832fa49f",
-      "afterHash": "bc018d592228df9f02f256fcd6d08a6ea238f0768aeb58cb7c66c4f64846e4b3",
+      "beforeHash": "c200f5f662dbde88ce0a7e1a260802af17e1558dacec9132ebc46a69cce858a5",
+      "afterHash": "c1c2e9643f2cff04d16bd9d09d885768b26f86e536da8a5c1444195c29b9edda",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6312,8 +6312,8 @@
       "quotes": [
         "(2) След приключване на изборния ден в СИК присъства служител на Министерството на вътрешните работи, който да наблюдава за реда на изборния процес до приключването на изготвянето на протокола на СИК и прибирането на изборните книжа."
       ],
-      "beforeHash": "bc018d592228df9f02f256fcd6d08a6ea238f0768aeb58cb7c66c4f64846e4b3",
-      "afterHash": "8932e9d9f36e745d00ad59749804e0925343660ea69416cd28d17046972f2dd1",
+      "beforeHash": "c1c2e9643f2cff04d16bd9d09d885768b26f86e536da8a5c1444195c29b9edda",
+      "afterHash": "bc2e15ac1fd2d1b5a630873e3385c37c143ee197deae4dc6e197c1783d92ba43",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6339,8 +6339,8 @@
       "newText": "",
       "description": "Изменя чл. 273, ал. 1",
       "quotes": [],
-      "beforeHash": "8932e9d9f36e745d00ad59749804e0925343660ea69416cd28d17046972f2dd1",
-      "afterHash": "74060ff9e1fc6d779dbc3882dbeae0cfa32c69908c828d82ad859aa18d35cdfd",
+      "beforeHash": "bc2e15ac1fd2d1b5a630873e3385c37c143ee197deae4dc6e197c1783d92ba43",
+      "afterHash": "b300d413eb00a0eb7f453870634fdba8683754f369cf33b51267ef0c7728d604",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6377,8 +6377,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 2, т. 4",
       "quotes": [],
-      "beforeHash": "74060ff9e1fc6d779dbc3882dbeae0cfa32c69908c828d82ad859aa18d35cdfd",
-      "afterHash": "b9abda2f726f91ca6a6c10e8871c27995201eefbd2607d32f2ece193ac76c3bb",
+      "beforeHash": "b300d413eb00a0eb7f453870634fdba8683754f369cf33b51267ef0c7728d604",
+      "afterHash": "03217de31d636ead713a59c3855f7799bf09b55e8487e3366283c755378a00e6",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6417,8 +6417,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 2, т. 5",
       "quotes": [],
-      "beforeHash": "b9abda2f726f91ca6a6c10e8871c27995201eefbd2607d32f2ece193ac76c3bb",
-      "afterHash": "193afe1e029bf49478ed379bc6dcce78bfd84957b170f16b92b2310f450ba7be",
+      "beforeHash": "03217de31d636ead713a59c3855f7799bf09b55e8487e3366283c755378a00e6",
+      "afterHash": "c7e0ba92b48853ad2a63365699f94eb1a88413b8f2ddcdb651658883887c9368",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6457,8 +6457,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 2, т. 6",
       "quotes": [],
-      "beforeHash": "193afe1e029bf49478ed379bc6dcce78bfd84957b170f16b92b2310f450ba7be",
-      "afterHash": "dee2cd1be077debb7cc29245de8026ce9c8d77f57beaa0086c956c6db0eead00",
+      "beforeHash": "c7e0ba92b48853ad2a63365699f94eb1a88413b8f2ddcdb651658883887c9368",
+      "afterHash": "cfd919f476f0bfcc296ee9e74ee09604c62b1901b1bc57a944ea52eadfc9ea29",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6497,8 +6497,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 2, т. 7",
       "quotes": [],
-      "beforeHash": "dee2cd1be077debb7cc29245de8026ce9c8d77f57beaa0086c956c6db0eead00",
-      "afterHash": "e517a3e4b0977d1215ece961a108f5279d75f779c790a9f2651b254ad3d8719a",
+      "beforeHash": "cfd919f476f0bfcc296ee9e74ee09604c62b1901b1bc57a944ea52eadfc9ea29",
+      "afterHash": "01289c5108cf9a11015d1990bda431fa4464eddc9217759abfc3a3e490f63e28",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6537,8 +6537,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 2, т. 8",
       "quotes": [],
-      "beforeHash": "e517a3e4b0977d1215ece961a108f5279d75f779c790a9f2651b254ad3d8719a",
-      "afterHash": "9d5c3a3ec631f82b91e00e285fd8194790980ce9ae4d8622f5342fc4d4e635a9",
+      "beforeHash": "01289c5108cf9a11015d1990bda431fa4464eddc9217759abfc3a3e490f63e28",
+      "afterHash": "42fdaaeaad63c3fea6560fa7e24feabd4812e860d9ec37673453b2d6835387bb",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6577,8 +6577,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 2, т. 9",
       "quotes": [],
-      "beforeHash": "9d5c3a3ec631f82b91e00e285fd8194790980ce9ae4d8622f5342fc4d4e635a9",
-      "afterHash": "a3ade9f984a091985874997d1762e0a2662b78725989ac47dbf1e2b5193c90ea",
+      "beforeHash": "42fdaaeaad63c3fea6560fa7e24feabd4812e860d9ec37673453b2d6835387bb",
+      "afterHash": "15d5d921615eab4d671e08e421899a8f55f689d427faa963876f0388c70b6236",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6619,8 +6619,8 @@
       "quotes": [
         "печат"
       ],
-      "beforeHash": "a3ade9f984a091985874997d1762e0a2662b78725989ac47dbf1e2b5193c90ea",
-      "afterHash": "aefc5d18189bf4491751544c1ad9eefb09c02a92524fe677e8b7615a5bb16cb3",
+      "beforeHash": "15d5d921615eab4d671e08e421899a8f55f689d427faa963876f0388c70b6236",
+      "afterHash": "55b27940947110f2316032aa616f56ebc71900913ca016833e530cdf02016340",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6668,8 +6668,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 3, т. 4",
       "quotes": [],
-      "beforeHash": "aefc5d18189bf4491751544c1ad9eefb09c02a92524fe677e8b7615a5bb16cb3",
-      "afterHash": "d6486a6638ace084a425d3dc6f313f99fa50217cd33a5501788f272086c3b489",
+      "beforeHash": "55b27940947110f2316032aa616f56ebc71900913ca016833e530cdf02016340",
+      "afterHash": "62cbc9f447204437cc92b093978332c0a1ad0c16832ddd2984ca158d0a396cd9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6714,8 +6714,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 3, т. 5",
       "quotes": [],
-      "beforeHash": "d6486a6638ace084a425d3dc6f313f99fa50217cd33a5501788f272086c3b489",
-      "afterHash": "29574322200dcab27f41d3570edbe6499b1e83cf601e7af6307337be789a73f7",
+      "beforeHash": "62cbc9f447204437cc92b093978332c0a1ad0c16832ddd2984ca158d0a396cd9",
+      "afterHash": "bad725df320693204d90f556e41620dea96a0ec2ceb07379eff57c5fb1e6d07f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6760,8 +6760,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 3, т. 6",
       "quotes": [],
-      "beforeHash": "29574322200dcab27f41d3570edbe6499b1e83cf601e7af6307337be789a73f7",
-      "afterHash": "63a1c051f1e458868eb55db90966e7aae790bf1e8bb2f1bbb124da3f5e6b9a1e",
+      "beforeHash": "bad725df320693204d90f556e41620dea96a0ec2ceb07379eff57c5fb1e6d07f",
+      "afterHash": "a5642973a047d106d81a18905692a7d050c3394b8ff1c26389064f42318de0a1",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6806,8 +6806,8 @@
       "newText": "",
       "description": "Отменя чл. 278, ал. 3, т. 7",
       "quotes": [],
-      "beforeHash": "63a1c051f1e458868eb55db90966e7aae790bf1e8bb2f1bbb124da3f5e6b9a1e",
-      "afterHash": "e7c2d72e5f89dcee6a5d5d1025d8eedf30e4a5166a1502cbb5f21f585ffb9065",
+      "beforeHash": "a5642973a047d106d81a18905692a7d050c3394b8ff1c26389064f42318de0a1",
+      "afterHash": "cadd8bee8bb4903f7d9f0268109066ea1a6355192908836dbcbfd9f9592466f2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6852,8 +6852,8 @@
       "description": "Изменя чл. 278, ал. 4",
       "sentence": 2,
       "quotes": [],
-      "beforeHash": "e7c2d72e5f89dcee6a5d5d1025d8eedf30e4a5166a1502cbb5f21f585ffb9065",
-      "afterHash": "32d042800dced267a0ceac25d8c9baf69c7290122924e0495b2981fb61354fb6",
+      "beforeHash": "cadd8bee8bb4903f7d9f0268109066ea1a6355192908836dbcbfd9f9592466f2",
+      "afterHash": "8514099586ff8bd6f20a108099fd6fb7ae4887eccfbea355d994c16aa1cb30f9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -6898,8 +6898,8 @@
       "quotes": [
         "се подреждат на една обща купчина"
       ],
-      "beforeHash": "32d042800dced267a0ceac25d8c9baf69c7290122924e0495b2981fb61354fb6",
-      "afterHash": "8f77625efb64cf0a5acdf6ada09492ba587060fe0b575d9c0011d478b07f2ff6",
+      "beforeHash": "8514099586ff8bd6f20a108099fd6fb7ae4887eccfbea355d994c16aa1cb30f9",
+      "afterHash": "63314bb3823a2b6eb3e09e5cfda713e32597161ad500741474615c8b1bd0c226",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6939,8 +6939,8 @@
       "newText": "",
       "description": "Отменя чл. 279, ал. 1, т. 1",
       "quotes": [],
-      "beforeHash": "8f77625efb64cf0a5acdf6ada09492ba587060fe0b575d9c0011d478b07f2ff6",
-      "afterHash": "c522760832bd6dde389778756867ece001c89ed5e536325b9c444bdd72921883",
+      "beforeHash": "63314bb3823a2b6eb3e09e5cfda713e32597161ad500741474615c8b1bd0c226",
+      "afterHash": "92b4f637b627d4b1dcd733c6c65bcd95a0bd58d89b72014d23c4696b62d0795a",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -6977,8 +6977,8 @@
       "newText": "",
       "description": "Отменя чл. 279, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "c522760832bd6dde389778756867ece001c89ed5e536325b9c444bdd72921883",
-      "afterHash": "416d95d26b1b69a86cf35ae538e98fb5df0251b4af308c08e92e81483fd9cdd2",
+      "beforeHash": "92b4f637b627d4b1dcd733c6c65bcd95a0bd58d89b72014d23c4696b62d0795a",
+      "afterHash": "a642d3d2914a7173dcfd27a22444efc95ef29389203c7a5710749e32954abc30",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7015,8 +7015,8 @@
       "newText": "",
       "description": "Отменя чл. 279, ал. 1, т. 3",
       "quotes": [],
-      "beforeHash": "416d95d26b1b69a86cf35ae538e98fb5df0251b4af308c08e92e81483fd9cdd2",
-      "afterHash": "925d14c83f930fef4df0d62f317b207d717c87a251d178776ea99207e5e64c00",
+      "beforeHash": "a642d3d2914a7173dcfd27a22444efc95ef29389203c7a5710749e32954abc30",
+      "afterHash": "341f9bdb376a0b5ba02e192057e86c75985321ae8d0231e4253fca54cf56c592",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7053,8 +7053,8 @@
       "newText": "",
       "description": "Отменя чл. 279, ал. 1, т. 4",
       "quotes": [],
-      "beforeHash": "925d14c83f930fef4df0d62f317b207d717c87a251d178776ea99207e5e64c00",
-      "afterHash": "0f67490953e05b8711587b7f7a8ba4862d9f4df01e6f2590eac57ac37d2a9c19",
+      "beforeHash": "341f9bdb376a0b5ba02e192057e86c75985321ae8d0231e4253fca54cf56c592",
+      "afterHash": "cd63549ec57b1947967f1bc314f23f798db30cbbeda1e87f7c72845933a92a9f",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7091,8 +7091,8 @@
       "newText": "",
       "description": "Отменя чл. 279, ал. 1, т. 5",
       "quotes": [],
-      "beforeHash": "0f67490953e05b8711587b7f7a8ba4862d9f4df01e6f2590eac57ac37d2a9c19",
-      "afterHash": "7e90737aaa9c815acaa1c6bcd66f9dc6428e9a8424635a811020be009d7be793",
+      "beforeHash": "cd63549ec57b1947967f1bc314f23f798db30cbbeda1e87f7c72845933a92a9f",
+      "afterHash": "9a07751e1df58fc3554714c19b577900a1e1881630f8027241474d2cd0f9ad54",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7128,8 +7128,8 @@
       "newText": "",
       "description": "Изменя чл. 279, ал. 2",
       "quotes": [],
-      "beforeHash": "7e90737aaa9c815acaa1c6bcd66f9dc6428e9a8424635a811020be009d7be793",
-      "afterHash": "7935df2f13f6888e3e92fa38921972cda5a5407d5d393aafb1219ed7c226cb67",
+      "beforeHash": "9a07751e1df58fc3554714c19b577900a1e1881630f8027241474d2cd0f9ad54",
+      "afterHash": "095a0e9a75c2eee7c76100647716db7acbbf35de6113397f90c7afc5dfe4a228",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7171,8 +7171,8 @@
       "description": "Изменя чл. 279, ал. 3",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "7935df2f13f6888e3e92fa38921972cda5a5407d5d393aafb1219ed7c226cb67",
-      "afterHash": "79163ba1348051a9f1b424cf60903de2c13ef3adf1ba753289a61a242fc2638b",
+      "beforeHash": "095a0e9a75c2eee7c76100647716db7acbbf35de6113397f90c7afc5dfe4a228",
+      "afterHash": "684f389d53d686b4d9faed1329ff80d013194fcb4c9da0502aee813b80c51589",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7211,8 +7211,8 @@
       "newText": "",
       "description": "Изменя чл. 280, ал. 1",
       "quotes": [],
-      "beforeHash": "79163ba1348051a9f1b424cf60903de2c13ef3adf1ba753289a61a242fc2638b",
-      "afterHash": "7456889c413887708eb7e125ed01cf78ece5c306d1f666864dc922cad719fd07",
+      "beforeHash": "684f389d53d686b4d9faed1329ff80d013194fcb4c9da0502aee813b80c51589",
+      "afterHash": "b141af46fde04a4f2089b5b9e7db6e61fc5866859ba9f7ea855084bea0060860",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7250,8 +7250,8 @@
       "quotes": [
         "(4) Броят на предпочитанията (преференциите) за кандидат на партия или коалиция е равен на общия брой на предпочитанията в бюлетината от машинното гласуване с номера, с който е регистриран кандидатът в кандидатската листа, включително по чл. 278, ал. 5."
       ],
-      "beforeHash": "7456889c413887708eb7e125ed01cf78ece5c306d1f666864dc922cad719fd07",
-      "afterHash": "acf36d71fcc9c4e899d80ca8944476aa23abf884ebfaa986b45309b1f81a2c39",
+      "beforeHash": "b141af46fde04a4f2089b5b9e7db6e61fc5866859ba9f7ea855084bea0060860",
+      "afterHash": "a155d204ec20b4bc971453e9bc86de0b6051ede4d8eb65709d038528474dc080",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7289,8 +7289,8 @@
       "quotes": [
         "Председателят, заместник-председателят и секретарят"
       ],
-      "beforeHash": "acf36d71fcc9c4e899d80ca8944476aa23abf884ebfaa986b45309b1f81a2c39",
-      "afterHash": "ca4d5fd16e2eb64f029c3adf4993da321c49bee2f065a76b483d64c32baa4160",
+      "beforeHash": "a155d204ec20b4bc971453e9bc86de0b6051ede4d8eb65709d038528474dc080",
+      "afterHash": "748a693573420e00d8d542849c0382007a6537d9b1684f58db21362b63023954",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7325,8 +7325,8 @@
       "quotes": [
         "(2) При обективна невъзможност да бъдат осъществени задълженията по ал. 1 от някое от посочените в нея лица, районната избирателна комисия преназначава незабавно на негово място някой от членовете на комисията, предложени от различни партии и коалиции."
       ],
-      "beforeHash": "ca4d5fd16e2eb64f029c3adf4993da321c49bee2f065a76b483d64c32baa4160",
-      "afterHash": "3ebd1ae1be466881ed3e326bb06e6c7b0d10306d599917542f33df868b281e39",
+      "beforeHash": "748a693573420e00d8d542849c0382007a6537d9b1684f58db21362b63023954",
+      "afterHash": "eebb636a9690cb5e89ab868dcd7ae4338fa221575adeaad20ca43373e9a0abbd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7359,8 +7359,8 @@
       "quotes": [
         "(2) При приемане и обработка на протоколите на секционните избирателни комисии от районната избирателна комисия се осъществява видеоизлъчване в реално време и видеозаснемане по начин, който осигурява непосредствена видимост към всички действия на членовете на районната избирателна комисия и лицата по чл. 285, ал. 1"
       ],
-      "beforeHash": "3ebd1ae1be466881ed3e326bb06e6c7b0d10306d599917542f33df868b281e39",
-      "afterHash": "155e22e90c8d4ce5d81407c107be229fa310bcac6af28cedd5e61d44d9313fe6",
+      "beforeHash": "eebb636a9690cb5e89ab868dcd7ae4338fa221575adeaad20ca43373e9a0abbd",
+      "afterHash": "5bbe6298c49cb0a8097ad32698df6ade659a25051696be31b814cd3eaeef4dbd",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7403,8 +7403,8 @@
       "quotes": [
         "Ново преброяване на гласовете се извършва в присъствието на минимум двама представители от различни квоти на партия или коалиция на районната избирателна комисия, които се подписват в протокола."
       ],
-      "beforeHash": "155e22e90c8d4ce5d81407c107be229fa310bcac6af28cedd5e61d44d9313fe6",
-      "afterHash": "32022e2795b751ad14355db38c3dd682b2fcf8b3da0de0d182004d523e2317ad",
+      "beforeHash": "5bbe6298c49cb0a8097ad32698df6ade659a25051696be31b814cd3eaeef4dbd",
+      "afterHash": "52065bfe695437063db3382eacd74cebd16364db4b5096e5acb7d6335708d93f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7447,8 +7447,8 @@
       "quotes": [
         "и от члена на районната избирателна комисия установил фактическата грешка."
       ],
-      "beforeHash": "32022e2795b751ad14355db38c3dd682b2fcf8b3da0de0d182004d523e2317ad",
-      "afterHash": "b567b1e8c31aa3a1510b9f5599e3c147a5eead7747d7a3092c0436a7d79f7e0c",
+      "beforeHash": "52065bfe695437063db3382eacd74cebd16364db4b5096e5acb7d6335708d93f",
+      "afterHash": "eab3d1d4fa1d109a3e3d5893976b028e074ed00aca64ae079a051eeaae47a2d9",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7488,8 +7488,8 @@
       "quotes": [
         "(1) Районната избирателна комисия приема правила за организация на помещенията за приемане, обработка и проверка на протоколите на секционните избирателни комисии и останалите книжа и материали съгласно указанията по чл. 57, ал. 1, т. 3 като предварително обособява необходими зони за:\n1. Приемане и проверка на протоколите на секционните избирателни комисии и останалите книжа и материали\n2. Въвеждане на данните от протокола в изчислителния пункт на районната избирателна комисия.\n3. Ново преброяване на гласовете в случаите на чл. 287, ал. 3\n(2) Не се допуска изнасяне на протоколи извън обособените зони, които не са приети от районната избирателна комисия и нямат издадена и подписана разписка съдържаща числовите данни от протокола.\n(3) Районната избирателна комисия създава организация и условия за видеонаблюдението в реално време и видеозаснемане във всички предварително обособени зони от ал. 1.\n(4) Лицата по чл. 288а имат пълен достъп до обособените зони по ал. 1.\n(5) Районната избирателна комисия обявява предварително на интернет страницата си правилата по ал. 1."
       ],
-      "beforeHash": "b567b1e8c31aa3a1510b9f5599e3c147a5eead7747d7a3092c0436a7d79f7e0c",
-      "afterHash": "b30d911d566719d4cbf5c74da1662f04d5f0ecd5168c0f5a58b828dc4b8b3c7d",
+      "beforeHash": "eab3d1d4fa1d109a3e3d5893976b028e074ed00aca64ae079a051eeaae47a2d9",
+      "afterHash": "94ffd1e481fb937290f93794b31f42e8c8b69711aaef38509c66ca1e35171365",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7516,8 +7516,8 @@
       "quotes": [
         "във всички обособени зони по чл. 287а"
       ],
-      "beforeHash": "b30d911d566719d4cbf5c74da1662f04d5f0ecd5168c0f5a58b828dc4b8b3c7d",
-      "afterHash": "3d202b569bfe11bc25f0506735a68551f725c400e477507e778731865789745f",
+      "beforeHash": "94ffd1e481fb937290f93794b31f42e8c8b69711aaef38509c66ca1e35171365",
+      "afterHash": "aebee4c4f48d6d8348390336b366a20207b8b786f43885c3c49ad19d3d481fcf",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7546,8 +7546,8 @@
       "quotes": [
         "При установяване на нарушения на изборния процес присъстващите лица незабавно уведомяват председателя на районната избирателна комисия."
       ],
-      "beforeHash": "3d202b569bfe11bc25f0506735a68551f725c400e477507e778731865789745f",
-      "afterHash": "04f3e0cbc02cd4e139b17d441042bcd4be10837439b695b4abd92f6540911611",
+      "beforeHash": "aebee4c4f48d6d8348390336b366a20207b8b786f43885c3c49ad19d3d481fcf",
+      "afterHash": "c4d65f57a81e7d5d9536dd5b4cd05915055ab41a10600b64651bd35cc471f3cb",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7573,8 +7573,8 @@
       "quotes": [
         "За съдържанието на бюлетината за машинно гласуване се прилагат правилата на член 212"
       ],
-      "beforeHash": "04f3e0cbc02cd4e139b17d441042bcd4be10837439b695b4abd92f6540911611",
-      "afterHash": "5528e497d0468963ed720abef98810ee86e96134f1cc9834dc4a0e04f8be2a00",
+      "beforeHash": "c4d65f57a81e7d5d9536dd5b4cd05915055ab41a10600b64651bd35cc471f3cb",
+      "afterHash": "91a0bb66a08851ac99044f05480a0ddce77388e88a939e5536c968bf6632c28b",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7610,8 +7610,8 @@
       "newText": "",
       "description": "Заличава заглавието на чл. 326",
       "quotes": [],
-      "beforeHash": "5528e497d0468963ed720abef98810ee86e96134f1cc9834dc4a0e04f8be2a00",
-      "afterHash": "c9eb8e1ba023515fe2e0b669bc51961ed86fcef679248ffec99508dcb6adeccc",
+      "beforeHash": "91a0bb66a08851ac99044f05480a0ddce77388e88a939e5536c968bf6632c28b",
+      "afterHash": "26149cd03a278c74112b9f2ed56716ccc585572d3936dc71ed14389d149b42af",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7642,8 +7642,8 @@
       "quotes": [
         "Чл.326. Партиите, коалициите и инициативните комитети, които са регистрирали кандидатски листи, се подреждат на информационните табла и на екрана на машината за гласуване по азбучен ред."
       ],
-      "beforeHash": "c9eb8e1ba023515fe2e0b669bc51961ed86fcef679248ffec99508dcb6adeccc",
-      "afterHash": "a8401189e4f720e35e50bb44bf7120c654ed5b9d3780e7fd575eef0bd7770a86",
+      "beforeHash": "26149cd03a278c74112b9f2ed56716ccc585572d3936dc71ed14389d149b42af",
+      "afterHash": "e63b68c160ecdd0df97c48ee87be532a525b2f3cb041ea4f5eb63719b05bf219",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7673,8 +7673,8 @@
       "newText": "",
       "description": "Отменя чл. 328",
       "quotes": [],
-      "beforeHash": "a8401189e4f720e35e50bb44bf7120c654ed5b9d3780e7fd575eef0bd7770a86",
-      "afterHash": "12350393709a599cb70950885d32af1c74ac9f6f040b44e844dd3818383e9793",
+      "beforeHash": "e63b68c160ecdd0df97c48ee87be532a525b2f3cb041ea4f5eb63719b05bf219",
+      "afterHash": "dbdb46cc25cac84bf8b3a04fe04f91c06abc283d50f2cb631c8806c385db8a08",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7711,8 +7711,8 @@
       "quotes": [
         "При установяване на резултатите от гласуването се прилагат правилата на член 278."
       ],
-      "beforeHash": "12350393709a599cb70950885d32af1c74ac9f6f040b44e844dd3818383e9793",
-      "afterHash": "2299c5a3c33763292f04406aed47a0d9ea6bb7ad3cdbe20f0704d6a68978a4e0",
+      "beforeHash": "dbdb46cc25cac84bf8b3a04fe04f91c06abc283d50f2cb631c8806c385db8a08",
+      "afterHash": "26c2f39b6da539ae33b065cfd22e474ab55e67d3634159703c485e4561d71859",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7750,8 +7750,8 @@
       "quotes": [
         "За действията след отваряне на избирателнта кутия се прилагат правилата на член 279"
       ],
-      "beforeHash": "2299c5a3c33763292f04406aed47a0d9ea6bb7ad3cdbe20f0704d6a68978a4e0",
-      "afterHash": "46810bcfa6bcdc5ae5f3a604e9027f58ad297714862774602ae9c0269c0501f5",
+      "beforeHash": "26c2f39b6da539ae33b065cfd22e474ab55e67d3634159703c485e4561d71859",
+      "afterHash": "90acbef73bfa87f4200534763174f0340a1eeb7b5306353154849b75d15c614e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7789,8 +7789,8 @@
       "newText": "",
       "description": "Изменя чл. 334, ал. 1",
       "quotes": [],
-      "beforeHash": "46810bcfa6bcdc5ae5f3a604e9027f58ad297714862774602ae9c0269c0501f5",
-      "afterHash": "66f5c5314530158d0f2997d824db29c9f02007184a4636d91f089e5e71f68fcf",
+      "beforeHash": "90acbef73bfa87f4200534763174f0340a1eeb7b5306353154849b75d15c614e",
+      "afterHash": "1d7b853eb3ca80086bb463947da9684517186abe9af753a14b4a97fbe9ce1cde",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7825,8 +7825,8 @@
       "newText": "",
       "description": "Изменя чл. 334, ал. 2",
       "quotes": [],
-      "beforeHash": "66f5c5314530158d0f2997d824db29c9f02007184a4636d91f089e5e71f68fcf",
-      "afterHash": "0a3ea5497aa087cbb209ceb28c66aab25fbe80674bc8e63337b2fdc435ff0393",
+      "beforeHash": "1d7b853eb3ca80086bb463947da9684517186abe9af753a14b4a97fbe9ce1cde",
+      "afterHash": "3b8c6be6d0acf28fef392d0ed4d30ea2ae418d2b195bf9aaf1578c92c019120d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7861,8 +7861,8 @@
       "newText": "",
       "description": "Изменя чл. 334, ал. 3",
       "quotes": [],
-      "beforeHash": "0a3ea5497aa087cbb209ceb28c66aab25fbe80674bc8e63337b2fdc435ff0393",
-      "afterHash": "a1ad614df2dfdd6d4eaf7cf93f02118a6ada516cc203dc474d1f19d6d03bc22c",
+      "beforeHash": "3b8c6be6d0acf28fef392d0ed4d30ea2ae418d2b195bf9aaf1578c92c019120d",
+      "afterHash": "c2981f82049e33aedc01ddde5c53ea83e7105cf023213b513e4121c415f7ffd2",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7897,8 +7897,8 @@
       "newText": "",
       "description": "Изменя чл. 335, ал. 1",
       "quotes": [],
-      "beforeHash": "a1ad614df2dfdd6d4eaf7cf93f02118a6ada516cc203dc474d1f19d6d03bc22c",
-      "afterHash": "b977fab9ff1a7b1093e6679bdc06a9e8e7f16e62e773e78fb501fb45c8380ea8",
+      "beforeHash": "c2981f82049e33aedc01ddde5c53ea83e7105cf023213b513e4121c415f7ffd2",
+      "afterHash": "84b8a4706ef64e12cbbea8ed66e47cb39140d7726acdef2c2c838b357cd49151",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -7940,8 +7940,8 @@
       "quotes": [
         "избирателната кутия"
       ],
-      "beforeHash": "b977fab9ff1a7b1093e6679bdc06a9e8e7f16e62e773e78fb501fb45c8380ea8",
-      "afterHash": "4cba0e6a8d30739c7ad4687f8f136b860de7b8a89bfb13e6ad9b8bd1c5d60c88",
+      "beforeHash": "84b8a4706ef64e12cbbea8ed66e47cb39140d7726acdef2c2c838b357cd49151",
+      "afterHash": "16de72efa3b2912ec92074c748c2df67092b7fad1eb24936665bb537e5d7b885",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -7982,8 +7982,8 @@
       "newText": "",
       "description": "Отменя чл. 335, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "4cba0e6a8d30739c7ad4687f8f136b860de7b8a89bfb13e6ad9b8bd1c5d60c88",
-      "afterHash": "4b5efc48ad433130d83880ed75d01b3112849c9964cbcd2efb8aa40659e9cbf2",
+      "beforeHash": "16de72efa3b2912ec92074c748c2df67092b7fad1eb24936665bb537e5d7b885",
+      "afterHash": "26a9384e804b4b3b552bdb6416088a685e22c674396dcc9ae4aba37e1e6bbbe8",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8024,8 +8024,8 @@
       "quotes": [
         "2"
       ],
-      "beforeHash": "4b5efc48ad433130d83880ed75d01b3112849c9964cbcd2efb8aa40659e9cbf2",
-      "afterHash": "370a259a0a9e55f6bd8bee7e16a692cba4c2cc29d4ffd0c86732bc494751741e",
+      "beforeHash": "26a9384e804b4b3b552bdb6416088a685e22c674396dcc9ae4aba37e1e6bbbe8",
+      "afterHash": "5dd65eb12a611a558b19f6bb44c8435c8cddcd981ba1bfce234e32a0dff5da0d",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8068,8 +8068,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "370a259a0a9e55f6bd8bee7e16a692cba4c2cc29d4ffd0c86732bc494751741e",
-      "afterHash": "29a86513c4f6cded367e41f285c669676baa9c6137be12f4e9d3b0321de9ed91",
+      "beforeHash": "5dd65eb12a611a558b19f6bb44c8435c8cddcd981ba1bfce234e32a0dff5da0d",
+      "afterHash": "42a2b6a056d1ca209908c8b28d00960b2b1f60bd04e04350579c7c013e024484",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8111,8 +8111,8 @@
       "action": "replace",
       "byHand": true,
       "quotes": [],
-      "beforeHash": "29a86513c4f6cded367e41f285c669676baa9c6137be12f4e9d3b0321de9ed91",
-      "afterHash": "a77992a63ad41102815e861735a256cef8f724a6685983c2a77e8f127c4a740f",
+      "beforeHash": "42a2b6a056d1ca209908c8b28d00960b2b1f60bd04e04350579c7c013e024484",
+      "afterHash": "f80b56a946317061e4b33e5a01e1e3c2fb98285194a1e3999930d52b30bdb19b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8150,8 +8150,8 @@
       "newText": "",
       "description": "Отменя чл. 371",
       "quotes": [],
-      "beforeHash": "a77992a63ad41102815e861735a256cef8f724a6685983c2a77e8f127c4a740f",
-      "afterHash": "6a95a52b67eab395b0a4af6f3f9aff879e91b4459ba08c6b0047225cd0c2bd07",
+      "beforeHash": "f80b56a946317061e4b33e5a01e1e3c2fb98285194a1e3999930d52b30bdb19b",
+      "afterHash": "ee2a18b7bd8f528ca9148da17c55a63f395854e8b78d6ddead26ec805ff030de",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8186,8 +8186,8 @@
       "newText": "",
       "description": "Заличава заглавието на чл. 372",
       "quotes": [],
-      "beforeHash": "6a95a52b67eab395b0a4af6f3f9aff879e91b4459ba08c6b0047225cd0c2bd07",
-      "afterHash": "753637511a4709642a538c9788406b05a975c9fd91f61aa157f41e1fd364a3c2",
+      "beforeHash": "ee2a18b7bd8f528ca9148da17c55a63f395854e8b78d6ddead26ec805ff030de",
+      "afterHash": "5f2d5ff182f9ad80b2338d87da36a33343f710373b896fe6b2c7b9891148a3ea",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8218,8 +8218,8 @@
       "quotes": [
         "Гласуването за общински съветници, кмет на община, кмет на район и кмет на кметство се извършва с бюлетини за машинно гласуване по образец, утвърден от Централната избирателна комисия."
       ],
-      "beforeHash": "753637511a4709642a538c9788406b05a975c9fd91f61aa157f41e1fd364a3c2",
-      "afterHash": "862289b9f2bd1669b510f39c1f64cee59795dacd4f9af9c5a42c3ac420e9d010",
+      "beforeHash": "5f2d5ff182f9ad80b2338d87da36a33343f710373b896fe6b2c7b9891148a3ea",
+      "afterHash": "41932c52d4a0448b4db12610cd174c0ec3cdf37e1189cd3178422eb72cbbbd42",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8254,8 +8254,8 @@
       "newText": "",
       "description": "Отменя чл. 421",
       "quotes": [],
-      "beforeHash": "862289b9f2bd1669b510f39c1f64cee59795dacd4f9af9c5a42c3ac420e9d010",
-      "afterHash": "be5d09310cf381a22c8fb79bdba1ea0c03c05e7d27d0e9c03666c8a610c8ff61",
+      "beforeHash": "41932c52d4a0448b4db12610cd174c0ec3cdf37e1189cd3178422eb72cbbbd42",
+      "afterHash": "bb4856677663fa19121420caf3f9c718e1dd05d760f59f094012afdc7e4502f0",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8290,8 +8290,8 @@
       "newText": "",
       "description": "Отменя чл. 422",
       "quotes": [],
-      "beforeHash": "be5d09310cf381a22c8fb79bdba1ea0c03c05e7d27d0e9c03666c8a610c8ff61",
-      "afterHash": "11de9c84b05e9ba1dab5b704ffb537f26f82e4b7609b7ea6b2a398148b056a68",
+      "beforeHash": "bb4856677663fa19121420caf3f9c718e1dd05d760f59f094012afdc7e4502f0",
+      "afterHash": "0b6440610fb8d982cf1e0091f92aefd0acc0052635672a8af9ba3dd5e4d907a2",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8326,8 +8326,8 @@
       "newText": "",
       "description": "Заличава заглавието на чл. 423",
       "quotes": [],
-      "beforeHash": "11de9c84b05e9ba1dab5b704ffb537f26f82e4b7609b7ea6b2a398148b056a68",
-      "afterHash": "27e5c757897bb7ebb70f4399d9548b653b3687f0a4ecf4b333a90bf0c569fdc2",
+      "beforeHash": "0b6440610fb8d982cf1e0091f92aefd0acc0052635672a8af9ba3dd5e4d907a2",
+      "afterHash": "839e265152ab36db85476a3651170079cbc60afb19c475366f2acbfbaefe2655",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8359,8 +8359,8 @@
       "newText": "",
       "description": "Отменя чл. 427",
       "quotes": [],
-      "beforeHash": "27e5c757897bb7ebb70f4399d9548b653b3687f0a4ecf4b333a90bf0c569fdc2",
-      "afterHash": "02720672a0190af0cc3cb7ebb1f90734f3268c56be843b99a553a23f269888e5",
+      "beforeHash": "839e265152ab36db85476a3651170079cbc60afb19c475366f2acbfbaefe2655",
+      "afterHash": "3fbbc65a5972b058a29036433a92d98fc47f6948fddb05b3a74e87638140ae23",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8397,8 +8397,8 @@
       "newText": "",
       "description": "Отменя чл. 429, ал. 2",
       "quotes": [],
-      "beforeHash": "02720672a0190af0cc3cb7ebb1f90734f3268c56be843b99a553a23f269888e5",
-      "afterHash": "bd89e5dd1b60dbb61f62cacfd9b3bbd92a560042006ebcb42999d1a55e589b90",
+      "beforeHash": "3fbbc65a5972b058a29036433a92d98fc47f6948fddb05b3a74e87638140ae23",
+      "afterHash": "7890a02d512828263ed6799b21a50b62f068aacb76fc54556f5d139216611c3f",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8429,8 +8429,8 @@
       "newText": "",
       "description": "Отменя чл. 434, ал. 1, т. 13",
       "quotes": [],
-      "beforeHash": "bd89e5dd1b60dbb61f62cacfd9b3bbd92a560042006ebcb42999d1a55e589b90",
-      "afterHash": "bd81493c8fd4df4fd0500fecbcd9882f5bdc398c1fc460f7148b129f4ff747e3",
+      "beforeHash": "7890a02d512828263ed6799b21a50b62f068aacb76fc54556f5d139216611c3f",
+      "afterHash": "a00c67d47adcc2fab102fbaa08e83ee5886177bed44d1f71987295f49386c134",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8466,8 +8466,8 @@
       "quotes": [
         "При установяване на резултатите от гласуването се прилагат правилата на член 278."
       ],
-      "beforeHash": "bd81493c8fd4df4fd0500fecbcd9882f5bdc398c1fc460f7148b129f4ff747e3",
-      "afterHash": "98939c52dbfa1e1338926aeef5084e1126a700282b358710c7b2badbe4472f8e",
+      "beforeHash": "a00c67d47adcc2fab102fbaa08e83ee5886177bed44d1f71987295f49386c134",
+      "afterHash": "76567c859783aadb1ddfeb4d95b075089fdecc92f9cea2901b2e6beeeca3403e",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8504,8 +8504,8 @@
       "description": "Изменя чл. 438",
       "quotes": [],
       "everywhere": true,
-      "beforeHash": "98939c52dbfa1e1338926aeef5084e1126a700282b358710c7b2badbe4472f8e",
-      "afterHash": "b4a7bb31df57bbaf43c1c9512a13e9135c76064e2c1328fd64febc6ae0d9a0fb",
+      "beforeHash": "76567c859783aadb1ddfeb4d95b075089fdecc92f9cea2901b2e6beeeca3403e",
+      "afterHash": "341fb81fcf9f675cf11a87a28a00ac9c62ca38ced418de1be440f0a08d88f2da",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8542,8 +8542,8 @@
       "quotes": [
         "Чл.438. За действията след отваряне на избирателнта кутия се прилагат правилата на член 279"
       ],
-      "beforeHash": "b4a7bb31df57bbaf43c1c9512a13e9135c76064e2c1328fd64febc6ae0d9a0fb",
-      "afterHash": "12578e34d4d114d36cbfcb5cc693576a55d33d28ae63745a7a2d921cf8b7584f",
+      "beforeHash": "341fb81fcf9f675cf11a87a28a00ac9c62ca38ced418de1be440f0a08d88f2da",
+      "afterHash": "a1ebb0304fa58078108ddfdb4a455f77ab94efb38839be19e35f9398b8d45bea",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8581,8 +8581,8 @@
       "newText": "",
       "description": "Изменя чл. 439, ал. 1",
       "quotes": [],
-      "beforeHash": "12578e34d4d114d36cbfcb5cc693576a55d33d28ae63745a7a2d921cf8b7584f",
-      "afterHash": "50307561db7cf4727d6a8b8fbba135db4fb39e4f536a418de84754c1862b11a5",
+      "beforeHash": "a1ebb0304fa58078108ddfdb4a455f77ab94efb38839be19e35f9398b8d45bea",
+      "afterHash": "984a9f44a8877758620803905eff269dfcd1cff240c3c62b4fbb1ef34f4ef1fc",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8620,8 +8620,8 @@
       "newText": "",
       "description": "Отменя чл. 439, ал. 2",
       "quotes": [],
-      "beforeHash": "50307561db7cf4727d6a8b8fbba135db4fb39e4f536a418de84754c1862b11a5",
-      "afterHash": "34a5828352000e239ac59d5528785c62c012b4cf0f9d7d57be63e9650352020f",
+      "beforeHash": "984a9f44a8877758620803905eff269dfcd1cff240c3c62b4fbb1ef34f4ef1fc",
+      "afterHash": "a3e7538e080932b8889951d98827c3969ba23de5dd82df5ea8e16d9119af2450",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8657,8 +8657,8 @@
       "newText": "",
       "description": "Отменя чл. 439, ал. 3",
       "quotes": [],
-      "beforeHash": "34a5828352000e239ac59d5528785c62c012b4cf0f9d7d57be63e9650352020f",
-      "afterHash": "13db62fc9a50d0d5e44a2409003d718e843748116ef3c8a1d0364bb7c87224f0",
+      "beforeHash": "a3e7538e080932b8889951d98827c3969ba23de5dd82df5ea8e16d9119af2450",
+      "afterHash": "3f2f53e9aa45888d54b45e2cfc1b2e466977524dbae22cc6bf7341bc8d9a4d9c",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8695,8 +8695,8 @@
       "newText": "",
       "description": "Отменя чл. 439, ал. 4",
       "quotes": [],
-      "beforeHash": "13db62fc9a50d0d5e44a2409003d718e843748116ef3c8a1d0364bb7c87224f0",
-      "afterHash": "7487a0ac5ade59e82f6391932ab8f77b225ed24d64928821947d075c2b929ff7",
+      "beforeHash": "3f2f53e9aa45888d54b45e2cfc1b2e466977524dbae22cc6bf7341bc8d9a4d9c",
+      "afterHash": "932d4a85253b7c0e9b0ae2d0805ccfca1620824668c34876023d681fe09ab688",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8733,8 +8733,8 @@
       "newText": "",
       "description": "Отменя чл. 439, ал. 5",
       "quotes": [],
-      "beforeHash": "7487a0ac5ade59e82f6391932ab8f77b225ed24d64928821947d075c2b929ff7",
-      "afterHash": "a4c2f4c1dd0596b17c18c2e8119b461b43d15724bc74bb4edc320b848dc2d23f",
+      "beforeHash": "932d4a85253b7c0e9b0ae2d0805ccfca1620824668c34876023d681fe09ab688",
+      "afterHash": "821bc8bf466f7107ac5831f4a61793a1d2d0773f53758916e8cbd90bd3b062b8",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8770,8 +8770,8 @@
       "newText": "",
       "description": "Отменя чл. 439, ал. 6",
       "quotes": [],
-      "beforeHash": "a4c2f4c1dd0596b17c18c2e8119b461b43d15724bc74bb4edc320b848dc2d23f",
-      "afterHash": "e4b572895942ad31e81cb9354cf31b6308152dcf364f08370b72381aaedca3ca",
+      "beforeHash": "821bc8bf466f7107ac5831f4a61793a1d2d0773f53758916e8cbd90bd3b062b8",
+      "afterHash": "9c44c221e9af4251175d6d0edfd9924065f2a41e4e4319afb8ffc09ad7464937",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8806,8 +8806,8 @@
       "newText": "",
       "description": "Изменя чл. 440, ал. 1",
       "quotes": [],
-      "beforeHash": "e4b572895942ad31e81cb9354cf31b6308152dcf364f08370b72381aaedca3ca",
-      "afterHash": "d575202877f76a5ec227df5176d6db9802d0cffb96904733c9a23d16491fadf8",
+      "beforeHash": "9c44c221e9af4251175d6d0edfd9924065f2a41e4e4319afb8ffc09ad7464937",
+      "afterHash": "49e741b646769ec65737593d7d8526e34ac416db99764843aa02efc3bd623600",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8847,8 +8847,8 @@
       "newText": "",
       "description": "Отменя чл. 440, ал. 1, т. 2",
       "quotes": [],
-      "beforeHash": "d575202877f76a5ec227df5176d6db9802d0cffb96904733c9a23d16491fadf8",
-      "afterHash": "7df3d575d09ffd228c7d03eed3f4e58286771e538dc1bd3ec96b3946e38a918c",
+      "beforeHash": "49e741b646769ec65737593d7d8526e34ac416db99764843aa02efc3bd623600",
+      "afterHash": "8cc15fb0bdfca39726b5679a19e125be69a1a855a9508d8552abf50deb4829fd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8885,8 +8885,8 @@
       "newText": "",
       "description": "Изменя чл. 440, ал. 1, т. 3а",
       "quotes": [],
-      "beforeHash": "7df3d575d09ffd228c7d03eed3f4e58286771e538dc1bd3ec96b3946e38a918c",
-      "afterHash": "52f2d93d085b01fb2f48cbf4301bffaad533b3d9b167489294b9bdddd9a3c8af",
+      "beforeHash": "8cc15fb0bdfca39726b5679a19e125be69a1a855a9508d8552abf50deb4829fd",
+      "afterHash": "fb05a094b090c5d49808630cee473650d13cf7f78e242b8967c57debbf68cf65",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8927,8 +8927,8 @@
       "quotes": [
         "Председателят, заместник-председателят и секретарят"
       ],
-      "beforeHash": "52f2d93d085b01fb2f48cbf4301bffaad533b3d9b167489294b9bdddd9a3c8af",
-      "afterHash": "ba8ac1949595b48caace25aab3d9c6bffe46217d2e60bcdc390686cafbe12af2",
+      "beforeHash": "fb05a094b090c5d49808630cee473650d13cf7f78e242b8967c57debbf68cf65",
+      "afterHash": "6586480a1ef7070aea34afbbe0709760b6b15cf9354e017b57708f4f8b392c57",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -8963,8 +8963,8 @@
       "quotes": [
         "(2) При обективна невъзможност да бъдат осъществени задълженията по ал. 1 от някое от посочените в нея лица, общинската избирателна комисия преназначава незабавно на негово място някой от членовете на комисията, предложени от различни партии и коалиции."
       ],
-      "beforeHash": "ba8ac1949595b48caace25aab3d9c6bffe46217d2e60bcdc390686cafbe12af2",
-      "afterHash": "218bbf0e3c81409b81b5e523435a846af3a810f3e056ba7853e4366f27fa17f6",
+      "beforeHash": "6586480a1ef7070aea34afbbe0709760b6b15cf9354e017b57708f4f8b392c57",
+      "afterHash": "3326c03d2ecfa4c32739bb2a5d342b63ac62b8a3cef123f523e768a307d9d795",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -8997,8 +8997,8 @@
       "quotes": [
         "(2) При приемане и обработка на протоколите на секционните избирателни комисии от общинската избирателна комисия се осъществява видеоизлъчване в реално време и видеозаснемане по начин, който осигурява непосредствена видимост към всички действия на членовете на общинската избирателна комисия и лицата по чл. 444, ал. 1."
       ],
-      "beforeHash": "218bbf0e3c81409b81b5e523435a846af3a810f3e056ba7853e4366f27fa17f6",
-      "afterHash": "b3cfe688e892e2d41e48b706227e36b4dbafe2f4e642366014d24df8bf306184",
+      "beforeHash": "3326c03d2ecfa4c32739bb2a5d342b63ac62b8a3cef123f523e768a307d9d795",
+      "afterHash": "d24974f049e44c23d278b9cb863be653462643c01d316733b80621de9f760712",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9041,8 +9041,8 @@
       "quotes": [
         "Ново преброяване на гласовете се извършва в присъствието на минимум двама представители от различни квоти на партия или коалиция на общинската избирателна комисия, които се подписват в протокола."
       ],
-      "beforeHash": "b3cfe688e892e2d41e48b706227e36b4dbafe2f4e642366014d24df8bf306184",
-      "afterHash": "2de38d152d1992226e60248aadf166e83e6935c136797e25c398f6d270b95639",
+      "beforeHash": "d24974f049e44c23d278b9cb863be653462643c01d316733b80621de9f760712",
+      "afterHash": "1b7d266083e9852d12627b7a1d8816346c4f15e772a80869556d87a2b0311c5e",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9085,8 +9085,8 @@
       "quotes": [
         "и от члена на общинската избирателна комисия установил фактическата грешка."
       ],
-      "beforeHash": "2de38d152d1992226e60248aadf166e83e6935c136797e25c398f6d270b95639",
-      "afterHash": "93e2e1c4546130f906cd32d7ef905e809006c64720471f9b9db3f00c5eb96a7b",
+      "beforeHash": "1b7d266083e9852d12627b7a1d8816346c4f15e772a80869556d87a2b0311c5e",
+      "afterHash": "5fd0612d63c483e2fe721dce34ab5991aad6ae40231f6cc4a64121481e3c454b",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9126,8 +9126,8 @@
       "quotes": [
         "(1) Общинската избирателна комисия приема правила за организация на помещенията за приемане, обработка и проверка на протоколите на секционните избирателни комисии и останалите книжа и материали съгласно указанията по чл. 57, ал. 1, т. 3 като предварително обособява необходими зони за:\n4. Приемане и проверка на протоколите на секционните избирателни комисии и останалите книжа и материали\n5. Въвеждане на данните от протокола в изчислителния пункт на общинската избирателна комисия.\n6. Ново преброяване на гласовете в случаите на чл. 445, ал. 3\n(5) Не се допуска изнасяне на протоколи извън обособените зони, които не са приети от общинската избирателна комисия и нямат издадена и подписана разписка съдържаща числовите данни от протокола.\n(6) Общинската избирателна комисия създава организация и условия за видеонаблюдението в реално време и видеозаснемане във всички предварително обособени зони от ал. 1\n(7) Лицата по чл. 446а имат пълен достъп до обособените зони по ал. 1\n(8) Общинската избирателна комисия обявява предварително на интернет страницата си правилата по ал. 1."
       ],
-      "beforeHash": "93e2e1c4546130f906cd32d7ef905e809006c64720471f9b9db3f00c5eb96a7b",
-      "afterHash": "abbc9f53bf7c7bff9a0949ac2e73ef8c24bce0e496a2248c2463c3b7bc98e315",
+      "beforeHash": "5fd0612d63c483e2fe721dce34ab5991aad6ae40231f6cc4a64121481e3c454b",
+      "afterHash": "9b5526f67b0e27c09ad75817f07b0d5d14fc9fedd38b73661836a415141396dd",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9154,8 +9154,8 @@
       "quotes": [
         "във всички обособени зони по чл. 445а"
       ],
-      "beforeHash": "abbc9f53bf7c7bff9a0949ac2e73ef8c24bce0e496a2248c2463c3b7bc98e315",
-      "afterHash": "407fb1edb325d716308ded8ea3df04c9d6cfe564f49dce6f3180b92b37530374",
+      "beforeHash": "9b5526f67b0e27c09ad75817f07b0d5d14fc9fedd38b73661836a415141396dd",
+      "afterHash": "9f50969c1732237c2bf507088c269b30bec3e24a264c1afebed035dee6a9ac82",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9183,8 +9183,8 @@
       "quotes": [
         "При установяване на нарушения на изборния процес присъстващите лица незабавно уведомяват председателя на общинска избирателна комисия."
       ],
-      "beforeHash": "407fb1edb325d716308ded8ea3df04c9d6cfe564f49dce6f3180b92b37530374",
-      "afterHash": "4c667f7774b61e65a2dccba783e9270c091ab20b75481207b82b1c09d9682961",
+      "beforeHash": "9f50969c1732237c2bf507088c269b30bec3e24a264c1afebed035dee6a9ac82",
+      "afterHash": "41b613dbb9b3d88689aa47a0b56d492ad0269b98b8655eff911738fcf273fe6d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9212,8 +9212,8 @@
       "quotes": [
         "Наименованията се отпечатват в протоколите по азбучен ред"
       ],
-      "beforeHash": "4c667f7774b61e65a2dccba783e9270c091ab20b75481207b82b1c09d9682961",
-      "afterHash": "21566e0812392f0a4efd2480ff566283b3f13453a0b7fd974df31ba8bd7d2a8f",
+      "beforeHash": "41b613dbb9b3d88689aa47a0b56d492ad0269b98b8655eff911738fcf273fe6d",
+      "afterHash": "b1ca044b4cdda89a12db487458d28c2f02284632dfea56170ffde05abe595ced",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -9253,8 +9253,8 @@
       "newText": "",
       "description": "Отменя чл. 450, ал. 1, т. 11",
       "quotes": [],
-      "beforeHash": "21566e0812392f0a4efd2480ff566283b3f13453a0b7fd974df31ba8bd7d2a8f",
-      "afterHash": "aed9b22c52d03e10e5ef28c5fd0bf53ce2b4818b241460633eeb4cbe9b451d77",
+      "beforeHash": "b1ca044b4cdda89a12db487458d28c2f02284632dfea56170ffde05abe595ced",
+      "afterHash": "f5585340c07a01566f5273388b2788c3cf6f9f9b893547c82a8bbbf2e88c8ead",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9291,8 +9291,8 @@
       "newText": "",
       "description": "Отменя чл. 450, ал. 1, т. 12",
       "quotes": [],
-      "beforeHash": "aed9b22c52d03e10e5ef28c5fd0bf53ce2b4818b241460633eeb4cbe9b451d77",
-      "afterHash": "735e33fb54df4aaabd0a9a4019b3ef2550bf06eafa672b98c0c3c56f8b69ef1b",
+      "beforeHash": "f5585340c07a01566f5273388b2788c3cf6f9f9b893547c82a8bbbf2e88c8ead",
+      "afterHash": "05221935e9d63b326bd70f74b58513b1b15f100cacd1795787329a3ab791c7db",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9330,8 +9330,8 @@
       "quotes": [
         "За неизпълнение на задълженията по чл. 18, ал. 6 или чл. 57, ал. 1, т. 8 отговорните лица в ЦИК подлежат на глоба от 500 до 1 500 евро."
       ],
-      "beforeHash": "735e33fb54df4aaabd0a9a4019b3ef2550bf06eafa672b98c0c3c56f8b69ef1b",
-      "afterHash": "bfc61747341cd5bd4568b0a4533b81ed30cd3b01ef00dd920ec8381e3879d9f0",
+      "beforeHash": "05221935e9d63b326bd70f74b58513b1b15f100cacd1795787329a3ab791c7db",
+      "afterHash": "b506c1703f96dca27850a6ca7537864488d3ce738b1b7f822728e837a38c384d",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9358,8 +9358,8 @@
       "quotes": [
         "Чл. 499. (1) За неспазване на разпоредбите по чл. 57а отговорните лица подлежат на глоба от 250 до 500евро.\n(2) При повторно нарушение глобата е от 750 до 1 500 евро."
       ],
-      "beforeHash": "bfc61747341cd5bd4568b0a4533b81ed30cd3b01ef00dd920ec8381e3879d9f0",
-      "afterHash": "c0908fc377c619da6bc8afbcb1d3aea30cacffd84dff83ed5bab6a80d77eb1fb",
+      "beforeHash": "b506c1703f96dca27850a6ca7537864488d3ce738b1b7f822728e837a38c384d",
+      "afterHash": "cd72780b6a29843706a8513715dce360c0d822271c27f9081a8074560d7cfb82",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -9385,8 +9385,8 @@
       "quotes": [
         "Законът влиза в сила след обнародването му в \"Държавен вестник\"."
       ],
-      "beforeHash": "c0908fc377c619da6bc8afbcb1d3aea30cacffd84dff83ed5bab6a80d77eb1fb",
-      "afterHash": "6fca2bb30de02cde0335b48a78c5cfc7fce1de2fbae4918bf3f2461af99485a3",
+      "beforeHash": "cd72780b6a29843706a8513715dce360c0d822271c27f9081a8074560d7cfb82",
+      "afterHash": "638d5a59f5e9a14fcaffccafe2dde18289d89ceb4870226dcb6c623b2e03dcba",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
@@ -13286,7 +13286,7 @@
             },
             {
               "type": "context",
-              "text": "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване."
+              "text": "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване."
             },
             {
               "type": "context",
@@ -13313,9 +13313,9 @@
         "",
         "**(2)** (Изм. - ДВ, бр. 15 от 2022 г., в сила от 22.02.2022 г., изм. и доп. - ДВ, бр. 55 от 2026 г.) Министерството на иновациите и дигиталната трансформация съвместно с Българския институт за стандартизация и Българския институт по метрология удостоверяват съответствието на доставения тип техническо устройство за машинно гласуване с изискванията по чл. 213, ал. 3 и изискванията на техническата спецификация по методика, утвърдена от министъра на иновациите и дигиталната трансформация, председателя на Българския институт по метрология и председателя на управителния съвет на Българския институт за стандартизация.",
         "",
-        "**(3)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
+        "**(3)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
         "",
-        "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
+        "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
         "",
         "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г., изм. - ДВ, бр. 104 от 2022 г.) Когато при удостоверяването по ал. 2 се установи несъответствие на устройствата за машинно гласуване с принципите по чл. 3, Централната избирателна комисия провежда съответния избор само с хартиени бюлетини.",
         ""
@@ -13330,9 +13330,9 @@
         "",
         "**(2)** (Изм. - ДВ, бр. 15 от 2022 г., в сила от 22.02.2022 г., изм. и доп. - ДВ, бр. 55 от 2026 г.) Министерството на иновациите и дигиталната трансформация съвместно с Българския институт за стандартизация и Българския институт по метрология удостоверяват съответствието на доставения тип техническо устройство за машинно гласуване с изискванията по чл. 213, ал. 3 и изискванията на техническата спецификация по методика, утвърдена от министъра на иновациите и дигиталната трансформация, председателя на Българския институт по метрология и председателя на управителния съвет на Българския институт за стандартизация.",
         "",
-        "**(3)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
+        "**(3)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
         "",
-        "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
+        "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
         "",
         "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г., изм. - ДВ, бр. 104 от 2022 г.) Когато при удостоверяването по ал. 2 се установи несъответствие на устройствата за машинно гласуване с принципите по чл.3, Централната избирателна кутия заменя машината за гласуване с друга и провежда съответствие за нея.",
         ""
@@ -19773,7 +19773,7 @@
         "lines": [
           {
             "type": "context",
-            "text": "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване."
+            "text": "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване."
           },
           {
             "type": "context",
@@ -26418,9 +26418,9 @@
       "",
       "**(3)** Върховният административен съд разглежда жалбата и се произнася с решение в тридневен срок от получаването и в открито заседание с призоваване на жалбоподателя, Централната избирателна комисия и заинтересованите лица. Решението на съда се обявява незабавно и не подлежи на обжалване.",
       "",
-      "**(4)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Решенията на Централната избирателна комисия, извън случаите по ал. 1, може да се обжалват пред съответния административен съд в тридневен срок от обявяването им. Съдът разглежда жалбата и се произнася с решение в тридневен срок от получаването є с призоваване на жалбоподателя, Централната избирателна комисия и заинтересованите лица. Решението на съда се обявява незабавно и може да се обжалва пред Върховния административен съд в тридневен срок от обявяването му. Върховният административен съд разглежда жалбата по реда на ал. 3.",
+      "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Решенията на Централната избирателна комисия, извън случаите по ал. 1, може да се обжалват пред съответния административен съд в тридневен срок от обявяването им. Съдът разглежда жалбата и се произнася с решение в тридневен срок от получаването є с призоваване на жалбоподателя, Централната избирателна комисия и заинтересованите лица. Решението на съда се обявява незабавно и може да се обжалва пред Върховния административен съд в тридневен срок от обявяването му. Върховният административен съд разглежда жалбата по реда на ал. 3.",
       "",
-      "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) При издаване на общите административни актове и обжалване на решенията на Централната избирателна комисия сроковете по Административнопроцесуалния кодекс не се прилагат. Сроковете се изчисляват в календарни дни и изтичат в последния им ден.",
+      "**(5)** (Предишна ал. 4, доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) При издаване на общите административни актове и обжалване на решенията на Централната избирателна комисия сроковете по Административнопроцесуалния кодекс не се прилагат. Сроковете се изчисляват в календарни дни и изтичат в последния им ден.",
       "",
       "## Раздел II. Районни избирателни комисии",
       "",
@@ -28300,7 +28300,7 @@
       "",
       "**(5)** (Предишна ал. 4 - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Условията и редът за предоставяне на време за отразяване на предизборната кампания, както и тарифите се обявяват на интернет страницата на съответната медия по ал. 1 не по-късно от 40 дни преди изборния ден. Заплащането се извършва предварително.",
       "",
-      "**(6)** (Нова - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Условията, редът и тарифите по ал. 5 се изпращат на Сметната палата и се предоставят на Централната избирателна комисия - за електронна медия с национален обхват, и на районните избирателни комисии, съответно на общинските избирателни комисии - за електронна медия с регионален и местен обхват, не по-късно от откриване на предизборната кампания.",
+      "**(6)** (Предишна ал. 5, изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Условията, редът и тарифите по ал. 5 се изпращат на Сметната палата и се предоставят на Централната избирателна комисия - за електронна медия с национален обхват, и на районните избирателни комисии, съответно на общинските избирателни комисии - за електронна медия с регионален и местен обхват, не по-късно от откриване на предизборната кампания.",
       "",
       "**(7)** (Предишна ал. 6 - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Времето, предоставено от медиите по ал. 1 за платени форми на отразяване на предизборната кампания, не се включва в ограничението по чл. 89, ал. 1 от Закона за радиото и телевизията.",
       "",
@@ -28512,9 +28512,9 @@
       "",
       "**(2)** (Изм. - ДВ, бр. 15 от 2022 г., в сила от 22.02.2022 г., изм. и доп. - ДВ, бр. 55 от 2026 г.) Министерството на иновациите и дигиталната трансформация съвместно с Българския институт за стандартизация и Българския институт по метрология удостоверяват съответствието на доставения тип техническо устройство за машинно гласуване с изискванията по чл. 213, ал. 3 и изискванията на техническата спецификация по методика, утвърдена от министъра на иновациите и дигиталната трансформация, председателя на Българския институт по метрология и председателя на управителния съвет на Българския институт за стандартизация.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
+      "**(3)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
       "",
-      "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
+      "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
       "",
       "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г., изм. - ДВ, бр. 104 от 2022 г.) Когато при удостоверяването по ал. 2 се установи несъответствие на устройствата за машинно гласуване с принципите по чл. 3, Централната избирателна комисия провежда съответния избор само с хартиени бюлетини.",
       "",
@@ -33577,9 +33577,9 @@
       "",
       "**(3)** Върховният административен съд разглежда жалбата и се произнася с решение в тридневен срок от получаването и в открито заседание с призоваване на жалбоподателя, Централната избирателна комисия и заинтересованите лица. Решението на съда се обявява незабавно и не подлежи на обжалване.",
       "",
-      "**(4)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Решенията на Централната избирателна комисия, извън случаите по ал. 1, може да се обжалват пред съответния административен съд в тридневен срок от обявяването им. Съдът разглежда жалбата и се произнася с решение в тридневен срок от получаването є с призоваване на жалбоподателя, Централната избирателна комисия и заинтересованите лица. Решението на съда се обявява незабавно и може да се обжалва пред Върховния административен съд в тридневен срок от обявяването му. Върховният административен съд разглежда жалбата по реда на ал. 3.",
+      "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Решенията на Централната избирателна комисия, извън случаите по ал. 1, може да се обжалват пред съответния административен съд в тридневен срок от обявяването им. Съдът разглежда жалбата и се произнася с решение в тридневен срок от получаването є с призоваване на жалбоподателя, Централната избирателна комисия и заинтересованите лица. Решението на съда се обявява незабавно и може да се обжалва пред Върховния административен съд в тридневен срок от обявяването му. Върховният административен съд разглежда жалбата по реда на ал. 3.",
       "",
-      "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) При издаване на общите административни актове и обжалване на решенията на Централната избирателна комисия сроковете по Административнопроцесуалния кодекс не се прилагат. Сроковете се изчисляват в календарни дни и изтичат в последния им ден.",
+      "**(5)** (Предишна ал. 4, доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) При издаване на общите административни актове и обжалване на решенията на Централната избирателна комисия сроковете по Административнопроцесуалния кодекс не се прилагат. Сроковете се изчисляват в календарни дни и изтичат в последния им ден.",
       "",
       "## Раздел II. Районни избирателни комисии",
       "",
@@ -35469,7 +35469,7 @@
       "",
       "**(5)** (Предишна ал. 4 - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Условията и редът за предоставяне на време за отразяване на предизборната кампания, както и тарифите се обявяват на интернет страницата на съответната медия по ал. 1 не по-късно от 40 дни преди изборния ден. Заплащането се извършва предварително.",
       "",
-      "**(6)** (Нова - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Условията, редът и тарифите по ал. 5 се изпращат на Сметната палата и се предоставят на Централната избирателна комисия - за електронна медия с национален обхват, и на районните избирателни комисии, съответно на общинските избирателни комисии - за електронна медия с регионален и местен обхват, не по-късно от откриване на предизборната кампания.",
+      "**(6)** (Предишна ал. 5, изм. - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Условията, редът и тарифите по ал. 5 се изпращат на Сметната палата и се предоставят на Централната избирателна комисия - за електронна медия с национален обхват, и на районните избирателни комисии, съответно на общинските избирателни комисии - за електронна медия с регионален и местен обхват, не по-късно от откриване на предизборната кампания.",
       "",
       "**(7)** (Предишна ал. 6 - ДВ, бр. 39 от 2016 г., в сила от 26.05.2016 г.) Времето, предоставено от медиите по ал. 1 за платени форми на отразяване на предизборната кампания, не се включва в ограничението по чл. 89, ал. 1 от Закона за радиото и телевизията.",
       "",
@@ -35649,9 +35649,9 @@
       "",
       "**(2)** (Изм. - ДВ, бр. 15 от 2022 г., в сила от 22.02.2022 г., изм. и доп. - ДВ, бр. 55 от 2026 г.) Министерството на иновациите и дигиталната трансформация съвместно с Българския институт за стандартизация и Българския институт по метрология удостоверяват съответствието на доставения тип техническо устройство за машинно гласуване с изискванията по чл. 213, ал. 3 и изискванията на техническата спецификация по методика, утвърдена от министъра на иновациите и дигиталната трансформация, председателя на Българския институт по метрология и председателя на управителния съвет на Българския институт за стандартизация.",
       "",
-      "**(3)** (Изм. и доп. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
+      "**(3)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) В процеса на удостоверяването по ал. 2 може да участват и представители на партиите, коалициите и инициативните комитети, регистрирани за участие в изборите, на български неправителствени организации, които са регистрирали наблюдатели за съответния вид избор, и на Българската академия на науките, като на лицата се предоставя достъп до устройствата, документацията и изходния код по ред, определен от Централната избирателна комисия.",
       "",
-      "**(4)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
+      "**(4)** (Предишна ал. 3, изм. - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г.) Удостоверяването по ал. 2 се извършва в срок от 20 работни дни, считано от датата на предоставянето от Централната избирателна комисия на техническите устройства за машинно гласуване.",
       "",
       "**(5)** (Нова - ДВ, бр. 36 от 2021 г., в сила от 01.05.2021 г., изм. - ДВ, бр. 104 от 2022 г.) Когато при удостоверяването по ал. 2 се установи несъответствие на устройствата за машинно гласуване с принципите по чл.3, Централната избирателна кутия заменя машината за гласуване с друга и провежда съответствие за нея.",
       "",
