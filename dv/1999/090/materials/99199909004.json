@@ -1,0 +1,12 @@
+{
+  "idMat": "99199909004",
+  "title": "Закон за изменение на Закона за защита на растенията (ДВ, бр. 91 от 1997 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZZR"
+  ],
+  "textSha256": "92bd601b6be2dfcb019d62454b3663f5727129d1ad9aaa7dad276d635333175a",
+  "path": "materials/99199909004.md"
+}

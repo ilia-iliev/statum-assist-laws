@@ -1,0 +1,12 @@
+{
+  "idMat": "99199909003",
+  "title": "Закон за изменение на Закона за териториалното деление на Столичната община и големите градове",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZTDSOG"
+  ],
+  "textSha256": "735946f3df8fb32d31e1162e854de9b04f6a6342a985c31e6466c7245442fd8c",
+  "path": "materials/99199909003.md"
+}

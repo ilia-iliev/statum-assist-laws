@@ -1,0 +1,12 @@
+{
+  "idMat": "30885",
+  "title": "Закон за допълнение на Закона за храните",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=30885",
+  "textSha256": "0adcff9c67412e0f7ecdfc09f2fd9177fa28dddff736e680d6cb00ef916c144d",
+  "path": "materials/30885.md",
+  "targetLawCodes": [
+    "ZH2"
+  ]
+}

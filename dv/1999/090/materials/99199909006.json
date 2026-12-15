@@ -1,0 +1,12 @@
+{
+  "idMat": "99199909006",
+  "title": "Закон за изменение на Закона за народните читалища",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZNQ"
+  ],
+  "textSha256": "2b9ea00d0f7d7f216209dc137c55760d4d535da04a73a2c36b60661cb89ec98c",
+  "path": "materials/99199909006.md"
+}

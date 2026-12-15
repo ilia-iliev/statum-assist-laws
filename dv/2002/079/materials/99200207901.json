@@ -1,0 +1,13 @@
+{
+  "idMat": "99200207901",
+  "title": "Закон за изменение и допълнение на Закона за лова и опазване на дивеча",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZLOD",
+    "ZG"
+  ],
+  "textSha256": "d30d3a553820cf2e45b2580a7922e162a9da9aa39235c65863ce1d6ecdf6ca37",
+  "path": "materials/99200207901.md"
+}

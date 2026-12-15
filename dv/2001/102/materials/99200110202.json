@@ -1,0 +1,13 @@
+{
+  "idMat": "99200110202",
+  "title": "Закон за изменение и допълнение на Закона за хазарта",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZH",
+    "ZMSIP"
+  ],
+  "textSha256": "7ec9586783c2b3a0f71a8acd38a3132283aca2080f319d6ac43e5ed6c61831d3",
+  "path": "materials/99200110202.md"
+}

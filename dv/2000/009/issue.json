@@ -3,5 +3,20 @@
   "year": 2000,
   "publishedAt": "2000-02-01",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200000901",
+      "title": "Закон за изменение и допълнение на Закона за обезщетяване на собственици на одържавени имоти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOSOI",
+        "ZDS2",
+        "ZVSONI"
+      ],
+      "textSha256": "4bdb9031f3c4c219387c6e9a16b811893753a027db9fb8d2689c7885c6d014f1",
+      "path": "materials/99200000901.md"
+    }
+  ]
 }

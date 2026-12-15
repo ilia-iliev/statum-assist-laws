@@ -1,0 +1,12 @@
+{
+  "idMat": "99199909010",
+  "title": "Закон за допълнение на Закона за уреждане на необслужваните кредити, договорени до 31 декември 1990 г.",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZUNKD"
+  ],
+  "textSha256": "5c36ef890b9dd720773e0b169a69f5f485e5b98b22e7244fcab1d55bce2a9654",
+  "path": "materials/99199909010.md"
+}

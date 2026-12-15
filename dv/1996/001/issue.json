@@ -3,5 +3,26 @@
   "year": 1996,
   "publishedAt": "1996-01-02",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199600101",
+      "title": "Закон за изменение и допълнение на Закона за държавния бюджет на Република България за 1995 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "71037d575f40cb3d36d03d76e6733ee661cc5b3ed9513baab522cc604da0b7ae",
+      "path": "materials/99199600101.md"
+    },
+    {
+      "idMat": "99199600102",
+      "title": "Закон за приватизационните фондове",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "6ff227f220a94a553e2bf475c27c22d8d3025588fb16c075295b2cc6a71f93cb",
+      "path": "materials/99199600102.md"
+    }
+  ]
 }

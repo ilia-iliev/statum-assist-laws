@@ -1,0 +1,12 @@
+{
+  "idMat": "99199909001",
+  "title": "Закон за изменение на Закона за собствеността",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZS"
+  ],
+  "textSha256": "65a158d13c4d8aea3676d113a699f1c6b3d6c933be0055f21306c780b568574a",
+  "path": "materials/99199909001.md"
+}

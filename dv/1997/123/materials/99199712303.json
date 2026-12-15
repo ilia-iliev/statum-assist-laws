@@ -1,0 +1,12 @@
+{
+  "idMat": "99199712303",
+  "title": "Закон за изменение и допълнение на Закона за собствеността и ползуването на земеделските земи",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZS"
+  ],
+  "textSha256": "bfb3cf451beb5ffb5b2845934f1e7e59740dcbef709c075eee626549677017ae",
+  "path": "materials/99199712303.md"
+}

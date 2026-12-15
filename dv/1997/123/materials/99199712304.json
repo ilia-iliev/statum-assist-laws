@@ -1,0 +1,12 @@
+{
+  "idMat": "99199712304",
+  "title": "Закон за допълнение на Закона за концесиите",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZK2"
+  ],
+  "textSha256": "37011d84c6e548b6ddc7cc60c3949375a7f3df771f7709cc5905fb3cfdecc5cd",
+  "path": "materials/99199712304.md"
+}

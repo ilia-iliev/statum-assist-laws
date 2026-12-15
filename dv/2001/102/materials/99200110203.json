@@ -1,0 +1,12 @@
+{
+  "idMat": "99200110203",
+  "title": "Закон за изменение и допълнение на Закона за чистотата на атмосферния въздух",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZQAV"
+  ],
+  "textSha256": "491b68f5f5d7f978835e0eac7dc444f85b7bbece058094f5763f7db1faf374a3",
+  "path": "materials/99200110203.md"
+}

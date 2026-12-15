@@ -3,5 +3,32 @@
   "year": 2001,
   "publishedAt": "2001-03-16",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200102501",
+      "title": "Закон за изменение и допълнение на Закона за обезщетяване на собственици на одържавени имоти",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZOSOI"
+      ],
+      "textSha256": "687819fd7ed2909f889975c7cd1b7f0c8f8771cfc3656d784c8e49cfa7262e83",
+      "path": "materials/99200102501.md"
+    },
+    {
+      "idMat": "99200102502",
+      "title": "Закон за изменение и допълнение на Кодекса на труда",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "KT",
+        "ZDS3",
+        "ZUKTS"
+      ],
+      "textSha256": "b1cd60a0717cb38f2771b01c979669a35d51b03e927280ac50ece8caff7ecead",
+      "path": "materials/99200102502.md"
+    }
+  ]
 }

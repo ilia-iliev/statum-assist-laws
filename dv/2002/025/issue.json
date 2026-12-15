@@ -39,7 +39,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "a6fc965a513d83c1a801d93c7fcad9d846e4e76b46b47c1168329b055b367896",
+      "textSha256": "a37897ecf4c4481420001d795759d469f84ce89bc715b8a58a5eb2f0dc168152",
       "path": "materials/99200202504.md"
     },
     {
@@ -51,7 +51,7 @@
       "targetLawCodes": [
         "ZANN"
       ],
-      "textSha256": "810ce5e7c0ed6b5848c73a337f0877b3ca626a79a818ba90a0106fdc3025cb86",
+      "textSha256": "88e4137407250e5f9c9512ea0ec1e9077bfaabf2ba493939a43a1c844a99755a",
       "path": "materials/99200202505.md"
     }
   ]

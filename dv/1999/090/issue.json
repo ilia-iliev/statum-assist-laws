@@ -3,5 +3,134 @@
   "year": 1999,
   "publishedAt": "1999-10-15",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199909001",
+      "title": "Закон за изменение на Закона за собствеността",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "65a158d13c4d8aea3676d113a699f1c6b3d6c933be0055f21306c780b568574a",
+      "path": "materials/99199909001.md"
+    },
+    {
+      "idMat": "99199909002",
+      "title": "Закон за изменение на Търговския закон",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "5245ce7d33f08791adab927ca08b3c74755a7db27a11d5844409e66321715c8a",
+      "path": "materials/99199909002.md"
+    },
+    {
+      "idMat": "99199909003",
+      "title": "Закон за изменение на Закона за териториалното деление на Столичната община и големите градове",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZTDSOG"
+      ],
+      "textSha256": "735946f3df8fb32d31e1162e854de9b04f6a6342a985c31e6466c7245442fd8c",
+      "path": "materials/99199909003.md"
+    },
+    {
+      "idMat": "99199909004",
+      "title": "Закон за изменение на Закона за защита на растенията (ДВ, бр. 91 от 1997 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZR"
+      ],
+      "textSha256": "92bd601b6be2dfcb019d62454b3663f5727129d1ad9aaa7dad276d635333175a",
+      "path": "materials/99199909004.md"
+    },
+    {
+      "idMat": "99199909005",
+      "title": "Закон за храните",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "27819826e18c3c92600d93a36f21baf63ebbe02147a0980e768f7b071b35a6b5",
+      "path": "materials/99199909005.md"
+    },
+    {
+      "idMat": "99199909006",
+      "title": "Закон за изменение на Закона за народните читалища",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZNQ"
+      ],
+      "textSha256": "2b9ea00d0f7d7f216209dc137c55760d4d535da04a73a2c36b60661cb89ec98c",
+      "path": "materials/99199909006.md"
+    },
+    {
+      "idMat": "99199909007",
+      "title": "Закон за изменение на Закона за народните читалища",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZNQ"
+      ],
+      "textSha256": "2b9ea00d0f7d7f216209dc137c55760d4d535da04a73a2c36b60661cb89ec98c",
+      "path": "materials/99199909007.md"
+    },
+    {
+      "idMat": "99199909008",
+      "title": "Закон за отменяне на Закона за създаване на фонд „Развитие на системата на народната просвета“ (ДВ, бр. 36 от 1998 г.)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "51717a6a2d9a1ccffb8cbbcda257d894d53534433eee7e510d6588aa30e0d4e1",
+      "path": "materials/99199909008.md"
+    },
+    {
+      "idMat": "99199909009",
+      "title": "Закон за изменение на Закона за народното здраве",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f98377fd4012d1a7f8755e3af2dc237f79653632307d02e72963d8dbae356259",
+      "path": "materials/99199909009.md"
+    },
+    {
+      "idMat": "99199909010",
+      "title": "Закон за допълнение на Закона за уреждане на необслужваните кредити, договорени до 31 декември 1990 г.",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZUNKD"
+      ],
+      "textSha256": "5c36ef890b9dd720773e0b169a69f5f485e5b98b22e7244fcab1d55bce2a9654",
+      "path": "materials/99199909010.md"
+    },
+    {
+      "idMat": "99199909011",
+      "title": "Закон за ратифициране на Допълнителния протокол за привилегиите и имунитетите на Организацията за черноморско икономическо сътрудничество Член единствен. Ратифицира Допълнителния протокол за привилегиите и имунитетите на Организацията за черноморско икономическо сътрудничество, подписан на 30 април 1999 г. в Тбилиси. Законът е приет от XXXVIII Народно събрание на 6 октомври 1999 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Йордан Соколов 54626",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199909012",
+      "title": "Закон за ратифициране на Спогодбата между правителството на Република България и правителството на Република Узбекистан за въздушни съобщения между и отвъд техните съответни територии Член единствен. Ратифицира Спогодбата между правителството на Република България и правителството на Република Узбекистан за въздушни съобщения между и отвъд техните съответни територии, подписана на 7 май 1999 г. в Ташкент. Законът е приет от XXXVIII Народно събрание на 6 октомври 1999 г. и е подпечатан с официалния печат на Народното събрание. Председател на Народното събрание: Йордан Соколов 54627",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
 }
