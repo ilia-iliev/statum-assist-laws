@@ -13,6 +13,7 @@
       "textSha256": "c968631bdd8d3389b17b7b79e425009afadc371e82a5c9643b342f6ffb91b521",
       "path": "materials/152448.md",
       "targetLawCodes": [
+        "ZPRPM",
         "ZMGO",
         "ZPD",
         "ZTIS",
@@ -49,7 +50,9 @@
       "issuer": "Конституционен съд",
       "kind": "court-decision",
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=152954",
-      "targetLawCodes": []
+      "targetLawCodes": [],
+      "textSha256": "faab748394cad626531cacce57a111ea0dadbb4782cae30595da59546ff87934",
+      "path": "materials/152954.md"
     },
     {
       "idMat": "152966",

@@ -26,6 +26,7 @@
       "path": "materials/201800.md",
       "targetLawCodes": [
         "ZDDFL",
+        "KSOI",
         "ZZO",
         "ZG",
         "ZUO",
@@ -116,7 +117,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=201973",
       "textSha256": "4530f565d821e35828c6d0603a7e311148b86d3f2f4976f7a053ef9fa802c68c",
       "path": "materials/201973.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZTTSTI"
+      ]
     },
     {
       "idMat": "201988",
@@ -127,7 +130,8 @@
       "textSha256": "ffc7bd9c5ffea6f57cf7bb692cc146a9a1329d398e30b3e231affee2bc752275",
       "path": "materials/201988.md",
       "targetLawCodes": [
-        "ZMPVVP"
+        "ZMPVVP",
+        "KTKI"
       ]
     },
     {

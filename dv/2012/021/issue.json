@@ -22,6 +22,7 @@
       "path": "materials/62363.md",
       "targetLawCodes": [
         "ZKFN",
+        "KSOI",
         "KZ",
         "ZPFI",
         "ZDKISD",
@@ -37,7 +38,9 @@
       "textSha256": "0136be9dd91fc7aa1db2bd0d8b17ab296347bfccdcfeed6be99b038279a601b8",
       "path": "materials/62364.md",
       "targetLawCodes": [
+        "ZVPNRB",
         "ZQRB",
+        "ZBLDI",
         "ZBG"
       ]
     },

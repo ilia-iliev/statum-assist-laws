@@ -65,6 +65,7 @@
       "textSha256": "d5aca88b569accc5fc77c2ac606bf8a28f614128911ee0496243fe592934ea5a",
       "path": "materials/21751.md",
       "targetLawCodes": [
+        "ZNNDI",
         "ZSV"
       ]
     },
@@ -81,6 +82,7 @@
         "ZDFI",
         "ZVOPS",
         "ZMVR",
+        "KSOI",
         "ZDS3",
         "ZM3",
         "ZPP2",
@@ -90,6 +92,7 @@
         "ZGVB",
         "ZKFN",
         "ZZLD",
+        "ZZDI",
         "ZZO",
         "ZNAP",
         "ZNS",
@@ -107,6 +110,7 @@
         "ZMSMA",
         "ZRA",
         "ZS2",
+        "ZNAOOS",
         "ZBIYE",
         "ZH",
         "ZSBT",

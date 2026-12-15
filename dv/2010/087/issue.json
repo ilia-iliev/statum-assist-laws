@@ -12,7 +12,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38618",
       "textSha256": "c5ed8b6b8c2137970f255f59655667d3e286ae3df4fd4d0dff35cb31befd3176",
       "path": "materials/38618.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZNNDI"
+      ]
     },
     {
       "idMat": "38695",
@@ -22,7 +24,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=38695",
       "textSha256": "aec43c56772cc267b0c62809cb4473d35c2185a864b62c52e581250d78edf0ff",
       "path": "materials/38695.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZZDPDP"
+      ]
     },
     {
       "idMat": "38593",

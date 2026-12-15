@@ -37,7 +37,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21185",
       "textSha256": "612b790f1b9b75a44abca8f4795cfa51eaf121dc531707842fadb484f6cf529c",
       "path": "materials/21185.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "KSOI"
+      ]
     },
     {
       "idMat": "21187",
@@ -68,10 +70,12 @@
         "ZPPK",
         "ZP3",
         "ZSP2",
+        "ZSOMSA",
         "ZSOM",
         "ZTOTK",
         "ZH2",
         "KZ",
+        "KSOI",
         "KT",
         "ZLPHM",
         "ZLZ"
@@ -85,7 +89,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=21370",
       "textSha256": "ce70ff73992681278081f8f753adf58f9604f7e7b71d8f4a390626e1f4ceae61",
       "path": "materials/21370.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZNII"
+      ]
     },
     {
       "idMat": "21619",

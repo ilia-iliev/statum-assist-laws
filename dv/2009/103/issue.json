@@ -81,7 +81,9 @@
       "path": "materials/28099.md",
       "targetLawCodes": [
         "KT",
-        "ZDS3"
+        "KSOI",
+        "ZDS3",
+        "ZZDI"
       ]
     },
     {

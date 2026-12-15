@@ -24,7 +24,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=33231",
       "textSha256": "aa808fc9e44e530ac722516607d71cecf9490df00b66e8b37e49a7b3167f1663",
       "path": "materials/33231.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZNAOOS"
+      ]
     },
     {
       "idMat": "33214",

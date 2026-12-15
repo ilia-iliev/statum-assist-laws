@@ -50,9 +50,11 @@
       "textSha256": "aff7d683a7dee08ea52af8cfa500fe1cb7fd72cfeae4bf313ae0ba2dee6c6fad",
       "path": "materials/238064.md",
       "targetLawCodes": [
+        "ZTRRUL",
         "ZZNN",
         "ZNFL",
-        "ZSV"
+        "ZSV",
+        "ZAID"
       ]
     },
     {

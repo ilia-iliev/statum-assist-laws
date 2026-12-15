@@ -18,10 +18,12 @@
         "ZKPO",
         "ZDDS",
         "ZS3",
+        "ZARPOD",
         "ZRA",
         "ZUT",
         "ZH2",
         "ZKNVP",
+        "ZTTSTI",
         "ZRT",
         "ZQOD",
         "ZKS",
@@ -37,6 +39,7 @@
       "textSha256": "739bbf56be541c28eada9f3352ad3f334d96aeeb021b34046ea92fdabb0c890f",
       "path": "materials/119624.md",
       "targetLawCodes": [
+        "KSOI",
         "ZKFN",
         "KZ"
       ]

@@ -13,7 +13,8 @@
       "textSha256": "c0e4f7d12f4baab166e3a4c3b7720e4aae556d7cf9169993802350077fecdbd3",
       "path": "materials/93036.md",
       "targetLawCodes": [
-        "ZDKISD"
+        "ZDKISD",
+        "KSOI"
       ]
     },
     {
@@ -25,7 +26,10 @@
       "textSha256": "fa6df4c8bff7a6b7dd495ff4258a908b6a08c007b2aabeb8c8d69e43163754a3",
       "path": "materials/93035.md",
       "targetLawCodes": [
-        "ZBG"
+        "ZTRRUL",
+        "KSOI",
+        "ZBG",
+        "ZIFODR"
       ]
     },
     {

@@ -22,7 +22,7 @@
       "path": "materials/245999.md",
       "targetLawCodes": [
         "ZPZP",
-        "ZS"
+        "ZSPZZ"
       ]
     },
     {
@@ -35,6 +35,7 @@
       "path": "materials/245998.md",
       "targetLawCodes": [
         "ZRJM",
+        "ZZDI",
         "ZPPCK"
       ]
     },

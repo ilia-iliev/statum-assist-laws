@@ -22,7 +22,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=57012",
       "textSha256": "2c47ed503e248150c0f435906025cd6a3bcdc2459154449c37bddd87381b668a",
       "path": "materials/57012.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZARPOD"
+      ]
     },
     {
       "idMat": "57011",

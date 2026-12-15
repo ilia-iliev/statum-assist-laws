@@ -12,7 +12,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=241982",
       "textSha256": "6b4d4c0c187b9d80ec1339eeeaceaa4d81508ef88434e152e5ba2ba592aa7e5b",
       "path": "materials/241982.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZZDI"
+      ]
     },
     {
       "idMat": "241981",

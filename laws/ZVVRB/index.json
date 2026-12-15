@@ -1,0 +1,36 @@
+{
+  "law_code": "ZVVRB",
+  "law_title": "Закон за ветераните от войните на Република България",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1999-01-01",
+      "path": "versions/1999-01-01.md"
+    },
+    {
+      "date": "2001-10-01",
+      "path": "versions/2001-10-01.md",
+      "diff_from_prev": "diffs/1999-01-01_to_2001-10-01.diff"
+    },
+    {
+      "date": "2007-07-01",
+      "path": "versions/2007-07-01.md",
+      "diff_from_prev": "diffs/2001-10-01_to_2007-07-01.diff"
+    },
+    {
+      "date": "2007-07-13",
+      "path": "versions/2007-07-13.md",
+      "diff_from_prev": "diffs/2007-07-01_to_2007-07-13.diff"
+    },
+    {
+      "date": "2012-07-01",
+      "path": "versions/2012-07-01.md",
+      "diff_from_prev": "diffs/2007-07-13_to_2012-07-01.diff"
+    },
+    {
+      "date": "2017-01-02",
+      "path": "versions/2017-01-02.md",
+      "diff_from_prev": "diffs/2012-07-01_to_2017-01-02.diff"
+    }
+  ]
+}

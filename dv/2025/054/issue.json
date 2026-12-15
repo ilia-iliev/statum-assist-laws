@@ -23,6 +23,7 @@
       "textSha256": "5cef8d41d569b3df8f6de941b0280545f2178258f1afb5a841d4969a27a481eb",
       "path": "materials/235620.md",
       "targetLawCodes": [
+        "ZTTSTI",
         "ZADS",
         "ZZD3",
         "ZH2"

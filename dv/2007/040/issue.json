@@ -24,7 +24,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3663",
       "textSha256": "2b473b291b4e34f2816e96b9c3acdce7f2d49571a195c59a8ab3319641923d36",
       "path": "materials/3663.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZVVRB"
+      ]
     },
     {
       "idMat": "3664",

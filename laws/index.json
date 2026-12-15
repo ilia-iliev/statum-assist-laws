@@ -1991,6 +1991,17 @@
     "versionCount": 12
   },
   {
+    "code": "ZVVRB",
+    "bgCode": "ЗВВРБ",
+    "title": "Закон за ветераните от войните на Република България",
+    "aliases": [
+      "Закон за ветераните от войните",
+      "Zakon Za Veteranite Ot Voynite Na Republika Balgariya (zagl. Dop. - Dv, Br. 105 Ot 2016 G.)"
+    ],
+    "latestDate": "2017-01-02",
+    "versionCount": 6
+  },
+  {
     "code": "ZZ2",
     "bgCode": "ЗЗ",
     "title": "Закон за здравето",

@@ -14,6 +14,7 @@
       "path": "materials/110584.md",
       "targetLawCodes": [
         "KT",
+        "KSOI",
         "ZDS3",
         "ZPUO",
         "ZPMSPZ"
@@ -47,7 +48,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110618",
       "textSha256": "8b471dfc7cb7a37f8e25f6df803ebf4fd96c5aa624aeb116539381d2e1c452f9",
       "path": "materials/110618.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZVVRB"
+      ]
     },
     {
       "idMat": "110621",
@@ -95,7 +98,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=110622",
       "textSha256": "f6dc23f5c1222996639970336bf9e9844312052d552a0c6a6acc974f89e81e38",
       "path": "materials/110622.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZZDI"
+      ]
     },
     {
       "idMat": "110626",
@@ -138,7 +143,9 @@
       "textSha256": "f9438c69e19183e5c802c24e9ad7a594b2e55454f9ee78e17b3947e39c6d55d8",
       "path": "materials/110656.md",
       "targetLawCodes": [
-        "ZNAP"
+        "ZTRRUL",
+        "ZNAP",
+        "ZNNDI"
       ]
     },
     {

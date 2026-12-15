@@ -18,6 +18,7 @@
         "ZS3",
         "ZPFI",
         "KZ",
+        "KSOI",
         "ZDKISD"
       ]
     },
@@ -42,6 +43,7 @@
       "textSha256": "3ddd8643334fc1f83ae23a60bcfd236732e59b132b71a8f23a798cca0b020cc3",
       "path": "materials/146922.md",
       "targetLawCodes": [
+        "ZARPOD",
         "ZZRK"
       ]
     },

@@ -33,7 +33,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=101650",
       "textSha256": "5f60872dc1a48aa751a8df87535a65aa6cd57ca40a5d5440dff0090814d16fcc",
       "path": "materials/101650.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZNNDI"
+      ]
     },
     {
       "idMat": "101651",

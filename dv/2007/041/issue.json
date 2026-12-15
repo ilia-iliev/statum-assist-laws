@@ -52,7 +52,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=3685",
       "textSha256": "fcc6b8d7df947954998163bd39527f184857408c0be2ef5233c68dddab93fbae",
       "path": "materials/3685.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "KSOI"
+      ]
     },
     {
       "idMat": "3686",
@@ -99,6 +101,7 @@
       "targetLawCodes": [
         "ZVO",
         "ZZ2",
+        "ZSOMSA",
         "ZFVS",
         "ZBAN"
       ]

@@ -75,6 +75,7 @@
       "textSha256": "489967fd52eb1ee3c9f81506ef11576d73e8275d02e2f37dad864cacea147ef6",
       "path": "materials/5127.md",
       "targetLawCodes": [
+        "ZSAI",
         "ZVO",
         "ZP2",
         "ZJ",

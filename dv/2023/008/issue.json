@@ -40,6 +40,7 @@
       "textSha256": "3223ce8ddc5e95da4b9b69adecf8eb0b7a7df5aabcfe09918a59f0d87d912956",
       "path": "materials/184763.md",
       "targetLawCodes": [
+        "KSOI",
         "ZPGRRL"
       ]
     },
@@ -54,7 +55,8 @@
       "targetLawCodes": [
         "ZTMTM",
         "ZQRB",
-        "ZZO"
+        "ZZO",
+        "ZBLDI"
       ]
     },
     {
@@ -90,6 +92,7 @@
         "ZKFN",
         "ZVPKII",
         "ZPPCK",
+        "ZDFOPN",
         "ZPUPS",
         "ZOARAK"
       ]

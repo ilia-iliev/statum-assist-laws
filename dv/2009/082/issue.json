@@ -116,6 +116,8 @@
         "ZUQK",
         "ZZ2",
         "ZVOPS",
+        "ZARPOD",
+        "ZNAOOS",
         "ZBBR",
         "ZVSN",
         "ZV3",
@@ -169,7 +171,9 @@
       "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=25882",
       "textSha256": "46f9661318374698c5f8105de1ac1f30353e26e9c32849e8cabfe0e3600e1e85",
       "path": "materials/25882.md",
-      "targetLawCodes": []
+      "targetLawCodes": [
+        "ZZDPDP"
+      ]
     },
     {
       "idMat": "25803",
