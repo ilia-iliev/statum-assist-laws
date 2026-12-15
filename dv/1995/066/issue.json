@@ -3,5 +3,42 @@
   "year": 1995,
   "publishedAt": "1995-07-25",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199506601",
+      "title": "Закон за местните избори",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "4f3670d4c71d44647aad9be691f9f614837c4951ffb1e21862636ffd56da46df",
+      "path": "materials/99199506601.md"
+    },
+    {
+      "idMat": "99199506602",
+      "title": "Закон за териториалното деление на столичната община и големите градове",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "19ed8b1f1b7ba5d1c4e08fd42ecc385a5025f2ff654ca37aada96794c6c88af9",
+      "path": "materials/99199506602.md"
+    },
+    {
+      "idMat": "99199506603",
+      "title": "Закон за ратифициране на Договора между правителството на Република България и правителството на Република Армения за насърчаване и взаимна защита на инвестициите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199506604",
+      "title": "Закон за ратифициране на Споразумението за безвъзмездна помощ от Холандия (Проект за обслужване и редуциране на дълга) между Република България и Международната банка за възстановяване и развитие като администратор на средствата от Холандия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
 }

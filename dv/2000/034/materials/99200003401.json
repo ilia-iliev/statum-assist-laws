@@ -1,0 +1,12 @@
+{
+  "idMat": "99200003401",
+  "title": "Закон за допълнение на Закона за амнистия и връщане на отнети имущества",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZAVOI"
+  ],
+  "textSha256": "769aa05663e2e01a06ed035a93ecd36fe29d28447a0eaeb2e1172a0403a2f4a2",
+  "path": "materials/99200003401.md"
+}

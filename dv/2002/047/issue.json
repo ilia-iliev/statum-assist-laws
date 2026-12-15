@@ -3,5 +3,56 @@
   "year": 2002,
   "publishedAt": "2002-05-10",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200204701",
+      "title": "Закон за ратифициране на Конвенция № 147 на Международната организация на труда относно търговското корабоплаване (минимални норми)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200204702",
+      "title": "Закон за изменение и допълнение на Закона за железопътния транспорт (ДВ, бр. 97 от 2000 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZJT"
+      ],
+      "textSha256": "b141475b42f55ec66abd38acade3b0c4a95b08c3c2f32d060cd7c30c82577581",
+      "path": "materials/99200204702.md"
+    },
+    {
+      "idMat": "99200204703",
+      "title": "Закон за изменение и допълнение на Закона за подземните богатства",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZPB"
+      ],
+      "textSha256": "b4af12058b4a88442635eb9ce383bdae73b4cb7f0da9cf284e19c62fae57ce63",
+      "path": "materials/99200204703.md"
+    },
+    {
+      "idMat": "99200204704",
+      "title": "Закон за сделките с компенсаторни инструменти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "9e26f3a7a2e5f0282afe56c38188981d3cdbbec9cae55d642a12eacd092bedf6",
+      "path": "materials/99200204704.md"
+    },
+    {
+      "idMat": "99200204705",
+      "title": "Закон за ратифициране на Конвенция № 180 на Международната организация на труда относно работното време на моряците и окомплектоване на корабите с екипажи",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
 }

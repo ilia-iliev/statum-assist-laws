@@ -3,5 +3,16 @@
   "year": 1997,
   "publishedAt": "1997-11-18",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199710701",
+      "title": "Закон за обезщетяване на собственици на одържавени имоти",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "5f14bc679fe0e812f8c32a9a7a97c0a51a7728954d71d6a176cceb5b093e6f63",
+      "path": "materials/99199710701.md"
+    }
+  ]
 }

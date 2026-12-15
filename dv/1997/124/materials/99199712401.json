@@ -1,0 +1,12 @@
+{
+  "idMat": "99199712401",
+  "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZSV"
+  ],
+  "textSha256": "103f3aed11623a52ea7f1cc97550824fcda696897e591729eae4356154693bba",
+  "path": "materials/99199712401.md"
+}

@@ -1,0 +1,12 @@
+{
+  "idMat": "99200204702",
+  "title": "Закон за изменение и допълнение на Закона за железопътния транспорт (ДВ, бр. 97 от 2000 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZJT"
+  ],
+  "textSha256": "b141475b42f55ec66abd38acade3b0c4a95b08c3c2f32d060cd7c30c82577581",
+  "path": "materials/99200204702.md"
+}

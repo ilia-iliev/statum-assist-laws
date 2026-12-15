@@ -1,0 +1,12 @@
+{
+  "idMat": "99200104102",
+  "title": "Закон за изменение на Закона за устройство на територията (ДВ, бр. 1 от 2001 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZUT"
+  ],
+  "textSha256": "6d4c2662411a0128c459f9e3e7018fb07d0649b0e9338c7f60b5aeca36505371",
+  "path": "materials/99200104102.md"
+}

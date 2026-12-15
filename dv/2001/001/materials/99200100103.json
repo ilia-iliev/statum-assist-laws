@@ -1,0 +1,13 @@
+{
+  "idMat": "99200100103",
+  "title": "Закон за изменение и допълнение на Закона за мерките срещу изпирането на пари (ДВ, бр. 85 от 1998 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZMSIP",
+    "ZH"
+  ],
+  "textSha256": "b69e612f437f50be1227a342705dde8a61ddc8e32a83cbebca4a03cbc642c5ad",
+  "path": "materials/99200100103.md"
+}

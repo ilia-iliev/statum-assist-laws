@@ -1,0 +1,13 @@
+{
+  "idMat": "99200103402",
+  "title": "Закон за изменение и допълнение на Закона за гражданското въздухоплаване",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZGV",
+    "ZKPO"
+  ],
+  "textSha256": "291266e76a141f83cd1df0acff9ff7820ef1818cab4b13a81f851684f437e313",
+  "path": "materials/99200103402.md"
+}

@@ -3,5 +3,34 @@
   "year": 1998,
   "publishedAt": "1998-11-11",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199813301",
+      "title": "Закон за защитените територии",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "f7a9f43de2f66c5f25e35f4adca0e9d293617965b1f6577413885d155a3f46be",
+      "path": "materials/99199813301.md"
+    },
+    {
+      "idMat": "99199813302",
+      "title": "Закон за контрол над взривните вещества, огнестрелните оръжия и боеприпасите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "9940df2476ce6e61df121a0bedadc6425861ea69cc038d7adfb59a10cc7178c7",
+      "path": "materials/99199813302.md"
+    },
+    {
+      "idMat": "99199813303",
+      "title": "Закон за ратифициране на Допълнителния протокол, приет на 13 октомври 1995 г., и на протокол II с измененията от 3 май 1996 г. към Конвенцията за забрани или ограничения върху използването на определени конвенционални оръжия, които може да се смятат за прекомерно нараняващи или за имащи неизбирателни въздействия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    }
+  ]
 }

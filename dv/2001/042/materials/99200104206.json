@@ -1,0 +1,12 @@
+{
+  "idMat": "99200104206",
+  "title": "Закон за изменение и допълнение на Закона за статистиката (ДВ, бр. 57 от 1999 г.)",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZS2"
+  ],
+  "textSha256": "0ace6ce7a39f0d4e2da74bedd46064c4240171eb42575cead51aee5dbcd73793",
+  "path": "materials/99200104206.md"
+}

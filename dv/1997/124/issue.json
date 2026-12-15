@@ -3,5 +3,28 @@
   "year": 1997,
   "publishedAt": "1997-12-23",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199712401",
+      "title": "Закон за изменение и допълнение на Гражданския процесуален кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZSV"
+      ],
+      "textSha256": "103f3aed11623a52ea7f1cc97550824fcda696897e591729eae4356154693bba",
+      "path": "materials/99199712401.md"
+    },
+    {
+      "idMat": "99199712402",
+      "title": "Закон за здравословни и безопасни условия на труд",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "18bdd70778d1dc63079c2df52e8eaae92d58544a264a8129c59fe82cc4f5ca38",
+      "path": "materials/99199712402.md"
+    }
+  ]
 }

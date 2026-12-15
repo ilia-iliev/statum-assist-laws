@@ -1,0 +1,12 @@
+{
+  "idMat": "99200204703",
+  "title": "Закон за изменение и допълнение на Закона за подземните богатства",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZPB"
+  ],
+  "textSha256": "b4af12058b4a88442635eb9ce383bdae73b4cb7f0da9cf284e19c62fae57ce63",
+  "path": "materials/99200204703.md"
+}

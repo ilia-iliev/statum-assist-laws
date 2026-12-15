@@ -3,5 +3,36 @@
   "year": 2002,
   "publishedAt": "2002-05-07",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99200204601",
+      "title": "Закон за изменение и допълнение на Закона за международния търговски арбитраж",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "5dc85ab3a36718f97775c298641df28852e1d5a282f7c175e580c9f8c7a7937a",
+      "path": "materials/99200204601.md"
+    },
+    {
+      "idMat": "99200204602",
+      "title": "Закон за изменение и допълнение на Закона за събиране на държавните вземания",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "ae36ce3f01c6d524f116dea8199d6d7e20356ae6e9a891fb4c3d794d4480d394",
+      "path": "materials/99200204602.md"
+    },
+    {
+      "idMat": "99200204603",
+      "title": "Закон за измерванията",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "1a6b5ea12a97799c198538a7e36a947d0cc5af9910dcbd3024ca5903fa7c25c3",
+      "path": "materials/99200204603.md"
+    }
+  ]
 }

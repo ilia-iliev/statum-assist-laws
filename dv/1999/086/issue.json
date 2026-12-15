@@ -3,5 +3,26 @@
   "year": 1999,
   "publishedAt": "1999-10-01",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "materials": []
+  "materials": [
+    {
+      "idMat": "99199908601",
+      "title": "Закон за виното и спиртните напитки",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "890f7a1a6e82c90c5d0714f4a8c6e48d7d5facb60c11f288111b25c432a4dd4e",
+      "path": "materials/99199908601.md"
+    },
+    {
+      "idMat": "99199908602",
+      "title": "Закон за техническите изисквания към продуктите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "88003b251aade8fe7334d7d5924dac5631edda6ed910a6cfc3df9efb2aa582fa",
+      "path": "materials/99199908602.md"
+    }
+  ]
 }

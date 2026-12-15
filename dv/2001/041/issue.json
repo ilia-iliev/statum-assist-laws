@@ -1,18 +1,146 @@
 {
   "number": 41,
   "year": 2001,
-  "publishedAt": "2001-04-13",
+  "publishedAt": "2001-04-24",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "materials": [
     {
       "idMat": "99200104101",
-      "title": "Закон за допълнение на Закона за здравното осигуряване",
+      "title": "Закон за изменение на Закона за устройство на територията (ДВ, бр. 1 от 2001 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZUT"
+      ],
+      "textSha256": "6d4c2662411a0128c459f9e3e7018fb07d0649b0e9338c7f60b5aeca36505371",
+      "path": "materials/99200104101.md"
+    },
+    {
+      "idMat": "99200104102",
+      "title": "Закон за изменение на Закона за устройство на територията (ДВ, бр. 1 от 2001 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZUT"
+      ],
+      "textSha256": "6d4c2662411a0128c459f9e3e7018fb07d0649b0e9338c7f60b5aeca36505371",
+      "path": "materials/99200104102.md"
+    },
+    {
+      "idMat": "99200104103",
+      "title": "Закон за Икономически и социален съвет",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "b689f9712ba6b5821f72761844560128205a88ed2abb186a10d35f6d0f63c8e7",
+      "path": "materials/99200104103.md"
+    },
+    {
+      "idMat": "99200104104",
+      "title": "Закон за ратифициране на Финансовия договор между Република България и Европейската инвестиционна банка (проект „България— автомагистрала „Тракия“)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200104105",
+      "title": "Закон за ратифициране на Договора за финансиране между Република България и Европейската инвестиционна банка (България—проект за пречистване на отпадъчни води в басейна на река Марица)",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200104106",
+      "title": "Закон за ратифициране на Меморандума за разбирателство между правителството на Република България и Върховното главно командване на Въоръжените сили на НАТО в Европа относно осигуряването от страната-домакин във връзка с провеждането на учението „Партньорство за мир“—„Кооператив Кий 2001“",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200104107",
+      "title": "Закон за изменение и допълнение на Кодекса на търговското мореплаване",
       "issuer": "Народно събрание",
       "kind": "amending-law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "124b29af2716a7572d123965c9efb70cea095d9c4ddba0cf93ed0446ccfefb34",
-      "path": "materials/99200104101.md"
+      "textSha256": "6f2a7ee36f9069f5186a491dd6253f82bbb9f39a312cbd730ff8bf63a4376aad",
+      "path": "materials/99200104107.md"
+    },
+    {
+      "idMat": "99200104108",
+      "title": "Закон за изменение на Кодекса за задължително обществено осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "bba08a4664db95b6bb1021719af69979271c1dce2c1afcc7d7b1b1c580b2a220",
+      "path": "materials/99200104108.md"
+    },
+    {
+      "idMat": "99200104109",
+      "title": "Закон за изменение и допълнение на Закона за лекарствата и аптеките в хуманната медицина",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "0e097779577012379b55df6edb4e9d12be396804f95a5d588952054ba587bbf4",
+      "path": "materials/99200104109.md"
+    },
+    {
+      "idMat": "99200104110",
+      "title": "Закон за допълнение на Закона за здравното осигуряване",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZZO"
+      ],
+      "textSha256": "f1627de3656061fd2b2afb0335938bf49bca2214673c1ab0c410929b4078f87d",
+      "path": "materials/99200104110.md"
+    },
+    {
+      "idMat": "99200104111",
+      "title": "Закон за изменение и допълнение на Закона за бюджета на държавното обществено осигуряване за 2001 г. (ДВ, бр. 108 от 2000 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "d22b24ea83a02489e8102711860baf7dd8a667e909581326ae75771092234744",
+      "path": "materials/99200104111.md"
+    },
+    {
+      "idMat": "99200104112",
+      "title": "Закон за допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "66d4b74e61f6210f2819381448ab679ef2bcbba60db8eb562e05217bab312c51",
+      "path": "materials/99200104112.md"
+    },
+    {
+      "idMat": "99200104113",
+      "title": "Закон за ратифициране на Изменението на Споразумението за опазване на прилепите в Европа",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200104114",
+      "title": "Закон за рибарството и аквакултурите",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "b1d628bb7fea5b92a54035f8445447ebe2fcf78f866536c2e9b9ce9845e387e1",
+      "path": "materials/99200104114.md"
     }
   ]
 }
