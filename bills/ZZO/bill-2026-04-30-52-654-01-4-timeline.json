@@ -1,6 +1,6 @@
 {
   "billId": "166939",
-  "lastScraped": "2026-11-28",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -21,18 +21,19 @@
     },
     {
       "key": "first-reading",
-      "status": "active",
-      "outcome": "Комисията не подкрепя законопроекта",
+      "status": "completed",
+      "date": "2026-12-02",
+      "outcome": "Отхвърлено",
       "subEvents": []
     },
     {
       "key": "between-readings",
-      "status": "pending",
+      "status": "skipped",
       "subEvents": []
     },
     {
       "key": "second-reading",
-      "status": "pending",
+      "status": "skipped",
       "subEvents": []
     },
     {
@@ -47,7 +48,7 @@
     },
     {
       "key": "promulgated",
-      "status": "pending",
+      "status": "skipped",
       "subEvents": []
     }
   ],

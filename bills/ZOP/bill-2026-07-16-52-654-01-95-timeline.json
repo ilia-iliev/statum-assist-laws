@@ -1,6 +1,6 @@
 {
   "billId": "167197",
-  "lastScraped": "2026-11-10",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -21,12 +21,15 @@
     },
     {
       "key": "first-reading",
-      "status": "active",
+      "status": "completed",
+      "date": "2026-12-02",
+      "outcome": "Прието",
       "subEvents": []
     },
     {
       "key": "between-readings",
-      "status": "pending",
+      "status": "active",
+      "date": "2026-12-09",
       "subEvents": []
     },
     {

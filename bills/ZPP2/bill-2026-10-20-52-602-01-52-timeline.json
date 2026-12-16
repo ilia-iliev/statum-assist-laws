@@ -1,6 +1,6 @@
 {
   "billId": "167605",
-  "lastScraped": "2026-11-13",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -12,7 +12,12 @@
       "key": "committee",
       "status": "completed",
       "date": "2026-10-22",
-      "subEvents": []
+      "subEvents": [
+        {
+          "date": "2026-12-16",
+          "committee": "Комисия по правни въпроси"
+        }
+      ]
     },
     {
       "key": "first-reading",

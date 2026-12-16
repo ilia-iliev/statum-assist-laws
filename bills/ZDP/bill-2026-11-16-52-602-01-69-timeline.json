@@ -1,6 +1,6 @@
 {
   "billId": "167643",
-  "lastScraped": "2026-11-28",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -12,7 +12,16 @@
       "key": "committee",
       "status": "completed",
       "date": "2026-11-17",
-      "subEvents": []
+      "subEvents": [
+        {
+          "date": "2026-12-08",
+          "committee": "Комисия по транспорт и съобщения"
+        },
+        {
+          "date": "2026-12-15",
+          "committee": "Комисия по отбрана"
+        }
+      ]
     },
     {
       "key": "first-reading",

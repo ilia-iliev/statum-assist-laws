@@ -1,0 +1,146 @@
+{
+  "law_code": "ZZLD",
+  "law_title": "Закон за защита на личните данни",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2002-01-01",
+      "path": "versions/2002-01-01.md"
+    },
+    {
+      "date": "2004-10-22",
+      "path": "versions/2004-10-22.md",
+      "diff_from_prev": "diffs/2002-01-01_to_2004-10-22.diff"
+    },
+    {
+      "date": "2005-01-01",
+      "path": "versions/2005-01-01.md",
+      "diff_from_prev": "diffs/2004-10-22_to_2005-01-01.diff"
+    },
+    {
+      "date": "2005-09-01",
+      "path": "versions/2005-09-01.md",
+      "diff_from_prev": "diffs/2005-01-01_to_2005-09-01.diff"
+    },
+    {
+      "date": "2005-12-26",
+      "path": "versions/2005-12-26.md",
+      "diff_from_prev": "diffs/2005-09-01_to_2005-12-26.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2005-12-26_to_2006-07-11.diff"
+    },
+    {
+      "date": "2006-11-13",
+      "path": "versions/2006-11-13.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2006-11-13.diff"
+    },
+    {
+      "date": "2007-03-01",
+      "path": "versions/2007-03-01.md",
+      "diff_from_prev": "diffs/2006-11-13_to_2007-03-01.diff"
+    },
+    {
+      "date": "2007-07-13",
+      "path": "versions/2007-07-13.md",
+      "diff_from_prev": "diffs/2007-03-01_to_2007-07-13.diff"
+    },
+    {
+      "date": "2009-06-08",
+      "path": "versions/2009-06-08.md",
+      "diff_from_prev": "diffs/2007-07-13_to_2009-06-08.diff"
+    },
+    {
+      "date": "2010-12-03",
+      "path": "versions/2010-12-03.md",
+      "diff_from_prev": "diffs/2009-06-08_to_2010-12-03.diff"
+    },
+    {
+      "date": "2010-12-10",
+      "path": "versions/2010-12-10.md",
+      "diff_from_prev": "diffs/2010-12-03_to_2010-12-10.diff"
+    },
+    {
+      "date": "2011-05-23",
+      "path": "versions/2011-05-23.md",
+      "diff_from_prev": "diffs/2010-12-10_to_2011-05-23.diff"
+    },
+    {
+      "date": "2011-10-21",
+      "path": "versions/2011-10-21.md",
+      "diff_from_prev": "diffs/2011-05-23_to_2011-10-21.diff"
+    },
+    {
+      "date": "2011-12-29",
+      "path": "versions/2011-12-29.md",
+      "diff_from_prev": "diffs/2011-10-21_to_2011-12-29.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2011-12-29_to_2014-01-01.diff"
+    },
+    {
+      "date": "2016-10-14",
+      "path": "versions/2016-10-14.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2016-10-14.diff"
+    },
+    {
+      "date": "2017-10-27",
+      "path": "versions/2017-10-27.md",
+      "diff_from_prev": "diffs/2016-10-14_to_2017-10-27.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2017-10-27_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-01-22",
+      "path": "versions/2018-01-22.md",
+      "diff_from_prev": "diffs/2018-01-01_to_2018-01-22.diff"
+    },
+    {
+      "date": "2019-03-01",
+      "path": "versions/2019-03-01.md",
+      "diff_from_prev": "diffs/2018-01-22_to_2019-03-01.diff"
+    },
+    {
+      "date": "2019-11-29",
+      "path": "versions/2019-11-29.md",
+      "diff_from_prev": "diffs/2019-03-01_to_2019-11-29.diff"
+    },
+    {
+      "date": "2023-05-02",
+      "path": "versions/2023-05-02.md",
+      "diff_from_prev": "diffs/2019-11-29_to_2023-05-02.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2023-05-02_to_2023-10-06.diff"
+    },
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2026-01-01.diff"
+    },
+    {
+      "date": "2026-02-13",
+      "path": "versions/2026-02-13.md",
+      "diff_from_prev": "diffs/2026-01-01_to_2026-02-13.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
+    },
+    {
+      "date": "2026-07-31",
+      "path": "versions/2026-07-31.md",
+      "diff_from_prev": "diffs/2026-06-05_to_2026-07-31.diff"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "billId": "167206",
-  "lastScraped": "2026-11-20",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -56,7 +56,8 @@
     },
     {
       "key": "promulgated",
-      "status": "active",
+      "status": "completed",
+      "outcome": "ДВ бр. 109/2026",
       "subEvents": []
     }
   ],

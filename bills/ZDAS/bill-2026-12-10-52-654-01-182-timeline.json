@@ -1,0 +1,70 @@
+{
+  "billId": "167686",
+  "lastScraped": "2026-12-16",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-12-10",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "date": "2026-12-14",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "active",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "pending",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "pending",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "pending",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Комисия по вътрешна сигурност и обществен ред",
+      "leading": true,
+      "id": "3800"
+    },
+    {
+      "name": "Комисия за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+      "leading": false,
+      "id": "3801"
+    },
+    {
+      "name": "Комисия по правни въпроси",
+      "leading": false,
+      "id": "3816"
+    },
+    {
+      "name": "Комисия за прякото участие на гражданите и взаимодействието с гражданското общество",
+      "leading": false,
+      "id": "3811"
+    }
+  ]
+}

@@ -2123,6 +2123,16 @@
     "versionCount": 21
   },
   {
+    "code": "ZZLD",
+    "bgCode": "ЗЗЛД",
+    "title": "Закон за защита на личните данни",
+    "aliases": [
+      "Zakon Za Zashtita Na Lichnite Danni"
+    ],
+    "latestDate": "2026-07-31",
+    "versionCount": 28
+  },
+  {
     "code": "ZZLPSI",
     "bgCode": "ЗЗЛПСИ",
     "title": "Закон за защита на лицата, подаващи сигнали или публично оповестяващи информация за нарушения",

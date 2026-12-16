@@ -1,0 +1,48 @@
+{
+  "billId": "167689",
+  "lastScraped": "2026-12-16",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-12-15",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "active",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "pending",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "pending",
+      "subEvents": []
+    },
+    {
+      "key": "second-reading",
+      "status": "pending",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "pending",
+      "subEvents": []
+    }
+  ],
+  "commissions": []
+}

@@ -1,6 +1,6 @@
 {
   "billId": "167608",
-  "lastScraped": "2026-11-10",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -12,7 +12,12 @@
       "key": "committee",
       "status": "completed",
       "date": "2026-10-22",
-      "subEvents": []
+      "subEvents": [
+        {
+          "date": "2026-12-09",
+          "committee": "Комисия по вътрешна сигурност и обществен ред"
+        }
+      ]
     },
     {
       "key": "first-reading",

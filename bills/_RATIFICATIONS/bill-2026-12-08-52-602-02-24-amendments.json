@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167684",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167684",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-24.rtf",
+    "filename": "52-602-02-24.rtf",
+    "expectedSignature": "52-602-02-24",
+    "pdfSha256": "61e1ac8c141b6591f933d547a3f7f3195e2e2bc99b2a364bd1222b151f811e03",
+    "pageCount": 1,
+    "ocrModel": "rtf",
+    "renderDpi": 300,
+    "rawOcrHash": "ea0da038eec47043d01fb38cb732e4ba327b4070f2e74bb358a26fe0433234e5",
+    "normalizedTextHash": "ea0da038eec47043d01fb38cb732e4ba327b4070f2e74bb358a26fe0433234e5",
+    "parliamentTitle": "Законопроект за ратифициране на Поръчка за придобиване № 1 съгласно Рамковото споразумение между Министерството на отбраната на Република Хърватска, Министерството на отбраната на Република Естония и министъра на отбраната на Френската република за съвместни европейски придобивания на 155 mm гаубица CAESAR и Поръчка за придобиване № BGR/2026/01 съгласно Рамковото споразумение между Министерството на отбраната на Република България и министъра на отбраната на Френската република за съвместно придобиване на 155 mm боеприпаси",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-12-16T09:27:33.751Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект предвижда ратифицирането на две международни споразумения за придобиване на отбранително оборудване от Франция. Целта е модернизация на българските въоръжени сили чрез съвместни европейски поръчки.\n\n* **Придобиване на 155 mm гаубици CAESAR**: Ратифицира се поръчка за съвместно закупуване на артилерийски системи заедно с Хърватия и Естония.\n* **Придобиване на 155 mm боеприпаси**: Ратифицира се поръчка за директно закупуване на боеприпаси от Франция.\n* **Поверителност**: Предвижда се поръчките да не бъдат публикувани в „Държавен вестник“ поради техния специфичен характер.",
+    "en": "This bill proposes the ratification of two international agreements for the acquisition of defense equipment from France. The goal is to modernize the Bulgarian armed forces through joint European procurement efforts.\n\n* **Acquisition of 155 mm CAESAR howitzers**: Ratifies an order for the joint purchase of artillery systems in cooperation with Croatia and Estonia.\n* **Acquisition of 155 mm ammunition**: Ratifies an order for the direct purchase of ammunition from France.\n* **Confidentiality**: The bill specifies that these procurement orders will not be published in the State Gazette due to their sensitive nature."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

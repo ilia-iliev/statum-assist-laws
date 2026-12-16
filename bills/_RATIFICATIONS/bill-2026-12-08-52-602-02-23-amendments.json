@@ -1,0 +1,32 @@
+{
+  "source": {
+    "parliamentBillId": "167683",
+    "pageUrl": "https://www.parliament.bg/bg/bills/ID/167683",
+    "pdfUrl": "https://www.parliament.bg/bills/52/52-602-02-23.rtf",
+    "filename": "52-602-02-23.rtf",
+    "expectedSignature": "52-602-02-23",
+    "pdfSha256": "bd976275aa47438f2c0f492221939a3b0d967f876dc716eb3b87b25036669d82",
+    "pageCount": 1,
+    "ocrModel": "rtf",
+    "renderDpi": 300,
+    "rawOcrHash": "0c7b4dac312445c82755a635dcd04ad851b05c287db71ea8dfe4c74f24cf251f",
+    "normalizedTextHash": "0c7b4dac312445c82755a635dcd04ad851b05c287db71ea8dfe4c74f24cf251f",
+    "parliamentTitle": "Законопроект за ратифициране на Споразумението за прекратяване на Паралелното споразумение за защитен механизъм между Република България като кредитор и Единния съвет за преструктуриране като кредитополучател",
+    "primaryLawCode": "_RATIFICATIONS",
+    "identity": {
+      "signature": "exact"
+    }
+  },
+  "validation": {
+    "status": "verified",
+    "validatedAt": "2026-12-16T09:27:27.401Z",
+    "totalOperations": 0,
+    "appliedOperations": 0
+  },
+  "summary": {
+    "bg": "Този законопроект предлага официалното прекратяване на съществуващо финансово споразумение между Република България и Единния съвет за преструктуриране. С него се цели финализиране на правните процедури по закриване на защитен механизъм, по който България е действала като кредитор.\n\n* **Ратифициране на споразумение:** Народното събрание официално одобрява прекратяването на „Паралелното споразумение за защитен механизъм“.\n* **Правна яснота:** С влизането в сила на закона се слага край на договорните отношения по този конкретен механизъм, подписани от финансовия министър на 10 август 2026 г. и от председателя на Единния съвет за преструктуриране на 15 октомври 2026 г.\n* **Публичност:** След приемането му, споразумението ще бъде обнародвано в „Държавен вестник“.",
+    "en": "This bill proposes the formal termination of an existing financial agreement between the Republic of Bulgaria and the Single Resolution Board. It aims to finalize the legal procedures for closing a safety net mechanism under which Bulgaria acted as a creditor.\n\n* **Ratification of agreement:** The National Assembly formally approves the termination of the \"Parallel Credit Facility Agreement\".\n* **Legal clarity:** The entry into force of this law ends the contractual obligations under this specific mechanism, which were signed by the Minister of Finance on August 10, 2026, and by the Chair of the Single Resolution Board on October 15, 2026.\n* **Transparency:** Once passed, the agreement will be published in the State Gazette."
+  },
+  "amendments": [],
+  "articleDiffs": []
+}

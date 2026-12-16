@@ -1,0 +1,64 @@
+{
+  "billId": "167016",
+  "lastScraped": "2026-12-16",
+  "stages": [
+    {
+      "key": "entry",
+      "status": "completed",
+      "date": "2026-05-22",
+      "subEvents": []
+    },
+    {
+      "key": "committee",
+      "status": "completed",
+      "subEvents": []
+    },
+    {
+      "key": "first-reading",
+      "status": "completed",
+      "subEvents": []
+    },
+    {
+      "key": "between-readings",
+      "status": "completed",
+      "date": "2026-05-29",
+      "subEvents": [
+        {
+          "date": "2026-06-15",
+          "committee": "Комисия по правни въпроси",
+          "amendmentCount": 2
+        }
+      ]
+    },
+    {
+      "key": "second-reading",
+      "status": "completed",
+      "date": "2026-06-18",
+      "outcome": "Прието",
+      "subEvents": []
+    },
+    {
+      "key": "presidential-veto",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "override-vote",
+      "status": "skipped",
+      "subEvents": []
+    },
+    {
+      "key": "promulgated",
+      "status": "completed",
+      "outcome": "ДВ бр. 59/2026",
+      "subEvents": []
+    }
+  ],
+  "commissions": [
+    {
+      "name": "Временна комисия по правни въпроси",
+      "leading": true,
+      "id": "3784"
+    }
+  ]
+}

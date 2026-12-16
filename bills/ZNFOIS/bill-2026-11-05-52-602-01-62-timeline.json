@@ -1,6 +1,6 @@
 {
   "billId": "167626",
-  "lastScraped": "2026-11-20",
+  "lastScraped": "2026-12-16",
   "stages": [
     {
       "key": "entry",
@@ -28,13 +28,21 @@
     },
     {
       "key": "between-readings",
-      "status": "active",
+      "status": "completed",
       "date": "2026-11-25",
-      "subEvents": []
+      "subEvents": [
+        {
+          "date": "2026-12-01",
+          "committee": "Комисия по бюджет и финанси",
+          "amendmentCount": 1
+        }
+      ]
     },
     {
       "key": "second-reading",
-      "status": "pending",
+      "status": "completed",
+      "date": "2026-12-03",
+      "outcome": "Прието",
       "subEvents": []
     },
     {
@@ -49,7 +57,8 @@
     },
     {
       "key": "promulgated",
-      "status": "pending",
+      "status": "completed",
+      "outcome": "ДВ бр. 112/2026",
       "subEvents": []
     }
   ],
