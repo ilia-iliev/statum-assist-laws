@@ -1,0 +1,31 @@
+{
+  "law_code": "ZBNB2",
+  "law_title": "Закон за Българската народна банка",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2026-01-01",
+      "path": "versions/2026-01-01.md"
+    },
+    {
+      "date": "2026-02-13",
+      "path": "versions/2026-02-13.md",
+      "diff_from_prev": "diffs/2026-01-01_to_2026-02-13.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
+    },
+    {
+      "date": "2026-07-27",
+      "path": "versions/2026-07-27.md",
+      "diff_from_prev": "diffs/2026-06-05_to_2026-07-27.diff"
+    },
+    {
+      "date": "2026-08-07",
+      "path": "versions/2026-08-07.md",
+      "diff_from_prev": "diffs/2026-07-27_to_2026-08-07.diff"
+    }
+  ]
+}
