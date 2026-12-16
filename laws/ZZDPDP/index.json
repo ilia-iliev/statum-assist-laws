@@ -1,0 +1,91 @@
+{
+  "law_code": "ZZDPDP",
+  "law_title": "Закон за задължителното депозиране на печатни и други произведения и за обявяване на разпространителите и доставчиците на медийни услуги",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2001-01-01",
+      "path": "versions/2001-01-01.md"
+    },
+    {
+      "date": "2005-04-01",
+      "path": "versions/2005-04-01.md",
+      "diff_from_prev": "diffs/2001-01-01_to_2005-04-01.diff"
+    },
+    {
+      "date": "2005-11-07",
+      "path": "versions/2005-11-07.md",
+      "diff_from_prev": "diffs/2005-04-01_to_2005-11-07.diff"
+    },
+    {
+      "date": "2005-11-25",
+      "path": "versions/2005-11-25.md",
+      "diff_from_prev": "diffs/2005-11-07_to_2005-11-25.diff"
+    },
+    {
+      "date": "2007-07-13",
+      "path": "versions/2007-07-13.md",
+      "diff_from_prev": "diffs/2005-11-25_to_2007-07-13.diff"
+    },
+    {
+      "date": "2009-07-07",
+      "path": "versions/2009-07-07.md",
+      "diff_from_prev": "diffs/2007-07-13_to_2009-07-07.diff"
+    },
+    {
+      "date": "2009-10-16",
+      "path": "versions/2009-10-16.md",
+      "diff_from_prev": "diffs/2009-07-07_to_2009-10-16.diff"
+    },
+    {
+      "date": "2010-11-08",
+      "path": "versions/2010-11-08.md",
+      "diff_from_prev": "diffs/2009-10-16_to_2010-11-08.diff"
+    },
+    {
+      "date": "2010-12-31",
+      "path": "versions/2010-12-31.md",
+      "diff_from_prev": "diffs/2010-11-08_to_2010-12-31.diff"
+    },
+    {
+      "date": "2018-11-16",
+      "path": "versions/2018-11-16.md",
+      "diff_from_prev": "diffs/2010-12-31_to_2018-11-16.diff"
+    },
+    {
+      "date": "2019-03-01",
+      "path": "versions/2019-03-01.md",
+      "diff_from_prev": "diffs/2018-11-16_to_2019-03-01.diff"
+    },
+    {
+      "date": "2022-04-22",
+      "path": "versions/2022-04-22.md",
+      "diff_from_prev": "diffs/2019-03-01_to_2022-04-22.diff"
+    },
+    {
+      "date": "2023-07-03",
+      "path": "versions/2023-07-03.md",
+      "diff_from_prev": "diffs/2022-04-22_to_2023-07-03.diff"
+    },
+    {
+      "date": "2023-08-04",
+      "path": "versions/2023-08-04.md",
+      "diff_from_prev": "diffs/2023-07-03_to_2023-08-04.diff"
+    },
+    {
+      "date": "2023-10-06",
+      "path": "versions/2023-10-06.md",
+      "diff_from_prev": "diffs/2023-08-04_to_2023-10-06.diff"
+    },
+    {
+      "date": "2026-02-13",
+      "path": "versions/2026-02-13.md",
+      "diff_from_prev": "diffs/2023-10-06_to_2026-02-13.diff"
+    },
+    {
+      "date": "2026-06-05",
+      "path": "versions/2026-06-05.md",
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
+    }
+  ]
+}

@@ -437,6 +437,16 @@
     "versionCount": 39
   },
   {
+    "code": "ZDRVZ",
+    "bgCode": "ЗДРВЗ",
+    "title": "Закон за държавните резерви и военновременните запаси",
+    "aliases": [
+      "Zakon Za Darzhavnite Rezervi I Voennovremennite Zapasi"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 19
+  },
+  {
     "code": "ZDS",
     "bgCode": "ЗДС",
     "title": "Закон за дипломатическата служба",
@@ -475,6 +485,17 @@
     ],
     "latestDate": "2026-01-01",
     "versionCount": 5
+  },
+  {
+    "code": "ZEDEUU",
+    "bgCode": "ЗЕДЕУУ",
+    "title": "Закон за електронния документ и електронните удостоверителни услуги",
+    "aliases": [
+      "Закон за електронния документ и електронния подпис",
+      "Zakon Za Elektronniya Dokument I Elektronnite Udostoveritelni Uslugi (zagl. Izm. - Dv, Br. 85 Ot 2017 G.)"
+    ],
+    "latestDate": "2020-10-01",
+    "versionCount": 11
   },
   {
     "code": "ZEE",
@@ -823,6 +844,16 @@
     ],
     "latestDate": "2024-10-08",
     "versionCount": 17
+  },
+  {
+    "code": "ZKN",
+    "bgCode": "ЗКН",
+    "title": "Закон за културното наследство",
+    "aliases": [
+      "Zakon Za Kulturnoto Nasledstvo"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 30
   },
   {
     "code": "ZKNIP",
@@ -1500,6 +1531,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZPPM",
+    "bgCode": "ЗППМ",
+    "title": "Закон за посевния и посадъчния материал",
+    "aliases": [
+      "Zakon Za Posevniya I Posadachniya Material"
+    ],
+    "latestDate": "2026-02-07",
+    "versionCount": 18
+  },
+  {
     "code": "ZPPOB",
     "bgCode": "ЗППОБ",
     "title": "Закон за предоставяне на помощ за оздравяване на \"холдинг български държавни железници\" - еад",
@@ -1871,6 +1912,16 @@
     "versionCount": 7
   },
   {
+    "code": "ZUB",
+    "bgCode": "ЗУБ",
+    "title": "Закон за убежището и бежанците",
+    "aliases": [
+      "Zakon Za Ubezhishteto I Bezhantsite"
+    ],
+    "latestDate": "2025-06-30",
+    "versionCount": 25
+  },
+  {
     "code": "ZUES",
     "bgCode": "ЗУЕС",
     "title": "Закон за управление на етажната собственост",
@@ -2091,6 +2142,18 @@
     ],
     "latestDate": "2024-08-01",
     "versionCount": 11
+  },
+  {
+    "code": "ZZDPDP",
+    "bgCode": "ЗЗДПДП",
+    "title": "Закон за задължителното депозиране на печатни и други произведения и за обявяване на разпространителите и доставчиците на медийни услуги",
+    "aliases": [
+      "Закон за задължителното депозиране на екземпляри от печатни и други произведения",
+      "Закон за задължителното депозиране на печатни и други произведения",
+      "Zakon Za Zadalzhitelnoto Depozirane Na Pechatni I Drugi Proizvedeniya I Za Obyavyavane Na Razprostranitelite I Dostavchitsite Na Mediyni Uslugi (zagl. Izm. - Dv, Br. 42 Ot 2009 G., V Sila Ot 06.07.2009 G., Dop. - Dv, Br. 94 Ot 2018 G.)"
+    ],
+    "latestDate": "2026-06-05",
+    "versionCount": 17
   },
   {
     "code": "ZZHOKT",

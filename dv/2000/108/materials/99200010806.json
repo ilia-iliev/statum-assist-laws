@@ -1,10 +1,12 @@
 {
   "idMat": "99200010806",
-  "title": "Закон за тълкуване на чл. 47 от Закона за чужденците в Република България",
+  "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
   "issuer": "Народно събрание",
-  "kind": "law",
+  "kind": "amending-law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
-  "targetLawCodes": [],
-  "textSha256": "3dfac0170c217232213f2361411f9b7921f876ec7785e9e7f58c1177db430291",
+  "targetLawCodes": [
+    "ZLZ"
+  ],
+  "textSha256": "4f08b5773e1b78fa4feedf559b22f47773ff4a9d232b4ae4a1b5e1fcd82b2c0f",
   "path": "materials/99200010806.md"
 }

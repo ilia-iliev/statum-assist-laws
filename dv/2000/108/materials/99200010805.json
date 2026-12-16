@@ -1,10 +1,10 @@
 {
   "idMat": "99200010805",
-  "title": "Закон за бюджета на държавното обществено осигуряване за 2001 г.",
+  "title": "Закон за задължителното депозиране на екземпляри от печатни и други произведения",
   "issuer": "Народно събрание",
   "kind": "law",
   "url": "https://dv.parliament.bg/DVWeb/index.faces",
   "targetLawCodes": [],
-  "textSha256": "14791bf1371ad75729a142ca68aa0ae68f51b7f64f5e8d8ec179322acb2beef7",
+  "textSha256": "9af23fbdb18eedec7fa3f24e04829734d61c10b0d1949ef30413bf71f704d8ac",
   "path": "materials/99200010805.md"
 }

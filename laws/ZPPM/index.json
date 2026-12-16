@@ -1,0 +1,96 @@
+{
+  "law_code": "ZPPM",
+  "law_title": "Закон за посевния и посадъчния материал",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2003-03-07",
+      "path": "versions/2003-03-07.md"
+    },
+    {
+      "date": "2005-06-01",
+      "path": "versions/2005-06-01.md",
+      "diff_from_prev": "diffs/2003-03-07_to_2005-06-01.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2005-06-01_to_2006-07-11.diff"
+    },
+    {
+      "date": "2006-12-04",
+      "path": "versions/2006-12-04.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2006-12-04.diff"
+    },
+    {
+      "date": "2008-04-07",
+      "path": "versions/2008-04-07.md",
+      "diff_from_prev": "diffs/2006-12-04_to_2008-04-07.diff"
+    },
+    {
+      "date": "2008-05-02",
+      "path": "versions/2008-05-02.md",
+      "diff_from_prev": "diffs/2008-04-07_to_2008-05-02.diff"
+    },
+    {
+      "date": "2010-04-02",
+      "path": "versions/2010-04-02.md",
+      "diff_from_prev": "diffs/2008-05-02_to_2010-04-02.diff"
+    },
+    {
+      "date": "2010-06-01",
+      "path": "versions/2010-06-01.md",
+      "diff_from_prev": "diffs/2010-04-02_to_2010-06-01.diff"
+    },
+    {
+      "date": "2011-01-25",
+      "path": "versions/2011-01-25.md",
+      "diff_from_prev": "diffs/2010-06-01_to_2011-01-25.diff"
+    },
+    {
+      "date": "2011-05-23",
+      "path": "versions/2011-05-23.md",
+      "diff_from_prev": "diffs/2011-01-25_to_2011-05-23.diff"
+    },
+    {
+      "date": "2016-04-08",
+      "path": "versions/2016-04-08.md",
+      "diff_from_prev": "diffs/2011-05-23_to_2016-04-08.diff"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "diff_from_prev": "diffs/2016-04-08_to_2017-07-18.diff"
+    },
+    {
+      "date": "2018-02-23",
+      "path": "versions/2018-02-23.md",
+      "diff_from_prev": "diffs/2017-07-18_to_2018-02-23.diff"
+    },
+    {
+      "date": "2019-07-26",
+      "path": "versions/2019-07-26.md",
+      "diff_from_prev": "diffs/2018-02-23_to_2019-07-26.diff"
+    },
+    {
+      "date": "2020-06-19",
+      "path": "versions/2020-06-19.md",
+      "diff_from_prev": "diffs/2019-07-26_to_2020-06-19.diff"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2020-06-19_to_2023-01-01.diff"
+    },
+    {
+      "date": "2023-12-11",
+      "path": "versions/2023-12-11.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-12-11.diff"
+    },
+    {
+      "date": "2026-02-07",
+      "path": "versions/2026-02-07.md",
+      "diff_from_prev": "diffs/2023-12-11_to_2026-02-07.diff"
+    }
+  ]
+}

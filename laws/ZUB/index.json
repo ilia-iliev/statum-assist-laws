@@ -1,0 +1,131 @@
+{
+  "law_code": "ZUB",
+  "law_title": "Закон за убежището и бежанците",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2002-12-03",
+      "path": "versions/2002-12-03.md"
+    },
+    {
+      "date": "2005-04-11",
+      "path": "versions/2005-04-11.md",
+      "diff_from_prev": "diffs/2002-12-03_to_2005-04-11.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2005-04-11_to_2006-07-11.diff"
+    },
+    {
+      "date": "2007-03-01",
+      "path": "versions/2007-03-01.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2007-03-01.diff"
+    },
+    {
+      "date": "2007-07-02",
+      "path": "versions/2007-07-02.md",
+      "diff_from_prev": "diffs/2007-03-01_to_2007-07-02.diff"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2007-07-02_to_2008-01-01.diff"
+    },
+    {
+      "date": "2009-10-19",
+      "path": "versions/2009-10-19.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2009-10-19.diff"
+    },
+    {
+      "date": "2011-05-23",
+      "path": "versions/2011-05-23.md",
+      "diff_from_prev": "diffs/2009-10-19_to_2011-05-23.diff"
+    },
+    {
+      "date": "2013-07-26",
+      "path": "versions/2013-07-26.md",
+      "diff_from_prev": "diffs/2011-05-23_to_2013-07-26.diff"
+    },
+    {
+      "date": "2014-01-01",
+      "path": "versions/2014-01-01.md",
+      "diff_from_prev": "diffs/2013-07-26_to_2014-01-01.diff"
+    },
+    {
+      "date": "2014-11-28",
+      "path": "versions/2014-11-28.md",
+      "diff_from_prev": "diffs/2014-01-01_to_2014-11-28.diff"
+    },
+    {
+      "date": "2015-10-16",
+      "path": "versions/2015-10-16.md",
+      "diff_from_prev": "diffs/2014-11-28_to_2015-10-16.diff"
+    },
+    {
+      "date": "2015-12-25",
+      "path": "versions/2015-12-25.md",
+      "diff_from_prev": "diffs/2015-10-16_to_2015-12-25.diff"
+    },
+    {
+      "date": "2016-01-01",
+      "path": "versions/2016-01-01.md",
+      "diff_from_prev": "diffs/2015-12-25_to_2016-01-01.diff"
+    },
+    {
+      "date": "2016-05-21",
+      "path": "versions/2016-05-21.md",
+      "diff_from_prev": "diffs/2016-01-01_to_2016-05-21.diff"
+    },
+    {
+      "date": "2016-12-09",
+      "path": "versions/2016-12-09.md",
+      "diff_from_prev": "diffs/2016-05-21_to_2016-12-09.diff"
+    },
+    {
+      "date": "2016-12-20",
+      "path": "versions/2016-12-20.md",
+      "diff_from_prev": "diffs/2016-12-09_to_2016-12-20.diff"
+    },
+    {
+      "date": "2016-12-30",
+      "path": "versions/2016-12-30.md",
+      "diff_from_prev": "diffs/2016-12-20_to_2016-12-30.diff"
+    },
+    {
+      "date": "2019-03-01",
+      "path": "versions/2019-03-01.md",
+      "diff_from_prev": "diffs/2016-12-30_to_2019-03-01.diff"
+    },
+    {
+      "date": "2019-04-26",
+      "path": "versions/2019-04-26.md",
+      "diff_from_prev": "diffs/2019-03-01_to_2019-04-26.diff"
+    },
+    {
+      "date": "2020-01-01",
+      "path": "versions/2020-01-01.md",
+      "diff_from_prev": "diffs/2019-04-26_to_2020-01-01.diff"
+    },
+    {
+      "date": "2020-10-19",
+      "path": "versions/2020-10-19.md",
+      "diff_from_prev": "diffs/2020-01-01_to_2020-10-19.diff"
+    },
+    {
+      "date": "2022-04-26",
+      "path": "versions/2022-04-26.md",
+      "diff_from_prev": "diffs/2020-10-19_to_2022-04-26.diff"
+    },
+    {
+      "date": "2024-05-01",
+      "path": "versions/2024-05-01.md",
+      "diff_from_prev": "diffs/2022-04-26_to_2024-05-01.diff"
+    },
+    {
+      "date": "2025-06-30",
+      "path": "versions/2025-06-30.md",
+      "diff_from_prev": "diffs/2024-05-01_to_2025-06-30.diff"
+    }
+  ]
+}

@@ -11,7 +11,7 @@
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "3515849cd5f930b498e208a4cb3888872ac6c15307649045d015aa248d69c7de",
+      "textSha256": "4907bcfd3aff81e5caa1d5b19a95a61aaf62357e760537f31eb5afd89c60345f",
       "path": "materials/99200010801.md"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "idMat": "99200010803",
-      "title": "Закон за ратифициране на Спогодбата между Република България и Република Гърция за избягване на двойното данъчно облагане на доходите и имуществото и на протокола за нейното изменение и допълнение",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Кипър за избягване на двойното данъчно облагане на доходите и имуществото",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
@@ -32,43 +32,73 @@
     },
     {
       "idMat": "99200010804",
+      "title": "Закон за ратифициране на Спогодбата между Република България и Република Гърция за избягване на двойното данъчно облагане на доходите и имуществото и на протокола за нейното изменение и допълнение",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99200010805",
+      "title": "Закон за задължителното депозиране на екземпляри от печатни и други произведения",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "9af23fbdb18eedec7fa3f24e04829734d61c10b0d1949ef30413bf71f704d8ac",
+      "path": "materials/99200010805.md"
+    },
+    {
+      "idMat": "99200010806",
+      "title": "Закон за изменение и допълнение на Закона за лечебните заведения",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZLZ"
+      ],
+      "textSha256": "4f08b5773e1b78fa4feedf559b22f47773ff4a9d232b4ae4a1b5e1fcd82b2c0f",
+      "path": "materials/99200010806.md"
+    },
+    {
+      "idMat": "99200010807",
+      "title": "Закон за изменение и допълнение на Закона за българските документи за самоличност",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "88b218e8914af7202223c1c7cd0497cceaa1847e23ff64fd86868c8b310e2a87",
+      "path": "materials/99200010807.md"
+    },
+    {
+      "idMat": "99200010808",
       "title": "Закон за бюджета на Националната здравноосигурителна каса за 2001 г.",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "638fa461786e5aa04c4911e2462def07c5fca70b0a22c53a26f2d8cbce229c13",
-      "path": "materials/99200010804.md"
+      "textSha256": "cc3857b7faba298b10d526b483c40e3137ceed6c6032d38475fdc346f3980c8d",
+      "path": "materials/99200010808.md"
     },
     {
-      "idMat": "99200010805",
+      "idMat": "99200010809",
       "title": "Закон за бюджета на държавното обществено осигуряване за 2001 г.",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
-      "textSha256": "14791bf1371ad75729a142ca68aa0ae68f51b7f64f5e8d8ec179322acb2beef7",
-      "path": "materials/99200010805.md"
+      "textSha256": "4fda0c059974383e8e6b5d65c77d5acf96aa60024e3474eae216e037f6017d22",
+      "path": "materials/99200010809.md"
     },
     {
-      "idMat": "99200010806",
+      "idMat": "99200010810",
       "title": "Закон за тълкуване на чл. 47 от Закона за чужденците в Република България",
       "issuer": "Народно събрание",
       "kind": "law",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "targetLawCodes": [],
       "textSha256": "3dfac0170c217232213f2361411f9b7921f876ec7785e9e7f58c1177db430291",
-      "path": "materials/99200010806.md"
-    },
-    {
-      "idMat": "99200010807",
-      "title": "Закон за задължителното депозиране на екземпляри от печатни и други произведения",
-      "issuer": "Народно събрание",
-      "kind": "law",
-      "url": "https://dv.parliament.bg/DVWeb/index.faces",
-      "targetLawCodes": [],
-      "textSha256": "a60ca58da5184c1e1be3eceb01a9274ffaa2297ddbeb98dac5f3f2c67bff4e13",
-      "path": "materials/99200010807.md"
+      "path": "materials/99200010810.md"
     }
   ]
 }
