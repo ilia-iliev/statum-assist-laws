@@ -97,9 +97,9 @@ def test_translate_through_the_report():
         created,
     ) == (
         [
-            {"bill": "§ 4", "enacted": "§ 3"},
-            {"bill": None, "enacted": "§ 11"},
-            {"bill": "§ 3", "enacted": None},
+            {"bill": "§ 4", "plenary": "§ 3"},
+            {"bill": None, "plenary": "§ 11"},
+            {"bill": "§ 3", "plenary": None},
         ],
         [],
     )
@@ -108,7 +108,7 @@ def test_translate_through_the_report():
 def test_translate_new_number_named_without_new():
     """'създаването на § 12 ..., както и § 13' names committee numbers the bill never had."""
     assert numbering.translate([("§ 12", False, None)], {"§ 8": "§ 11"}, {"§ 12"}) == (
-        [{"bill": None, "enacted": "§ 12"}],
+        [{"bill": None, "plenary": "§ 12"}],
         [],
     )
 
@@ -118,14 +118,14 @@ def test_translate_flags_what_the_report_does_not_explain_and_takes_the_number_s
     out, issues = numbering.translate(
         [("§ 9", False, None), ("§ 4", False, "§ 5")], {"§ 4": "§ 3"}, set()
     )
-    assert out == [{"bill": "§ 9", "enacted": None}, {"bill": "§ 4", "enacted": "§ 5"}]
+    assert out == [{"bill": "§ 9", "plenary": None}, {"bill": "§ 4", "plenary": "§ 5"}]
     assert issues == ["bill § 9 is not in the report"]
 
 
 def test_translate_without_a_report_takes_numbers_as_said():
     assert numbering.translate(
         [("§ 2", False, None), ("§ 5", False, "§ 4")], None, None
-    ) == ([{"bill": "§ 2", "enacted": "§ 2"}, {"bill": "§ 5", "enacted": "§ 4"}], [])
+    ) == ([{"bill": "§ 2", "plenary": "§ 2"}, {"bill": "§ 5", "plenary": "§ 4"}], [])
 
 
 def test_topic_states_renumbering_of_a_range():
@@ -257,7 +257,7 @@ def test_translate_drops_a_final_number_named_next_to_its_bill_number():
     found = [("§ 102", False, "§ 103"), ("§ 103", False, None), ("§ 102", True, None)]
     moved = {"§ 102": "§ 103"}
     assert numbering.translate(found, moved, {"§ 102"}) == (
-        [{"bill": "§ 102", "enacted": "§ 103"}, {"bill": None, "enacted": "§ 102"}],
+        [{"bill": "§ 102", "plenary": "§ 103"}, {"bill": None, "plenary": "§ 102"}],
         [],
     )
 
@@ -303,7 +303,7 @@ def test_translate_keeps_a_bill_paragraph_the_report_misses_even_if_another_beco
     found = [("§ 46", False, "§ 47"), ("§ 47", False, "§ 48")]
     moved = {"§ 46": "§ 47", "§ 48": "§ 49"}
     assert numbering.translate(found, moved, set()) == (
-        [{"bill": "§ 46", "enacted": "§ 47"}, {"bill": "§ 47", "enacted": None}],
+        [{"bill": "§ 46", "plenary": "§ 47"}, {"bill": "§ 47", "plenary": None}],
         ["bill § 47 is not in the report"],
     )
 
@@ -312,8 +312,8 @@ def test_translate_keeps_articles_numbered_past_the_last_paragraph():
     found = [("чл. 100", False, None), ("§ 1", False, None)]
     moved = {"чл. 100": "чл. 100", "§ 1": "§ 1"}
     assert numbering.translate(found, moved, set())[0] == [
-        {"bill": "чл. 100", "enacted": "чл. 100"},
-        {"bill": "§ 1", "enacted": "§ 1"},
+        {"bill": "чл. 100", "plenary": "чл. 100"},
+        {"bill": "§ 1", "plenary": "§ 1"},
     ]
 
 

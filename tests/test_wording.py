@@ -18,7 +18,7 @@ REPORT = """§ 1. В чл. 5 думата „срок“ се заменя с �
 
 
 def test_committee_texts_take_the_bill_text_it_kept_and_its_own():
-    assert wording.committee_texts(REPORT) == [
+    assert wording.Report(REPORT).committee == [
         ("§ 1", " В чл. 5 думата „срок“ се заменя с „период“."),
         ("§ 3", " В чл. 7 ал. 2 и 3 се отменят."),
         ("§ 2", " В чл. 6 думите „три месеца“ се заменят с „шест месеца“."),
@@ -27,7 +27,7 @@ def test_committee_texts_take_the_bill_text_it_kept_and_its_own():
 
 def test_proposals_in_the_report():
     assert [
-        (wording.proposers(h), t.strip()) for h, t in wording.proposals(REPORT)
+        (wording.proposers(h), t.strip()) for h, t in wording.Report(REPORT).proposals
     ] == [
         (["Петров"], "§ 1. Параграф 1 да отпадне."),
         (["Колева"], "§ … В чл. 9 се създава ал. 4: „(4) Таксата е годишна.“"),

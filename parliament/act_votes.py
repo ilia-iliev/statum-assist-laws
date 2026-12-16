@@ -1,97 +1,107 @@
-"""The plenary votes behind every act Parliament published in the State Gazette.
-
-Act -> bill (bill_index) -> its plenary sittings (bills.plenary) -> the votes on it there (bill_votes)
--> the act's provisions each vote adopted (numbering, through the committee's second-reading report; provisions).
-Writes votes/<id>.json once per vote and votes/acts.json. A run replaces the acts of its period and keeps the others;
-running it again on the same Gazette and parliament.bg data gives the same files.
-"""
+"""Rebuild votes/ for acts published in the given date range, inclusive."""
 
 import argparse
 import json
-import re
 from collections import Counter
 from datetime import date
+from textwrap import shorten
 
-from parliament import (
-    bill_index,
-    bill_votes,
-    bills,
-    fetch,
-    gazette,
-    naming,
-    numbering,
-    provisions,
-    reports,
-    transcript,
-    wording,
-)
-from parliament.jsonfile import dump
+from parliament import bill_index, bill_votes, bills, fetch, gazette, numbering, provisions, reader, reports, wording
 
-NUMBERED = re.compile(r"(?:§|чл\.) (\d+)(?=:| )")  # '§ 5: ...', '10834-12: bill чл. 5 is not in the report'
 OUT = fetch.REPO / "votes"
 ACTS = OUT / "acts.json"
 
 
-def scope(reading, vote, moved, created, returned):
-    """(scope, [numbering issues]): the whole bill at first reading, the returned provisions after a veto,
-    else its paragraphs with their enacted numbers."""
+def linked_act(act):
+    """Find one bill, follow its readings and check the result against the published act."""
+    found, issues = bill_index.match(act)
+    if len(found) == 1:
+        family = bills.bill_family(found[0])
+        final, veto = reports.for_family(family)
+        votes, linked, issues = match_votes(act, family, final, veto)
+        for vote in votes:
+            dump(OUT / f"{vote['id']}.json", vote)
+    else:
+        family, final, veto, votes, linked = [], None, None, [], None
+
+    return {
+        "gazette": {k: act[k] for k in ("issue", "year", "material_id", "url", "published_on")},
+        "title": act["title"],
+        "adopted_on": act["adopted_on"],
+        "bill": bill_entry(family) if family else None,
+        "candidates": [bill_votes.bill_ref(b) for b in found] if len(found) > 1 else None,
+        "report": summary(final),
+        "veto_report": summary(veto),
+        "votes": [v["id"] for v in votes],
+        "provisions": None if issues else linked,
+        "issues": issues,
+    }
+
+
+def match_votes(act, family, final, veto):
+    """Use the listed sittings unless nearby ones resolve more issues."""
+    report = wording.Report(final["text"]) if final else None
+    returned = numbering.returned(veto["text"]) if veto else None
+    listed = bills.plenary(family)
+    votes, linked, issues = attempt(act, family, report, returned, listed)
+
+    # The bill sometimes lists only the day debate began. More sittings can't supply missing Gazette text.
+    if issues and (act["provisions"] or missing(votes, act["adopted_on"])):
+        nearby = bills.adjoining(family) | listed
+        if nearby != listed:
+            more_votes, more_links, remaining = attempt(act, family, report, returned, nearby)
+            if len(remaining) < len(issues):
+                votes, linked, issues = more_votes, more_links, remaining
+
+    if report and not (report.moved or report.created):
+        issues.append(f"report {final['id']} ({final['date']}): no provision numbers found")
+    return votes, linked, issues
+
+
+def attempt(act, family, report, returned, sittings):
+    """A vote can name a provision missing from the report if the floor added it. Check wording before flagging it."""
+    votes, heard, problems = [], {}, []
+    for sten, reading, vote in bill_votes.on_bill(family, act["title"], sittings):
+        named, errors = scope(reading, vote, report, returned)
+        record = bill_votes.vote_record(sten, reading, vote, family[0], named)
+        votes.append(record)
+        if record["result"] == "adopted":
+            problems.extend((record["id"], error) for error in errors)
+        if report and vote["said"] and wording.adds(record):
+            # Debate may read out texts for several votes at once, with procedure votes in between.
+            text, _, _ = reader.sitting(record["sitting_id"])
+            heard[record["id"]] = text[:vote["said"]["pos"]]
+
+    placed = wording.placement(report, act["texts"], votes, heard)
+    linked, unlinked = provisions.link(act["provisions"], votes, placed)
+    issues = missing(votes, act["adopted_on"])
+    issues.extend(f"{vid}: {error}" for vid, error in problems if vid not in placed.floor)
+    return votes, linked, issues + unlinked
+
+
+def scope(reading, vote, report, returned):
+    """First reading votes on the bill; after a veto only the returned provisions are reconsidered."""
     if reading == "first":
         return {"kind": "bill"}, []
     if reading == "after_veto":
-        return {"kind": "provisions", "provisions": [{"bill": None, "enacted": p} for p in returned or []]}, unreturned(returned)
-    found, issues = numbering.translate(numbering.refs(bill_votes.label(vote), vote["said"] and vote["said"]["motion"] or ""), moved, created)
-    return {"kind": "provisions", "provisions": found}, issues
-
-
-def unreturned(returned):
-    if returned is None:
-        return ["no report on the veto says what was returned"]
-    return [] if returned else ["the president returned the whole law"]
-
-
-def on_day(item):
-    return transcript.day(fetch.sten(item[0]))
-
-
-def votes_on(bill, title, report, veto, sittings):
-    """(vote records, [numbering issues], {vote id: where the transcript announces it, or None}) on the bill
-    and the bills merged into it in the sittings {sten_id: reading}, procedure and competing bills left out."""
-    family = bills.bill_family(bill["L_Act_id"])
-    pattern = naming.any_of([title] + [b["L_ActL_title"] for b in family])
-    moved, created, issues = numbered_by(report)
-    returned = numbering.returned(veto["text"]) if veto else None
-    out, spoken = [], {}
-    for sten_id, reading in sorted(sittings.items(), key=on_day):
-        sten = fetch.sten(sten_id)
-        for vote, reading_ in bill_votes.sitting_votes(sten_id, reading, pattern):
-            if bill_votes.procedural(vote) or (
-                reading_ == "first" and bill_votes.foreign(vote, family)
-            ):
-                continue
-            found, said = scope(reading_, vote, moved, created, returned)
-            rec = bill_votes.vote_record(sten, int(bill["A_ns_folder"]), reading_, vote, bill_votes.bill_ref(bill), found)
-            out.append(rec)
-            spoken[rec["id"]] = vote["said"] and vote["said"]["pos"]
-            if rec["result"] == "adopted":  # a rejected proposal may name a number the report never had
-                issues += [f"{rec['id']}: {i}" for i in said]
-    return out, issues, spoken
-
-
-def numbered_by(report):
-    """(bill number -> final number, new final numbers, [issues]) from the report; none when it numbers nothing,
-    e.g. one part of a report filed in parts, and the votes keep the numbers they name."""
-    if not report:
-        return None, None, []
-    moved, created = numbering.from_report(report["text"])
-    if moved or created:
-        return moved, created, []
-    return None, None, [f"report {report['id']} of {report['date']} numbers none of the bill's provisions"]
+        refs = [{"bill": None, "plenary": p} for p in returned or []]
+        issues = []
+        if returned is None:
+            issues.append("no veto report identifies the returned provisions")
+        elif not returned:
+            issues.append("the president returned the whole law")
+    else:
+        motion = vote["said"]["motion"] if vote["said"] else ""
+        named = numbering.refs(bill_votes.label(vote), motion)
+        moved, created = (report.moved, report.created) if report else (None, None)
+        refs, issues = numbering.translate(named, moved, created)
+    return {"kind": "provisions", "provisions": refs}, issues
 
 
 def missing(votes, adopted_on):
-    """What the votes found on an act's bill leave out: any vote, a reading, the day the act was adopted."""
+    """Check both readings and the adoption date printed in the Gazette."""
     if not votes:
-        return ["no vote in the bill's plenary sittings names it"]
+        return ["no votes found for this bill in the sittings checked"]
     adopted = {v["reading"] for v in votes if v["result"] == "adopted"}
     issues = [f"no {r}-reading vote on the bill was adopted" for r in ("first", "second") if r not in adopted]
     if adopted_on and adopted_on not in {v["voted_at"][:10] for v in votes}:
@@ -99,74 +109,8 @@ def missing(votes, adopted_on):
     return issues
 
 
-def unmatched(act, found):
-    """Why the act has no one bill it was passed from."""
-    if len(found) > 1:
-        return [f"bills {', '.join(str(b['L_Act_id']) for b in found)} all name this act's Gazette issue"]
-    if found:
-        return []
-    titled = bill_index.same_title(act)
-    if not titled:
-        return ["no parliament.bg bill is titled like the act"]
-    return [f"bill {i} has the act's title, but {bill_index.mismatch(fetch.bill(i), act)}" for i in titled]
-
-
-def placement(act, report, votes, said):
-    """Where each committee provision and each provision the plenary added went in the Gazette, by wording."""
-    if not (report and act["texts"]):
-        return provisions.Placement()
-    published = list(act["texts"].items())
-    placed = wording.align(wording.committee_texts(report["text"]), published)
-    unplaced = [(p, t) for p, t in published if p not in placed.values()]
-    moved, created = numbering.from_report(report["text"])
-    floor = wording.floor(unplaced, sources(votes, said, wording.proposals(report["text"]), wording.bill_texts(report["text"])))
-    return provisions.Placement(placed, moved, created, floor)
-
-
-def sources(votes, said, proposed, drafts):
-    """{vote id: ([its own texts], the sitting's transcript up to it, labels it names, creates)} for votes that may
-    have added a provision on the floor.
-
-    Its own texts: the chair's motion, the report's proposals by an MP it names, the bill's text of a provision
-    the report drops. The transcript: a debate may read texts for many votes to come, procedure votes between.
-    """
-    return {
-        v["id"]: (
-            [v.get("motion") or ""] + by_proposer(v, proposed) + dropped(v, drafts),
-            heard(v, said),
-            {p for p in provisions.enacted(v) if p},
-            bool(numbering.CREATES.search(v.get("motion") or "")),
-        )
-        for v in votes
-        if adds(v)
-    }
-
-
-def heard(vote, said):
-    """The sitting's transcript up to the vote."""
-    return transcript.text(fetch.sten(vote["sitting_id"]))[: said[vote["id"]]] if said[vote["id"]] else ""
-
-
-def by_proposer(vote, proposed):
-    named = f"{vote.get('topic') or ''} {vote.get('motion') or ''}"
-    return [t for h, t in proposed if any(re.search(rf"\b{name}\b", named) for name in wording.proposers(h))]
-
-
-def dropped(vote, drafts):
-    return [t for e in vote["scope"].get("provisions", []) if e["bill"] and not e["enacted"] for t in drafts.get(e["bill"], [])]
-
-
-def adds(vote):
-    """An adopted proposal, or a text the report has no number for."""
-    return (
-        vote["reading"] == "second"
-        and vote["result"] == "adopted"
-        and (vote["kind"] == "proposal" or None in provisions.enacted(vote))
-    )
-
-
-def bill_entry(bill):
-    family = bills.bill_family(bill["L_Act_id"])
+def bill_entry(family):
+    bill = family[0]
     return {
         **bill_votes.bill_ref(bill),
         "title": bill["L_ActL_title"],
@@ -175,39 +119,11 @@ def bill_entry(bill):
     }
 
 
-def act_entry(act, found, report, veto, votes, issues, placed):
-    """The act's record: its provisions linked to the votes that adopted them, unless any issue is open."""
-    linked, unlinked = provisions.link(act["provisions"], votes, placed) if len(found) == 1 else (None, [])
-    issues = [i for i in issues if i.split(":")[0] not in placed.floor] + unlinked  # the wording placed it
-    return {
-        "gazette": {
-            k: act[k] for k in ("issue", "year", "material_id", "url", "published_on")
-        },
-        "title": act["title"],
-        "adopted_on": act["adopted_on"],
-        "bill": bill_entry(found[0]) if len(found) == 1 else None,
-        "candidates": [bill_votes.bill_ref(b) for b in found]
-        if len(found) > 1
-        else None,
-        "report": summary(report),
-        "veto_report": summary(veto),
-        "votes": [v["id"] for v in votes],
-        "provisions": None if issues else linked,
-        "issues": issues,
-    }
-
-
 def summary(report):
     return report and {k: report[k] for k in ("id", "date", "committee", "stage")}
 
 
-def key(entry):
-    g = entry["gazette"]
-    return (g["published_on"], g["year"], g["issue"], g["material_id"])
-
-
 def run(acts):
-    """[act entry] for each act, writing its votes as it goes."""
     out = []
     for act in acts:
         try:
@@ -216,40 +132,27 @@ def run(acts):
             e.add_note(f"while reading the votes on {act['issue']}/{act['year']} {act['material_id']} {act['title']}")
             raise
         out.append(entry)
-        print(
-            f"{act['issue']}/{act['year']} {act['material_id']}: {'1 bill' if entry['bill'] else 'no bill'}, {len(entry['votes'])} votes, "
-            f"{'linked' if entry['provisions'] else f'{len(entry['issues'])} issues'}  {act['title'][:70]}"
-        )
+        status = "unresolved" if entry["issues"] else "linked"
+        title = shorten(act["title"], width=80, placeholder="…")
+        print(f"{act['issue']}/{act['year']} {act['material_id']}: {len(entry['votes'])} votes, {status}  {title}")
     return out
 
 
-def linked_act(act):
-    """The act's entry, its votes written to OUT. An act with issues is tried again with the sittings near its
-    bill's plenary stages, and takes them when they leave fewer issues."""
-    found = bill_index.bills(act)
-    family = bills.bill_family(found[0]["L_Act_id"]) if len(found) == 1 else []
-    report, veto = (reports.final(family), reports.veto(family)) if family else (None, None)
-    listed = bills.plenary(found[0]["L_Act_id"]) if family else {}
-    entry, votes = attempt(act, found, family, report, veto, listed)
-    if entry["issues"] and family:
-        near = attempt(act, found, family, report, veto, bills.adjoining(found[0]["L_Act_id"]) | listed)
-        entry, votes = min((entry, votes), near, key=lambda t: len(t[0]["issues"]))
-    for v in votes:
-        dump(OUT / f"{v['id']}.json", v)
-    return entry
-
-
-def attempt(act, found, family, report, veto, sittings):
-    """(the act's entry, its votes) from the votes in the sittings {sten_id: reading}."""
-    votes, issues, said = votes_on(found[0], act["title"], report, veto, sittings) if family else ([], [], {})
-    issues = unmatched(act, found) + (missing(votes, act["adopted_on"]) if family else []) + issues
-    return act_entry(act, found, report, veto, votes, issues, placement(act, report, votes, said)), votes
+def dump(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
 def merged(entries, since, until):
-    """This run's entries and the stored ones published outside its period, oldest first."""
+    """Keep acts outside this run's publication dates."""
     stored = json.loads(ACTS.read_text())["acts"] if ACTS.exists() else []
-    return sorted([e for e in stored if not since <= e["gazette"]["published_on"] <= until] + entries, key=key)
+    kept = [e for e in stored if not since <= e["gazette"]["published_on"] <= until]
+    return sorted(kept + entries, key=key)
+
+
+def key(entry):
+    g = entry["gazette"]
+    return (g["published_on"], g["year"], g["issue"], g["material_id"])
 
 
 def prune(entries):
@@ -261,46 +164,24 @@ def prune(entries):
 
 
 def report(entries, ran):
-    shared = {
-        v: n
-        for v, n in Counter(v for e in entries for v in e["votes"]).items()
-        if n > 1
-    }
-    print(
-        f"\n{len(ran)} acts, {sum(bool(e['bill']) for e in ran)} with a bill, {sum(len(e['votes']) for e in ran)} votes, "
-        f"{sum(bool(e['provisions']) for e in ran)} linked to provisions, {sum(bool(e['issues']) for e in ran)} with issues, {fetch.requests} requests"
-    )
+    matched = sum(bool(e["bill"]) for e in ran)
+    linked = sum(bool(e["provisions"]) for e in ran)
+    votes = sum(len(e["votes"]) for e in ran)
+    print(f"\nActs: {len(ran)} ({matched} matched to bills, {linked} fully linked, {len(ran) - linked} unresolved)")
+    print(f"Votes: {votes}  Requests: {fetch.requests}")
     for e in ran:
-        for i in collapsed(e["issues"]):
-            print(f"{e['gazette']['issue']}/{e['gazette']['year']} {e['title'][:50]}: {i}")
-    for v, n in sorted(shared.items()):
-        print(f"vote {v} is claimed by {n} acts")
-
-
-def collapsed(issues):
-    """Issues that differ only in consecutive provision numbers, as one: '§ 1–3: no vote adopted its text'."""
-    runs = []  # [template, first, last]
-    for issue in issues:
-        m = NUMBERED.search(issue)
-        if not m:
-            runs.append([issue, None, None])
-            continue
-        template, n = issue[: m.start(1)] + "\0" + issue[m.end(1) :], int(m[1])
-        if runs and runs[-1][0] == template and runs[-1][2] == n - 1:
-            runs[-1][2] = n
-        else:
-            runs.append([template, n, n])
-    return [t if a is None else t.replace("\0", str(a) if a == b else f"{a}–{b}") for t, a, b in runs]
+        g = e["gazette"]
+        for issue in e["issues"]:
+            print(f"{g['issue']}/{g['year']} {g['material_id']}: {issue}")
+    for vote, count in Counter(v for e in entries for v in e["votes"]).items():
+        if count > 1:
+            print(f"vote {vote} is claimed by {count} acts")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--since",
-        default=gazette.FIRST,
-        help="first Gazette publication date, YYYY-MM-DD",
-    )
-    parser.add_argument("--until", default=date.today().isoformat(), help="last Gazette publication date, YYYY-MM-DD")
+    parser.add_argument("--since", metavar="YYYY-MM-DD", default=gazette.FIRST, help="first publication date (default: %(default)s)")
+    parser.add_argument("--until", metavar="YYYY-MM-DD", default=date.today().isoformat(), help="last publication date (default: today)")
     args = parser.parse_args()
     since = max(args.since, gazette.FIRST)
     ran = run(gazette.acts(since, args.until))

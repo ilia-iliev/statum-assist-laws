@@ -2,7 +2,7 @@ from parliament import provisions
 
 
 def vote(
-    id, enacted, kind="text", result="adopted", revote=False, reading="second", topic=None
+    id, plenary, kind="text", result="adopted", revote=False, reading="second", topic=None
 ):
     """A vote record as bill_votes.vote_record stores it: no topic or motion when the sitting had none."""
     rec = {
@@ -14,7 +14,7 @@ def vote(
         "topic": topic,
         "scope": {
             "kind": "provisions",
-            "provisions": [{"bill": None, "enacted": e} for e in enacted],
+            "provisions": [{"bill": None, "plenary": p} for p in plenary],
         },
     }
     return {k: v for k, v in rec.items() if v is not None}
@@ -95,6 +95,29 @@ def test_a_single_article_act_takes_the_votes_naming_no_paragraph():
     ]
 
 
+def test_a_title_vote_does_not_adopt_the_sole_paragraph():
+    title = vote("11106-6", [], topic="ЗД - второ гласуване - наименование")
+    text = vote("11106-8", ["параграф единствен"])
+    assert provisions.link(["параграф единствен"], [title, text]) == (
+        [{"provision": "параграф единствен", "votes": ["11106-8"], "related": []}], []
+    )
+    assert provisions.link(["параграф единствен"], [title])[0] is None
+
+
+def test_a_title_vote_identified_only_by_the_chair_is_not_a_text_vote():
+    title = vote("1", [])
+    title["motion"] = "Подлагам на гласуване наименованието на законопроекта."
+    assert provisions.link(["член единствен"], [title])[0] is None
+
+
+def test_an_unnumbered_proposal_is_not_about_the_sole_paragraph_by_default():
+    text = vote("11107-6", ["параграф единствен"], topic="наименование, параграф единствен")
+    proposal = vote("11107-7", [], kind="proposal", result="rejected")
+    assert provisions.link(["параграф единствен"], [text, proposal]) == (
+        [{"provision": "параграф единствен", "votes": ["11107-6"], "related": []}], []
+    )
+
+
 def test_gaps_and_strays_are_issues():
     votes = [vote("1", ["§ 1"]), vote("2", ["§ 4"]), vote("3", [None])]
     assert provisions.link(["§ 1", "§ 2"], votes) == (
@@ -117,7 +140,7 @@ def test_no_gazette_text_is_an_issue():
 def test_gazette_text_without_provisions_is_an_issue():
     assert provisions.link([], [vote("1", [])]) == (
         None,
-        ["the Gazette text has no provisions"],
+        ["no provisions found in the Gazette text"],
     )
 
 
@@ -125,7 +148,7 @@ def test_a_revote_that_repeats_nothing_is_an_issue():
     votes = [vote("32", ["§ 5"]), vote("33", [], revote=True)]
     assert provisions.link(["§ 5"], votes) == (
         None,
-        ["33: a revote of no earlier vote on the same provisions"],
+        ["33: no earlier vote matches this revote"],
     )
 
 
@@ -248,14 +271,14 @@ def test_a_vote_after_a_veto_readopts_the_returned_provisions_by_their_gazette_n
 def test_wording_places_committee_provisions_after_one_the_plenary_added():
     committee = vote("47", [], topic="параграф 10 - 11 - нови")
     committee["scope"]["provisions"] = [
-        {"bill": None, "enacted": "§ 10"},
-        {"bill": None, "enacted": "§ 11"},
+        {"bill": None, "plenary": "§ 10"},
+        {"bill": None, "plenary": "§ 11"},
     ]
     kept = vote("49", [])
-    kept["scope"]["provisions"] = [{"bill": "§ 4", "enacted": "§ 12"}]
+    kept["scope"]["provisions"] = [{"bill": "§ 4", "plenary": "§ 12"}]
     stated = vote("50", [])
     stated["scope"]["provisions"] = [
-        {"bill": "§ 5", "enacted": "§ 14"}
+        {"bill": "§ 5", "plenary": "§ 14"}
     ]  # the chair renumbered it on the floor
     added = vote("44", [], kind="proposal")
     placement = provisions.Placement(

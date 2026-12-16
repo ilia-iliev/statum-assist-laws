@@ -71,17 +71,18 @@ def test_a_bill_naming_no_issue_yet_was_passed_as_an_act_without_text_published_
     assert not passed_as(bill, {"adopted_on": None, "published_on": "2026-03-11"})
 
 
-def test_a_like_titled_bill_adopted_long_before_an_act_without_text_says_so():
+def test_adoption_outside_the_publication_window():
     bill = {"L_Act_dv_iss": "", "L_Act_date2": "2026-03-12 00:00:00"}
     assert bill_index.mismatch(bill, {"adopted_on": None, "published_on": "2026-04-27"}) == (
-        "it names no Gazette issue yet and was adopted on 2026-03-12, not within 30 days before the act was published on 2026-04-27")
+        "adopted on 2026-03-12, outside the 30 days before publication on 2026-04-27"
+    )
 
 
-def test_a_like_titled_bill_naming_no_issue_misses_an_act_adopted_another_day():
+def test_adoption_dates_disagree():
     bill = {"L_Act_dv_iss": "", "L_Act_date2": "2026-03-12 00:00:00"}
-    assert bill_index.mismatch(bill, {"adopted_on": "2026-03-19"}) == "it names no Gazette issue yet and was adopted on 2026-03-12, the act on 2026-03-19"
+    assert bill_index.mismatch(bill, {"adopted_on": "2026-03-19"}) == "adopted on 2026-03-12, expected 2026-03-19"
 
 
-def test_a_like_titled_bill_with_no_adoption_date_says_so():
+def test_missing_issue_and_adoption_date():
     bill = {"L_Act_dv_iss": "", "L_Act_date2": "0001-01-01 00:00:00"}
-    assert bill_index.mismatch(bill, {"adopted_on": "2023-12-07"}) == "it names no Gazette issue or adoption date yet"
+    assert bill_index.mismatch(bill, {"adopted_on": "2023-12-07"}) == "no Gazette issue or adoption date listed"

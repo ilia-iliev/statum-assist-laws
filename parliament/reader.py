@@ -352,14 +352,16 @@ def halls_summed(first, second):
     return vote
 
 
-def votes(sten_id):
-    """[vote] for one sitting, in the order they were held."""
+@cache
+def sitting(sten_id):
+    """Transcript, announcements and roll calls, shared by every bill debated at this sitting."""
     sten = fetch.sten(sten_id)
-    said = transcript.votes(transcript.text(sten))
+    text = transcript.text(sten)
+    said = transcript.votes(text)
     found = chosen(sten, said)
     groups, members = merged(found["groups"]), merged(found["members"])
     filed = [
         roll_call(n, groups.get(n), members.get(n))
         for n in sorted(groups.keys() | members.keys())
     ]
-    return attach(filed, said, found["summary"])
+    return text, said, attach(filed, said, found["summary"])

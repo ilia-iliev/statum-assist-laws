@@ -9,6 +9,7 @@ Votes after a veto name provisions by the numbers of the law as adopted.
 import re
 from dataclasses import dataclass, field
 
+TITLE = re.compile(r"\b(?:наименование|заглавие)", re.IGNORECASE)
 UNNUMBERED = re.compile(
     r"параграф\s*(?:\.{2,}|…)", re.IGNORECASE
 )  # a proposal for a new paragraph
@@ -26,13 +27,11 @@ class Placement:
     placed: dict = field(default_factory=dict)  # committee label -> Gazette label
     moved: dict = field(default_factory=dict)  # bill label -> committee label
     created: set = field(default_factory=set)  # committee labels of new provisions
-    floor: dict = field(
-        default_factory=dict
-    )  # vote id -> Gazette labels of the provisions it added
+    floor: dict = field(default_factory=dict)  # vote id -> Gazette labels it added
 
     def number(self, entry, down):
         """The Gazette's number for a provision a vote names."""
-        p = entry["enacted"]
+        p = entry["plenary"]
         return (
             self.placed[p]
             if p in self.placed and self.by_committee(entry)
@@ -42,12 +41,12 @@ class Placement:
     def by_committee(self, entry):
         """The vote names the provision by the committee's number, not one the chair gave it on the floor.
         A proposal adding a provision of its own is placed by its wording, before this is asked."""
-        b, p = entry["bill"], entry["enacted"]
+        b, p = entry["bill"], entry["plenary"]
         return self.moved.get(b) == p if b else p in self.created
 
 
-def enacted(vote):
-    return [p["enacted"] for p in vote["scope"].get("provisions", [])]
+def plenary_numbers(vote):
+    return [p["plenary"] for p in vote["scope"].get("provisions", [])]
 
 
 def deciding(votes):
@@ -57,7 +56,7 @@ def deciding(votes):
     for v in votes:
         if v["reading"] in ("second", "after_veto") and v["kind"] == "text":
             if v["revote"]:
-                out = [d for d in out if (enacted(d), stem(d)) != (enacted(v), stem(v))]
+                out = [d for d in out if (plenary_numbers(d), stem(d)) != (plenary_numbers(v), stem(v))]
             if v["result"] == "adopted":
                 out.append(v)
     return out
@@ -65,12 +64,12 @@ def deciding(votes):
 
 def voted_down(votes, decided):
     """Provisions the plenary rejected, or dropped on a proposal, and no vote adopted."""
-    adopted = {p for v in decided if v["reading"] == "second" for p in enacted(v)}
+    adopted = {p for v in decided if v["reading"] == "second" for p in plenary_numbers(v)}
     return {
         p
         for v in votes
         if v["reading"] == "second" and drops(v)
-        for p in enacted(v)
+        for p in plenary_numbers(v)
         if p and p not in adopted
     }
 
@@ -110,11 +109,11 @@ def orphan_revotes(votes):
             and v["reading"] == "second"
             and not any(
                 e["kind"] == v["kind"]
-                and (enacted(e) == enacted(v) or stem(e) == stem(v) != "")
+                and (plenary_numbers(e) == plenary_numbers(v) or stem(e) == stem(v) != "")
                 for e in votes[:i]
             )
         ):
-            yield f"{v['id']}: a revote of no earlier vote on the same provisions"
+            yield f"{v['id']}: no earlier vote matches this revote"
 
 
 def stem(vote):
@@ -134,27 +133,39 @@ def floor_additions(votes):
 def gazette_numbers(vote, down, placement):
     """The Gazette's numbers for the provisions the vote names, or added on the floor."""
     if vote["reading"] == "after_veto":
-        return enacted(vote)
+        return plenary_numbers(vote)
     if vote["id"] in placement.floor:
         return placement.floor[vote["id"]]
     return [placement.number(e, down) for e in vote["scope"].get("provisions", [])]
 
 
-def covers(vote, provision, single, down, placement):
-    return provision in gazette_numbers(vote, down, placement) or (
-        single and vote["reading"] == "second" and not enacted(vote)
+def unnamed_text(vote):
+    """A sole article may be put to a vote without a number. Its title is voted on separately."""
+    return (
+        vote["reading"] == "second" and vote["kind"] == "text"
+        and not TITLE.search(f"{vote.get('topic', '')} {vote.get('motion', '')}")
     )
 
 
-def strays(decided, provisions, down, placement):
-    for v in decided:
-        if v["id"] in placement.floor:
-            continue
-        for p, g in zip(enacted(v), gazette_numbers(v, down, placement)):
-            if p is None:
-                yield f"{v['id']}: adopted a bill paragraph the report drops"
-            elif g not in provisions:
-                yield f"{v['id']}: adopted {g}, which the act does not have"
+def by_provision(provisions, votes, decided, placement):
+    """Group votes by Gazette number and check that every adopted text exists in the act."""
+    down = voted_down(votes, decided)
+    grouped = {p: [] for p in provisions}
+    issues = []
+    for vote in votes:
+        numbers = gazette_numbers(vote, down, placement)
+        if not numbers and len(provisions) == 1 and unnamed_text(vote):
+            numbers = provisions
+        for p in dict.fromkeys(numbers):
+            if p in grouped:
+                grouped[p].append(vote)
+        if vote in decided and vote["id"] not in placement.floor:
+            for named, published_as in zip(plenary_numbers(vote), numbers):
+                if named is None:
+                    issues.append(f"{vote['id']}: adopted a bill paragraph the report drops")
+                elif published_as not in grouped:
+                    issues.append(f"{vote['id']}: adopted {published_as}, which the act does not have")
+    return grouped, issues
 
 
 def link(provisions, votes, placement=None):
@@ -162,17 +173,13 @@ def link(provisions, votes, placement=None):
     if provisions is None:
         return None, ["no Gazette text to check against"]
     if not provisions:
-        return None, ["the Gazette text has no provisions"]
+        return None, ["no provisions found in the Gazette text"]
     placement = placement or Placement()
-    decided, single = deciding(votes), len(provisions) == 1
-    down = voted_down(votes, decided)
-    out = [entry(p, votes, decided, single, down, placement) for p in provisions]
-    issues = [
-        f"{p['provision']}: no vote adopted its text" for p in out if not p["votes"]
-    ]
-    issues += list(strays(decided, provisions, down, placement)) + list(
-        orphan_revotes(votes)
-    )
+    decided = deciding(votes)
+    grouped, strays = by_provision(provisions, votes, decided, placement)
+    out = [entry(p, grouped[p], decided) for p in provisions]
+    issues = [f"{p['provision']}: no vote adopted its text" for p in out if not p["votes"]]
+    issues += strays + list(orphan_revotes(votes))
     issues += [i for v, i in floor_additions(votes) if v not in placement.floor]
     issues += list(contested(votes, placement))
     return (None if issues else out), issues
@@ -190,9 +197,8 @@ def contested(votes, placement):
             yield f"{p}: its wording matches several votes that added provisions on the floor"
 
 
-def entry(provision, votes, decided, single, down, placement):
+def entry(provision, on, decided):
     """The votes that adopted the provision: its text votes, else the proposals the plenary adopted on it."""
-    on = [v for v in votes if covers(v, provision, single, down, placement)]
     chosen = [v for v in on if v in decided] or [v for v in on if adopted_proposal(v)]
     return {
         "provision": provision,

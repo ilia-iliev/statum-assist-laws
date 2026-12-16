@@ -19,11 +19,6 @@ def adopted_on(body):
     return m and date(int(m[3]), MONTHS.index(m[2].lower()) + 1, int(m[1])).isoformat()
 
 
-def provisions(body):
-    """The act's own paragraphs and articles, in order; quoted text it inserts into other laws left out."""
-    return [label for label, _ in sections(body)]
-
-
 def sections(body):
     """[(label, text)] of the act's own paragraphs and articles, in order.
 
@@ -54,6 +49,7 @@ def following(found, label):
 
 def act(folder, issue, m):
     body = (folder / m["path"]).read_text() if "path" in m else None
+    texts = sections(body) if body is not None else None
     return {
         "issue": issue["number"],
         "year": issue["year"],
@@ -62,8 +58,8 @@ def act(folder, issue, m):
         "url": m["url"],
         "published_on": issue["publishedAt"],
         "adopted_on": body and adopted_on(body),
-        "provisions": body and provisions(body),
-        "texts": body and dict(sections(body)),
+        "provisions": [label for label, _ in texts] if texts is not None else None,
+        "texts": texts,
     }
 
 

@@ -7,7 +7,7 @@ A provision the plenary added is found in what was read or proposed before the v
 
 import re
 
-from parliament import numbering
+from parliament import numbering, provisions
 
 WORD = re.compile(r"[а-яa-z0-9]+")
 SHINGLE = 3  # words
@@ -50,52 +50,37 @@ def label(m):
     return f"{'§' if m[1] == '§' else 'чл.'} {m[2]}"
 
 
-def committee_texts(report):
-    """[(final label, text)] in the report's order: the bill's text where the committee kept it, else its own."""
-    return [(f, c[1]) for f, c in read(report).out]
-
-
-def bill_texts(report):
-    """{bill label: [texts]}: every variant of each of the bill's provisions the report quotes."""
-    out = {}
-    for b, c in read(report).drafts:
-        out.setdefault(b, []).append(c[1])
-    return out
-
-
-def read(report):
-    reading = Reading()
-    for line in report.splitlines():
-        reading.read(line.strip())
-    return reading
-
-
-class Reading:
+class Report:
     """A report read line by line.
 
     Each block gives the bill's text of a provision, MPs' proposals on it, then the committee's statement on it,
     with the committee's own text after the statement if it gives one.
     """
 
-    def __init__(self):
-        self.out, self.bill, self.want, self.drafts = [], {}, set(), []
+    def __init__(self, text):
+        self.moved, self.created = numbering.from_report(text)
+        self.out, self.bill, self.want, self.drafts = [], {}, set(), {}
         self.chunk, self.proposal, self.depth, self.last_bill = None, False, 0, None
+        self.proposals = []
+        for line in text.splitlines():
+            self.read(line.strip())
+        self.committee = [(label, chunk[1]) for label, chunk in self.out]
 
     def read(self, s):
-        m = START.match(s)
         if numbering.STATEMENT.match(s):
             self.statement(s)
-        elif m and self.starts(label(m), s):
-            self.start(label(m), s[m.end() :])
         elif SETTLED.match(s):
             self.close()
             self.proposal = False
         elif PROPOSAL.match(s):
             self.close()
             self.want, self.proposal = set(), True
-        elif self.depth == 0 and BREAK.match(
-            s
-        ):  # a heading: the committee's text may follow it
+            self.proposals.append([s, ""])
+        elif self.proposal:
+            self.proposals[-1][1] += "\n" + s
+        elif (m := START.match(s)) and self.starts(label(m), s):
+            self.start(label(m), s[m.end() :])
+        elif self.depth == 0 and BREAK.match(s):  # the committee's text may follow a heading
             self.close()
         elif self.chunk:
             self.chunk[1] += "\n" + s
@@ -127,9 +112,9 @@ class Reading:
         if label in self.want:
             self.want.discard(label)
             self.out.append((label, self.chunk))
-        elif not self.proposal:
+        else:
             self.bill.setdefault(label, self.chunk)
-            self.drafts.append((label, self.chunk))
+            self.drafts.setdefault(label, []).append(self.chunk)
             self.last_bill = label
 
     def after(self):
@@ -222,19 +207,39 @@ def backtrack(best, committee, published, a, b):
     return reversed(out)
 
 
-def proposals(report):
-    """[(heading, text)] of the MPs' proposals in the report, rejected ones too: the plenary may adopt them."""
-    out, reading = [], False
-    for line in report.splitlines():
-        s = line.strip()
-        if PROPOSAL.match(s):
-            out.append([s, ""])
-            reading = True
-        elif numbering.STATEMENT.match(s) or SETTLED.match(s):
-            reading = False
-        elif reading:
-            out[-1][1] += "\n" + s
-    return [tuple(p) for p in out]
+def placement(report, published, votes, heard):
+    """Align committee texts first. Only unmatched Gazette texts need a search of floor proposals."""
+    if not published or not report:
+        return provisions.Placement()
+    placed = align(report.committee, published)
+    unplaced = [(p, t) for p, t in published if p not in placed.values()]
+    additions = floor(unplaced, sources(votes, heard, report)) if unplaced else {}
+    return provisions.Placement(placed, report.moved, report.created, additions)
+
+
+def adds(vote):
+    """An adopted proposal, or a text the report has no number for."""
+    return (
+        vote["reading"] == "second" and vote["result"] == "adopted"
+        and (vote["kind"] == "proposal" or None in provisions.plenary_numbers(vote))
+    )
+
+
+def sources(votes, heard, report):
+    """What was put to the vote: motion, named MPs' proposals, and bill texts dropped by the committee."""
+    out = {}
+    for vote in votes:
+        if not adds(vote):
+            continue
+        motion = vote.get("motion", "")
+        named = f"{vote.get('topic', '')} {motion}"
+        own = [motion] + [t for h, t in report.proposals if any(re.search(rf"\b{name}\b", named) for name in proposers(h))]
+        for ref in vote["scope"]["provisions"]:
+            if ref["bill"] and not ref["plenary"]:
+                own.extend(text for _, text in report.drafts.get(ref["bill"], []))
+        labels = set(provisions.plenary_numbers(vote)) - {None}
+        out[vote["id"]] = own, heard.get(vote["id"], ""), labels, bool(numbering.CREATES.search(motion))
+    return out
 
 
 def proposers(heading):

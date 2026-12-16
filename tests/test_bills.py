@@ -15,6 +15,6 @@ def test_sittings_near_a_reading_are_searched_but_not_past_the_other_reading(mon
         stage("зала първо гласуване", "2024-02-16", 10861), stage("зала второ гласуване", "2024-02-23", 10864)]}
     held = {"2024-02-08": 10858, "2024-02-14": 10859, "2024-02-16": 10861, "2024-02-21": 10862,
             "2024-02-23": 10864, "2024-03-01": 10867, "2024-03-02": 10868}
-    monkeypatch.setattr(bills.fetch, "bill", lambda bill_id: bill)
     monkeypatch.setattr(bills.fetch, "sittings", lambda y, m: [{"t_id": i, "t_date": d} for d, i in held.items() if d.startswith(f"{y}-{m:02}")])
-    assert bills.adjoining(1) == {10859: "first", 10861: "first", 10862: "first", 10864: "second", 10867: "second"}
+    assert bills.plenary([bill]) == {10861: "first", 10864: "second"}
+    assert bills.adjoining([bill]) == {10859: "first", 10861: "first", 10862: "first", 10864: "second", 10867: "second"}

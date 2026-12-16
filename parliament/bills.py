@@ -7,8 +7,7 @@ EARLY_ASSEMBLY = "40"  # texts read one day, voted on a later one
 NEAR = timedelta(7)  # a debate the record lists on one day may have been voted on another this close
 
 
-def bill_family(bill_id):
-    main = fetch.bill(bill_id)
+def bill_family(main):
     return [main] + [fetch.bill(u["L_Act_id"]) for u in main["union_list"]]
 
 
@@ -34,19 +33,19 @@ def sitting_id(stage):
     return stage["Pl_Sten_id"] if stage["Pl_Sten_id"] not in (0, 1, None) else None
 
 
-def stages(bill_id):
+def stages(family):
     """(bill, stage record, stage name) for every plenary stage of the bill and of the bills merged into it."""
-    for b in bill_family(bill_id):
+    for b in family:
         for a in b["activity"]:
             stage = a["L_Act_St2_name"] or a["L_Act_St_name"]
             if "зала" in stage:
                 yield b, a, stage
 
 
-def plenary(bill_id):
+def plenary(family):
     """{sten_id: reading} for every plenary stage of the bill and of the bills merged into it."""
     found = {}
-    for b, a, stage in stages(bill_id):
+    for b, a, stage in stages(family):
         ids = [sitting_id(a)] if sitting_id(a) else [
             s for d in days_around(date.fromisoformat(a["L_Act_St_date"]), b["A_ns_folder"]) for s in sittings_on(d)
         ]
@@ -55,11 +54,13 @@ def plenary(bill_id):
     return found
 
 
-def adjoining(bill_id):
-    """{sten_id: reading} for the sittings within NEAR of a reading's plenary stages, short of the other reading's:
-    the record may list only the day a debate began, or ended. Between the readings, the first's."""
+def adjoining(family):
+    """A bill may list only the first or last day of debate. Check nearby sittings too.
+
+    Don't cross into the other reading. If the search windows overlap, prefer first reading.
+    """
     days = {"first": [], "second": []}
-    for _, a, stage in stages(bill_id):
+    for _, a, stage in stages(family):
         days.get(reading(stage), []).append(date.fromisoformat(a["L_Act_St_date"]))
     first, second = days["first"], days["second"]
     spans = {}

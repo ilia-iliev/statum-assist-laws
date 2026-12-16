@@ -13,15 +13,19 @@ AMENDING = """ЗАКОН за изменение и допълнение на З
 """
 
 
+def labels(body):
+    return [label for label, _ in gazette.sections(body)]
+
+
 def test_provisions_skip_quoted_text():
-    assert gazette.provisions(AMENDING) == ["§ 1", "§ 2", "§ 3", "§ 4"]
+    assert labels(AMENDING) == ["§ 1", "§ 2", "§ 3", "§ 4"]
 
 
 def test_provisions_of_a_new_law_and_a_ratification():
-    assert gazette.provisions("Чл. 1. Текст.\nЧл. 2. (1) Текст.\n§ 1. Заключителна.\n") == ["чл. 1", "чл. 2", "§ 1"]
-    assert gazette.provisions("Член единствен. Ратифицира ...\n") == ["член единствен"]
+    assert labels("Чл. 1. Текст.\nЧл. 2. (1) Текст.\n§ 1. Заключителна.\n") == ["чл. 1", "чл. 2", "§ 1"]
+    assert labels("Член единствен. Ратифицира ...\n") == ["член единствен"]
 
 
 def test_provisions_survive_an_unclosed_quote():
     body = "§ 1. В ал. 3 след думата „плажове“ се добавя „и извън ивицата.\n§ 2. В чл. 11 ал. 1 се изменя така:\n„§ 3. Вмъкнат.“\n§ 3. Край.\n"
-    assert gazette.provisions(body) == ["§ 1", "§ 2", "§ 3"]
+    assert labels(body) == ["§ 1", "§ 2", "§ 3"]

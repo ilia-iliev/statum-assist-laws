@@ -11,9 +11,17 @@ FAMILY = [{"stan_list2_1": [
 
 
 def test_the_final_report_is_not_the_one_on_a_veto(monkeypatch):
-    monkeypatch.setattr(reports.fetch, "report", lambda c, s: {"A_Cm_Stan_text": TEXTS[s]})
-    assert reports.final(FAMILY)["id"] == 1
-    assert reports.veto(FAMILY)["id"] == 2
+    calls = []
+
+    def fetch_report(committee, report):
+        calls.append(report)
+        return {"A_Cm_Stan_text": TEXTS[report]}
+
+    monkeypatch.setattr(reports.fetch, "report", fetch_report)
+    final, veto = reports.for_family(FAMILY + FAMILY)
+    assert final["id"] == 1
+    assert veto["id"] == 2
+    assert calls == [2, 1]
 
 
 def test_a_report_filed_in_parts_is_read_whole(monkeypatch):
@@ -27,6 +35,7 @@ def test_a_report_filed_in_parts_is_read_whole(monkeypatch):
         *({"A_ns_C_id": 9, "A_Cm_Stanid": i, "A_Cm_Stan_date": f"2023-12-1{i}", "L_Act_St_name": "второ гласуване"} for i in texts),
     ]}]
     monkeypatch.setattr(reports.fetch, "report", lambda c, s: {"A_Cm_Stan_text": texts.get(s, "Част I\nстар доклад")})
-    final = reports.final(family)
+    final, veto = reports.for_family(family)
+    assert veto is None
     assert final["id"] == 7
     assert final["text"] == "\n".join(texts.values())

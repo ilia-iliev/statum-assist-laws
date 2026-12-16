@@ -1,4 +1,4 @@
-"""Bill paragraph numbers and the numbers they were enacted under.
+"""Translate bill numbers to plenary numbers, before the Gazette renumbers adopted texts.
 
 Roll-call topics name paragraphs by the bill's numbers; new paragraphs by the committee's.
 The committee's second-reading report says what became of each bill paragraph.
@@ -6,10 +6,9 @@ The committee's second-reading report says what became of each bill paragraph.
 
 import re
 
-from parliament.coverage import expand
-
 NUM = r"\d+[а-я]?"
 PARAGRAPH = r"(?:параг[а-я]*|пар\.|§§?)"  # "парагараф" and other typos too
+RANGE = re.compile(rf"({NUM})\s*(?:включително\s*)?(?:[-–—]+|до)\s*{PARAGRAPH}?\s*({NUM})")
 KEY = rf"(?:{PARAGRAPH}|член[а-я]*|чл\.)"
 SAME = rf"(?:{PARAGRAPH}|член[а-я]*)"  # repeated inside one list
 UNIT = r"(§|чл\.)"
@@ -79,7 +78,7 @@ def unit(key):
 
 
 def from_report(text):
-    """({bill number: final number or None if rejected}, {final numbers of new paragraphs})."""
+    """Map bill numbers to committee numbers (None if dropped) and collect new committee numbers."""
     moved, created = {}, set()
     for line in statements(text):
         if m := REJECTED.search(line):
@@ -227,6 +226,18 @@ def number(label):
     return int(re.search(r"\d+", label)[0])
 
 
+def expand(cluster):
+    """Expand numeric ranges, keeping just the endpoints for implausibly large ranges."""
+    out = set()
+    for m in RANGE.finditer(cluster):
+        a, b = number(m[1]), number(m[2])
+        if 0 < b - a < 400:
+            out.update(str(n) for n in range(a, b + 1))
+        else:
+            out.update(m.groups())
+    return out | set(re.findall(NUM, RANGE.sub(" ", cluster)))
+
+
 def in_order(cluster):
     """'13, параграф 11' -> ['13', '11']; '9 - 12' -> ['9', '10', '11', '12']."""
     out = []
@@ -237,25 +248,26 @@ def in_order(cluster):
 
 
 def past_the_bill(paragraphs, moved, created):
-    """Numbers past the bill's last paragraph that a paragraph of the vote becomes."""
+    """A number beyond the end of the bill can repeat a paragraph under its new number."""
     last = max((number(k) for k in moved if k.startswith("§")), default=0)
     targets = {b for _, _, b in paragraphs if b} | {moved.get(r[0]) for r in paragraphs}
     return {t for t in targets - {None} if t.startswith("§") and number(t) > last and t not in created}
 
 
 def translate(paragraphs, moved, created):
-    """([{bill, enacted}], [issues]) for refs: the number stated at the vote, else the report's, else the label when there is no report."""
+    """Use the number stated at the vote, else the report's, else the original label."""
     out, issues = [], []
+    repeated = past_the_bill(paragraphs, moved, created) if moved else set()
     for label, new, becomes in paragraphs:
-        if moved and label in past_the_bill(paragraphs, moved, created):
+        if label in repeated:
             continue  # the topic named a renumbered paragraph again by its final number
-        if moved is None:
-            out.append({"bill": None if new else label, "enacted": becomes or label})
+        if not (moved or created):
+            out.append({"bill": None if new else label, "plenary": becomes or label})
         elif new or (label not in moved and label in created):
-            out.append({"bill": None, "enacted": label})
+            out.append({"bill": None, "plenary": label})
         elif label not in moved:
-            out.append({"bill": label, "enacted": None})
+            out.append({"bill": label, "plenary": None})
             issues.append(f"bill {label} is not in the report")
         else:
-            out.append({"bill": label, "enacted": becomes or moved[label]})
+            out.append({"bill": label, "plenary": becomes or moved[label]})
     return out, issues

@@ -2,10 +2,9 @@
 
 import re
 from datetime import datetime
-from functools import cache
 from zoneinfo import ZoneInfo
 
-from parliament import coverage, fetch, reader, transcript
+from parliament import fetch, naming, reader, transcript
 
 SOFIA = ZoneInfo("Europe/Sofia")
 PUB = "https://www.parliament.bg"
@@ -80,11 +79,6 @@ def label(vote):
     return vote["topic"] or vote["said"]["motion"]
 
 
-def covered(vote):
-    """Paragraph numbers the roll call or the chair names, in the bill's numbering unless the chair renumbers."""
-    return coverage.covered(vote["topic"] or vote["said"]["chair"])
-
-
 def reading_of(topic, reading):
     """The reading a roll call's topic states first, else the one the sitting was listed for.
 
@@ -138,41 +132,42 @@ def foreign(vote, family):
     )
 
 
-@cache
-def sitting(sten_id):
-    return reader.votes(sten_id)
+def on_bill(family, title, sittings):
+    """Votes on the bill and its predecessors, excluding procedure and competing bills."""
+    pattern = naming.any_of([title] + [b["L_ActL_title"] for b in family])
+    for sten_id in sorted(sittings, key=lambda sid: transcript.day(fetch.sten(sid))):
+        sten = fetch.sten(sten_id)
+        for vote, reading in sitting_votes(sten_id, sittings[sten_id], pattern):
+            if procedural(vote) or (reading == "first" and foreign(vote, family)):
+                continue
+            yield sten, reading, vote
 
 
 def sitting_votes(sten_id, reading, pattern):
     """[(vote, reading)] on the bill in one sitting: roll calls whose topic names it; votes with no topic
     (per-MP list or transcript only) when they fall where the chair has the bill on the floor."""
-    said = transcript.votes(transcript.text(fetch.sten(sten_id)))
-    segment = {
-        v["pos"]: v["reading"] for v in transcript_segment(said, pattern, reading)
-    }
-    out = []
-    for v in sitting(sten_id):
+    _, said, votes = reader.sitting(sten_id)
+    segment = transcript_segment(said, pattern, reading) if any(not v["topic"] for v in votes) else {}
+    for v in votes:
         if v["topic"] and pattern.search(v["topic"]):
-            out.append((v, reading_of(v["topic"], reading)))
+            yield v, reading_of(v["topic"], reading)
         elif not v["topic"] and v["said"] and v["said"]["pos"] in segment:
-            out.append((v, segment[v["said"]["pos"]]))
-    return out
+            yield v, segment[v["said"]["pos"]]
 
 
 def transcript_segment(said, pattern, reading):
     """Votes on our bill in a sitting without roll calls: from the chair naming it to the next bill or 'the law is adopted'."""
-    out, ours = [], False
+    out, ours = {}, False
     for v in said:
         titles = ANNOUNCE.findall(v["span"])
         if titles:
             ours = bool(pattern.search(titles[-1]))
         first = reading == "first" or bool(FIRST.search(v["motion"]))
         if (first and pattern.search(v["motion"])) or (not first and ours):
-            out.append(dict(v, reading="first" if first else reading))
+            out[v["pos"]] = "first" if first else reading
         if ENACTED.search(v["after"]):
             ours = False
     return out
-
 
 
 def bill_ref(b):
@@ -192,7 +187,8 @@ def vote_id(sten, vote):
     )
 
 
-def vote_record(sten, assembly, reading, vote, bill, scope, act=None):
+def vote_record(sten, reading, vote, bill, scope):
+    assembly = int(bill["A_ns_folder"])
     said, roll = vote["said"], vote["topic"]
     tally = vote["totals"]
     rows = vote["members"] and member_rows(vote["members"])
@@ -213,8 +209,7 @@ def vote_record(sten, assembly, reading, vote, bill, scope, act=None):
         "motion": said["motion"] if said else None,
         "announced": said["announced"] if said else None,
         "read_text": (said["rapporteur"] or None) if said else None,
-        "bill": bill,
-        "act": act,
+        "bill": bill_ref(bill),
         "scope": scope,
         "totals": totals(tally, rows),
         "groups": vote["groups"] and group_rows(vote["groups"], rows),

@@ -113,10 +113,12 @@ def sten(sten_id):
     return api(f"pl-sten/{sten_id}", sitting_unsettled)
 
 
+@cache
 def sittings(year, month):
     return api(f"archive-period/bg/Pl_StenV/{year}/{month}/0/0", unsettled(month_end(year, month)))
 
 
+@cache
 def bills_filed(year, month):
     return api(f"archive-period/bg/L_Acts/{year}/{month}/1/0", unsettled(month_end(year, month)))
 

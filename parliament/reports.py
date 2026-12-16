@@ -16,12 +16,12 @@ def text(r):
 
 
 def listed(family):
-    """Second-reading reports, drafts included, and reports after a veto, on the bill and the bills merged into it."""
-    for b in family:
+    """Adopted second-reading reports can be listed under several bills or stages."""
+    for bill in family:
         for key in ("stan_list", "stan_list2", "stan_list2_1", "stan_list_veto"):
-            for s in b.get(key) or []:
-                if "второ" in (s.get("L_Act_St_name") or "") or key == "stan_list_veto":
-                    yield s
+            for report in bill.get(key) or []:
+                if report.get("L_Act_St_name") == SECOND:
+                    yield report
 
 
 def fetched(s):
@@ -29,17 +29,17 @@ def fetched(s):
     return {"id": s["A_Cm_Stanid"], "date": s["A_Cm_Stan_date"], "committee": s.get("A_ns_CL_value"), "stage": s.get("L_Act_St_name"), "text": text(r)}
 
 
-
-def adopted(family):
-    """Second-reading reports the committee adopted, latest first."""
-    found = sorted((s for s in listed(family) if s.get("L_Act_St_name") == SECOND), key=lambda s: s["A_Cm_Stan_date"])
-    return [fetched(s) for s in reversed(found)]
-
-
-def final(family):
-    """The last report the committee adopted for the second reading, or None."""
-    found = [r for r in adopted(family) if not VETO.search(r["text"])]
-    return joined(found) if found else None
+def for_family(family):
+    """Latest second-reading report (including all its parts) and latest veto report, if any."""
+    adopted = {s["A_Cm_Stanid"]: s for s in listed(family)}
+    final, veto = [], None
+    for s in reversed(sorted(adopted.values(), key=lambda s: s["A_Cm_Stan_date"])):
+        report = fetched(s)
+        if VETO.search(report["text"]):
+            veto = veto or report
+        else:
+            final.append(report)
+    return joined(final) if final else None, veto
 
 
 def part(r):
@@ -55,8 +55,3 @@ def joined(latest_first):
             break
         parts.append(r)
     return {**parts[0], "text": "\n".join(r["text"] for r in reversed(parts))}
-
-
-def veto(family):
-    """The last report on the president's veto, or None."""
-    return next((r for r in adopted(family) if VETO.search(r["text"])), None)

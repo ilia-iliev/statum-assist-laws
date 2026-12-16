@@ -93,14 +93,8 @@ def speeches(span):
     return out or [("", span.strip())]
 
 
-def chair_tail(span):
-    words = [w for sp, w in speeches(span) if not sp or sp.startswith("ПРЕДСЕДАТЕЛ")]
-    return next((w for w in reversed(words) if PUT.search(w)), words[-1] if words else span)[-3500:]
-
-
-def motion(span):
+def motion(tail):
     """The chair's call to vote, before any online roll-call exchanges."""
-    tail = chair_tail(span)
     m = PUT.search(tail)
     return (tail[m.start():] if m else tail[-300:]).strip()
 
@@ -120,6 +114,9 @@ def votes(t):
         if out and not span.strip() and again(out[-1]["tally"], counts):
             span = out.pop()["span"]
         after = t[end: end + 200]
+        speakers = speeches(span)
+        words = [w for sp, w in speakers if not sp or sp.startswith("ПРЕДСЕДАТЕЛ")]
+        chair = next((w for w in reversed(words) if PUT.search(w)), words[-1] if words else span)[-3500:]
         out.append({
             "pos": m.start(),
             "tally": counts,
@@ -127,9 +124,9 @@ def votes(t):
             "result": outcome(after.split(".")[0]),
             "after": after,
             "span": span,
-            "motion": motion(span),
-            "chair": chair_tail(span),
-            "rapporteur": " ".join(w for s, w in speeches(span) if s.startswith("ДОКЛАДЧИК")),
+            "motion": motion(chair),
+            "chair": chair,
+            "rapporteur": " ".join(w for s, w in speakers if s.startswith("ДОКЛАДЧИК")),
         } | ({"hall": hall} if hall else {}))
         start = end
     return out

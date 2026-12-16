@@ -1,4 +1,4 @@
-"""The parliament.bg bill a Gazette act was passed from: the one whose record names the act's issue and title."""
+"""Match a Gazette act to a bill on parliament.bg by title and publication or adoption date."""
 
 import re
 from datetime import date, timedelta
@@ -54,9 +54,10 @@ def same_title(act):
 
 
 def passed_as(bill, act):
-    """The bill names the act's Gazette issue or, while its record names none yet, was adopted the day the act was;
-    for an act with no text to date it by, within PROMULGATION of its publication.
-    A listed bill parliament.bg serves an empty record for was not."""
+    """Prefer the Gazette issue. If it's missing, compare adoption dates.
+
+    Without the act's text we only know when it was published, so allow up to 30 days after adoption.
+    """
     if not bill:
         return False
     if bill["L_Act_dv_iss"]:
@@ -75,17 +76,18 @@ def promulgated(bill, act):
 
 
 def mismatch(bill, act):
-    """Why a bill with the act's title was not passed as it."""
+    """Why the title matched but the bill didn't."""
     if not bill:
-        return "parliament.bg serves no record for it"
+        return "parliament.bg returned an empty record"
     if bill["L_Act_dv_iss"]:
-        return f"it names Gazette issue {int(bill['L_Act_dv_iss'])}/{bill['L_Act_dv_year']}"
-    if bill["L_Act_date2"].startswith(NO_DATE):
-        return "it names no Gazette issue or adoption date yet"
-    if not act["adopted_on"]:
-        return (f"it names no Gazette issue yet and was adopted on {bill['L_Act_date2'][:10]}, "
-                f"not within {PROMULGATION.days} days before the act was published on {act['published_on']}")
-    return f"it names no Gazette issue yet and was adopted on {bill['L_Act_date2'][:10]}, the act on {act['adopted_on']}"
+        issue = f"{int(bill['L_Act_dv_iss'])}/{bill['L_Act_dv_year']}"
+        return f"Gazette issue {issue}, expected {act['issue']}/{act['year']}"
+    adopted = bill["L_Act_date2"][:10]
+    if adopted == NO_DATE:
+        return "no Gazette issue or adoption date listed"
+    if act["adopted_on"]:
+        return f"adopted on {adopted}, expected {act['adopted_on']}"
+    return f"adopted on {adopted}, outside the {PROMULGATION.days} days before publication on {act['published_on']}"
 
 
 def record(bill_id, published):
@@ -96,7 +98,16 @@ def record(bill_id, published):
     return bill
 
 
-def bills(act):
-    """Bill records with the act's title that it was passed as; one unless the records are off."""
+def match(act):
+    """Return matching bills and explain any missing or ambiguous match."""
     published = date.fromisoformat(act["published_on"])
-    return [b for b in (record(i, published) for i in same_title(act)) if passed_as(b, act)]
+    candidates = {i: record(i, published) for i in same_title(act)}
+    if not candidates:
+        return [], ["no bill on parliament.bg matches the act's title"]
+    found = [b for b in candidates.values() if passed_as(b, act)]
+    if not found:
+        return [], [f"bill {i}: {mismatch(b, act)}" for i, b in candidates.items()]
+    if len(found) > 1:
+        ids = ", ".join(str(b["L_Act_id"]) for b in found)
+        return found, [f"multiple bills match this act: {ids}"]
+    return found, []

@@ -14,28 +14,48 @@ This copy holds 206 laws and 134 bills. More laws are added as their history is 
 - `laws/<CODE>/rewrites.json`: versions that were replaced after publication, and why.
 - `bills/<CODE>/bill-<date>-<number>*`: bill text, parsed amendments, timeline and proposed law text.
 - `dv/`: the archive of State Gazette issues the laws are built from.
-- `votes/`: the plenary votes that passed each act in `dv/`, for acts published since 2026-01-01.
+- `votes/`: plenary votes on acts published since 2026-01-01.
 
 The data is built automatically and may contain errors. The State Gazette is the authoritative source.
 
 ## Votes
 
-`parliament/` links each act in `dv/` to the parliament.bg votes that passed it and writes `votes/`. It
-reads `dv/` and parliament.bg; it does not change `laws/` or `bills/`.
+Find the act in [votes/acts.json](votes/acts.json) by title or `gazette.material_id`. Each entry
+lists the bill, committee reports and votes found on parliament.bg. Under `provisions`, each article
+or paragraph has the votes that adopted it (`votes`) and other votes on it (`related`).
 
-- `acts.json`: each act with its bill, second-reading report and votes. `provisions` maps the act's
-  paragraphs to the votes that adopted them; `issues` says what could not be matched. An act with
-  issues maps no provisions.
-- `<sitting>-<n>.json`: one vote: topic, motion, result, the provisions it covers, totals, group counts
-  and every MP's vote. `data` says where each number came from.
+For example, when amending Закон за адвокатурата, Parliament [rejected § 2](votes/11099-5.json)
+and [adopted § 3](votes/11099-6.json). The Gazette printed § 3 as § 2. Use `acts.json` for the
+published number. In the vote file, `scope.provisions` gives the number in the original bill
+(`bill`, or `null` for a new provision) and the number used in the chamber (`plenary`).
 
-    uv run python -m parliament.act_votes --since 2026-01-01   # --until defaults to today; votes are published from 2009-09-01
-    uv run pytest
+Each vote file includes the result, totals and, where available, the motion, group counts and
+individual ballots. `data` records how complete the counts are. `sources` links to the transcript
+and voting records.
 
-A run replaces its period; rerunning it gives the same files. It ends by printing every act's issues.
-Files parliament.bg fails to serve are warnings on stderr. Requests go one a second as the scraper's
-`StatumAssist/1.0` crawler, within robots.txt, and are cached in `.cache/`. Set `LAWS_REPO_PATH` to run
-it against a checkout elsewhere.
+If a match fails, `issues` explains why. The entry keeps any votes found but sets `provisions` to `null`:
+one missed paragraph can shift every number that follows.
+
+### Rebuild the votes
+
+```sh
+uv run python -m parliament.act_votes --since 2026-01-01
+uv run pytest
+```
+
+The dates refer to publication in the Gazette, not the sitting. A run replaces only the entries
+in that range. To check one issue, set both `--since` and `--until` to its publication date.
+The defaults are 2009-09-01 and today.
+
+`parliament/act_votes.py` reads `dv/` and writes `votes/`. It matches bills by title and Gazette
+issue, falling back to adoption dates when the issue is missing. It follows merged bills through
+both readings and checks the roll calls against the transcript. The chair's announced result takes
+precedence over a simple majority. To track renumbered provisions, the script compares the wording
+in the committee report and the Gazette before relying on numbers alone.
+
+The crawler checks robots.txt, waits a second between requests and caches responses in
+`.cache/parliament/`. Recent records may change on the next run. Set `LAWS_REPO_PATH` to use
+another checkout.
 
 ## License
 
