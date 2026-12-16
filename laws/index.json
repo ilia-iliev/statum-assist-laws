@@ -1214,6 +1214,16 @@
     "versionCount": 1
   },
   {
+    "code": "ZOETDD",
+    "bgCode": "ЗОЕТДД",
+    "title": "Закон за образуване на еднолични търговски дружества с държавно имущество",
+    "aliases": [
+      "Zakon Za Obrazuvane Na Ednolichni Targovski Druzhestva S Darzhavno Imushtestvo"
+    ],
+    "latestDate": "1999-07-02",
+    "versionCount": 3
+  },
+  {
     "code": "ZOIBPA",
     "bgCode": "ЗОИБПА",
     "title": "Закон за общите изисквания за безопасност при предоставяне на атракционни услуги, представляващи източник на повишена опасност",

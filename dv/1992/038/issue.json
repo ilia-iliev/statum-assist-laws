@@ -1,0 +1,18 @@
+{
+  "number": 38,
+  "year": 1992,
+  "publishedAt": "1992-05-08",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199203801",
+      "title": "Закон за преобразуване и приватизация на държавни и общински предприятия",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "d182b8a4e98be1538fae1af02ca20f97fb490d72eeb7a3bb344d43862f70ffc5",
+      "path": "materials/99199203801.md"
+    }
+  ]
+}

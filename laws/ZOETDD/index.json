@@ -1,0 +1,21 @@
+{
+  "law_code": "ZOETDD",
+  "law_title": "Закон за образуване на еднолични търговски дружества с държавно имущество",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1991-07-01",
+      "path": "versions/1991-07-01.md"
+    },
+    {
+      "date": "1992-05-11",
+      "path": "versions/1992-05-11.md",
+      "diff_from_prev": "diffs/1991-07-01_to_1992-05-11.diff"
+    },
+    {
+      "date": "1999-07-02",
+      "path": "versions/1999-07-02.md",
+      "diff_from_prev": "diffs/1992-05-11_to_1999-07-02.diff"
+    }
+  ]
+}

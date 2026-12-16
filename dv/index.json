@@ -62,6 +62,13 @@
       "materialCount": 0
     },
     {
+      "number": 55,
+      "year": 1991,
+      "publishedAt": "1991-07-12",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
+    },
+    {
       "number": 77,
       "year": 1991,
       "publishedAt": "1991-09-17",
@@ -109,6 +116,13 @@
       "publishedAt": "1992-04-03",
       "url": "https://dv.parliament.bg/DVWeb/index.faces",
       "materialCount": 0
+    },
+    {
+      "number": 38,
+      "year": 1992,
+      "publishedAt": "1992-05-08",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "materialCount": 1
     },
     {
       "number": 88,
