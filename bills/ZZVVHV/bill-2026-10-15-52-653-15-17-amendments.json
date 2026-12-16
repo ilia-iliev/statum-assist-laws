@@ -40,7 +40,7 @@
   },
   "validation": {
     "status": "verified",
-    "validatedAt": "2026-12-14T22:10:11.862Z",
+    "validatedAt": "2026-12-15T14:20:44.776Z",
     "totalOperations": 137,
     "appliedOperations": 137,
     "skippedOperations": []
@@ -5344,8 +5344,8 @@
       "quotes": [
         "Националният център по обществено здраве и анализи изпълнява функциите на център"
       ],
-      "beforeHash": "534ed78806d7b9ca5cff9bf712a168a665fb2328f52b5c6d97203eff4493fc86",
-      "afterHash": "45f3ac979ba5b33bf25147fb5ed5f75516c755f8f3456461c0c9666fdf1ac41a",
+      "beforeHash": "aca2d7d12167cf0f0b18d2ecc726740b896b111280916b715d6c61669c3c65ca",
+      "afterHash": "d0c246e3c5498b585beb5904cbadcb1e7163a5add1a13ef75759ace6596ed844",
       "matchCount": 1,
       "display": {
         "contextBefore": [
@@ -5386,8 +5386,8 @@
       "quotes": [
         "Информацията се предоставя от органа по ал. 2 на лечебни заведения само в работното му време."
       ],
-      "beforeHash": "45f3ac979ba5b33bf25147fb5ed5f75516c755f8f3456461c0c9666fdf1ac41a",
-      "afterHash": "73a03f12c62b35548326abcb0a4bf1a1a4cdf609618cb0bd6484b74f4ba6f7de",
+      "beforeHash": "d0c246e3c5498b585beb5904cbadcb1e7163a5add1a13ef75759ace6596ed844",
+      "afterHash": "b7946bc4f818c77e2e42c1b8aa9ee3dfb2db54ea9498b1af0f3415cf95489333",
       "matchCount": 1,
       "display": {
         "contextBefore": [

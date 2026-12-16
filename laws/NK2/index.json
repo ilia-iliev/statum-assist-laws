@@ -33,14 +33,9 @@
       "diff_from_prev": "diffs/2009-04-10_to_2009-04-13.diff"
     },
     {
-      "date": "2009-05-01",
-      "path": "versions/2009-05-01.md",
-      "diff_from_prev": "diffs/2009-04-13_to_2009-05-01.diff"
-    },
-    {
       "date": "2009-05-03",
       "path": "versions/2009-05-03.md",
-      "diff_from_prev": "diffs/2009-05-01_to_2009-05-03.diff"
+      "diff_from_prev": "diffs/2009-04-13_to_2009-05-03.diff"
     },
     {
       "date": "2009-06-01",

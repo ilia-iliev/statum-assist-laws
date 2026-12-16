@@ -58,14 +58,14 @@
       "diff_from_prev": "diffs/2000-01-01_to_2001-01-01.diff"
     },
     {
-      "date": "2001-04-13",
-      "path": "versions/2001-04-13.md",
-      "diff_from_prev": "diffs/2001-01-01_to_2001-04-13.diff"
+      "date": "2001-04-24",
+      "path": "versions/2001-04-24.md",
+      "diff_from_prev": "diffs/2001-01-01_to_2001-04-24.diff"
     },
     {
       "date": "2002-01-04",
       "path": "versions/2002-01-04.md",
-      "diff_from_prev": "diffs/2001-04-13_to_2002-01-04.diff"
+      "diff_from_prev": "diffs/2001-04-24_to_2002-01-04.diff"
     },
     {
       "date": "2002-08-02",

@@ -1158,5 +1158,13 @@
   {
     "date": "2026-09-15",
     "reason": "Rebuilt with the notes of the units an act renumbered: a unit that moved and changed in one instruction says which it was („предишна ал. 3, изм.“) and keeps its history, its letters move with it, and a unit created in the place one left is „нова“. The words do not change."
+  },
+  {
+    "date": "2026-03-27",
+    "reason": "Rebuilt: letter „г“ added by ДВ 30/2026 no longer begins with the act's opening marks („,,г)“)."
+  },
+  {
+    "date": "2026-09-15",
+    "reason": "Rebuilt: letter „г“ added by ДВ 30/2026 no longer begins with the act's opening marks („,,г)“)."
   }
 ]

@@ -20,7 +20,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-14T22:06:28.905Z",
+    "validatedAt": "2026-12-15T14:20:41.682Z",
     "totalOperations": 68,
     "appliedOperations": 67,
     "skippedOperations": [
@@ -2626,8 +2626,8 @@
       "newText": "",
       "description": "Отменя чл. 8а",
       "quotes": [],
-      "beforeHash": "3f8b68c8e5d48b0a72c209cf2f3d9846b05c40d9e224bd0c2c5f0e0370244535",
-      "afterHash": "f71568d2102bfd8ce22dbeeb59da90c89ad9ddb7ca15eb4a39d6543ac35f9b8f",
+      "beforeHash": "f1b8551f3acd18ad3af62fb095798806934263710f1e24bafa8f5a691013e8d3",
+      "afterHash": "d4004f7342b452077197910a82f57664bf24abe4808518d5036d8d4be3a06155",
       "matchCount": 1,
       "display": {
         "contextBefore": [],
