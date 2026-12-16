@@ -21,63 +21,63 @@
     "provisions": [
       {
         "bill": null,
-        "enacted": "§ 17"
+        "plenary": "§ 17"
       },
       {
         "bill": "§ 17",
-        "enacted": "§ 21"
+        "plenary": "§ 21"
       },
       {
         "bill": "§ 14",
-        "enacted": "§ 18"
+        "plenary": "§ 18"
       },
       {
         "bill": "§ 15",
-        "enacted": "§ 19"
+        "plenary": "§ 19"
       },
       {
         "bill": "§ 16",
-        "enacted": "§ 20"
+        "plenary": "§ 20"
       },
       {
         "bill": null,
-        "enacted": "§ 22"
+        "plenary": "§ 22"
       },
       {
         "bill": "§ 22",
-        "enacted": "§ 31"
+        "plenary": "§ 31"
       },
       {
         "bill": "§ 18",
-        "enacted": "§ 23"
+        "plenary": "§ 23"
       },
       {
         "bill": null,
-        "enacted": "§ 24"
+        "plenary": "§ 24"
       },
       {
         "bill": null,
-        "enacted": "§ 25"
+        "plenary": "§ 25"
       },
       {
         "bill": "§ 19",
-        "enacted": "§ 26"
+        "plenary": "§ 26"
       },
       {
         "bill": null,
-        "enacted": "§ 27"
+        "plenary": "§ 27"
       },
       {
         "bill": null,
-        "enacted": "§ 28"
+        "plenary": "§ 28"
       },
       {
         "bill": "§ 20",
-        "enacted": "§ 29"
+        "plenary": "§ 29"
       },
       {
         "bill": "§ 21",
-        "enacted": "§ 30"
+        "plenary": "§ 30"
       }
     ]
   },

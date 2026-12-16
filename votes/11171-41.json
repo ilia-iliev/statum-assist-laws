@@ -21,11 +21,11 @@
     "provisions": [
       {
         "bill": "§ 17",
-        "enacted": "§ 15"
+        "plenary": "§ 15"
       },
       {
         "bill": "§ 18",
-        "enacted": "§ 16"
+        "plenary": "§ 16"
       }
     ]
   },

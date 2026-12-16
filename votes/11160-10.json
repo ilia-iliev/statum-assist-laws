@@ -21,23 +21,23 @@
     "provisions": [
       {
         "bill": "§ 7",
-        "enacted": "§ 8"
+        "plenary": "§ 8"
       },
       {
         "bill": "§ 8",
-        "enacted": "§ 9"
+        "plenary": "§ 9"
       },
       {
         "bill": "§ 9",
-        "enacted": "§ 10"
+        "plenary": "§ 10"
       },
       {
         "bill": "§ 10",
-        "enacted": "§ 11"
+        "plenary": "§ 11"
       },
       {
         "bill": "§ 11",
-        "enacted": "§ 12"
+        "plenary": "§ 12"
       }
     ]
   },

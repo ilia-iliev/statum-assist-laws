@@ -21,31 +21,31 @@
     "provisions": [
       {
         "bill": "§ 4",
-        "enacted": "§ 4"
+        "plenary": "§ 4"
       },
       {
         "bill": "§ 5",
-        "enacted": "§ 5"
+        "plenary": "§ 5"
       },
       {
         "bill": "§ 6",
-        "enacted": "§ 6"
+        "plenary": "§ 6"
       },
       {
         "bill": "§ 7",
-        "enacted": "§ 7"
+        "plenary": "§ 7"
       },
       {
         "bill": null,
-        "enacted": "§ 8"
+        "plenary": "§ 8"
       },
       {
         "bill": "§ 8",
-        "enacted": "§ 9"
+        "plenary": "§ 9"
       },
       {
         "bill": "§ 9",
-        "enacted": "§ 10"
+        "plenary": "§ 10"
       }
     ]
   },

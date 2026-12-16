@@ -2704,7 +2704,6 @@
         {
           "provision": "параграф единствен",
           "votes": [
-            "11106-6",
             "11106-8"
           ],
           "related": [
@@ -2731,7 +2730,7 @@
       "votes": [],
       "provisions": null,
       "issues": [
-        "no parliament.bg bill is titled like the act"
+        "no bill on parliament.bg matches the act's title"
       ]
     },
     {
@@ -2922,9 +2921,7 @@
           "votes": [
             "11107-6"
           ],
-          "related": [
-            "11107-7"
-          ]
+          "related": []
         }
       ],
       "issues": []
@@ -6266,7 +6263,7 @@
       "votes": [],
       "provisions": null,
       "issues": [
-        "no parliament.bg bill is titled like the act"
+        "no bill on parliament.bg matches the act's title"
       ]
     },
     {
@@ -12517,7 +12514,7 @@
       "votes": [],
       "provisions": null,
       "issues": [
-        "no parliament.bg bill is titled like the act"
+        "no bill on parliament.bg matches the act's title"
       ]
     },
     {
@@ -14850,7 +14847,7 @@
       "votes": [],
       "provisions": null,
       "issues": [
-        "no parliament.bg bill is titled like the act"
+        "no bill on parliament.bg matches the act's title"
       ]
     },
     {
@@ -16486,7 +16483,7 @@
       "votes": [],
       "provisions": null,
       "issues": [
-        "no parliament.bg bill is titled like the act"
+        "no bill on parliament.bg matches the act's title"
       ]
     },
     {
@@ -16506,7 +16503,7 @@
       "votes": [],
       "provisions": null,
       "issues": [
-        "bill 166922 has the act's title, but it names no Gazette issue or adoption date yet"
+        "bill 166922: no Gazette issue or adoption date listed"
       ]
     },
     {
@@ -16989,7 +16986,7 @@
       ],
       "provisions": null,
       "issues": [
-        "the Gazette text has no provisions"
+        "no provisions found in the Gazette text"
       ]
     },
     {

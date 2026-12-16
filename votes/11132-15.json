@@ -21,23 +21,23 @@
     "provisions": [
       {
         "bill": "чл. 8",
-        "enacted": "чл. 8"
+        "plenary": "чл. 8"
       },
       {
         "bill": "чл. 9",
-        "enacted": "чл. 9"
+        "plenary": "чл. 9"
       },
       {
         "bill": "чл. 10",
-        "enacted": "чл. 10"
+        "plenary": "чл. 10"
       },
       {
         "bill": "чл. 11",
-        "enacted": "чл. 11"
+        "plenary": "чл. 11"
       },
       {
         "bill": "чл. 12",
-        "enacted": "чл. 12"
+        "plenary": "чл. 12"
       }
     ]
   },

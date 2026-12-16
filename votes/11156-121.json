@@ -21,15 +21,15 @@
     "provisions": [
       {
         "bill": "чл. 115",
-        "enacted": "чл. 115"
+        "plenary": "чл. 115"
       },
       {
         "bill": "§ 1",
-        "enacted": "§ 1"
+        "plenary": "§ 1"
       },
       {
         "bill": "§ 2",
-        "enacted": "§ 2"
+        "plenary": "§ 2"
       }
     ]
   },

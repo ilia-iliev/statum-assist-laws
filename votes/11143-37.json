@@ -21,15 +21,15 @@
     "provisions": [
       {
         "bill": null,
-        "enacted": "§ 13"
+        "plenary": "§ 13"
       },
       {
         "bill": null,
-        "enacted": "§ 14"
+        "plenary": "§ 14"
       },
       {
         "bill": "§ 10",
-        "enacted": "§ 15"
+        "plenary": "§ 15"
       }
     ]
   },

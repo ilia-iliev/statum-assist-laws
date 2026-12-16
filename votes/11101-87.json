@@ -21,23 +21,23 @@
     "provisions": [
       {
         "bill": "§ 42",
-        "enacted": "§ 49"
+        "plenary": "§ 49"
       },
       {
         "bill": null,
-        "enacted": "§ 50"
+        "plenary": "§ 50"
       },
       {
         "bill": null,
-        "enacted": "§ 51"
+        "plenary": "§ 51"
       },
       {
         "bill": "§ 43",
-        "enacted": "§ 52"
+        "plenary": "§ 52"
       },
       {
         "bill": "§ 44",
-        "enacted": "§ 53"
+        "plenary": "§ 53"
       }
     ]
   },
