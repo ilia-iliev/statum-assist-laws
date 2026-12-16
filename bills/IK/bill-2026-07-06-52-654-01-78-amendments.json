@@ -243,7 +243,7 @@
   },
   "validation": {
     "status": "partial",
-    "validatedAt": "2026-12-16T10:53:02.306Z",
+    "validatedAt": "2026-12-16T12:37:35.327Z",
     "totalOperations": 238,
     "appliedOperations": 234,
     "skippedOperations": [
