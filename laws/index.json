@@ -1274,6 +1274,16 @@
     "versionCount": 20
   },
   {
+    "code": "ZOORPS",
+    "bgCode": "ЗООРПС",
+    "title": "Закон за опазване на обществения ред при провеждането на спортни мероприятия",
+    "aliases": [
+      "Zakon Za Opazvane Na Obshtestveniya Red Pri Provezhdaneto Na Sportni Meropriyatiya"
+    ],
+    "latestDate": "2020-03-22",
+    "versionCount": 21
+  },
+  {
     "code": "ZOP",
     "bgCode": "ЗОП",
     "title": "ЗАКОН ЗА ОБЩЕСТВЕНИТЕ ПОРЪЧКИ",

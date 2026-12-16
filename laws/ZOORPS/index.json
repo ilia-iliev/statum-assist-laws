@@ -1,0 +1,111 @@
+{
+  "law_code": "ZOORPS",
+  "law_title": "Закон за опазване на обществения ред при провеждането на спортни мероприятия",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2004-11-29",
+      "path": "versions/2004-11-29.md"
+    },
+    {
+      "date": "2005-12-26",
+      "path": "versions/2005-12-26.md",
+      "diff_from_prev": "diffs/2004-11-29_to_2005-12-26.diff"
+    },
+    {
+      "date": "2006-01-01",
+      "path": "versions/2006-01-01.md",
+      "diff_from_prev": "diffs/2005-12-26_to_2006-01-01.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2006-01-01_to_2006-07-11.diff"
+    },
+    {
+      "date": "2006-10-13",
+      "path": "versions/2006-10-13.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2006-10-13.diff"
+    },
+    {
+      "date": "2008-01-01",
+      "path": "versions/2008-01-01.md",
+      "diff_from_prev": "diffs/2006-10-13_to_2008-01-01.diff"
+    },
+    {
+      "date": "2008-08-08",
+      "path": "versions/2008-08-08.md",
+      "diff_from_prev": "diffs/2008-01-01_to_2008-08-08.diff"
+    },
+    {
+      "date": "2009-03-16",
+      "path": "versions/2009-03-16.md",
+      "diff_from_prev": "diffs/2008-08-08_to_2009-03-16.diff"
+    },
+    {
+      "date": "2010-01-01",
+      "path": "versions/2010-01-01.md",
+      "diff_from_prev": "diffs/2009-03-16_to_2010-01-01.diff"
+    },
+    {
+      "date": "2010-07-05",
+      "path": "versions/2010-07-05.md",
+      "diff_from_prev": "diffs/2010-01-01_to_2010-07-05.diff"
+    },
+    {
+      "date": "2011-01-01",
+      "path": "versions/2011-01-01.md",
+      "diff_from_prev": "diffs/2010-07-05_to_2011-01-01.diff"
+    },
+    {
+      "date": "2013-08-02",
+      "path": "versions/2013-08-02.md",
+      "diff_from_prev": "diffs/2011-01-01_to_2013-08-02.diff"
+    },
+    {
+      "date": "2014-06-30",
+      "path": "versions/2014-06-30.md",
+      "diff_from_prev": "diffs/2013-08-02_to_2014-06-30.diff"
+    },
+    {
+      "date": "2018-02-02",
+      "path": "versions/2018-02-02.md",
+      "diff_from_prev": "diffs/2014-06-30_to_2018-02-02.diff"
+    },
+    {
+      "date": "2018-08-10",
+      "path": "versions/2018-08-10.md",
+      "diff_from_prev": "diffs/2018-02-02_to_2018-08-10.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2018-08-10_to_2019-01-01.diff"
+    },
+    {
+      "date": "2019-01-20",
+      "path": "versions/2019-01-20.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2019-01-20.diff"
+    },
+    {
+      "date": "2019-03-01",
+      "path": "versions/2019-03-01.md",
+      "diff_from_prev": "diffs/2019-01-20_to_2019-03-01.diff"
+    },
+    {
+      "date": "2019-08-07",
+      "path": "versions/2019-08-07.md",
+      "diff_from_prev": "diffs/2019-03-01_to_2019-08-07.diff"
+    },
+    {
+      "date": "2019-10-11",
+      "path": "versions/2019-10-11.md",
+      "diff_from_prev": "diffs/2019-08-07_to_2019-10-11.diff"
+    },
+    {
+      "date": "2020-03-22",
+      "path": "versions/2020-03-22.md",
+      "diff_from_prev": "diffs/2019-10-11_to_2020-03-22.diff"
+    }
+  ]
+}
