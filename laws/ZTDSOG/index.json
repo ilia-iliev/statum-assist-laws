@@ -1,0 +1,26 @@
+{
+  "law_code": "ZTDSOG",
+  "law_title": "Закон за териториалното деление на столичната община и големите градове",
+  "aliases": [],
+  "history": [
+    {
+      "date": "1995-07-28",
+      "path": "versions/1995-07-28.md"
+    },
+    {
+      "date": "1995-09-11",
+      "path": "versions/1995-09-11.md",
+      "diff_from_prev": "diffs/1995-07-28_to_1995-09-11.diff"
+    },
+    {
+      "date": "1999-10-18",
+      "path": "versions/1999-10-18.md",
+      "diff_from_prev": "diffs/1995-09-11_to_1999-10-18.diff"
+    },
+    {
+      "date": "2018-04-13",
+      "path": "versions/2018-04-13.md",
+      "diff_from_prev": "diffs/1999-10-18_to_2018-04-13.diff"
+    }
+  ]
+}

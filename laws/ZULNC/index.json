@@ -1,0 +1,105 @@
+{
+  "law_code": "ZULNC",
+  "law_title": "Закон за юридическите лица с нестопанска цел",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2001-01-01",
+      "path": "versions/2001-01-01.md"
+    },
+    {
+      "date": "2001-04-27",
+      "path": "versions/2001-04-27.md",
+      "diff_from_prev": "diffs/2001-01-01_to_2001-04-27.diff"
+    },
+    {
+      "date": "2001-11-16",
+      "path": "versions/2001-11-16.md",
+      "diff_from_prev": "diffs/2001-04-27_to_2001-11-16.diff"
+    },
+    {
+      "date": "2002-03-11",
+      "path": "versions/2002-03-11.md",
+      "diff_from_prev": "diffs/2001-11-16_to_2002-03-11.diff"
+    },
+    {
+      "date": "2003-01-01",
+      "path": "versions/2003-01-01.md",
+      "diff_from_prev": "diffs/2002-03-11_to_2003-01-01.diff"
+    },
+    {
+      "date": "2005-05-20",
+      "path": "versions/2005-05-20.md",
+      "diff_from_prev": "diffs/2003-01-01_to_2005-05-20.diff"
+    },
+    {
+      "date": "2006-01-01",
+      "path": "versions/2006-01-01.md",
+      "diff_from_prev": "diffs/2005-05-20_to_2006-01-01.diff"
+    },
+    {
+      "date": "2006-04-24",
+      "path": "versions/2006-04-24.md",
+      "diff_from_prev": "diffs/2006-01-01_to_2006-04-24.diff"
+    },
+    {
+      "date": "2006-05-12",
+      "path": "versions/2006-05-12.md",
+      "diff_from_prev": "diffs/2006-04-24_to_2006-05-12.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2006-05-12_to_2006-07-11.diff"
+    },
+    {
+      "date": "2006-10-02",
+      "path": "versions/2006-10-02.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2006-10-02.diff"
+    },
+    {
+      "date": "2007-01-01",
+      "path": "versions/2007-01-01.md",
+      "diff_from_prev": "diffs/2006-10-02_to_2007-01-01.diff"
+    },
+    {
+      "date": "2009-06-08",
+      "path": "versions/2009-06-08.md",
+      "diff_from_prev": "diffs/2007-01-01_to_2009-06-08.diff"
+    },
+    {
+      "date": "2016-12-30",
+      "path": "versions/2016-12-30.md",
+      "diff_from_prev": "diffs/2009-06-08_to_2016-12-30.diff"
+    },
+    {
+      "date": "2018-01-01",
+      "path": "versions/2018-01-01.md",
+      "diff_from_prev": "diffs/2016-12-30_to_2018-01-01.diff"
+    },
+    {
+      "date": "2018-03-30",
+      "path": "versions/2018-03-30.md"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2018-03-30_to_2019-01-01.diff"
+    },
+    {
+      "date": "2020-12-21",
+      "path": "versions/2020-12-21.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2020-12-21.diff"
+    },
+    {
+      "date": "2021-01-01",
+      "path": "versions/2021-01-01.md",
+      "diff_from_prev": "diffs/2020-12-21_to_2021-01-01.diff"
+    },
+    {
+      "date": "2025-06-20",
+      "path": "versions/2025-06-20.md",
+      "diff_from_prev": "diffs/2021-01-01_to_2025-06-20.diff"
+    }
+  ]
+}

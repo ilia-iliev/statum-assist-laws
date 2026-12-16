@@ -1,0 +1,61 @@
+{
+  "law_code": "ZSN",
+  "law_title": "Закон за сдружения за напояване",
+  "aliases": [],
+  "history": [
+    {
+      "date": "2001-04-09",
+      "path": "versions/2001-04-09.md"
+    },
+    {
+      "date": "2001-12-17",
+      "path": "versions/2001-12-17.md",
+      "diff_from_prev": "diffs/2001-04-09_to_2001-12-17.diff"
+    },
+    {
+      "date": "2006-07-11",
+      "path": "versions/2006-07-11.md",
+      "diff_from_prev": "diffs/2001-12-17_to_2006-07-11.diff"
+    },
+    {
+      "date": "2008-03-01",
+      "path": "versions/2008-03-01.md",
+      "diff_from_prev": "diffs/2006-07-11_to_2008-03-01.diff"
+    },
+    {
+      "date": "2008-04-07",
+      "path": "versions/2008-04-07.md",
+      "diff_from_prev": "diffs/2008-03-01_to_2008-04-07.diff"
+    },
+    {
+      "date": "2015-08-14",
+      "path": "versions/2015-08-14.md",
+      "diff_from_prev": "diffs/2008-04-07_to_2015-08-14.diff"
+    },
+    {
+      "date": "2016-07-15",
+      "path": "versions/2016-07-15.md",
+      "diff_from_prev": "diffs/2015-08-14_to_2016-07-15.diff"
+    },
+    {
+      "date": "2017-07-18",
+      "path": "versions/2017-07-18.md",
+      "diff_from_prev": "diffs/2016-07-15_to_2017-07-18.diff"
+    },
+    {
+      "date": "2019-01-01",
+      "path": "versions/2019-01-01.md",
+      "diff_from_prev": "diffs/2017-07-18_to_2019-01-01.diff"
+    },
+    {
+      "date": "2023-01-01",
+      "path": "versions/2023-01-01.md",
+      "diff_from_prev": "diffs/2019-01-01_to_2023-01-01.diff"
+    },
+    {
+      "date": "2023-12-11",
+      "path": "versions/2023-12-11.md",
+      "diff_from_prev": "diffs/2023-01-01_to_2023-12-11.diff"
+    }
+  ]
+}

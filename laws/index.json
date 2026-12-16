@@ -1680,6 +1680,16 @@
     "versionCount": 25
   },
   {
+    "code": "ZSN",
+    "bgCode": "ЗСН",
+    "title": "Закон за сдружения за напояване",
+    "aliases": [
+      "Zakon Za Sdruzheniya Za Napoyavane"
+    ],
+    "latestDate": "2023-12-11",
+    "versionCount": 11
+  },
+  {
     "code": "ZSOM",
     "bgCode": "ЗСОМ",
     "title": "Закон за съсловната организация на магистър-фармацевтите",
@@ -1801,6 +1811,16 @@
     "versionCount": 37
   },
   {
+    "code": "ZTDSOG",
+    "bgCode": "ЗТДСОГ",
+    "title": "Закон за териториалното деление на столичната община и големите градове",
+    "aliases": [
+      "Zakon Za Teritorialnoto Delenie Na Stolichnata Obshtina I Golemite Gradove"
+    ],
+    "latestDate": "2018-04-13",
+    "versionCount": 4
+  },
+  {
     "code": "ZTIS",
     "bgCode": "ЗТИС",
     "title": "Закон за топологията на интегралните схеми",
@@ -1869,6 +1889,16 @@
     ],
     "latestDate": "2026-06-19",
     "versionCount": 7
+  },
+  {
+    "code": "ZULNC",
+    "bgCode": "ЗЮЛНЦ",
+    "title": "Закон за юридическите лица с нестопанска цел",
+    "aliases": [
+      "Zakon Za Yuridicheskite Litsa S Nestopanska Tsel"
+    ],
+    "latestDate": "2025-06-20",
+    "versionCount": 20
   },
   {
     "code": "ZUNTOP",
