@@ -5,17 +5,29 @@
   "history": [
     {
       "date": "1991-07-01",
-      "path": "versions/1991-07-01.md"
+      "path": "versions/1991-07-01.md",
+      "published": "1991-07-12",
+      "issues": [
+        "55/1991"
+      ]
     },
     {
       "date": "1992-05-11",
       "path": "versions/1992-05-11.md",
-      "diff_from_prev": "diffs/1991-07-01_to_1992-05-11.diff"
+      "diff_from_prev": "diffs/1991-07-01_to_1992-05-11.diff",
+      "published": "1992-05-08",
+      "issues": [
+        "38/1992"
+      ]
     },
     {
       "date": "1999-07-02",
       "path": "versions/1999-07-02.md",
-      "diff_from_prev": "diffs/1992-05-11_to_1999-07-02.diff"
+      "diff_from_prev": "diffs/1992-05-11_to_1999-07-02.diff",
+      "published": "1999-04-02",
+      "issues": [
+        "30/1999"
+      ]
     }
   ]
 }

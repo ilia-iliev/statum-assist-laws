@@ -1,0 +1,70 @@
+{
+  "number": 62,
+  "year": 1997,
+  "publishedAt": "1997-08-05",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "materials": [
+    {
+      "idMat": "99199706201",
+      "title": "Закон за изменение и допълнение на Закона за борба със спекулата (ДВ, бр. 81 от 1990 г.)",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "5584daf16eb1978be6884e4c37b9a74820b142b6d4a3daedbfe7973956002c08",
+      "path": "materials/99199706201.md"
+    },
+    {
+      "idMat": "99199706202",
+      "title": "Закон за изменение и допълнение на Наказателния кодекс",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "2f08ad9dbd3a34e8b03d90b021693f20ee463ef6bb99af24532e596564635068",
+      "path": "materials/99199706202.md"
+    },
+    {
+      "idMat": "99199706203",
+      "title": "Закон за изменение на Закона за амнистия и връщане на отнети имущества",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZAVOI"
+      ],
+      "textSha256": "0be7dde53279ecf563c0d883f762525515894b272b5acd3dee0a058ed6fabc7d",
+      "path": "materials/99199706203.md"
+    },
+    {
+      "idMat": "99199706204",
+      "title": "Закон за допълнение на Закона за собствеността и ползуването на земеделските земи",
+      "issuer": "Народно събрание",
+      "kind": "amending-law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [
+        "ZS"
+      ],
+      "textSha256": "f7a05bd1198d2b8a2ccf9932c8bd7e47745ae5fc849dfbb351cafaf7d883f286",
+      "path": "materials/99199706204.md"
+    },
+    {
+      "idMat": "99199706205",
+      "title": "Закон за ратифициране на Споразумение за изменение и допълнение на Споразумението за заем (проект за преструктуриране и модернизация на В и К дружествата) между Република България и Международната банка за възстановяване и развитие, сключено чрез размяна на писма от 17 април 1997 г.",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": []
+    },
+    {
+      "idMat": "99199706206",
+      "title": "Закон за герб на Република България",
+      "issuer": "Народно събрание",
+      "kind": "law",
+      "url": "https://dv.parliament.bg/DVWeb/index.faces",
+      "targetLawCodes": [],
+      "textSha256": "7b4e2fc0a935a2e1d43e69a41cc5dc07bf0315903ee1cb5e955e1bec62c5745c",
+      "path": "materials/99199706206.md"
+    }
+  ]
+}

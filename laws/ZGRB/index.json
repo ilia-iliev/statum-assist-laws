@@ -4,8 +4,12 @@
   "aliases": [],
   "history": [
     {
-      "date": "1997-08-05",
-      "path": "versions/1997-08-05.md"
+      "date": "1997-08-08",
+      "path": "versions/1997-08-08.md",
+      "published": "1997-08-05",
+      "issues": [
+        "62/1997"
+      ]
     }
   ]
 }

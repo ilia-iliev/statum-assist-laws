@@ -1,0 +1,12 @@
+{
+  "idMat": "99199706203",
+  "title": "Закон за изменение на Закона за амнистия и връщане на отнети имущества",
+  "issuer": "Народно събрание",
+  "kind": "amending-law",
+  "url": "https://dv.parliament.bg/DVWeb/index.faces",
+  "targetLawCodes": [
+    "ZAVOI"
+  ],
+  "textSha256": "0be7dde53279ecf563c0d883f762525515894b272b5acd3dee0a058ed6fabc7d",
+  "path": "materials/99199706203.md"
+}

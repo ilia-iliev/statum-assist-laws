@@ -12,67 +12,59 @@
       ]
     },
     {
-      "date": "2009-05-01",
-      "path": "versions/2009-05-01.md",
-      "diff_from_prev": "diffs/2008-08-08_to_2009-05-01.diff",
-      "published": "2009-02-13",
-      "issues": [
-        "12/2009"
-      ]
-    },
-    {
       "date": "2009-09-15",
       "path": "versions/2009-09-15.md",
-      "diff_from_prev": "diffs/2009-05-01_to_2009-09-15.diff",
       "published": "2009-09-15",
       "issues": [
         "74/2009"
-      ]
+      ],
+      "diff_from_prev": "diffs/2008-08-08_to_2009-09-15.diff"
     },
     {
       "date": "2010-01-01",
       "path": "versions/2010-01-01.md",
-      "diff_from_prev": "diffs/2009-09-15_to_2010-01-01.diff",
       "published": "2009-12-15",
       "issues": [
+        "12/2009",
         "99/2009"
-      ]
+      ],
+      "diff_from_prev": "diffs/2009-09-15_to_2010-01-01.diff"
     },
     {
       "date": "2013-08-02",
       "path": "versions/2013-08-02.md",
-      "diff_from_prev": "diffs/2010-01-01_to_2013-08-02.diff",
       "published": "2013-08-02",
       "issues": [
         "68/2013"
-      ]
+      ],
+      "diff_from_prev": "diffs/2010-01-01_to_2013-08-02.diff"
     },
     {
       "date": "2015-01-01",
       "path": "versions/2015-01-01.md",
-      "diff_from_prev": "diffs/2013-08-02_to_2015-01-01.diff",
       "published": "2014-12-24",
       "issues": [
         "107/2014"
-      ]
+      ],
+      "diff_from_prev": "diffs/2013-08-02_to_2015-01-01.diff"
     },
     {
       "date": "2026-01-01",
       "path": "versions/2026-01-01.md",
-      "diff_from_prev": "diffs/2015-01-01_to_2026-01-01.diff",
       "published": "2024-08-20",
       "issues": [
         "70/2024"
-      ]
+      ],
+      "diff_from_prev": "diffs/2015-01-01_to_2026-01-01.diff"
     },
     {
       "date": "2026-01-26",
       "path": "versions/2026-01-26.md",
-      "diff_from_prev": "diffs/2026-01-01_to_2026-01-26.diff",
       "published": "2026-01-23",
       "issues": [
         "9/2026"
-      ]
+      ],
+      "diff_from_prev": "diffs/2026-01-01_to_2026-01-26.diff"
     }
   ]
 }

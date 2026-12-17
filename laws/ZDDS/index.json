@@ -78,13 +78,13 @@
       "diff_from_prev": "diffs/2008-12-12_to_2009-01-01.diff"
     },
     {
-      "date": "2009-05-01",
-      "path": "versions/2009-05-01.md",
+      "date": "2009-02-13",
+      "path": "versions/2009-02-13.md",
       "published": "2009-02-13",
       "issues": [
         "12/2009"
       ],
-      "diff_from_prev": "diffs/2009-01-01_to_2009-05-01.diff"
+      "diff_from_prev": "diffs/2009-01-01_to_2009-02-13.diff"
     },
     {
       "date": "2009-09-15",
@@ -93,7 +93,7 @@
       "issues": [
         "74/2009"
       ],
-      "diff_from_prev": "diffs/2009-05-01_to_2009-09-15.diff"
+      "diff_from_prev": "diffs/2009-02-13_to_2009-09-15.diff"
     },
     {
       "date": "2009-11-01",

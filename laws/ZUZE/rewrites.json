@@ -2,5 +2,9 @@
   {
     "date": "2002-04-30",
     "reason": "Rebuilt from the State Gazette: the promulgated text with every amending act applied literally, each part dated by its own entry into force. The version taken from a consolidated text was a hint, not the source. Bills proposed against the earlier text are rebased on it."
+  },
+  {
+    "date": "1999-09-28",
+    "reason": "Rebuilt: the law of ДВ 85/1999 says nothing of when it enters into force, so it does three days after its publication on 28 September 1999 (Constitution, Art. 5(5)): its first version stands from 1999-10-01, not 1999-09-28. No word changes."
   }
 ]
