@@ -12,6 +12,16 @@
     "versionCount": 35
   },
   {
+    "code": "DPK",
+    "bgCode": "ДОПК",
+    "title": "Данъчно-осигурителен процесуален кодекс",
+    "aliases": [
+      "Danachno-osiguritelen Protsesualen Kodeks"
+    ],
+    "latestDate": "2026-09-15",
+    "versionCount": 113
+  },
+  {
     "code": "GPK",
     "bgCode": "ГПК",
     "title": "ГРАЖДАНСКИ ПРОЦЕСУАЛЕН КОДЕКС",
