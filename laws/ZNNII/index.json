@@ -5,22 +5,38 @@
   "history": [
     {
       "date": "2024-05-04",
-      "path": "versions/2024-05-04.md"
+      "path": "versions/2024-05-04.md",
+      "published": "2024-05-01",
+      "issues": [
+        "39/2024"
+      ]
     },
     {
       "date": "2026-02-13",
       "path": "versions/2026-02-13.md",
-      "diff_from_prev": "diffs/2024-05-04_to_2026-02-13.diff"
+      "diff_from_prev": "diffs/2024-05-04_to_2026-02-13.diff",
+      "published": "2026-02-10",
+      "issues": [
+        "16/2026"
+      ]
     },
     {
       "date": "2026-06-05",
       "path": "versions/2026-06-05.md",
-      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff"
+      "diff_from_prev": "diffs/2026-02-13_to_2026-06-05.diff",
+      "published": "2026-06-05",
+      "issues": [
+        "51/2026"
+      ]
     },
     {
       "date": "2026-06-19",
       "path": "versions/2026-06-19.md",
-      "diff_from_prev": "diffs/2026-06-05_to_2026-06-19.diff"
+      "diff_from_prev": "diffs/2026-06-05_to_2026-06-19.diff",
+      "published": "2026-06-16",
+      "issues": [
+        "55/2026"
+      ]
     }
   ]
 }

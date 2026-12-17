@@ -5,47 +5,83 @@
   "history": [
     {
       "date": "2007-01-27",
-      "path": "versions/2007-01-27.md"
+      "path": "versions/2007-01-27.md",
+      "published": "2006-12-27",
+      "issues": [
+        "106/2006"
+      ]
     },
     {
       "date": "2007-05-25",
       "path": "versions/2007-05-25.md",
-      "diff_from_prev": "diffs/2007-01-27_to_2007-05-25.diff"
+      "diff_from_prev": "diffs/2007-01-27_to_2007-05-25.diff",
+      "published": "2007-05-22",
+      "issues": [
+        "41/2007"
+      ]
     },
     {
       "date": "2009-04-10",
       "path": "versions/2009-04-10.md",
-      "diff_from_prev": "diffs/2007-05-25_to_2009-04-10.diff"
+      "diff_from_prev": "diffs/2007-05-25_to_2009-04-10.diff",
+      "published": "2009-03-13",
+      "issues": [
+        "19/2009"
+      ]
     },
     {
       "date": "2009-11-20",
       "path": "versions/2009-11-20.md",
-      "diff_from_prev": "diffs/2009-04-10_to_2009-11-20.diff"
+      "diff_from_prev": "diffs/2009-04-10_to_2009-11-20.diff",
+      "published": "2009-11-20",
+      "issues": [
+        "92/2009"
+      ]
     },
     {
       "date": "2012-11-25",
       "path": "versions/2012-11-25.md",
-      "diff_from_prev": "diffs/2009-11-20_to_2012-11-25.diff"
+      "diff_from_prev": "diffs/2009-11-20_to_2012-11-25.diff",
+      "published": "2012-10-26",
+      "issues": [
+        "82/2012"
+      ]
     },
     {
       "date": "2013-07-26",
       "path": "versions/2013-07-26.md",
-      "diff_from_prev": "diffs/2012-11-25_to_2013-07-26.diff"
+      "diff_from_prev": "diffs/2012-11-25_to_2013-07-26.diff",
+      "published": "2013-07-26",
+      "issues": [
+        "66/2013"
+      ]
     },
     {
       "date": "2014-11-28",
       "path": "versions/2014-11-28.md",
-      "diff_from_prev": "diffs/2013-07-26_to_2014-11-28.diff"
+      "diff_from_prev": "diffs/2013-07-26_to_2014-11-28.diff",
+      "published": "2014-11-28",
+      "issues": [
+        "98/2014"
+      ]
     },
     {
       "date": "2018-02-26",
       "path": "versions/2018-02-26.md",
-      "diff_from_prev": "diffs/2014-11-28_to_2018-02-26.diff"
+      "diff_from_prev": "diffs/2014-11-28_to_2018-02-26.diff",
+      "published": "2018-02-23",
+      "issues": [
+        "17/2018"
+      ]
     },
     {
       "date": "2018-04-13",
       "path": "versions/2018-04-13.md",
-      "diff_from_prev": "diffs/2018-02-26_to_2018-04-13.diff"
+      "diff_from_prev": "diffs/2018-02-26_to_2018-04-13.diff",
+      "published": "2018-04-10",
+      "issues": [
+        "31/2018"
+      ]
     }
   ]
 }

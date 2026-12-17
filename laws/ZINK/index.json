@@ -5,17 +5,29 @@
   "history": [
     {
       "date": "1997-10-24",
-      "path": "versions/1997-10-24.md"
+      "path": "versions/1997-10-24.md",
+      "published": "1997-10-21",
+      "issues": [
+        "95/1997"
+      ]
     },
     {
       "date": "1999-07-05",
       "path": "versions/1999-07-05.md",
-      "diff_from_prev": "diffs/1997-10-24_to_1999-07-05.diff"
+      "diff_from_prev": "diffs/1997-10-24_to_1999-07-05.diff",
+      "published": "1999-03-05",
+      "issues": [
+        "20/1999"
+      ]
     },
     {
       "date": "2006-01-01",
       "path": "versions/2006-01-01.md",
-      "diff_from_prev": "diffs/1999-07-05_to_2006-01-01.diff"
+      "diff_from_prev": "diffs/1999-07-05_to_2006-01-01.diff",
+      "published": "2005-12-29",
+      "issues": [
+        "105/2005"
+      ]
     }
   ]
 }

@@ -5,42 +5,74 @@
   "history": [
     {
       "date": "2006-03-13",
-      "path": "versions/2006-03-13.md"
+      "path": "versions/2006-03-13.md",
+      "published": "2006-03-10",
+      "issues": [
+        "21/2006"
+      ]
     },
     {
       "date": "2009-06-08",
       "path": "versions/2009-06-08.md",
-      "diff_from_prev": "diffs/2006-03-13_to_2009-06-08.diff"
+      "diff_from_prev": "diffs/2006-03-13_to_2009-06-08.diff",
+      "published": "2009-06-05",
+      "issues": [
+        "42/2009"
+      ]
     },
     {
       "date": "2010-07-19",
       "path": "versions/2010-07-19.md",
-      "diff_from_prev": "diffs/2009-06-08_to_2010-07-19.diff"
+      "diff_from_prev": "diffs/2009-06-08_to_2010-07-19.diff",
+      "published": "2010-07-16",
+      "issues": [
+        "54/2010"
+      ]
     },
     {
       "date": "2012-01-01",
       "path": "versions/2012-01-01.md",
-      "diff_from_prev": "diffs/2010-07-19_to_2012-01-01.diff"
+      "diff_from_prev": "diffs/2010-07-19_to_2012-01-01.diff",
+      "published": "2011-12-13",
+      "issues": [
+        "98/2011"
+      ]
     },
     {
       "date": "2014-01-01",
       "path": "versions/2014-01-01.md",
-      "diff_from_prev": "diffs/2012-01-01_to_2014-01-01.diff"
+      "diff_from_prev": "diffs/2012-01-01_to_2014-01-01.diff",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ]
     },
     {
       "date": "2016-06-10",
       "path": "versions/2016-06-10.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2016-06-10.diff"
+      "diff_from_prev": "diffs/2014-01-01_to_2016-06-10.diff",
+      "published": "2016-06-07",
+      "issues": [
+        "43/2016"
+      ]
     },
     {
       "date": "2016-12-02",
       "path": "versions/2016-12-02.md",
-      "diff_from_prev": "diffs/2016-06-10_to_2016-12-02.diff"
+      "diff_from_prev": "diffs/2016-06-10_to_2016-12-02.diff",
+      "published": "2016-11-29",
+      "issues": [
+        "95/2016"
+      ]
     },
     {
       "date": "2019-02-15",
       "path": "versions/2019-02-15.md",
-      "diff_from_prev": "diffs/2016-12-02_to_2019-02-15.diff"
+      "diff_from_prev": "diffs/2016-12-02_to_2019-02-15.diff",
+      "published": "2019-02-12",
+      "issues": [
+        "13/2019"
+      ]
     }
   ]
 }

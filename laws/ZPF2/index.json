@@ -5,27 +5,47 @@
   "history": [
     {
       "date": "2014-01-01",
-      "path": "versions/2014-01-01.md"
+      "path": "versions/2014-01-01.md",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ]
     },
     {
       "date": "2016-01-01",
       "path": "versions/2016-01-01.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2016-01-01.diff"
+      "diff_from_prev": "diffs/2014-01-01_to_2016-01-01.diff",
+      "published": "2015-12-08",
+      "issues": [
+        "95/2015"
+      ]
     },
     {
       "date": "2016-06-10",
       "path": "versions/2016-06-10.md",
-      "diff_from_prev": "diffs/2016-01-01_to_2016-06-10.diff"
+      "diff_from_prev": "diffs/2016-01-01_to_2016-06-10.diff",
+      "published": "2016-06-07",
+      "issues": [
+        "43/2016"
+      ]
     },
     {
       "date": "2017-11-17",
       "path": "versions/2017-11-17.md",
-      "diff_from_prev": "diffs/2016-06-10_to_2017-11-17.diff"
+      "diff_from_prev": "diffs/2016-06-10_to_2017-11-17.diff",
+      "published": "2017-11-14",
+      "issues": [
+        "91/2017"
+      ]
     },
     {
       "date": "2020-11-17",
       "path": "versions/2020-11-17.md",
-      "diff_from_prev": "diffs/2017-11-17_to_2020-11-17.diff"
+      "diff_from_prev": "diffs/2017-11-17_to_2020-11-17.diff",
+      "published": "2020-11-17",
+      "issues": [
+        "98/2020"
+      ]
     }
   ]
 }

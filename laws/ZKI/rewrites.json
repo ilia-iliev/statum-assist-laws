@@ -1694,5 +1694,13 @@
   {
     "date": "2027-01-11",
     "reason": "Rebuilt with the notes of the units an act renumbered: a unit that moved and changed in one instruction says which it was („предишна ал. 3, изм.“) and keeps its history, its letters move with it, and a unit created in the place one left is „нова“. The words do not change."
+  },
+  {
+    "date": "2006-07-24",
+    "reason": "Rebuilt: ДВ 59/2006 (Закон за кредитните институции) and ДВ 105/2006 enter into force with the Treaty of Accession of the Republic of Bulgaria to the European Union, on 1 January 2007, not three days after publication: their changes stand from 2007-01-01 (the versions of 2006-07-24 and 2006-12-25 fall away)."
+  },
+  {
+    "date": "2006-12-25",
+    "reason": "Rebuilt: ДВ 59/2006 (Закон за кредитните институции) and ДВ 105/2006 enter into force with the Treaty of Accession of the Republic of Bulgaria to the European Union, on 1 January 2007, not three days after publication: their changes stand from 2007-01-01 (the versions of 2006-07-24 and 2006-12-25 fall away)."
   }
 ]

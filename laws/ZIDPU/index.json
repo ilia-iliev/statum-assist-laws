@@ -5,7 +5,11 @@
   "history": [
     {
       "date": "2025-06-28",
-      "path": "versions/2025-06-28.md"
+      "path": "versions/2025-06-28.md",
+      "published": "2025-04-11",
+      "issues": [
+        "31/2025"
+      ]
     }
   ]
 }

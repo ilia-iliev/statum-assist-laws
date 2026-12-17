@@ -5,12 +5,20 @@
   "history": [
     {
       "date": "2022-01-01",
-      "path": "versions/2022-01-01.md"
+      "path": "versions/2022-01-01.md",
+      "published": "2022-01-28",
+      "issues": [
+        "8/2022"
+      ]
     },
     {
       "date": "2022-03-04",
       "path": "versions/2022-03-04.md",
-      "diff_from_prev": "diffs/2022-01-01_to_2022-03-04.diff"
+      "diff_from_prev": "diffs/2022-01-01_to_2022-03-04.diff",
+      "published": "2022-03-04",
+      "issues": [
+        "18/2022"
+      ]
     }
   ]
 }

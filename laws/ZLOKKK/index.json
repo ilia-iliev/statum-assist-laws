@@ -5,12 +5,20 @@
   "history": [
     {
       "date": "2025-06-20",
-      "path": "versions/2025-06-20.md"
+      "path": "versions/2025-06-20.md",
+      "published": "2025-06-20",
+      "issues": [
+        "50/2025"
+      ]
     },
     {
       "date": "2026-07-27",
       "path": "versions/2026-07-27.md",
-      "diff_from_prev": "diffs/2025-06-20_to_2026-07-27.diff"
+      "diff_from_prev": "diffs/2025-06-20_to_2026-07-27.diff",
+      "published": "2026-07-24",
+      "issues": [
+        "67/2026"
+      ]
     }
   ]
 }

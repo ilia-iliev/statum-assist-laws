@@ -5,17 +5,29 @@
   "history": [
     {
       "date": "2018-02-23",
-      "path": "versions/2018-02-23.md"
+      "path": "versions/2018-02-23.md",
+      "published": "2018-02-20",
+      "issues": [
+        "16/2018"
+      ]
     },
     {
       "date": "2022-07-26",
       "path": "versions/2022-07-26.md",
-      "diff_from_prev": "diffs/2018-02-23_to_2022-07-26.diff"
+      "diff_from_prev": "diffs/2018-02-23_to_2022-07-26.diff",
+      "published": "2022-04-26",
+      "issues": [
+        "32/2022"
+      ]
     },
     {
       "date": "2024-04-26",
       "path": "versions/2024-04-26.md",
-      "diff_from_prev": "diffs/2022-07-26_to_2024-04-26.diff"
+      "diff_from_prev": "diffs/2022-07-26_to_2024-04-26.diff",
+      "published": "2024-04-23",
+      "issues": [
+        "36/2024"
+      ]
     }
   ]
 }

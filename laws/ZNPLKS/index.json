@@ -5,22 +5,38 @@
   "history": [
     {
       "date": "2003-07-01",
-      "path": "versions/2003-07-01.md"
+      "path": "versions/2003-07-01.md",
+      "published": "2003-07-01",
+      "issues": [
+        "59/2003"
+      ]
     },
     {
       "date": "2007-01-01",
       "path": "versions/2007-01-01.md",
-      "diff_from_prev": "diffs/2003-07-01_to_2007-01-01.diff"
+      "diff_from_prev": "diffs/2003-07-01_to_2007-01-01.diff",
+      "published": "2006-11-24",
+      "issues": [
+        "95/2006"
+      ]
     },
     {
       "date": "2014-01-01",
       "path": "versions/2014-01-01.md",
-      "diff_from_prev": "diffs/2007-01-01_to_2014-01-01.diff"
+      "diff_from_prev": "diffs/2007-01-01_to_2014-01-01.diff",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ]
     },
     {
       "date": "2016-06-10",
       "path": "versions/2016-06-10.md",
-      "diff_from_prev": "diffs/2014-01-01_to_2016-06-10.diff"
+      "diff_from_prev": "diffs/2014-01-01_to_2016-06-10.diff",
+      "published": "2016-06-07",
+      "issues": [
+        "43/2016"
+      ]
     }
   ]
 }

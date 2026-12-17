@@ -5,7 +5,11 @@
   "history": [
     {
       "date": "2019-03-18",
-      "path": "versions/2019-03-18.md"
+      "path": "versions/2019-03-18.md",
+      "published": "2019-03-15",
+      "issues": [
+        "22/2019"
+      ]
     }
   ]
 }

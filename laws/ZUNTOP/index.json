@@ -5,12 +5,20 @@
   "history": [
     {
       "date": "2008-11-17",
-      "path": "versions/2008-11-17.md"
+      "path": "versions/2008-11-17.md",
+      "published": "2008-11-14",
+      "issues": [
+        "98/2008"
+      ]
     },
     {
       "date": "2016-06-10",
       "path": "versions/2016-06-10.md",
-      "diff_from_prev": "diffs/2008-11-17_to_2016-06-10.diff"
+      "diff_from_prev": "diffs/2008-11-17_to_2016-06-10.diff",
+      "published": "2016-06-07",
+      "issues": [
+        "43/2016"
+      ]
     }
   ]
 }

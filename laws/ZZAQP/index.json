@@ -5,7 +5,11 @@
   "history": [
     {
       "date": "2007-05-22",
-      "path": "versions/2007-05-22.md"
+      "path": "versions/2007-05-22.md",
+      "published": "2007-05-22",
+      "issues": [
+        "41/2007"
+      ]
     }
   ]
 }

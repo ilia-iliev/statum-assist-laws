@@ -5,12 +5,20 @@
   "history": [
     {
       "date": "2015-07-05",
-      "path": "versions/2015-07-05.md"
+      "path": "versions/2015-07-05.md",
+      "published": "2015-06-05",
+      "issues": [
+        "41/2015"
+      ]
     },
     {
       "date": "2016-05-26",
       "path": "versions/2016-05-26.md",
-      "diff_from_prev": "diffs/2015-07-05_to_2016-05-26.diff"
+      "diff_from_prev": "diffs/2015-07-05_to_2016-05-26.diff",
+      "published": "2016-04-26",
+      "issues": [
+        "33/2016"
+      ]
     }
   ]
 }

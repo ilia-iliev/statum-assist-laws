@@ -5,17 +5,29 @@
   "history": [
     {
       "date": "2020-09-21",
-      "path": "versions/2020-09-21.md"
+      "path": "versions/2020-09-21.md",
+      "published": "2020-09-18",
+      "issues": [
+        "82/2020"
+      ]
     },
     {
       "date": "2024-05-10",
       "path": "versions/2024-05-10.md",
-      "diff_from_prev": "diffs/2020-09-21_to_2024-05-10.diff"
+      "diff_from_prev": "diffs/2020-09-21_to_2024-05-10.diff",
+      "published": "2024-05-10",
+      "issues": [
+        "41/2024"
+      ]
     },
     {
       "date": "2026-06-19",
       "path": "versions/2026-06-19.md",
-      "diff_from_prev": "diffs/2024-05-10_to_2026-06-19.diff"
+      "diff_from_prev": "diffs/2024-05-10_to_2026-06-19.diff",
+      "published": "2026-06-16",
+      "issues": [
+        "55/2026"
+      ]
     }
   ]
 }

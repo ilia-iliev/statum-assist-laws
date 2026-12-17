@@ -5,12 +5,20 @@
   "history": [
     {
       "date": "1998-05-01",
-      "path": "versions/1998-05-01.md"
+      "path": "versions/1998-05-01.md",
+      "published": "1998-04-28",
+      "issues": [
+        "48/1998"
+      ]
     },
     {
       "date": "2002-09-28",
       "path": "versions/2002-09-28.md",
-      "diff_from_prev": "diffs/1998-05-01_to_2002-09-28.diff"
+      "diff_from_prev": "diffs/1998-05-01_to_2002-09-28.diff",
+      "published": "2002-09-25",
+      "issues": [
+        "91/2002"
+      ]
     }
   ]
 }

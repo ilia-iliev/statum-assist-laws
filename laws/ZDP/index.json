@@ -5,630 +5,1136 @@
   "history": [
     {
       "date": "1999-09-01",
-      "path": "versions/1999-09-01.md"
+      "path": "versions/1999-09-01.md",
+      "published": "1999-03-05",
+      "issues": [
+        "20/1999"
+      ]
     },
     {
       "date": "2000-01-07",
       "path": "versions/2000-01-07.md",
+      "published": "2000-01-04",
+      "issues": [
+        "1/2000"
+      ],
       "diff_from_prev": "diffs/1999-09-01_to_2000-01-07.diff"
     },
     {
       "date": "2002-04-26",
       "path": "versions/2002-04-26.md",
+      "published": "2002-04-26",
+      "issues": [
+        "43/2002"
+      ],
       "diff_from_prev": "diffs/2000-01-07_to_2002-04-26.diff"
     },
     {
       "date": "2002-05-26",
       "path": "versions/2002-05-26.md",
+      "published": "2002-04-26",
+      "issues": [
+        "43/2002"
+      ],
       "diff_from_prev": "diffs/2002-04-26_to_2002-05-26.diff"
     },
     {
       "date": "2002-08-09",
       "path": "versions/2002-08-09.md",
+      "published": "2002-08-06",
+      "issues": [
+        "76/2002"
+      ],
       "diff_from_prev": "diffs/2002-05-26_to_2002-08-09.diff"
     },
     {
       "date": "2003-02-21",
       "path": "versions/2003-02-21.md",
+      "published": "2003-02-18",
+      "issues": [
+        "16/2003"
+      ],
       "diff_from_prev": "diffs/2002-08-09_to_2003-02-21.diff"
     },
     {
       "date": "2003-03-14",
       "path": "versions/2003-03-14.md",
+      "published": "2003-03-11",
+      "issues": [
+        "22/2003"
+      ],
       "diff_from_prev": "diffs/2003-02-21_to_2003-03-14.diff"
     },
     {
       "date": "2004-01-26",
       "path": "versions/2004-01-26.md",
+      "published": "2004-01-23",
+      "issues": [
+        "6/2004"
+      ],
       "diff_from_prev": "diffs/2003-03-14_to_2004-01-26.diff"
     },
     {
       "date": "2004-10-01",
       "path": "versions/2004-10-01.md",
+      "published": "2004-09-28",
+      "issues": [
+        "85/2004"
+      ],
       "diff_from_prev": "diffs/2004-01-26_to_2004-10-01.diff"
     },
     {
       "date": "2005-01-01",
       "path": "versions/2005-01-01.md",
+      "published": "2004-12-30",
+      "issues": [
+        "70/2004",
+        "115/2004"
+      ],
       "diff_from_prev": "diffs/2004-10-01_to_2005-01-01.diff"
     },
     {
       "date": "2005-10-07",
       "path": "versions/2005-10-07.md",
+      "published": "2005-10-04",
+      "issues": [
+        "79/2005"
+      ],
       "diff_from_prev": "diffs/2005-01-01_to_2005-10-07.diff"
     },
     {
       "date": "2005-11-18",
       "path": "versions/2005-11-18.md",
+      "published": "2005-11-18",
+      "issues": [
+        "92/2005"
+      ],
       "diff_from_prev": "diffs/2005-10-07_to_2005-11-18.diff"
     },
     {
       "date": "2005-12-23",
       "path": "versions/2005-12-23.md",
+      "published": "2005-12-20",
+      "issues": [
+        "102/2005"
+      ],
       "diff_from_prev": "diffs/2005-11-18_to_2005-12-23.diff"
     },
     {
       "date": "2006-01-01",
       "path": "versions/2006-01-01.md",
+      "published": "2005-12-29",
+      "issues": [
+        "103/2005",
+        "105/2005"
+      ],
       "diff_from_prev": "diffs/2005-12-23_to_2006-01-01.diff"
     },
     {
       "date": "2006-06-09",
       "path": "versions/2006-06-09.md",
+      "published": "2005-12-09",
+      "issues": [
+        "99/2005"
+      ],
       "diff_from_prev": "diffs/2006-01-01_to_2006-06-09.diff"
     },
     {
       "date": "2006-07-11",
       "path": "versions/2006-07-11.md",
+      "published": "2006-04-11",
+      "issues": [
+        "30/2006"
+      ],
       "diff_from_prev": "diffs/2006-06-09_to_2006-07-11.diff"
     },
     {
       "date": "2006-07-31",
       "path": "versions/2006-07-31.md",
+      "published": "2006-07-28",
+      "issues": [
+        "61/2006"
+      ],
       "diff_from_prev": "diffs/2006-07-11_to_2006-07-31.diff"
     },
     {
       "date": "2006-08-11",
       "path": "versions/2006-08-11.md",
+      "published": "2006-08-08",
+      "issues": [
+        "64/2006"
+      ],
       "diff_from_prev": "diffs/2006-07-31_to_2006-08-11.diff"
     },
     {
       "date": "2006-10-13",
       "path": "versions/2006-10-13.md",
+      "published": "2006-10-10",
+      "issues": [
+        "82/2006"
+      ],
       "diff_from_prev": "diffs/2006-08-11_to_2006-10-13.diff"
     },
     {
       "date": "2006-10-20",
       "path": "versions/2006-10-20.md",
+      "published": "2006-10-20",
+      "issues": [
+        "85/2006"
+      ],
       "diff_from_prev": "diffs/2006-10-13_to_2006-10-20.diff"
     },
     {
       "date": "2006-12-22",
       "path": "versions/2006-12-22.md",
+      "published": "2006-12-19",
+      "issues": [
+        "102/2006"
+      ],
       "diff_from_prev": "diffs/2006-10-20_to_2006-12-22.diff"
     },
     {
       "date": "2007-03-16",
       "path": "versions/2007-03-16.md",
+      "published": "2007-03-13",
+      "issues": [
+        "22/2007"
+      ],
       "diff_from_prev": "diffs/2006-12-22_to_2007-03-16.diff"
     },
     {
       "date": "2007-06-29",
       "path": "versions/2007-06-29.md",
+      "published": "2007-06-26",
+      "issues": [
+        "51/2007"
+      ],
       "diff_from_prev": "diffs/2007-03-16_to_2007-06-29.diff"
     },
     {
       "date": "2007-11-26",
       "path": "versions/2007-11-26.md",
+      "published": "2007-11-23",
+      "issues": [
+        "97/2007"
+      ],
       "diff_from_prev": "diffs/2007-06-29_to_2007-11-26.diff"
     },
     {
       "date": "2008-01-01",
       "path": "versions/2008-01-01.md",
+      "published": "2007-12-20",
+      "issues": [
+        "34/2006",
+        "109/2007"
+      ],
       "diff_from_prev": "diffs/2007-11-26_to_2008-01-01.diff"
     },
     {
       "date": "2008-04-07",
       "path": "versions/2008-04-07.md",
+      "published": "2008-04-04",
+      "issues": [
+        "36/2008"
+      ],
       "diff_from_prev": "diffs/2008-01-01_to_2008-04-07.diff"
     },
     {
       "date": "2008-05-02",
       "path": "versions/2008-05-02.md",
+      "published": "2008-04-29",
+      "issues": [
+        "43/2008"
+      ],
       "diff_from_prev": "diffs/2008-04-07_to_2008-05-02.diff"
     },
     {
       "date": "2008-08-08",
       "path": "versions/2008-08-08.md",
+      "published": "2008-08-05",
+      "issues": [
+        "69/2008"
+      ],
       "diff_from_prev": "diffs/2008-05-02_to_2008-08-08.diff"
     },
     {
       "date": "2008-10-13",
       "path": "versions/2008-10-13.md",
+      "published": "2008-10-10",
+      "issues": [
+        "88/2008"
+      ],
       "diff_from_prev": "diffs/2008-08-08_to_2008-10-13.diff"
     },
     {
       "date": "2008-12-01",
       "path": "versions/2008-12-01.md",
+      "published": "2008-11-28",
+      "issues": [
+        "102/2008"
+      ],
       "diff_from_prev": "diffs/2008-10-13_to_2008-12-01.diff"
     },
     {
       "date": "2009-01-01",
       "path": "versions/2009-01-01.md",
+      "published": "2008-10-10",
+      "issues": [
+        "88/2008"
+      ],
       "diff_from_prev": "diffs/2008-12-01_to_2009-01-01.diff"
     },
     {
       "date": "2009-09-15",
       "path": "versions/2009-09-15.md",
+      "published": "2009-09-15",
+      "issues": [
+        "74/2009"
+      ],
       "diff_from_prev": "diffs/2009-01-01_to_2009-09-15.diff"
     },
     {
       "date": "2009-09-21",
       "path": "versions/2009-09-21.md",
+      "published": "2009-09-18",
+      "issues": [
+        "75/2009"
+      ],
       "diff_from_prev": "diffs/2009-09-15_to_2009-09-21.diff"
     },
     {
       "date": "2009-10-16",
       "path": "versions/2009-10-16.md",
+      "published": "2009-10-16",
+      "issues": [
+        "82/2009"
+      ],
       "diff_from_prev": "diffs/2009-09-21_to_2009-10-16.diff"
     },
     {
       "date": "2009-12-24",
       "path": "versions/2009-12-24.md",
+      "published": "2009-11-24",
+      "issues": [
+        "93/2009"
+      ],
       "diff_from_prev": "diffs/2009-10-16_to_2009-12-24.diff"
     },
     {
       "date": "2010-07-19",
       "path": "versions/2010-07-19.md",
+      "published": "2010-07-16",
+      "issues": [
+        "54/2010"
+      ],
       "diff_from_prev": "diffs/2009-12-24_to_2010-07-19.diff"
     },
     {
       "date": "2010-12-14",
       "path": "versions/2010-12-14.md",
+      "published": "2010-12-14",
+      "issues": [
+        "98/2010"
+      ],
       "diff_from_prev": "diffs/2010-07-19_to_2010-12-14.diff"
     },
     {
       "date": "2011-02-04",
       "path": "versions/2011-02-04.md",
+      "published": "2011-02-01",
+      "issues": [
+        "10/2011"
+      ],
       "diff_from_prev": "diffs/2010-12-14_to_2011-02-04.diff"
     },
     {
       "date": "2011-04-10",
       "path": "versions/2011-04-10.md",
+      "published": "2011-03-08",
+      "issues": [
+        "19/2011"
+      ],
       "diff_from_prev": "diffs/2011-02-04_to_2011-04-10.diff"
     },
     {
       "date": "2011-05-23",
       "path": "versions/2011-05-23.md",
+      "published": "2011-05-20",
+      "issues": [
+        "39/2011"
+      ],
       "diff_from_prev": "diffs/2011-04-10_to_2011-05-23.diff"
     },
     {
       "date": "2011-06-24",
       "path": "versions/2011-06-24.md",
+      "published": "2011-06-24",
+      "issues": [
+        "48/2011"
+      ],
       "diff_from_prev": "diffs/2011-05-23_to_2011-06-24.diff"
     },
     {
       "date": "2011-07-01",
       "path": "versions/2011-07-01.md",
+      "published": "2010-12-21",
+      "issues": [
+        "100/2010"
+      ],
       "diff_from_prev": "diffs/2011-06-24_to_2011-07-01.diff"
     },
     {
       "date": "2012-03-12",
       "path": "versions/2012-03-12.md",
+      "published": "2012-03-09",
+      "issues": [
+        "20/2012"
+      ],
       "diff_from_prev": "diffs/2011-07-01_to_2012-03-12.diff"
     },
     {
       "date": "2012-06-25",
       "path": "versions/2012-06-25.md",
+      "published": "2012-06-22",
+      "issues": [
+        "47/2012"
+      ],
       "diff_from_prev": "diffs/2012-03-12_to_2012-06-25.diff"
     },
     {
       "date": "2012-07-13",
       "path": "versions/2012-07-13.md",
+      "published": "2012-07-13",
+      "issues": [
+        "53/2012"
+      ],
       "diff_from_prev": "diffs/2012-06-25_to_2012-07-13.diff"
     },
     {
       "date": "2012-07-20",
       "path": "versions/2012-07-20.md",
+      "published": "2012-07-17",
+      "issues": [
+        "54/2012"
+      ],
       "diff_from_prev": "diffs/2012-07-13_to_2012-07-20.diff"
     },
     {
       "date": "2012-08-07",
       "path": "versions/2012-08-07.md",
+      "published": "2012-08-07",
+      "issues": [
+        "60/2012"
+      ],
       "diff_from_prev": "diffs/2012-07-20_to_2012-08-07.diff"
     },
     {
       "date": "2012-08-10",
       "path": "versions/2012-08-10.md",
+      "published": "2012-08-07",
+      "issues": [
+        "60/2012"
+      ],
       "diff_from_prev": "diffs/2012-08-07_to_2012-08-10.diff"
     },
     {
       "date": "2012-10-05",
       "path": "versions/2012-10-05.md",
+      "published": "2012-10-02",
+      "issues": [
+        "75/2012"
+      ],
       "diff_from_prev": "diffs/2012-08-10_to_2012-10-05.diff"
     },
     {
       "date": "2013-08-02",
       "path": "versions/2013-08-02.md",
+      "published": "2013-08-02",
+      "issues": [
+        "68/2013"
+      ],
       "diff_from_prev": "diffs/2012-10-05_to_2013-08-02.diff"
     },
     {
       "date": "2013-08-07",
       "path": "versions/2013-08-07.md",
+      "published": "2012-08-07",
+      "issues": [
+        "60/2012"
+      ],
       "diff_from_prev": "diffs/2013-08-02_to_2013-08-07.diff"
     },
     {
       "date": "2014-01-01",
       "path": "versions/2014-01-01.md",
+      "published": "2013-02-15",
+      "issues": [
+        "15/2013"
+      ],
       "diff_from_prev": "diffs/2013-08-07_to_2014-01-01.diff"
     },
     {
       "date": "2014-06-30",
       "path": "versions/2014-06-30.md",
+      "published": "2014-06-27",
+      "issues": [
+        "53/2014"
+      ],
       "diff_from_prev": "diffs/2014-01-01_to_2014-06-30.diff"
     },
     {
       "date": "2015-01-01",
       "path": "versions/2015-01-01.md",
+      "published": "2014-12-24",
+      "issues": [
+        "107/2014"
+      ],
       "diff_from_prev": "diffs/2014-06-30_to_2015-01-01.diff"
     },
     {
       "date": "2015-02-23",
       "path": "versions/2015-02-23.md",
+      "published": "2015-02-20",
+      "issues": [
+        "14/2015"
+      ],
       "diff_from_prev": "diffs/2015-01-01_to_2015-02-23.diff"
     },
     {
       "date": "2015-03-16",
       "path": "versions/2015-03-16.md",
+      "published": "2015-03-13",
+      "issues": [
+        "19/2015"
+      ],
       "diff_from_prev": "diffs/2015-02-23_to_2015-03-16.diff"
     },
     {
       "date": "2015-05-25",
       "path": "versions/2015-05-25.md",
+      "published": "2015-05-22",
+      "issues": [
+        "37/2015"
+      ],
       "diff_from_prev": "diffs/2015-03-16_to_2015-05-25.diff"
     },
     {
       "date": "2015-12-22",
       "path": "versions/2015-12-22.md",
+      "published": "2015-12-22",
+      "issues": [
+        "101/2015"
+      ],
       "diff_from_prev": "diffs/2015-05-25_to_2015-12-22.diff"
     },
     {
       "date": "2016-01-01",
       "path": "versions/2016-01-01.md",
+      "published": "2015-12-29",
+      "issues": [
+        "92/2015",
+        "95/2015",
+        "102/2015"
+      ],
       "diff_from_prev": "diffs/2015-12-22_to_2016-01-01.diff"
     },
     {
       "date": "2016-04-15",
       "path": "versions/2016-04-15.md",
+      "published": "2016-02-16",
+      "issues": [
+        "13/2016"
+      ],
       "diff_from_prev": "diffs/2016-01-01_to_2016-04-15.diff"
     },
     {
       "date": "2016-07-01",
       "path": "versions/2016-07-01.md",
+      "published": "2016-07-01",
+      "issues": [
+        "50/2016"
+      ],
       "diff_from_prev": "diffs/2016-04-15_to_2016-07-01.diff"
     },
     {
       "date": "2016-08-01",
       "path": "versions/2016-08-01.md",
+      "published": "2015-10-13",
+      "issues": [
+        "79/2015"
+      ],
       "diff_from_prev": "diffs/2016-07-01_to_2016-08-01.diff"
     },
     {
       "date": "2016-11-04",
       "path": "versions/2016-11-04.md",
+      "published": "2016-11-01",
+      "issues": [
+        "86/2016"
+      ],
       "diff_from_prev": "diffs/2016-08-01_to_2016-11-04.diff"
     },
     {
       "date": "2017-01-01",
       "path": "versions/2017-01-01.md",
+      "published": "2016-10-14",
+      "issues": [
+        "81/2016"
+      ],
       "diff_from_prev": "diffs/2016-11-04_to_2017-01-01.diff"
     },
     {
       "date": "2017-01-20",
       "path": "versions/2017-01-20.md",
+      "published": "2016-12-20",
+      "issues": [
+        "101/2016"
+      ],
       "diff_from_prev": "diffs/2017-01-01_to_2017-01-20.diff"
     },
     {
       "date": "2017-01-26",
       "path": "versions/2017-01-26.md",
+      "published": "2017-01-26",
+      "issues": [
+        "9/2017"
+      ],
       "diff_from_prev": "diffs/2017-01-20_to_2017-01-26.diff"
     },
     {
       "date": "2017-01-31",
       "path": "versions/2017-01-31.md",
+      "published": "2017-01-31",
+      "issues": [
+        "11/2017"
+      ],
       "diff_from_prev": "diffs/2017-01-26_to_2017-01-31.diff"
     },
     {
       "date": "2017-02-26",
       "path": "versions/2017-02-26.md",
+      "published": "2017-01-26",
+      "issues": [
+        "9/2017"
+      ],
       "diff_from_prev": "diffs/2017-01-31_to_2017-02-26.diff"
     },
     {
       "date": "2017-07-01",
       "path": "versions/2017-07-01.md",
+      "published": "2016-12-20",
+      "issues": [
+        "101/2016"
+      ],
       "diff_from_prev": "diffs/2017-02-26_to_2017-07-01.diff"
     },
     {
       "date": "2017-07-08",
       "path": "versions/2017-07-08.md",
+      "published": "2017-07-05",
+      "issues": [
+        "54/2017"
+      ],
       "diff_from_prev": "diffs/2017-07-01_to_2017-07-08.diff"
     },
     {
       "date": "2017-07-18",
       "path": "versions/2017-07-18.md",
+      "published": "2017-07-18",
+      "issues": [
+        "58/2017"
+      ],
       "diff_from_prev": "diffs/2017-07-08_to_2017-07-18.diff"
     },
     {
       "date": "2017-07-26",
       "path": "versions/2017-07-26.md",
+      "published": "2017-01-26",
+      "issues": [
+        "9/2017"
+      ],
       "diff_from_prev": "diffs/2017-07-18_to_2017-07-26.diff"
     },
     {
       "date": "2017-09-26",
       "path": "versions/2017-09-26.md",
+      "published": "2017-09-26",
+      "issues": [
+        "77/2017"
+      ],
       "diff_from_prev": "diffs/2017-07-26_to_2017-09-26.diff"
     },
     {
       "date": "2017-12-08",
       "path": "versions/2017-12-08.md",
+      "published": "2017-12-05",
+      "issues": [
+        "97/2017"
+      ],
       "diff_from_prev": "diffs/2017-09-26_to_2017-12-08.diff"
     },
     {
       "date": "2017-12-26",
       "path": "versions/2017-12-26.md",
+      "published": "2017-09-26",
+      "issues": [
+        "77/2017"
+      ],
       "diff_from_prev": "diffs/2017-12-08_to_2017-12-26.diff"
     },
     {
       "date": "2018-01-01",
       "path": "versions/2018-01-01.md",
+      "published": "2017-12-05",
+      "issues": [
+        "81/2016",
+        "77/2017",
+        "97/2017"
+      ],
       "diff_from_prev": "diffs/2017-12-26_to_2018-01-01.diff"
     },
     {
       "date": "2018-01-03",
       "path": "versions/2018-01-03.md",
+      "published": "2018-01-03",
+      "issues": [
+        "2/2018"
+      ],
       "diff_from_prev": "diffs/2018-01-01_to_2018-01-03.diff"
     },
     {
       "date": "2018-01-22",
       "path": "versions/2018-01-22.md",
+      "published": "2018-01-19",
+      "issues": [
+        "7/2018"
+      ],
       "diff_from_prev": "diffs/2018-01-03_to_2018-01-22.diff"
     },
     {
       "date": "2018-03-31",
       "path": "versions/2018-03-31.md",
+      "published": "2017-01-26",
+      "issues": [
+        "9/2017"
+      ],
       "diff_from_prev": "diffs/2018-01-22_to_2018-03-31.diff"
     },
     {
       "date": "2018-05-20",
       "path": "versions/2018-05-20.md",
+      "published": "2018-01-03",
+      "issues": [
+        "2/2018"
+      ],
       "diff_from_prev": "diffs/2018-03-31_to_2018-05-20.diff"
     },
     {
       "date": "2018-06-05",
       "path": "versions/2018-06-05.md",
+      "published": "2017-12-05",
+      "issues": [
+        "97/2017"
+      ],
       "diff_from_prev": "diffs/2018-05-20_to_2018-06-05.diff"
     },
     {
       "date": "2018-06-06",
       "path": "versions/2018-06-06.md",
+      "published": "2018-01-03",
+      "issues": [
+        "2/2018"
+      ],
       "diff_from_prev": "diffs/2018-06-05_to_2018-06-06.diff"
     },
     {
       "date": "2018-07-06",
       "path": "versions/2018-07-06.md",
+      "published": "2018-07-03",
+      "issues": [
+        "55/2018"
+      ],
       "diff_from_prev": "diffs/2018-06-06_to_2018-07-06.diff"
     },
     {
       "date": "2018-07-20",
       "path": "versions/2018-07-20.md",
+      "published": "2018-07-17",
+      "issues": [
+        "59/2018"
+      ],
       "diff_from_prev": "diffs/2018-07-06_to_2018-07-20.diff"
     },
     {
       "date": "2019-01-01",
       "path": "versions/2019-01-01.md",
+      "published": "2018-12-18",
+      "issues": [
+        "77/2018",
+        "105/2018"
+      ],
       "diff_from_prev": "diffs/2018-07-20_to_2019-01-01.diff"
     },
     {
       "date": "2019-01-29",
       "path": "versions/2019-01-29.md",
+      "published": "2018-07-27",
+      "issues": [
+        "62/2018"
+      ],
       "diff_from_prev": "diffs/2019-01-01_to_2019-01-29.diff"
     },
     {
       "date": "2019-02-12",
       "path": "versions/2019-02-12.md",
+      "published": "2019-02-12",
+      "issues": [
+        "13/2019"
+      ],
       "diff_from_prev": "diffs/2019-01-29_to_2019-02-12.diff"
     },
     {
       "date": "2019-03-01",
       "path": "versions/2019-03-01.md",
+      "published": "2019-02-26",
+      "issues": [
+        "86/2018",
+        "17/2019"
+      ],
       "diff_from_prev": "diffs/2019-02-12_to_2019-03-01.diff"
     },
     {
       "date": "2019-05-01",
       "path": "versions/2019-05-01.md",
+      "published": "2018-12-18",
+      "issues": [
+        "105/2018"
+      ],
       "diff_from_prev": "diffs/2019-03-01_to_2019-05-01.diff"
     },
     {
       "date": "2019-07-30",
       "path": "versions/2019-07-30.md",
+      "published": "2019-07-30",
+      "issues": [
+        "60/2019"
+      ],
       "diff_from_prev": "diffs/2019-05-01_to_2019-07-30.diff"
     },
     {
       "date": "2019-08-16",
       "path": "versions/2019-08-16.md",
+      "published": "2018-12-18",
+      "issues": [
+        "105/2018"
+      ],
       "diff_from_prev": "diffs/2019-07-30_to_2019-08-16.diff"
     },
     {
       "date": "2020-06-08",
       "path": "versions/2020-06-08.md",
+      "published": "2020-06-05",
+      "issues": [
+        "51/2020"
+      ],
       "diff_from_prev": "diffs/2019-08-16_to_2020-06-08.diff"
     },
     {
       "date": "2020-07-07",
       "path": "versions/2020-07-07.md",
+      "published": "2020-07-07",
+      "issues": [
+        "60/2020"
+      ],
       "diff_from_prev": "diffs/2020-06-08_to_2020-07-07.diff"
     },
     {
       "date": "2020-07-10",
       "path": "versions/2020-07-10.md",
+      "published": "2020-07-07",
+      "issues": [
+        "60/2020"
+      ],
       "diff_from_prev": "diffs/2020-07-07_to_2020-07-10.diff"
     },
     {
       "date": "2020-08-07",
       "path": "versions/2020-08-07.md",
+      "published": "2020-08-04",
+      "issues": [
+        "69/2020"
+      ],
       "diff_from_prev": "diffs/2020-07-10_to_2020-08-07.diff"
     },
     {
       "date": "2020-08-11",
       "path": "versions/2020-08-11.md",
+      "published": "2020-08-11",
+      "issues": [
+        "71/2020"
+      ],
       "diff_from_prev": "diffs/2020-08-07_to_2020-08-11.diff"
     },
     {
       "date": "2020-11-11",
       "path": "versions/2020-11-11.md",
+      "published": "2020-08-11",
+      "issues": [
+        "71/2020"
+      ],
       "diff_from_prev": "diffs/2020-08-11_to_2020-11-11.diff"
     },
     {
       "date": "2021-01-01",
       "path": "versions/2021-01-01.md",
+      "published": "2020-12-08",
+      "issues": [
+        "60/2020",
+        "104/2020"
+      ],
       "diff_from_prev": "diffs/2020-11-11_to_2021-01-01.diff"
     },
     {
       "date": "2021-03-05",
       "path": "versions/2021-03-05.md",
+      "published": "2021-03-02",
+      "issues": [
+        "18/2021"
+      ],
       "diff_from_prev": "diffs/2021-01-01_to_2021-03-05.diff"
     },
     {
       "date": "2021-03-19",
       "path": "versions/2021-03-19.md",
+      "published": "2021-03-19",
+      "issues": [
+        "23/2021"
+      ],
       "diff_from_prev": "diffs/2021-03-05_to_2021-03-19.diff"
     },
     {
       "date": "2021-04-02",
       "path": "versions/2021-04-02.md",
+      "published": "2021-03-30",
+      "issues": [
+        "26/2021"
+      ],
       "diff_from_prev": "diffs/2021-03-19_to_2021-04-02.diff"
     },
     {
       "date": "2021-09-27",
       "path": "versions/2021-09-27.md",
+      "published": "2021-09-24",
+      "issues": [
+        "80/2021"
+      ],
       "diff_from_prev": "diffs/2021-04-02_to_2021-09-27.diff"
     },
     {
       "date": "2021-12-22",
       "path": "versions/2021-12-22.md",
+      "published": "2020-12-22",
+      "issues": [
+        "109/2020"
+      ],
       "diff_from_prev": "diffs/2021-09-27_to_2021-12-22.diff"
     },
     {
       "date": "2023-01-01",
       "path": "versions/2023-01-01.md",
+      "published": "2022-12-23",
+      "issues": [
+        "2/2018",
+        "102/2022"
+      ],
       "diff_from_prev": "diffs/2021-12-22_to_2023-01-01.diff"
     },
     {
       "date": "2023-02-10",
       "path": "versions/2023-02-10.md",
+      "published": "2023-02-10",
+      "issues": [
+        "14/2023"
+      ],
       "diff_from_prev": "diffs/2023-01-01_to_2023-02-10.diff"
     },
     {
       "date": "2023-07-14",
       "path": "versions/2023-07-14.md",
+      "published": "2023-07-11",
+      "issues": [
+        "59/2023"
+      ],
       "diff_from_prev": "diffs/2023-02-10_to_2023-07-14.diff"
     },
     {
       "date": "2023-07-31",
       "path": "versions/2023-07-31.md",
+      "published": "2023-07-28",
+      "issues": [
+        "65/2023"
+      ],
       "diff_from_prev": "diffs/2023-07-14_to_2023-07-31.diff"
     },
     {
       "date": "2023-08-01",
       "path": "versions/2023-08-01.md",
+      "published": "2023-08-01",
+      "issues": [
+        "66/2023"
+      ],
       "diff_from_prev": "diffs/2023-07-31_to_2023-08-01.diff"
     },
     {
       "date": "2023-08-07",
       "path": "versions/2023-08-07.md",
+      "published": "2023-08-04",
+      "issues": [
+        "67/2023"
+      ],
       "diff_from_prev": "diffs/2023-08-01_to_2023-08-07.diff"
     },
     {
       "date": "2023-10-06",
       "path": "versions/2023-10-06.md",
+      "published": "2023-10-06",
+      "issues": [
+        "84/2023"
+      ],
       "diff_from_prev": "diffs/2023-08-07_to_2023-10-06.diff"
     },
     {
       "date": "2023-12-11",
       "path": "versions/2023-12-11.md",
+      "published": "2023-12-08",
+      "issues": [
+        "102/2023"
+      ],
       "diff_from_prev": "diffs/2023-10-06_to_2023-12-11.diff"
     },
     {
       "date": "2024-02-13",
       "path": "versions/2024-02-13.md",
+      "published": "2024-02-13",
+      "issues": [
+        "13/2024"
+      ],
       "diff_from_prev": "diffs/2023-12-11_to_2024-02-13.diff"
     },
     {
       "date": "2024-05-10",
       "path": "versions/2024-05-10.md",
+      "published": "2024-05-10",
+      "issues": [
+        "41/2024"
+      ],
       "diff_from_prev": "diffs/2024-02-13_to_2024-05-10.diff"
     },
     {
       "date": "2024-08-13",
       "path": "versions/2024-08-13.md",
+      "published": "2024-02-13",
+      "issues": [
+        "13/2024"
+      ],
       "diff_from_prev": "diffs/2024-05-10_to_2024-08-13.diff"
     },
     {
       "date": "2025-05-12",
-      "path": "versions/2025-05-12.md"
+      "path": "versions/2025-05-12.md",
+      "published": "2025-05-09",
+      "issues": [
+        "38/2025"
+      ]
     },
     {
       "date": "2025-07-29",
       "path": "versions/2025-07-29.md",
+      "published": "2025-07-29",
+      "issues": [
+        "61/2025"
+      ],
       "diff_from_prev": "diffs/2025-05-12_to_2025-07-29.diff"
     },
     {
       "date": "2025-08-01",
       "path": "versions/2025-08-01.md",
+      "published": "2025-08-01",
+      "issues": [
+        "63/2025"
+      ],
       "diff_from_prev": "diffs/2025-07-29_to_2025-08-01.diff"
     },
     {
       "date": "2025-09-05",
       "path": "versions/2025-09-05.md",
+      "published": "2025-08-05",
+      "issues": [
+        "64/2025"
+      ],
       "diff_from_prev": "diffs/2025-08-01_to_2025-09-05.diff"
     },
     {
       "date": "2026-01-01",
       "path": "versions/2026-01-01.md",
+      "published": "2025-08-05",
+      "issues": [
+        "64/2025"
+      ],
       "diff_from_prev": "diffs/2025-09-05_to_2026-01-01.diff"
     },
     {
       "date": "2026-02-03",
       "path": "versions/2026-02-03.md",
+      "published": "2026-02-03",
+      "issues": [
+        "13/2026"
+      ],
       "diff_from_prev": "diffs/2026-01-01_to_2026-02-03.diff"
     },
     {
       "date": "2026-02-05",
       "path": "versions/2026-02-05.md",
+      "published": "2025-08-05",
+      "issues": [
+        "64/2025"
+      ],
       "diff_from_prev": "diffs/2026-02-03_to_2026-02-05.diff"
     },
     {
       "date": "2026-02-13",
       "path": "versions/2026-02-13.md",
+      "published": "2026-02-10",
+      "issues": [
+        "16/2026"
+      ],
       "diff_from_prev": "diffs/2026-02-05_to_2026-02-13.diff"
-    },
-    {
-      "date": "2026-03-02",
-      "path": "versions/2026-03-02.md",
-      "diff_from_prev": "diffs/2026-02-13_to_2026-03-02.diff"
     },
     {
       "date": "2026-05-05",
       "path": "versions/2026-05-05.md",
-      "diff_from_prev": "diffs/2026-03-02_to_2026-05-05.diff"
+      "published": "2025-08-05",
+      "issues": [
+        "64/2025"
+      ],
+      "diff_from_prev": "diffs/2026-02-13_to_2026-05-05.diff"
     },
     {
       "date": "2026-06-05",
       "path": "versions/2026-06-05.md",
+      "published": "2026-06-05",
+      "issues": [
+        "51/2026"
+      ],
       "diff_from_prev": "diffs/2026-05-05_to_2026-06-05.diff"
     },
     {
       "date": "2026-06-19",
       "path": "versions/2026-06-19.md",
+      "published": "2026-06-16",
+      "issues": [
+        "55/2026"
+      ],
       "diff_from_prev": "diffs/2026-06-05_to_2026-06-19.diff"
     }
   ]

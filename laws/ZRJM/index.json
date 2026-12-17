@@ -5,12 +5,20 @@
   "history": [
     {
       "date": "2016-04-29",
-      "path": "versions/2016-04-29.md"
+      "path": "versions/2016-04-29.md",
+      "published": "2016-04-26",
+      "issues": [
+        "33/2016"
+      ]
     },
     {
       "date": "2026-09-25",
       "path": "versions/2026-09-25.md",
-      "diff_from_prev": "diffs/2016-04-29_to_2026-09-25.diff"
+      "diff_from_prev": "diffs/2016-04-29_to_2026-09-25.diff",
+      "published": "2026-09-25",
+      "issues": [
+        "88/2026"
+      ]
     }
   ]
 }

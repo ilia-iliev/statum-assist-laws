@@ -5,47 +5,83 @@
   "history": [
     {
       "date": "2016-12-30",
-      "path": "versions/2016-12-30.md"
+      "path": "versions/2016-12-30.md",
+      "published": "2016-12-27",
+      "issues": [
+        "103/2016"
+      ]
     },
     {
       "date": "2020-06-08",
       "path": "versions/2020-06-08.md",
-      "diff_from_prev": "diffs/2016-12-30_to_2020-06-08.diff"
+      "diff_from_prev": "diffs/2016-12-30_to_2020-06-08.diff",
+      "published": "2020-06-05",
+      "issues": [
+        "51/2020"
+      ]
     },
     {
       "date": "2020-08-07",
       "path": "versions/2020-08-07.md",
-      "diff_from_prev": "diffs/2020-06-08_to_2020-08-07.diff"
+      "diff_from_prev": "diffs/2020-06-08_to_2020-08-07.diff",
+      "published": "2020-08-04",
+      "issues": [
+        "69/2020"
+      ]
     },
     {
       "date": "2021-03-12",
       "path": "versions/2021-03-12.md",
-      "diff_from_prev": "diffs/2020-08-07_to_2021-03-12.diff"
+      "diff_from_prev": "diffs/2020-08-07_to_2021-03-12.diff",
+      "published": "2021-03-09",
+      "issues": [
+        "20/2021"
+      ]
     },
     {
       "date": "2022-02-22",
       "path": "versions/2022-02-22.md",
-      "diff_from_prev": "diffs/2021-03-12_to_2022-02-22.diff"
+      "diff_from_prev": "diffs/2021-03-12_to_2022-02-22.diff",
+      "published": "2022-02-22",
+      "issues": [
+        "15/2022"
+      ]
     },
     {
       "date": "2022-07-26",
       "path": "versions/2022-07-26.md",
-      "diff_from_prev": "diffs/2022-02-22_to_2022-07-26.diff"
+      "diff_from_prev": "diffs/2022-02-22_to_2022-07-26.diff",
+      "published": "2022-04-26",
+      "issues": [
+        "32/2022"
+      ]
     },
     {
       "date": "2026-01-29",
       "path": "versions/2026-01-29.md",
-      "diff_from_prev": "diffs/2022-07-26_to_2026-01-29.diff"
+      "diff_from_prev": "diffs/2022-07-26_to_2026-01-29.diff",
+      "published": "2025-07-29",
+      "issues": [
+        "61/2025"
+      ]
     },
     {
       "date": "2026-06-19",
       "path": "versions/2026-06-19.md",
-      "diff_from_prev": "diffs/2026-01-29_to_2026-06-19.diff"
+      "diff_from_prev": "diffs/2026-01-29_to_2026-06-19.diff",
+      "published": "2026-06-16",
+      "issues": [
+        "55/2026"
+      ]
     },
     {
       "date": "2026-07-24",
       "path": "versions/2026-07-24.md",
-      "diff_from_prev": "diffs/2026-06-19_to_2026-07-24.diff"
+      "diff_from_prev": "diffs/2026-06-19_to_2026-07-24.diff",
+      "published": "2026-07-21",
+      "issues": [
+        "66/2026"
+      ]
     }
   ]
 }
