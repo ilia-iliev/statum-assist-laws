@@ -43,9 +43,26 @@ uv run python -m parliament.act_votes --since 2026-01-01
 uv run pytest
 ```
 
-The dates refer to publication in the Gazette, not the sitting. A run replaces only the entries
-in that range. To check one issue, set both `--since` and `--until` to its publication date.
-The defaults are 2009-09-01 and today.
+Dates refer to publication in the Gazette, not the sitting. Both ends are inclusive. The defaults
+are 2009-09-01 and today. To rebuild specific issues instead, use `--issue`:
+
+```sh
+uv run python -m parliament.act_votes --issue 9/2026 --issue 13/2026
+```
+
+### Backfill votes
+
+For issues already in `dv/`, there's no need to fetch the Gazette again:
+
+```sh
+uv run python -m parliament.act_votes --since 2025-01-01 --until 2025-12-31 --missing-only
+```
+
+`--missing-only` saves each act as it finishes. Rerun the same command after an interruption.
+It skips every material ID already in `votes/acts.json`, including unresolved acts. Omit the
+flag to replace all entries for the selected dates or issues, for example after fixing a text.
+
+### Matching
 
 `parliament/act_votes.py` reads `dv/` and writes `votes/`. It matches bills by title and Gazette
 issue, falling back to adoption dates when the issue is missing. It follows merged bills through

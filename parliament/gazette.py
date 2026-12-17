@@ -63,11 +63,14 @@ def act(folder, issue, m):
     }
 
 
-def acts(since, until):
-    """Every law Parliament published from `since` to `until`, oldest first."""
+def acts(since, until, issues=(), skip=()):
+    """Read only the requested issues and skip materials already in the vote index."""
+    paths = (REPO / f"dv/{year}/{number:03}/issue.json" for year, number in issues) if issues else REPO.glob("dv/*/*/issue.json")
     out = []
-    for path in sorted(REPO.glob("dv/*/*/issue.json")):
+    for path in sorted(paths):
         issue = json.loads(path.read_text())
         if since <= issue["publishedAt"] <= until:
-            out += [act(path.parent, issue, m) for m in issue["materials"] if m["issuer"] == ISSUER and m["kind"] in KINDS]
+            for m in issue["materials"]:
+                if m["issuer"] == ISSUER and m["kind"] in KINDS and m["idMat"] not in skip:
+                    out.append(act(path.parent, issue, m))
     return out

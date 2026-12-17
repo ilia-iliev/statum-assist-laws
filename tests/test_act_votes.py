@@ -1,4 +1,5 @@
 import json
+import sys
 
 import pytest
 
@@ -28,18 +29,80 @@ def test_a_vote_after_a_veto_without_its_report_is_an_issue():
     )
 
 
-def stored(published_on, material_id):
-    return {"gazette": {"published_on": published_on, "year": int(published_on[:4]), "issue": 1, "material_id": material_id}}
+def archive(root, number, *ids, day="2026-02-20"):
+    materials = [dict(idMat=i, issuer="Народно събрание", kind="law", title=ACT["title"], url="") for i in ids]
+    year = int(day[:4])
+    act_votes.dump(root / f"dv/{year}/{number:03}/issue.json", dict(number=number, year=year, publishedAt=day, materials=materials))
 
 
-def test_a_run_replaces_every_stored_act_of_its_period(tmp_path, monkeypatch):
-    monkeypatch.setattr(act_votes, "ACTS", tmp_path / "acts.json")
-    act_votes.dump(act_votes.ACTS, {"acts": [stored("2025-12-30", "1"), stored("2026-02-01", "2"), stored("2026-04-01", "4")]})
-    assert act_votes.merged([stored("2026-03-01", "3")], "2026-01-01", "2026-03-31") == [
-        stored("2025-12-30", "1"),
-        stored("2026-03-01", "3"),
-        stored("2026-04-01", "4"),
-    ]
+@pytest.fixture
+def cli(tmp_path, monkeypatch):
+    monkeypatch.setattr(act_votes.gazette, "REPO", tmp_path)
+    monkeypatch.setattr(act_votes, "OUT", tmp_path / "votes")
+    monkeypatch.setattr(act_votes, "ACTS", act_votes.OUT / "acts.json")
+    monkeypatch.setattr(bill_index, "same_title", lambda act: [])
+
+    def invoke(*args):
+        monkeypatch.setattr(sys, "argv", ["act_votes", *args])
+        act_votes.main()
+        return [e["gazette"]["material_id"] for e in json.loads(act_votes.ACTS.read_text())["acts"]]
+
+    return invoke
+
+
+def test_a_run_replaces_every_stored_act_of_its_period(tmp_path, cli):
+    archive(tmp_path, 1, "1", day="2025-12-30")
+    archive(tmp_path, 2, "2")
+    archive(tmp_path, 3, "4", day="2026-04-01")
+    assert cli("--until", "2026-04-01") == ["1", "2", "4"]
+    archive(tmp_path, 2, "3")
+    assert cli("--since", "2026-01-01", "--until", "2026-03-31") == ["1", "3", "4"]
+
+
+def test_exact_issues_replace_only_the_requested_issues_even_on_the_same_day(tmp_path, cli):
+    for i in range(1, 4):
+        archive(tmp_path, i, str(i))
+    assert cli("--until", "2026-02-20") == ["1", "2", "3"]
+    archive(tmp_path, 1, "4")
+    archive(tmp_path, 2, "5")
+    archive(tmp_path, 3)
+    assert cli("--issue", "3/2026", "--issue", "1/2026", "--issue", "1/2026") == ["4", "2"]
+
+
+def test_an_absent_issue_does_not_clear_saved_votes(tmp_path, cli):
+    archive(tmp_path, 1, "1")
+    cli("--issue", "1/2026")
+    before = act_votes.ACTS.read_bytes()
+    (tmp_path / "dv/2026/001/issue.json").unlink()
+    with pytest.raises(FileNotFoundError):
+        cli("--issue", "1/2026")
+    assert act_votes.ACTS.read_bytes() == before
+
+
+def test_missing_only_resumes_after_an_interruption_even_if_the_first_act_was_unresolved(tmp_path, cli, monkeypatch):
+    archive(tmp_path, 1, "1", "2")
+    calls = []
+
+    def search(act):
+        calls.append(act["material_id"])
+        if len(calls) == 2:
+            raise RuntimeError("interrupted")
+        return []
+
+    monkeypatch.setattr(bill_index, "same_title", search)
+    with pytest.raises(RuntimeError, match="interrupted"):
+        cli("--issue", "1/2026", "--missing-only")
+    assert cli("--since", "2026-02-20", "--until", "2026-02-20", "--missing-only") == ["1", "2"]
+    assert cli("--issue", "1/2026", "--missing-only") == ["1", "2"]
+    assert calls == ["1", "2", "2"]
+
+
+@pytest.mark.parametrize("args", [("0/2026",), ("9/26",), ("1/2026", "--since", "2026-01-01"), ("1/2026", "--until", "2026-02-20")])
+def test_invalid_issue_selection_fails_before_writing(cli, args):
+    with pytest.raises(SystemExit) as exc:
+        cli("--issue", *args)
+    assert exc.value.code == 2
+    assert not act_votes.ACTS.exists()
 
 
 def test_a_vote_the_transcript_never_announced_still_counts_as_a_source():
@@ -102,7 +165,7 @@ def test_a_crash_names_the_act_it_happened_on(monkeypatch):
 
     monkeypatch.setattr(bill_index, "match", broken)
     with pytest.raises(KeyError) as error:
-        act_votes.run([ACT])
+        list(act_votes.run([ACT]))
     assert error.value.__notes__ == ["while reading the votes on 1/2026 1 Закон за водите"]
 
 

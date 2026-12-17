@@ -1,7 +1,8 @@
-"""Rebuild votes/ for acts published in the given date range, inclusive."""
+"""Build votes/ for specific Gazette issues or an inclusive range of publication dates."""
 
 import argparse
 import json
+import re
 from collections import Counter
 from datetime import date
 from textwrap import shorten
@@ -124,30 +125,28 @@ def summary(report):
 
 
 def run(acts):
-    out = []
     for act in acts:
         try:
             entry = linked_act(act)
         except Exception as e:
             e.add_note(f"while reading the votes on {act['issue']}/{act['year']} {act['material_id']} {act['title']}")
             raise
-        out.append(entry)
         status = "unresolved" if entry["issues"] else "linked"
         title = shorten(act["title"], width=80, placeholder="…")
         print(f"{act['issue']}/{act['year']} {act['material_id']}: {len(entry['votes'])} votes, {status}  {title}")
-    return out
+        yield entry
 
 
 def dump(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    tmp.replace(path)
 
 
-def merged(entries, since, until):
-    """Keep acts outside this run's publication dates."""
-    stored = json.loads(ACTS.read_text())["acts"] if ACTS.exists() else []
-    kept = [e for e in stored if not since <= e["gazette"]["published_on"] <= until]
-    return sorted(kept + entries, key=key)
+def save(entries):
+    entries.sort(key=key)
+    dump(ACTS, {"acts": entries})
 
 
 def key(entry):
@@ -178,17 +177,57 @@ def report(entries, ran):
             print(f"vote {vote} is claimed by {count} acts")
 
 
+def rebuild(since, until, issues, missing_only):
+    entries = json.loads(ACTS.read_text())["acts"] if ACTS.exists() else []
+    skip = set()
+    if missing_only:
+        skip = {e["gazette"]["material_id"] for e in entries}
+    elif issues:
+        entries = [e for e in entries if (e["gazette"]["year"], e["gazette"]["issue"]) not in issues]
+    else:
+        entries = [e for e in entries if not since <= e["gazette"]["published_on"] <= until]
+
+    ran = []
+    for entry in run(gazette.acts(since, until, issues, skip)):
+        entries.append(entry)
+        ran.append(entry)
+        if missing_only:
+            save(entries)
+
+    # A replacement is complete only after all the selected acts have been read.
+    if not missing_only:
+        save(entries)
+        prune(entries)
+    report(entries, ran)
+
+
+def issue_ref(value):
+    if not re.fullmatch(r"\d+/\d{4}", value):
+        raise argparse.ArgumentTypeError("expected a Gazette issue such as 9/2026")
+    number, year = map(int, value.split("/"))
+    if not number or not year:
+        raise argparse.ArgumentTypeError("issue number and year must be positive")
+    return year, number
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--since", metavar="YYYY-MM-DD", default=gazette.FIRST, help="first publication date (default: %(default)s)")
-    parser.add_argument("--until", metavar="YYYY-MM-DD", default=date.today().isoformat(), help="last publication date (default: today)")
+    parser.add_argument("--since", metavar="YYYY-MM-DD", type=date.fromisoformat, help=f"first publication date (default: {gazette.FIRST})")
+    parser.add_argument("--until", metavar="YYYY-MM-DD", type=date.fromisoformat, help="last publication date (default: today)")
+    parser.add_argument("--issue", metavar="N/YYYY", type=issue_ref, action="append", help="select an archived issue instead of dates (repeatable)")
+    parser.add_argument("--missing-only", action="store_true", help="skip acts already in votes/acts.json and save after each new act")
     args = parser.parse_args()
-    since = max(args.since, gazette.FIRST)
-    ran = run(gazette.acts(since, args.until))
-    entries = merged(ran, since, args.until)
-    dump(ACTS, {"acts": entries})
-    prune(entries)
-    report(entries, ran)
+    if args.issue and (args.since or args.until):
+        parser.error("--issue cannot be combined with --since or --until")
+    if args.since and args.until and args.since > args.until:
+        parser.error("--since must not be after --until")
+
+    if args.issue:
+        rebuild(gazette.FIRST, date.max.isoformat(), set(args.issue), args.missing_only)
+    else:
+        since = max(gazette.FIRST, args.since.isoformat()) if args.since else gazette.FIRST
+        until = (args.until or date.today()).isoformat()
+        rebuild(since, until, set(), args.missing_only)
 
 
 if __name__ == "__main__":
