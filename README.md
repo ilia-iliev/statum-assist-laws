@@ -15,6 +15,8 @@ This copy holds 206 laws and 134 bills. More laws are added as their history is 
 - `bills/<CODE>/bill-<date>-<number>*`: bill text, parsed amendments, timeline and proposed law text.
 - `dv/`: the archive of State Gazette issues the laws are built from.
 - `votes/acts.json`: parliamentary votes by act and, where available, by article or paragraph.
+- `votes/<assembly>/<year>/<id>.json`: one vote: its result, by group and by member. `acts.json` refers to it as
+  `<assembly>/<year>/<id>`.
 
 The data is built automatically and may contain errors. The State Gazette is the authoritative source.
 
